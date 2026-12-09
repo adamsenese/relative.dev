@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="im" data-tone="paper" data-page="home">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Relative Industries is a small, design-minded studio. We make simple apps, and help businesses get hours back with crafted websites and Claude-powered automation.">
-    <meta name="theme-color" content="#FBF8F4">
+    <meta name="theme-color" content="#F4F0E8">
     <meta name="keywords" content="Relative, Relative Industries, productivity apps, personal growth, positive thinking">
     <title>Relative Industries</title>
     <meta property="og:title" content="Relative Industries">
@@ -12,400 +12,97 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://relative.dev/">
     <meta property="og:site_name" content="Relative Industries">
-    <link rel="icon" type="image/x-icon" href="images/favicon.ico?v=3">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/relativefavi.png?v=3">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/relativefavi.png?v=3">
-    <link rel="shortcut icon" href="images/relativefavi.png?v=3">
-    <link rel="apple-touch-icon" href="images/relativefavi.png?v=3">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico?v=3">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/relativefavi.png?v=3">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/relativefavi.png?v=3">
+    <link rel="shortcut icon" href="/images/relativefavi.png?v=3">
+    <link rel="apple-touch-icon" href="/images/relativefavi.png?v=3">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
-    <style>
-        *, *::before, *::after { box-sizing: border-box; }
-
-        :root { --ease: cubic-bezier(0.22, 1, 0.36, 1); --accent: #2F5BFF; --clay: #B04F2F; }
-
-        ::selection { background: rgba(43, 75, 255, 0.16); }
-
-        html, body {
-            margin: 0;
-            padding: 0;
-            background: #FBF8F4;
-            color: #1B1917;
-            font-family: 'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-            font-size: 16px;
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        body {
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            padding: 32px 40px;
-        }
-
-        header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .wordmark {
-            display: inline-flex;
-            align-items: center;
-            gap: 9px;
-            font-family: 'Bricolage Grotesque', sans-serif;
-            font-size: 18px;
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            color: #1B1917;
-            cursor: default;
-        }
-
-        .logo {
-            width: 20px;
-            height: 20px;
-            display: block;
-            overflow: visible;
-            animation: logoIn 700ms var(--ease) both;
-        }
-        .logo .tile { fill: var(--clay); }
-
-        @keyframes logoIn {
-            from { opacity: 0; transform: translateY(2px) scale(0.86); }
-            to   { opacity: 1; transform: none; }
-        }
-
-        /* signature microinteraction: tiles ripple in a left-to-right sweep on hover */
-        @keyframes tileWave {
-            0%   { opacity: 1; }
-            38%  { opacity: 0.1; }
-            100% { opacity: 1; }
-        }
-        .wordmark:hover .logo .tile { animation: tileWave 900ms var(--ease) both; }
-        .wordmark:hover .logo .tile:nth-child(1),
-        .wordmark:hover .logo .tile:nth-child(2)  { animation-delay: 0ms; }
-        .wordmark:hover .logo .tile:nth-child(3),
-        .wordmark:hover .logo .tile:nth-child(4),
-        .wordmark:hover .logo .tile:nth-child(5),
-        .wordmark:hover .logo .tile:nth-child(6)  { animation-delay: 90ms; }
-        .wordmark:hover .logo .tile:nth-child(7),
-        .wordmark:hover .logo .tile:nth-child(8),
-        .wordmark:hover .logo .tile:nth-child(9),
-        .wordmark:hover .logo .tile:nth-child(10) { animation-delay: 180ms; }
-        .wordmark:hover .logo .tile:nth-child(11),
-        .wordmark:hover .logo .tile:nth-child(12) { animation-delay: 270ms; }
-
-        nav a {
-            color: #1B1917;
-            font-weight: 600 !important;
-            text-decoration: none;
-            font-size: 15px;
-            font-weight: 400;
-            opacity: 0.7;
-            background-image: linear-gradient(currentColor, currentColor);
-            background-size: 0% 1px;
-            background-position: 0 100%;
-            background-repeat: no-repeat;
-            transition: opacity 150ms ease, background-size 280ms var(--ease);
-            display: inline-block;
-            padding: 12px 0;
-            background-position: 0 calc(100% - 10px);
-        }
-
-        nav a:hover { opacity: 1; background-size: 100% 1px; }
-
-        header, main, footer { position: relative; z-index: 1; }
-
-        /* diamond field: the logo's tiles, tiled across the page, lit by the cursor */
-        .field {
-            position: fixed;
-            inset: 0;
-            z-index: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            opacity: 0;
-            transition: opacity 1400ms ease;
-        }
-        .field.ready { opacity: 1; }
-
-        /* soft paper vignette so text always sits on calm ground */
-        .veil {
-            position: fixed;
-            inset: 0;
-            z-index: 0;
-            pointer-events: none;
-            background: radial-gradient(ellipse 720px 520px at 50% 50%, rgba(251,248,244,0.94), rgba(251,248,244,0.55) 60%, rgba(251,248,244,0) 100%);
-        }
-
-        /* cursor-following ambient glow */
-        .glow {
-            position: fixed;
-            inset: 0;
-            z-index: 0;
-            pointer-events: none;
-            opacity: 0;
-            transition: opacity 800ms ease;
-            background: radial-gradient(380px circle at var(--gx, 50%) var(--gy, 50%), rgba(176, 79, 47, 0.08), transparent 62%);
-        }
-        body.pointer-active .glow { opacity: 1; }
-
-        main {
-            flex: 1;
-            display: flex;
-            align-items: center;
-            max-width: 640px;
-            margin: 0 auto;
-            width: 100%;
-            padding: 80px 0;
-        }
-
-        .content p {
-            font-family: 'Bricolage Grotesque', sans-serif;
-            font-size: 29px;
-            line-height: 1.32;
-            margin: 0 0 0.9em;
-            font-weight: 500;
-            letter-spacing: -0.025em;
-            text-wrap: pretty;
-            opacity: 0;
-            animation: fadeUp 850ms var(--ease) forwards;
-        }
-        .content p:nth-child(1) { animation-delay: 140ms; }
-        .content p:nth-child(2) { animation-delay: 280ms; }
-        .content p:nth-child(3) { animation-delay: 420ms; }
-        .content p:nth-child(4) { animation-delay: 560ms; }
-
-        @keyframes fadeUp {
-            from { opacity: 0; transform: translateY(10px); filter: blur(6px); }
-            to   { opacity: 1; transform: none; filter: blur(0); }
-        }
-
-        /* "now booking" invitation under the manifesto */
-        .invite {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 14px;
-            margin-top: 44px;
-            opacity: 0;
-            animation: fadeUp 850ms var(--ease) 640ms forwards;
-        }
-        .pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 11px 18px 11px 14px;
-            border-radius: 999px;
-            background: var(--clay);
-            color: #fff;
-            border: 2px solid #1B1917;
-            text-decoration: none;
-            font-size: 16px;
-            font-weight: 700;
-            letter-spacing: -0.005em;
-            box-shadow: 4px 4px 0 #1B1917;
-            transition: transform 260ms var(--ease), box-shadow 260ms var(--ease);
-        }
-        .pill:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #1B1917; }
-        .pill:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #1B1917; }
-        .pill:focus-visible, nav a:focus-visible, footer a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 999px; }
-        .pill .dot {
-            width: 7px; height: 7px; border-radius: 50%;
-            background: #fff;
-            box-shadow: 0 0 0 0 rgba(255,255,255,0.6);
-            animation: pulse 2.4s infinite;
-        }
-        .pill .arr { transition: transform 260ms var(--ease); }
-        .pill:hover .arr { transform: translateX(3px); }
-        @keyframes pulse {
-            0%   { box-shadow: 0 0 0 0 rgba(255,255,255,0.55); }
-            70%  { box-shadow: 0 0 0 7px rgba(255,255,255,0); }
-            100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); }
-        }
-        .content .pill, .content .pill:hover { color: #fff; text-decoration: none; opacity: 1; }
-        .invite small { font-size: 14px; color: rgba(27, 25, 23, 0.70); }
-
-        .content em {
-            font-family: 'Fraunces', Georgia, serif;
-            font-style: italic;
-            font-weight: 500;
-            color: var(--clay);
-        }
-
-        .content p:last-of-type { margin-bottom: 0; }
-
-        .content a {
-            color: #1A1A1A;
-            text-decoration: underline;
-            text-decoration-thickness: 1px;
-            text-underline-offset: 3px;
-        }
-
-        .content a:hover { opacity: 0.65; }
-
-        footer {
-            display: flex;
-            justify-content: space-between;
-            font-size: 13px;
-            color: rgba(27, 25, 23, 0.70);
-        }
-
-        footer a {
-            color: #1A1A1A;
-            text-decoration: none;
-            background-image: linear-gradient(currentColor, currentColor);
-            background-size: 0% 1px;
-            background-position: 0 100%;
-            background-repeat: no-repeat;
-            transition: background-size 280ms var(--ease);
-        }
-
-        footer a:hover { background-size: 100% 1px; }
-
-        @media (prefers-reduced-motion: reduce) {
-            .logo, .content p, .invite, .pill .dot, .wordmark:hover .logo .tile { animation: none !important; opacity: 1 !important; transform: none !important; filter: none !important; }
-            .glow { display: none; }
-        }
-
-        @media (max-width: 640px) {
-            body { padding: 20px; }
-            main { padding: 48px 0; }
-            .content p { font-size: 24px; }
-            .invite { margin-top: 32px; }
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&family=Geist:wght@400..600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="modulepreload" href="/assets/vendor/three.module.min.js">
+    <link rel="stylesheet" href="/assets/site.css?v=1">
+    <script>(function(d,q){d.classList.add('js');if(/[?&]motion=reduce/.test(q)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))d.classList.add('reduced');if(/[?&]field=off/.test(q))d.classList.add('no-field');})(document.documentElement,location.search);</script>
 </head>
 <body>
-    <canvas class="field" aria-hidden="true"></canvas>
-    <div class="veil" aria-hidden="true"></div>
-    <div class="glow" aria-hidden="true"></div>
+    <a class="skip" href="#story">Skip to content</a>
+    <canvas id="hourfield" aria-hidden="true"></canvas>
+    <div id="seed" aria-hidden="true"></div>
 
-    <header>
-        <div class="wordmark">
-            <svg class="logo" viewBox="0 0 256 256" width="20" height="20" role="img" aria-label="Relative Industries" focusable="false">
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 0 96.0059)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 0 159.992)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 63.9805 32.0215)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 63.9805 96.0059)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 63.9805 159.992)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 63.9805 223.977)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 127.961 32.0215)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 127.961 96.0059)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 127.961 159.992)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 127.961 223.977)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 191.942 96.0059)"/>
-                <rect class="tile" width="45.2908" height="45.2908" transform="matrix(0.707187 -0.707026 0.707187 0.707026 191.942 159.992)"/>
-            </svg>
-            Relative Industries
-        </div>
-        <nav><a href="/hire">Work with us</a></nav>
+    <header class="bar">
+        <a class="brand" href="/" aria-label="Relative Industries"><svg viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M96 0l32 32-32 32-32-32z"/><path d="M160 0l32 32-32 32-32-32z"/><path d="M32 64l32 32-32 32-32-32z"/><path d="M96 64l32 32-32 32-32-32z"/><path d="M160 64l32 32-32 32-32-32z"/><path d="M224 64l32 32-32 32-32-32z"/><path d="M32 128l32 32-32 32-32-32z"/><path d="M96 128l32 32-32 32-32-32z"/><path d="M160 128l32 32-32 32-32-32z"/><path d="M224 128l32 32-32 32-32-32z"/><path d="M96 192l32 32-32 32-32-32z"/><path d="M160 192l32 32-32 32-32-32z"/></svg><span>Relative Industries</span></a>
+        <nav aria-label="Primary"><a class="link" href="/hire/">Work with us</a></nav>
     </header>
+    <div class="edge edge-l" id="edgeTime" aria-hidden="true"></div>
+    <div class="edge edge-r" id="edgeEvening" aria-hidden="true"></div>
 
-    <main>
-        <div class="content">
-            <p><em>Relative Industries</em> is a small studio making simple apps for productivity, positive thinking, and personal growth.</p>
-            <p>We believe software should be quiet, useful, and on your side. Our apps are designed to help you focus, feel better, and become a little more of who you want to be.</p>
-            <p>Lately, we've been bringing that same care to <em>other people's</em> businesses — crafted websites and Claude-powered workflows that quietly give teams their hours back.</p>
-            <p>We have much to build.</p>
-            <div class="invite">
-                <a class="pill" href="/hire"><span class="dot" aria-hidden="true"></span>Get a free plan for your business <span class="arr">→</span></a>
-                <small>Websites &amp; Claude workflows for established businesses</small>
+    <main id="story" data-snap="mandatory">
+
+        <!-- 1. The Twelve -->
+        <section class="chapter" id="ch-mark" data-scene="mark" data-progress="pass" data-tone="paper">
+            <div class="slide slide-mark" data-slide>
+                <div class="stage" data-stage aria-hidden="true"></div>
+                <h1 class="title" aria-label="Relative Industries"><span class="tw tw-l" aria-hidden="true">Relative</span><span class="tw tw-r" aria-hidden="true">Industries</span></h1>
+                <span class="grain" aria-hidden="true"></span>
             </div>
-        </div>
+        </section>
+
+        <!-- 2 to 4. Relative time, the hours, the turn -->
+        <section class="chapter" id="ch-turn" data-scene="hourglass" data-progress="through" data-tone="paper" data-params='{"fill":0.78}'>
+            <div class="pin"><div class="stage" data-stage aria-hidden="true"></div></div>
+            <div class="slide" data-slide>
+                <div class="words">
+                    <p class="say" data-say data-quiet>Time is relative. An hour of paperwork is long. <em data-keep>An evening is short.</em></p>
+                </div>
+            </div>
+            <div class="slide" data-slide>
+                <div class="words">
+                    <p class="say" data-say data-quiet>Somewhere in your week are hours that only look like work. The inbox. The quotes. The follow-ups. <em data-keep="clay">The forms.</em></p>
+                </div>
+            </div>
+            <div class="slide" data-slide>
+                <div class="words" data-quiet>
+                    <p class="say" data-say="turn">We turn it over.</p>
+                    <p class="sub">Relative is Adam and Dom. We teach Claude, Anthropic's AI assistant, to carry the busywork, and we stay beside your team until it feels easy.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Forty Hours -->
+        <section class="chapter" id="ch-week" data-scene="week" data-progress="pass" data-tone="paper" data-params='{"admin":26,"back":16,"seed":7,"cadence":220}'>
+            <div class="slide" data-slide>
+                <div class="stage" data-stage aria-hidden="true"></div>
+                <div class="words" data-quiet>
+                    <p class="say" data-say>The hours come back. For clients. For craft. <em data-keep>For evenings.</em></p>
+                    <p class="lab count after num"><b id="homeCount">0</b> hours back · a team of six, one ordinary week</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6 and 7. Where we came from, evening -->
+        <section class="chapter" id="ch-dusk" data-scene="dusk" data-progress="through" data-tone="paper">
+            <div class="pin"><div class="stage stage-full" data-stage aria-hidden="true"></div></div>
+            <div class="slide" data-slide>
+                <div class="words words-dusk">
+                    <p class="say" data-say data-quiet>We began by making quiet apps: simple tools for focus and feeling better. Now we bring the same care to <em data-keep>other people's businesses.</em></p>
+                </div>
+            </div>
+            <div class="slide" data-slide data-tone="dusk">
+                <div class="words words-end" data-quiet>
+                    <p class="say" data-say>It starts with a gift: a free Time-Back Plan, <em data-keep>made just for you.</em></p>
+                    <a class="cta cta-ink after" href="/hire/"><i class="dm" aria-hidden="true"></i>Get your free plan <span class="arr" aria-hidden="true">→</span></a>
+                    <p class="t-small after">A homepage concept and ten ideas for your week. Free, no call needed.</p>
+                </div>
+                <footer class="endline" data-quiet>
+                    <span>We have much to build.</span>
+                    <a class="link" href="#ch-mark">Back to the start ↑</a>
+                    <span>&copy; 2026 Relative Industries LLC</span>
+                </footer>
+            </div>
+        </section>
+
     </main>
 
-    <footer>
-        <span>&copy; 2026 Relative Industries LLC</span>
-    </footer>
-
-    <script>
-        // diamond field — a lattice of the logo's tiles that breathes slowly
-        // and lifts toward the cursor (or drifts on its own on touch screens)
-        (function () {
-            var canvas = document.querySelector('.field');
-            if (!canvas || !canvas.getContext) return;
-            var ctx = canvas.getContext('2d');
-            var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            var fine = window.matchMedia('(pointer: fine)').matches;
-            var GAP = 34, dpr = 1, w = 0, h = 0, tiles = [];
-            var px = -9999, py = -9999, tx = -9999, ty = -9999, t0 = performance.now();
-            var hues = [[176, 79, 47], [47, 91, 255], [176, 79, 47]];
-
-            function build() {
-                dpr = Math.min(window.devicePixelRatio || 1, 2);
-                w = window.innerWidth; h = window.innerHeight;
-                canvas.width = w * dpr; canvas.height = h * dpr;
-                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-                tiles = [];
-                for (var y = -GAP, row = 0; y < h + GAP; y += GAP / 2, row++) {
-                    for (var x = (row % 2 ? GAP / 2 : 0) - GAP; x < w + GAP; x += GAP) {
-                        tiles.push({ x: x, y: y, s: Math.random() * Math.PI * 2 });
-                    }
-                }
-            }
-
-            function frame(now) {
-                var t = (now - t0) / 1000;
-                if (!fine && !reduce) { // gentle autonomous drift for touch screens
-                    tx = w * (0.5 + 0.32 * Math.sin(t * 0.21));
-                    ty = h * (0.5 + 0.28 * Math.cos(t * 0.17));
-                }
-                px += (tx - px) * 0.09; py += (ty - py) * 0.09;
-                ctx.clearRect(0, 0, w, h);
-                var R = Math.max(220, Math.min(w, h) * 0.32);
-                for (var i = 0; i < tiles.length; i++) {
-                    var d = tiles[i], dx = d.x - px, dy = d.y - py;
-                    var near = Math.max(0, 1 - Math.sqrt(dx * dx + dy * dy) / R);
-                    near = near * near * (3 - 2 * near);
-                    var breathe = reduce ? 0.5 : 0.5 + 0.5 * Math.sin(t * 0.6 + d.s + d.x * 0.004);
-                    var size = 2.2 + breathe * 0.8 + near * 6.5;
-                    var c = hues[Math.floor(((d.x + d.y) / (w + h)) * 3) % 3] || hues[1];
-                    var a = 0.06 + breathe * 0.03 + near * 0.32;
-                    ctx.fillStyle = near > 0.02
-                        ? 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + a.toFixed(3) + ')'
-                        : 'rgba(26,26,26,' + a.toFixed(3) + ')';
-                    ctx.beginPath();
-                    ctx.moveTo(d.x, d.y - size);
-                    ctx.lineTo(d.x + size, d.y);
-                    ctx.lineTo(d.x, d.y + size);
-                    ctx.lineTo(d.x - size, d.y);
-                    ctx.closePath();
-                    ctx.fill();
-                }
-                if (!reduce) requestAnimationFrame(frame);
-            }
-
-            build();
-            window.addEventListener('resize', build);
-            window.addEventListener('pointermove', function (e) { tx = e.clientX; ty = e.clientY; });
-            document.addEventListener('mouseleave', function () { tx = ty = -9999; });
-            requestAnimationFrame(function (n) { canvas.classList.add('ready'); frame(n); });
-        })();
-
-        (function () {
-            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-            if (!window.matchMedia('(pointer: fine)').matches) return;
-            var glow = document.querySelector('.glow');
-            if (!glow) return;
-            var x = 0, y = 0, raf = null;
-            window.addEventListener('pointermove', function (e) {
-                x = e.clientX; y = e.clientY;
-                document.body.classList.add('pointer-active');
-                if (raf) return;
-                raf = requestAnimationFrame(function () {
-                    raf = null;
-                    glow.style.setProperty('--gx', x + 'px');
-                    glow.style.setProperty('--gy', y + 'px');
-                });
-            });
-            document.addEventListener('mouseleave', function () {
-                document.body.classList.remove('pointer-active');
-            });
-        })();
-    </script>
+    <script type="module" src="/assets/site.js?v=1"></script>
 </body>
 </html>

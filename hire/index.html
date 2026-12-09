@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="im" data-tone="paper" data-page="hire">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Relative Industries is a small design studio that gives businesses their week back. We hand your busywork to Claude, give your website the care it deserves, and stay until it's second nature.">
-    <meta name="theme-color" content="#FBF8F4">
+    <meta name="theme-color" content="#F4F0E8">
     <title>Your week, returned — Relative Industries</title>
     <meta property="og:title" content="Your week, returned — Relative Industries">
     <meta property="og:description" content="A small design studio for Claude-powered workflows and websites. Start with a free plan, made for your business.">
@@ -17,367 +17,278 @@
     <link rel="apple-touch-icon" href="/images/relativefavi.png?v=3">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:ital,wght@0,400..800;1,400&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&family=Geist:wght@400..600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="modulepreload" href="/assets/vendor/three.module.min.js">
     <link rel="stylesheet" href="/assets/relative.css?v=5">
-    <style>
-        /* ---------- hero ---------- */
-        .hero { padding: clamp(48px, 8vw, 112px) 0 0; }
-        .hero-top { display: grid; grid-template-columns: 1fr auto; gap: 32px; align-items: end; }
-        .hero .body { margin-top: 28px; font-size: clamp(17px, 1.6vw, 19px); }
-        .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 36px; }
-        .hero-art { width: min(440px, 38vw); }
-        .hello { display: grid; grid-template-columns: auto 1fr; gap: clamp(24px, 4vw, 56px); align-items: center; padding: clamp(28px, 4vw, 48px); background: var(--clay-wash); border-radius: var(--r); }
-        .hello .faces img { width: clamp(104px, 13vw, 168px); height: clamp(104px, 13vw, 168px); border-width: 3px; }
-        .hello .faces img + img { margin-left: -30px; }
-        .hello .lead { max-width: 24em; }
-        .hello p.small { margin-top: 14px; }
-        .hero-week { margin-top: clamp(56px, 8vw, 96px); display: grid; grid-template-columns: 240px 1fr; gap: clamp(24px, 5vw, 72px); align-items: end; }
-        .hero-week .note { padding-bottom: 6px; }
-        .hero-week .note p { margin: 12px 0 0; font-size: 14px; color: var(--ink-2); }
-
-        /* ---------- belief ---------- */
-        .belief { max-width: 22em; }
-
-        /* ---------- plan showcase ---------- */
-        .show { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
-        .show ol { list-style: none; margin: 28px 0 0; padding: 0; counter-reset: s; }
-        .show li { counter-increment: s; display: grid; grid-template-columns: 40px 1fr; align-items: center; padding: 12px 0; border-top: 1px solid var(--hair); font-weight: 500; }
-        .show li::before { content: counter(s, decimal-leading-zero); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--clay-deep); color: #fff; font: 700 13px/1 var(--display); }
-        .preview {
-            position: relative; display: block;
-            height: 560px; border-radius: 24px; overflow: hidden;
-            background: var(--paper);
-            border: 2px solid var(--ink); box-shadow: 8px 8px 0 var(--ink);
-            transform: perspective(1600px) rotateY(-6deg) rotateX(2deg);
-            transition: transform 900ms var(--ease);
-        }
-        .preview:hover { transform: none; }
-        .preview iframe { width: 200%; height: 200%; border: 0; transform: scale(0.5); transform-origin: 0 0; pointer-events: none; }
-        .preview::after { content: ""; position: absolute; inset: auto 0 0 0; height: 40%; background: linear-gradient(180deg, rgba(251,248,244,0), var(--paper)); }
-        .preview .open-link { position: absolute; z-index: 2; left: 50%; bottom: 28px; transform: translateX(-50%); }
-
-        /* ---------- calculator as a sentence ---------- */
-        .say { font-family: var(--display); font-weight: 600; font-size: clamp(28px, 3.8vw, 50px); line-height: 1.3; letter-spacing: -0.025em; max-width: 20em; margin: 0; }
-        .say input {
-            font: inherit; font-weight: 800; color: var(--blue); background: var(--blue-wash);
-            border: 0; border-bottom: 3px solid var(--blue); border-radius: 10px 10px 0 0;
-            width: 2.2ch; text-align: center; padding: 0; margin: 0 2px;
-            -moz-appearance: textfield;
-        }
-        .say input.w3 { width: 3.4ch; }
-        .say input:focus { outline: none; background: var(--white); box-shadow: 0 0 0 3px var(--blue); }
-        .say input:hover { background: #D6DFFF; }
-        .say input::-webkit-outer-spin-button, .say input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-        .answer { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 48px; }
-        .answer > div { background: var(--white); border: 2px solid var(--ink); border-radius: var(--r); padding: 24px; box-shadow: var(--pop); }
-        .answer > div:first-child { background: var(--blue); color: #fff; }
-        .answer > div:first-child .mono { color: rgba(255,255,255,0.9); }
-        .answer b { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(44px, 5.6vw, 76px); line-height: 1; letter-spacing: -0.04em; }
-        .answer span { display: block; margin-top: 10px; }
-        .fine { margin-top: 24px; font-size: 13.5px; color: var(--ink-3); max-width: 44em; }
-
-        /* ---------- steps ---------- */
-        .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 4vw, 56px); }
-        .steps > div { background: var(--white); border: 2px solid var(--ink); border-radius: var(--r); padding: 26px; box-shadow: var(--pop); }
-        .steps h3 { font-family: var(--display); font-weight: 800; font-size: clamp(30px, 3vw, 40px); letter-spacing: -0.03em; margin: 12px 0 0; }
-        .steps p { color: var(--ink-2); margin: 10px 0 0; }
-        .steps .spot { margin-left: -9px; }
-
-        /* ---------- pricing ---------- */
-        .prices { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 56px); }
-        .price-col { background: var(--white); border: 2px solid var(--ink); border-radius: var(--r); padding: clamp(24px, 3vw, 36px); box-shadow: var(--pop); display: flex; flex-direction: column; }
-        .price-col.feat { background: var(--blue-wash); box-shadow: 8px 8px 0 var(--blue); }
-        .price-col .top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
-        .price-col h3 { font-family: var(--display); font-weight: 800; font-size: clamp(30px, 3.4vw, 42px); letter-spacing: -0.03em; margin: 0; }
-        .price-col .amt { font-family: var(--display); font-weight: 800; font-size: clamp(30px, 3.4vw, 42px); letter-spacing: -0.03em; color: var(--clay); }
-        .price-col p { color: var(--ink-2); margin: 12px 0 0; }
-        .price-col ul { list-style: none; margin: 24px 0 32px; padding: 0; }
-        .price-col li { display: flex; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--hair); font-size: 15px; }
-        .price-col li::before { content: "✓"; flex: none; width: 20px; height: 20px; margin-top: 2px; border-radius: 50%; background: var(--clay); color: #fff; font-size: 12px; font-weight: 800; display: grid; place-items: center; }
-        .price-col .btn { margin-top: auto; align-self: flex-start; }
-        .extras { display: grid; grid-template-columns: 1fr; gap: clamp(24px, 4vw, 56px); margin-top: 56px; }
-        .extras div { display: flex; justify-content: space-between; gap: 16px; padding: 20px 24px; background: var(--sand); border-radius: 18px; font-size: 15px; }
-        .extras b { font-weight: 500; }
-        .extras span { color: var(--ink-2); text-align: right; }
-
-        /* ---------- form ---------- */
-        .start { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
-        .start form { display: grid; gap: 22px; background: var(--white); border: 2px solid var(--ink); border-radius: var(--r); padding: clamp(22px, 3vw, 36px); box-shadow: 8px 8px 0 var(--ink); }
-        .start .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-        .start .btn[type=submit] { justify-self: start; }
-        .promise { list-style: none; margin: 32px 0 0; padding: 0; }
-        .promise li { padding: 12px 0; border-top: 1px solid var(--hair); font-weight: 500; display: grid; grid-template-columns: 40px 1fr; align-items: center; }
-        .promise li span { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--clay-deep); color: #fff; font: 700 13px/1 var(--display); }
-        .estimate-note { display: none; font-size: 14px; color: var(--ink-2); padding: 14px 0; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
-        .estimate-note.on { display: block; }
-        .estimate-note b { color: var(--blue); font-weight: 500; }
-        .done { display: none; }
-        .done.on { display: block; animation: fadein 800ms var(--ease) both; }
-        @keyframes fadein { from { opacity: 0; transform: translateY(10px); } }
-
-        /* ---------- faq ---------- */
-        .faq { display: grid; gap: 12px; }
-        .faq details { background: var(--white); border: 2px solid var(--ink); border-radius: 18px; padding: 0 24px; transition: box-shadow 220ms var(--ease); }
-        .faq details:hover, .faq details[open] { box-shadow: 3px 3px 0 var(--ink); }
-        .faq summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; border-radius: 6px; }
-
-        .faq summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr 24px; gap: 16px; padding: 20px 0; font-family: var(--display); font-weight: 700; font-size: clamp(19px, 2vw, 24px); letter-spacing: -0.02em; line-height: 1.25; }
-        .faq summary::-webkit-details-marker { display: none; }
-        .faq summary i { font-style: normal; font-family: var(--sans); font-size: 22px; color: var(--clay); font-weight: 700; transition: transform 400ms var(--ease); text-align: center; }
-        .faq details[open] summary i { transform: rotate(45deg); color: var(--blue); }
-        .faq p { margin: -4px 0 22px; max-width: 40em; color: var(--ink-2); }
-
-        @media (max-width: 900px) {
-            .hero-top, .hero-week, .show, .start { grid-template-columns: 1fr; }
-            .hero-art { width: min(360px, 80vw); }
-            .hello { grid-template-columns: 1fr; }
-            .preview { height: 460px; transform: none; }
-            .steps, .prices, .extras { grid-template-columns: 1fr; }
-            .answer { grid-template-columns: 1fr; gap: 28px; }
-        }
-        @media (max-width: 760px) {
-            .start .grid2 { grid-template-columns: 1fr; }
-            .preview { height: 380px; }
-            .hero-cta { gap: 16px; }
-            .extras div { flex-direction: column; gap: 4px; }
-            .extras span { text-align: left; }
-            .preview, .start form { box-shadow: 6px 6px 0 var(--ink); }
-            .price-col.feat { box-shadow: 6px 6px 0 var(--blue); }
-        }
-    </style>
+    <link rel="stylesheet" href="/assets/site.css?v=1">
+    <script>(function(d,q){d.classList.add('js');if(/[?&]motion=reduce/.test(q)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))d.classList.add('reduced');if(/[?&]field=off/.test(q))d.classList.add('no-field');})(document.documentElement,location.search);</script>
 </head>
 <body>
-    <div class="nav-wrap">
-        <nav class="nav" aria-label="Primary">
-            <a class="wordmark" href="/">
-                <svg viewBox="0 0 256 256" aria-hidden="true"><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 0 96)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 0 160)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 64 32)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 64 96)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 64 160)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 64 224)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 128 32)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 128 96)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 128 160)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 128 224)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 192 96)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 192 160)"/></svg>
-                Relative Industries
-            </a>
-            <div class="nav-links">
-                <a class="hide-sm" href="/for/">Sample plan</a>
-                <a class="hide-sm" href="#pricing">Pricing</a>
-                <a class="btn btn-ink btn-sm" href="#start">Free plan</a>
-            </div>
+    <a class="skip" href="#story">Skip to content</a>
+    <canvas id="hourfield" aria-hidden="true"></canvas>
+
+    <header class="bar">
+        <a class="brand" href="/" aria-label="Relative Industries, home"><svg viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M96 0l32 32-32 32-32-32z"/><path d="M160 0l32 32-32 32-32-32z"/><path d="M32 64l32 32-32 32-32-32z"/><path d="M96 64l32 32-32 32-32-32z"/><path d="M160 64l32 32-32 32-32-32z"/><path d="M224 64l32 32-32 32-32-32z"/><path d="M32 128l32 32-32 32-32-32z"/><path d="M96 128l32 32-32 32-32-32z"/><path d="M160 128l32 32-32 32-32-32z"/><path d="M224 128l32 32-32 32-32-32z"/><path d="M96 192l32 32-32 32-32-32z"/><path d="M160 192l32 32-32 32-32-32z"/></svg><span>Relative Industries</span></a>
+        <nav aria-label="Primary">
+            <a class="link hide-sm" href="/for/">Sample plan</a>
+            <a class="link hide-sm" href="#pricing">Pricing</a>
+            <a class="cta cta-ink cta-sm" href="#start"><i class="dm" aria-hidden="true"></i>Free plan</a>
         </nav>
-    </div>
+    </header>
+    <div class="edge edge-l" id="edgeTime" aria-hidden="true"></div>
+    <div class="edge edge-r" id="edgeEvening" aria-hidden="true"></div>
 
-    <main class="shell">
-        <!-- HERO -->
-        <section class="hero">
-            <div class="hero-top">
-                <div>
-                    <span class="mono">Relative Industries · Design &amp; automation studio</span>
-                    <h1 class="display" style="margin-top:20px;"><span class="rise"><span>Get your week</span></span><span class="rise"><span><em>back.</em></span></span></h1>
-                    <p class="body">We help small businesses hand their busywork to Claude and give their website the care it deserves. Then we stay beside your team until it feels easy. It all starts with a free plan, made just for you.</p>
-                    <div class="hero-cta">
-                        <a class="btn btn-ink" href="#start">Get your free plan <span class="arr">→</span></a>
-                        <a class="textlink" href="/for/">See a sample plan</a>
+    <main id="story" data-snap="none">
+
+        <!-- H1. Hero: forty hours -->
+        <section class="chapter" id="top" data-scene="week" data-progress="pass" data-tone="paper" data-params='{"admin":26,"back":16,"seed":7,"cadence":220}'>
+            <div class="wrap grid">
+                <div class="copy">
+                    <span class="lab">Relative Industries · Adam &amp; Dom</span>
+                    <h1 class="t-display" data-say>Get your week <em data-keep>back.</em></h1>
+                    <p class="t-body en">We help established small businesses hand their busywork to Claude, and give their website the care it deserves. Then we stay beside your team until it feels easy.</p>
+                    <div class="acts en">
+                        <a class="cta cta-ink" href="#start"><i class="dm" aria-hidden="true"></i>Get your free Time-Back Plan <span class="arr" aria-hidden="true">→</span></a>
+                        <a class="link" href="/for/">See a sample plan</a>
                     </div>
                 </div>
-                <img class="illus hero-art bob" src="/assets/illus/hero.svg" alt="" width="520" height="400">
-            </div>
-
-            <div class="hero-week rv">
-                <div class="note">
-                    <div class="week-count"><span id="heroCount">0</span><small>hours back</small></div>
-                    <p>Here's a typical team of six, over one week. Each blue square is an hour Claude took off someone's desk.<span class="hide-sm"> Hover one to see what.</span></p>
-                </div>
-                <div>
-                    <div class="week" id="heroWeek"></div>
-                    <div class="week-legend"><span><i class="k-admin"></i>An hour of admin</span><span><i class="k-back"></i>An hour back with Claude</span></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- BELIEF -->
-        <section class="section">
-            <div class="hello rv">
-                <span class="faces"><img src="/images/adam.jpg" alt="Adam" width="168" height="168"><img src="/images/dom.jpg" alt="Dom" width="168" height="168"></span>
-                <div>
-                    <span class="mono">Who you'll work with</span>
-                    <p class="lead" style="margin-top:12px;">We're Adam and Dom, the people behind Relative Industries. We believe good technology should quietly <em>give you time back</em>, for your clients, your team, and your evenings.</p>
-                    <p class="small">You'll work with the two of us directly, from the first conversation to the final review session. No hand-offs, no sales team, and no jargon.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- WHAT LEAVES YOUR DESK -->
-        <section class="section">
-            <div class="label-row rv"><span class="mono">What leaves your desk</span><span class="mono quiet">Typical time back</span></div>
-            <div class="rows">
-                <article class="row rv"><img class="illus spot" src="/assets/illus/inbox.svg" alt="" width="120" height="100"><h3>Inbox &amp; new inquiries</h3><p>Every message read, sorted, and answered in your voice. You glance, then send.</p><span class="t">~3 h / wk</span></article>
-                <article class="row rv"><img class="illus spot" src="/assets/illus/docs.svg" alt="" width="120" height="100"><h3>Quotes, proposals &amp; letters</h3><p>Call notes become polished documents from your own templates in minutes.</p><span class="t">~4 h / wk</span></article>
-                <article class="row rv"><img class="illus spot" src="/assets/illus/calendar.svg" alt="" width="120" height="100"><h3>Follow-ups &amp; reminders</h3><p>Nothing slips. Every quote, recall, and check-in goes out on time.</p><span class="t">~2 h / wk</span></article>
-                <article class="row rv"><img class="illus spot" src="/assets/illus/forms.svg" alt="" width="120" height="100"><h3>Intake &amp; forms</h3><p>No more printed PDFs or retyping. Clean summaries land where you work.</p><span class="t">~3 h / wk</span></article>
-                <article class="row rv"><img class="illus spot" src="/assets/illus/website.svg" alt="" width="120" height="100"><h3>A website that does its job</h3><p>Warm, fast, mobile-first, and wired straight into everything above.</p><span class="t">+ inquiries</span></article>
-            </div>
-        </section>
-
-        <!-- WE START WITH THE WORK -->
-        <section class="section">
-            <div class="show">
-                <div class="rv">
-                    <img class="illus flush" src="/assets/illus/gift.svg" alt="" width="120" height="100" style="width:110px;margin-bottom:10px;">
-                    <span class="mono">We start with the work</span>
-                    <h2 class="h2" style="margin-top:14px;">Before we ask for anything, <em>we make you something.</em></h2>
-                    <p class="body" style="margin-top:18px;">Every business we talk to gets a free plan, made just for them. It's our way of saying hello properly.</p>
-                    <ol>
-                        <li>A first sketch of your homepage, reimagined</li>
-                        <li>Ten ways to get hours back, ranked for your business</li>
-                        <li>The three you could have running next week</li>
-                    </ol>
-                </div>
-                <a class="preview rv" href="/for/" aria-label="Open a sample plan">
-                    <iframe src="/for/" title="Sample plan preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
-                    <span class="btn btn-ink open-link">Open a sample plan <span class="arr">→</span></span>
-                </a>
-            </div>
-        </section>
-
-        <!-- CALCULATOR -->
-        <section class="section" id="calc">
-            <div class="label-row rv"><span class="mono">Your numbers</span><span class="mono quiet">Tap the blue numbers to change them</span></div>
-            <p class="say rv">
-                We're a team of <input id="cTeam" type="number" inputmode="numeric" min="1" max="500" value="6" aria-label="Team size">.
-                Each of us spends about <input id="cHours" type="number" inputmode="numeric" min="1" max="40" value="8" aria-label="Admin hours per person per week"> hours a week on admin,
-                and an hour of our time is worth about <span style="white-space:nowrap">$<input id="cRate" class="w3" type="number" inputmode="numeric" min="10" max="1000" step="5" value="45" aria-label="Hourly cost">.</span>
-            </p>
-            <div class="answer rv" aria-live="polite">
-                <div><b id="rHours">16</b><span class="mono">Hours back each week</span></div>
-                <div><b id="rYear">$34,560</b><span class="mono">Of time, every year</span></div>
-                <div><b id="rPay">13 wks</b><span class="mono">To pay back Foundations</span></div>
-            </div>
-            <p class="fine rv">We assume Claude takes on about a third of admin time once your team is comfortable, which is a conservative target for us. We'll measure the real number together. <a class="textlink" href="#start" id="useCalc">Send these with my free plan request →</a></p>
-        </section>
-
-        <!-- HOW -->
-        <section class="section">
-            <div class="label-row bare rv"><span class="mono">How it goes</span><span class="mono quiet">6–10 weeks, side by side</span></div>
-            <div class="steps">
-                <div class="rv"><img class="illus spot" src="/assets/illus/listen.svg" alt="" width="120" height="100"><span class="mono" style="display:block;margin-top:12px;">01 · Week one</span><h3>Listen</h3><p>We shadow how your week really goes and find the hours worth winning back.</p></div>
-                <div class="rv"><img class="illus spot" src="/assets/illus/build.svg" alt="" width="120" height="100"><span class="mono" style="display:block;margin-top:12px;">02 · Weeks two to four</span><h3>Build</h3><p>We set Claude up for your team, build your workflows, and redesign your site if you'd like.</p></div>
-                <div class="rv"><img class="illus spot" src="/assets/illus/stay.svg" alt="" width="120" height="100"><span class="mono" style="display:block;margin-top:12px;">03 · From then on</span><h3>Stay</h3><p>Weekly review sessions until it's second nature. Then a playbook, so it keeps working.</p></div>
-            </div>
-        </section>
-
-        <!-- PRICING -->
-        <section class="section" id="pricing">
-            <div class="label-row bare rv"><span class="mono">When you're ready</span><span class="mono quiet">One price, agreed up front</span></div>
-            <div class="prices">
-                <div class="price-col rv">
-                    <div class="top"><h3>Foundations</h3><span class="amt">$9,000</span></div>
-                    <span class="mono" style="margin-top:6px;">One-time · 6 weeks of hands-on help</span>
-                    <p>For teams who like their website and want the busywork gone.</p>
-                    <ul>
-                        <li>Workflow audit of your real week</li>
-                        <li>Claude set up for your whole team, with guardrails</li>
-                        <li>3 custom workflows, built with you</li>
-                        <li>Team training + 4 review sessions</li>
-                        <li>30 days of follow-up support</li>
-                    </ul>
-                    <a class="btn btn-line" href="#start" data-pkg="Foundations">Start with a free plan <span class="arr">→</span></a>
-                </div>
-                <div class="price-col feat rv">
-                    <div class="top"><h3>Full Studio</h3><span class="amt">$12,000</span></div>
-                    <span class="mono" style="margin-top:6px;">One-time · 10 weeks of hands-on help</span>
-                    <p>A new first impression and a smoother back office, together.</p>
-                    <ul>
-                        <li>Everything in Foundations</li>
-                        <li>Your website, redesigned and built</li>
-                        <li>5 custom workflows, including your new site's forms</li>
-                        <li>8 review sessions</li>
-                        <li>60 days of follow-up support</li>
-                    </ul>
-                    <a class="btn btn-ink" href="#start" data-pkg="Full Studio">Start with a free plan <span class="arr">→</span></a>
-                </div>
-            </div>
-            <div class="extras">
-                <div class="rv"><b>Add the Care Plan to either package</b><span>Hosting, updates &amp; basic support · $99/mo, billed annually</span></div>
-            </div>
-        </section>
-
-        <!-- START -->
-        <section class="section" id="start">
-            <div class="start">
-                <div class="rv">
-                    <span class="mono">Free, no call needed</span>
-                    <h2 class="h2" style="margin-top:16px;">Get your <em>free plan.</em></h2>
-                    <p class="body" style="margin-top:20px;">Tell us a little about your week. Within two business days, we'll send you:</p>
-                    <ul class="promise">
-                        <li><span>01</span>A first sketch of your homepage, reimagined</li>
-                        <li><span>02</span>Ten ways to get hours back, ranked for your business</li>
-                        <li><span>03</span>The three you could have running next week</li>
-                    </ul>
-                    <div class="people" style="margin-top:32px;">
-                        <span class="faces"><img src="/images/adam.jpg" alt="Adam" width="40" height="40"><img src="/images/dom.jpg" alt="Dom" width="40" height="40"></span>
-                        <span class="small">Written personally by Adam or Dom. Every word you send is read by a person.</span>
+                <div class="stage" data-stage aria-hidden="true"><div class="week" id="heroWeek"></div></div>
+                <div class="tally en">
+                    <span class="big" id="heroCount">0</span>
+                    <div>
+                        <span class="lab">hours back</span>
+                        <p class="t-small">A team of six, one ordinary week. Each blue tile is an hour Claude took off someone's desk.</p>
+                        <p class="tip" id="heroTip" aria-hidden="true"></p>
                     </div>
                 </div>
-                <div class="rv">
-                    <form id="leadForm" novalidate>
-                        <div class="grid2">
-                            <div class="field"><label for="name">Your name</label><input class="input" id="name" name="name" autocomplete="name" required placeholder="Jane Smith"></div>
-                            <div class="field"><label for="email">Work email</label><input class="input" id="email" name="email" type="email" autocomplete="email" required placeholder="jane@business.com"></div>
+            </div>
+        </section>
+
+        <!-- H2. Two -->
+        <section class="chapter" id="who" data-scene="pair" data-progress="pass" data-tone="paper">
+            <div class="wrap">
+                <div class="lr"><span class="lab">Who you'll work with</span></div>
+                <div class="grid">
+                    <div class="copy">
+                        <div class="duo en">
+                            <figure data-lead="a" tabindex="0"><img src="/images/adam.jpg" alt="Adam" width="264" height="264"><figcaption class="lab">Adam</figcaption></figure>
+                            <figure data-lead="b" tabindex="0"><img src="/images/dom.jpg" alt="Dom" width="264" height="264"><figcaption class="lab">Dom</figcaption></figure>
                         </div>
-                        <div class="grid2">
-                            <div class="field"><label for="business">Business</label><input class="input" id="business" name="business" autocomplete="organization" required placeholder="Smith &amp; Co."></div>
-                            <div class="field"><label for="website">Website (optional)</label><input class="input" id="website" name="website" autocomplete="url" placeholder="smithco.com"></div>
+                        <h2 class="t-say" data-say>We're Adam and Dom. There are two of us, and <em data-keep>you'll work with both.</em></h2>
+                        <p class="t-body en">From the first conversation to the final review session. No hand-offs, no sales team, and no jargon. We believe good technology should quietly give you time back: for your clients, your craft, and your evenings.</p>
+                    </div>
+                    <div class="stage" data-stage aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- H3. What leaves your desk -->
+        <section class="chapter" id="work" data-scene="sort" data-progress="through" data-tone="paper">
+            <div class="wrap">
+                <div class="lr"><h2 class="lab">What leaves your desk</h2><span class="lab">Typical time back</span></div>
+                <div class="grid">
+                    <div class="stage" data-stage aria-hidden="true"></div>
+                    <div class="rowsx">
+                    <article class="wrow en" data-lane="0" tabindex="0"><h3>Inbox &amp; new inquiries</h3><span class="time">~3 h / wk</span><p>Every message read, sorted, and answered in your voice. You glance, then send.</p></article>
+                    <article class="wrow en" data-lane="1" tabindex="0"><h3>Quotes, proposals &amp; letters</h3><span class="time">~4 h / wk</span><p>Call notes become polished documents from your own templates, in minutes.</p></article>
+                    <article class="wrow en" data-lane="2" tabindex="0"><h3>Follow-ups &amp; reminders</h3><span class="time">~2 h / wk</span><p>Nothing slips. Every quote, recall, and check-in goes out on time.</p></article>
+                    <article class="wrow en" data-lane="3" tabindex="0"><h3>Intake &amp; forms</h3><span class="time">~3 h / wk</span><p>No more printed PDFs or retyping. Clean summaries land where you work.</p></article>
+                    <article class="wrow en" data-lane="4" tabindex="0"><h3>A website that does its job</h3><span class="time">+ inquiries</span><p>Warm, fast, mobile-first, and wired straight into everything above.</p></article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- H4. The gift -->
+        <section class="chapter" id="plan" data-scene="tide" data-tone="paper" data-params='{"level":0.5}'>
+            <div class="wrap">
+                <div class="lr"><span class="lab">We start with the work</span></div>
+                <div class="grid">
+                    <div class="gift" data-quiet>
+                        <h2 class="t-say" data-say>Before we ask for anything, <em data-keep>we make you something.</em></h2>
+                        <p class="t-body en">Every business we talk to gets a free Time-Back Plan, made just for them. It's our way of saying hello properly.</p>
+                        <ol class="nl en">
+                            <li><span>01</span><span>A first sketch of your homepage, reimagined</span></li>
+                            <li><span>02</span><span>Ten ways to get hours back, ranked for your business</span></li>
+                            <li><span>03</span><span>The three you could have running next week</span></li>
+                        </ol>
+                    </div>
+                    <div class="preview-col en" data-quiet>
+                        <a class="preview" href="/for/" aria-label="Open a sample plan" tabindex="-1">
+                            <iframe src="/for/" title="Sample plan preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+                        </a>
+                        <a class="cta cta-line" href="/for/"><i class="dm" aria-hidden="true"></i>Open a sample plan <span class="arr" aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- H5. Your numbers -->
+        <section class="chapter" id="calc" data-scene="hourglass" data-progress="fixed:1" data-tone="paper" data-params='{"side":"returned"}'>
+            <div class="wrap">
+                <div class="lr"><h2 class="lab">Your numbers</h2><span class="lab">Change the blue numbers</span></div>
+                <div class="grid">
+                    <div class="copy">
+                        <p class="t-say calc-say en">
+                            We're a team of <input id="cTeam" type="number" inputmode="numeric" min="1" max="500" value="6" aria-label="Team size">.
+                            Each of us spends about <input id="cHours" type="number" inputmode="numeric" min="1" max="40" value="8" aria-label="Admin hours per person per week"> hours a week on admin,
+                            and an hour of our time is worth about <span style="white-space:nowrap">$<input id="cRate" class="w3" type="number" inputmode="numeric" min="10" max="1000" step="5" value="45" aria-label="Hourly cost">.</span>
+                        </p>
+                        <div class="answers en" aria-live="polite">
+                            <div><b id="rHours">16</b><span class="lab">Hours back each week</span></div>
+                            <div><b id="rYear">$34,560</b><span class="lab">Of time, every year</span></div>
+                            <div><b id="rPay">13 wks</b><span class="lab">To pay back Foundations</span></div>
                         </div>
-                        <div class="field">
-                            <label for="team">Team size</label>
-                            <select class="select" id="team" name="team_size" required>
-                                <option value="" disabled selected>Choose one</option>
-                                <option>Just me</option><option>2–5</option><option>6–15</option><option>16–50</option><option>50+</option>
-                            </select>
+                        <p class="t-small fine en">We assume Claude takes on about a third of admin time once your team is comfortable, which is a conservative target for us. We'll measure the real number together. <a class="link" href="#start" id="useCalc">Send these with my free plan request →</a></p>
+                    </div>
+                    <div class="stage" data-stage aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- H6. How it goes -->
+        <section class="chapter" id="how" data-scene="tide" data-tone="paper" data-params='{"level":0.5}'>
+            <div class="wrap">
+                <div class="lr"><h2 class="lab">How it goes</h2><span class="lab">6–10 weeks, side by side</span></div>
+                <div class="steps" data-quiet>
+                    <div class="en"><i class="tile" aria-hidden="true"></i><span class="lab">01 · Week one</span><h3>Listen.</h3><p>We shadow how your week really goes and find the hours worth winning back.</p></div>
+                    <div class="en"><i class="tile half" aria-hidden="true"></i><span class="lab">02 · Weeks two to four</span><h3>Build.</h3><p>We set Claude up for your team, build your workflows, and redesign your site if you'd like.</p></div>
+                    <div class="en"><i class="tile blue" aria-hidden="true"></i><span class="lab">03 · From then on</span><h3>Stay.</h3><p>Weekly review sessions until it's second nature. Then a playbook, so it keeps working.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- H7. Pricing -->
+        <section class="chapter" id="pricing" data-scene="tide" data-tone="paper" data-params='{"level":0.25}'>
+            <div class="wrap">
+                <div class="lr"><h2 class="lab">When you're ready</h2><span class="lab">One price, agreed up front</span></div>
+                <div class="prices" data-quiet>
+                    <div class="price en">
+                        <h3>Foundations</h3>
+                        <span class="amt">$9,000</span>
+                        <span class="lab">One-time · 6 weeks of hands-on help</span>
+                        <p>For teams who like their website and want the busywork gone.</p>
+                        <ul class="dl">
+                            <li>Workflow audit of your real week</li>
+                            <li>Claude set up for your whole team, with guardrails</li>
+                            <li>3 custom workflows, built with you</li>
+                            <li>Team training + 4 review sessions</li>
+                            <li>30 days of follow-up support</li>
+                        </ul>
+                        <a class="cta cta-line" href="#start" data-pkg="Foundations"><i class="dm" aria-hidden="true"></i>Start with a free plan <span class="arr" aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="price en">
+                        <h3><i aria-hidden="true"></i>Full Studio</h3>
+                        <span class="amt">$12,000</span>
+                        <span class="lab">One-time · 10 weeks of hands-on help</span>
+                        <p>A new first impression and a smoother back office, together.</p>
+                        <ul class="dl">
+                            <li>Everything in Foundations</li>
+                            <li>Your website, redesigned and built</li>
+                            <li>5 custom workflows, including your new site's forms</li>
+                            <li>8 review sessions</li>
+                            <li>60 days of follow-up support</li>
+                        </ul>
+                        <a class="cta cta-ink" href="#start" data-pkg="Full Studio"><i class="dm" aria-hidden="true"></i>Start with a free plan <span class="arr" aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+                <div class="care en" data-quiet><b>Care Plan</b><span>Hosting, updates &amp; basic support · <strong>$99/mo, billed annually</strong> · optional, with either package</span></div>
+            </div>
+        </section>
+
+        <!-- H8. The form -->
+        <section class="chapter" id="start" data-scene="tide" data-tone="paper" data-params='{"level":0.15}'>
+            <div class="wrap">
+                <div class="lr"><span class="lab">Free, no call needed</span></div>
+                <div class="grid">
+                    <div class="about" data-quiet>
+                        <h2 class="t-say" data-say>Get your <em data-keep>free plan.</em></h2>
+                        <p class="t-body en">Tell us a little about your week. Within two business days, we'll send you:</p>
+                        <ol class="nl en">
+                            <li><span>01</span><span>A first sketch of your homepage, reimagined</span></li>
+                            <li><span>02</span><span>Ten ways to get hours back, ranked for your business</span></li>
+                            <li><span>03</span><span>The three you could have running next week</span></li>
+                        </ol>
+                        <div class="signed en">
+                            <span class="duo"><figure><img src="/images/adam.jpg" alt="Adam" width="80" height="80"></figure><figure><img src="/images/dom.jpg" alt="Dom" width="80" height="80"></figure></span>
+                            <span class="t-small">Written personally by Adam or Dom. Every word you send is read by a person.</span>
                         </div>
-                        <div class="field">
-                            <span class="lbl">Where does your time go?</span>
-                            <div class="chips">
-                                <label class="chip"><input type="checkbox" name="pain" value="Email & inbox">Email &amp; inbox</label>
-                                <label class="chip"><input type="checkbox" name="pain" value="Lead intake">Lead intake</label>
-                                <label class="chip"><input type="checkbox" name="pain" value="Scheduling">Scheduling</label>
-                                <label class="chip"><input type="checkbox" name="pain" value="Quotes & proposals">Quotes &amp; proposals</label>
-                                <label class="chip"><input type="checkbox" name="pain" value="Follow-ups">Follow-ups</label>
-                                <label class="chip"><input type="checkbox" name="pain" value="Reporting">Reporting</label>
-                                <label class="chip"><input type="checkbox" name="pain" value="Our website">Our website</label>
+                    </div>
+                    <div class="formcol en">
+                        <form id="leadForm" novalidate>
+                            <div class="grid2">
+                                <div class="field"><label for="name">Your name</label><input class="input" id="name" name="name" autocomplete="name" required placeholder="Jane Smith"></div>
+                                <div class="field"><label for="email">Work email</label><input class="input" id="email" name="email" type="email" autocomplete="email" required placeholder="jane@business.com"></div>
                             </div>
+                            <div class="grid2">
+                                <div class="field"><label for="business">Business</label><input class="input" id="business" name="business" autocomplete="organization" required placeholder="Smith &amp; Co."></div>
+                                <div class="field"><label for="website">Website (optional)</label><input class="input" id="website" name="website" autocomplete="url" placeholder="smithco.com"></div>
+                            </div>
+                            <div class="field">
+                                <label for="team">Team size</label>
+                                <select class="select" id="team" name="team_size" required>
+                                    <option value="" disabled selected>Choose one</option>
+                                    <option>Just me</option><option>2–5</option><option>6–15</option><option>16–50</option><option>50+</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <span class="lbl">Where does your time go?</span>
+                                <div class="chips">
+                                    <label class="chip"><input type="checkbox" name="pain" value="Email & inbox">Email &amp; inbox</label>
+                                    <label class="chip"><input type="checkbox" name="pain" value="Lead intake">Lead intake</label>
+                                    <label class="chip"><input type="checkbox" name="pain" value="Scheduling">Scheduling</label>
+                                    <label class="chip"><input type="checkbox" name="pain" value="Quotes & proposals">Quotes &amp; proposals</label>
+                                    <label class="chip"><input type="checkbox" name="pain" value="Follow-ups">Follow-ups</label>
+                                    <label class="chip"><input type="checkbox" name="pain" value="Reporting">Reporting</label>
+                                    <label class="chip"><input type="checkbox" name="pain" value="Our website">Our website</label>
+                                </div>
+                            </div>
+                            <div class="field"><label for="message">What would you love to stop doing by hand? (optional)</label><textarea class="textarea" id="message" name="message" placeholder="We spend every Monday chasing quotes…"></textarea></div>
+                            <div class="estimate-note" id="estNote">We'll include your estimate: <b id="estText"></b></div>
+                            <input type="hidden" name="package" id="pkgField">
+                            <div class="hp" aria-hidden="true"><input type="text" name="company_url" tabindex="-1" autocomplete="off"></div>
+                            <button class="cta cta-ink" type="submit" id="submitBtn"><i class="dm" aria-hidden="true"></i>Send me my free plan <span class="arr" aria-hidden="true">→</span></button>
+                            <p class="t-small">Prefer email? <a class="link" href="mailto:adam@relative.dev">adam@relative.dev</a></p>
+                        </form>
+                        <div class="done" id="done" role="status" aria-live="polite">
+                            <p class="t-say">Thank you, <span id="doneName">friend</span>.</p>
+                            <p class="t-body" id="doneText">It's with us now. Your plan will arrive within two business days, made just for you.</p>
                         </div>
-                        <div class="field"><label for="message">What would you love to stop doing by hand? (optional)</label><textarea class="textarea" id="message" name="message" placeholder="We spend every Monday chasing quotes…"></textarea></div>
-                        <div class="estimate-note" id="estNote">We'll include your estimate: <b id="estText"></b></div>
-                        <input type="hidden" name="package" id="pkgField">
-                        <div class="hp" aria-hidden="true"><input type="text" name="company_url" tabindex="-1" autocomplete="off"></div>
-                        <button class="btn btn-ink" type="submit" id="submitBtn">Send me my free plan <span class="arr">→</span></button>
-                        <p class="small" style="margin:0;">Prefer email? <a class="textlink" href="mailto:adam@relative.dev">adam@relative.dev</a></p>
-                    </form>
-                    <div class="done" id="done" role="status" aria-live="polite">
-                        <p class="lead">Thank you, <span id="doneName">friend</span>.</p>
-                        <p class="body" style="margin-top:14px;" id="doneText">It's with us now. Your plan will arrive within two business days, made just for you.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- FAQ -->
-        <section class="section">
-            <div class="label-row rv"><span class="mono">Good questions</span><span class="mono quiet">Ask us anything else</span></div>
-            <div class="faq rv">
-                <details><summary>We're not very technical. Is that a problem?<i>+</i></summary><p>Not at all. That's who we built this for. If your team can write an email, they can use what we set up. We handle the technical side and teach everything in plain language.</p></details>
-                <details><summary>What does Claude cost on top of this?<i>+</i></summary><p>Claude plans are billed by Anthropic, not by us. For most teams it's a modest monthly amount per person, and we'll recommend the right plan during the audit so you see the full picture before you commit.</p></details>
-                <details><summary>Is our client data safe?<i>+</i></summary><p>Every workflow keeps a person reviewing before anything goes out. We set up business-grade Claude plans where your data isn't used for model training, and we keep sensitive records where they already live. If you're in a regulated field, we work within your compliance requirements.</p></details>
-                <details><summary>What happens when the package ends?<i>+</i></summary><p>Everything we build is yours, and it's documented. Your support window covers questions. After that, the optional Care Plan ($99/mo, billed annually) keeps hosting, updates, and basic support in good hands. There's no lock-in.</p></details>
+        <!-- H9. Good questions -->
+        <section class="chapter" id="faq" data-scene="tide" data-tone="paper" data-params='{"level":0.5}'>
+            <div class="wrap">
+                <div class="lr"><h2 class="lab">Good questions</h2><span class="lab">Ask us anything else</span></div>
+                <div class="faq en" data-quiet>
+                    <details><summary>We're not very technical. Is that a problem?<i aria-hidden="true"></i></summary><p>Not at all. That's who we built this for. If your team can write an email, they can use what we set up. We handle the technical side and teach everything in plain language.</p></details>
+                    <details><summary>What does Claude cost on top of this?<i aria-hidden="true"></i></summary><p>Claude plans are billed by Anthropic, not by us. For most teams it's a modest monthly amount per person, and we'll recommend the right plan during the audit so you see the full picture before you commit.</p></details>
+                    <details><summary>Is our client data safe?<i aria-hidden="true"></i></summary><p>Every workflow keeps a person reviewing before anything goes out. We set up business-grade Claude plans where your data isn't used for model training, and we keep sensitive records where they already live. If you're in a regulated field, we work within your compliance requirements.</p></details>
+                    <details><summary>What happens when the package ends?<i aria-hidden="true"></i></summary><p>Everything we build is yours, and it's documented. Your support window covers questions. After that, the optional Care Plan ($99/mo, billed annually) keeps hosting, updates, and basic support in good hands. There's no lock-in.</p></details>
+                </div>
             </div>
         </section>
 
-        <footer class="foot">
-            <div class="people">
-                <span class="faces"><img src="/images/adam.jpg" alt="Adam" width="40" height="40"><img src="/images/dom.jpg" alt="Dom" width="40" height="40"></span>
-                <span class="small">&copy; 2026 Relative Industries LLC · Adam &amp; Dom</span>
+        <!-- H10. Evening -->
+        <section class="chapter" id="end" data-scene="dusk" data-progress="enter" data-tone="dusk">
+            <div class="stage" data-stage aria-hidden="true"></div>
+            <div class="wrap">
+                <p class="say" data-say data-quiet>We have much to build. <em data-keep>You have somewhere to be.</em></p>
+                <footer class="foot" data-quiet>
+                    <span>&copy; 2026 Relative Industries LLC · Adam &amp; Dom</span>
+                    <a class="link" href="mailto:adam@relative.dev">adam@relative.dev</a>
+                    <a class="link" href="#start">Back to the form ↑</a>
+                </footer>
             </div>
-            <a class="textlink small" href="mailto:adam@relative.dev">adam@relative.dev</a>
-        </footer>
+        </section>
+
     </main>
 
-    <script src="/assets/relative.js?v=5"></script>
+    <script src="/assets/relative.js?v=6"></script>
+    <script type="module" src="/assets/site.js?v=1"></script>
     <script>
         var $ = function (id) { return document.getElementById(id); };
 

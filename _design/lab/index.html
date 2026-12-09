@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" data-tone="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hour Field lab</title>
+<style>
+  html { background: #F4F0E8; color: #161412; transition: background-color .9s cubic-bezier(.77,0,.175,1), color .9s cubic-bezier(.77,0,.175,1); }
+  html[data-tone="dusk"] { background: #12100E; color: #EFE9DF; }
+  body { margin: 0; min-height: 100vh; font: 12px/1.4 ui-monospace, Menlo, monospace; overflow: hidden; }
+  #holder canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  #stage { position: fixed; outline: 1px dashed transparent; resize: both; overflow: hidden; min-width: 60px; min-height: 60px; cursor: move; }
+  body.ui #stage { outline-color: rgba(128,128,128,.45); }
+  #quiet { position: fixed; left: 50%; top: 70vh; transform: translateX(-50%); width: min(22em, 80vw); font: 500 26px/1.2 system-ui, sans-serif; text-align: center; display: none; }
+  body.quiet #quiet { display: block; }
+  #panel { position: fixed; left: 8px; bottom: 8px; width: 250px; padding: 10px; background: rgba(251,248,244,.94); color: #161412; border: 1px solid #161412; display: none; z-index: 5; }
+  body.ui #panel { display: block; }
+  #panel label { display: flex; gap: 6px; align-items: center; margin: 3px 0; }
+  #panel label span { width: 62px; flex: none; }
+  #panel input[type=range], #panel select, #panel input[type=text] { flex: 1; min-width: 0; font: inherit; }
+  #log { height: 84px; overflow: auto; border-top: 1px solid rgba(0,0,0,.2); margin-top: 6px; padding-top: 4px; white-space: pre; }
+  #stat { font-weight: 600; }
+  button { font: inherit; }
+</style>
+</head>
+<body>
+<div id="holder"></div>
+<div id="stage" data-stage></div>
+<p id="quiet">Time is relative. An hour of paperwork is long. An evening is short.</p>
+<div id="panel">
+  <div id="stat">…</div>
+  <label><span>scene</span><select id="scene"></select></label>
+  <label><span>progress</span><input id="prog" type="range" min="0" max="1" step="0.001"><output id="progOut"></output></label>
+  <label><span>pitch</span><input id="pitch" type="range" min="0" max="16" step="1"><output id="pitchOut"></output></label>
+  <label><span>params</span><input id="params" type="text" placeholder='{"fill":0.5}'></label>
+  <label><input id="dusk" type="checkbox"> dusk tone</label>
+  <label><input id="reduced" type="checkbox"> reduced motion</label>
+  <label><input id="pulse" type="checkbox"> pulse on click</label>
+  <label><input id="quietOn" type="checkbox"> quiet zone (text)</label>
+  <button id="again">show again</button> <button id="bench">bench</button> <button id="kill">destroy + recreate</button>
+  <div id="log"></div>
+</div>
+<script type="module">
+// Lab harness. URL: ?scene=hourglass&p=0.5&tone=dusk&w=390&h=400&stage=full&pitch=7&motion=reduce&params={"fill":0.4}
+//                   &ui=0 (hide panel) &quiet=1 &adaptive=1 &to=0.9 (animate progress to this after 1.2s) &pulse=1
+import { createField, SCENES, VERSION, supported } from '/assets/immersive/field.js';
+const q = new URLSearchParams(location.search), $ = (id) => document.getElementById(id);
+const st = {
+  scene: q.get('scene') || 'mark', p: +(q.get('p') ?? q.get('progress') ?? 0.5), tone: q.get('tone') === 'dusk' ? 'dusk' : 'paper',
+  reduced: q.get('motion') === 'reduce', pitch: +(q.get('pitch') || 0), params: q.get('params') || '',
+};
+let field = null, canvas = null;
+if (q.get('ui') !== '0') document.body.classList.add('ui');
+if (q.get('quiet') === '1') { document.body.classList.add('quiet'); $('quietOn').checked = true; }
+const log = (s) => { const l = $('log'); l.textContent += s + '\n'; l.scrollTop = 1e6; };
+const stage = $('stage');
+
+function layoutStage() {
+  const vw = innerWidth, vh = innerHeight, mode = q.get('stage');
+  let w = Math.min(0.86 * vw, 760), h = 0.5 * vh, top = 0.14 * vh;
+  if (st.scene === 'mark') { h = 0.46 * vh; top = 0.27 * vh; }
+  if (mode === 'hire') { w = Math.min(vw - 40, 480); h = (vw < 960 ? 0.48 : 0.64) * vh; top = 0.18 * vh; }
+  if (q.get('w')) w = Math.min(+q.get('w'), vw);
+  if (q.get('h')) h = +q.get('h');
+  const full = mode === 'full' || (st.scene === 'dusk' && mode !== 'box' && !q.get('w'));
+  Object.assign(stage.style, full ? { left: 0, top: 0, width: vw + 'px', height: vh + 'px' } : { left: (vw - w) / 2 + 'px', top: top + 'px', width: w + 'px', height: h + 'px' });
+}
+function parseParams() { try { return st.params ? JSON.parse(st.params) : {}; } catch (e) { log('bad params JSON'); return {}; } }
+function show(immediate) {
+  layoutStage();
+  document.documentElement.dataset.tone = st.tone;
+  field.setTone(st.tone, { immediate });
+  field.show(st.scene, { stage: st.scene === 'tide' ? null : stage, progress: st.p, params: parseParams(), quiet: $('quietOn').checked ? [$('quiet')] : [], immediate });
+}
+function boot() {
+  if (field) field.destroy();
+  $('holder').innerHTML = '<canvas id="hourfield" aria-hidden="true"></canvas>';
+  canvas = $('hourfield');
+  field = createField(canvas, { tone: st.tone, reducedMotion: st.reduced, pitch: st.pitch || undefined, adaptive: q.get('adaptive') === '1' });
+  window.field = field;
+  if (!field) { $('stat').textContent = 'no WebGL (supported() = ' + supported() + ')'; return; }
+  for (const t of ['ready', 'scene', 'turn', 'hour', 'quality', 'contextlost', 'contextrestored']) field.on(t, (d) => log(t + ' ' + JSON.stringify(d)));
+  show(q.get('immediate') === '1');
+}
+// controls
+SCENES.forEach((s) => $('scene').add(new Option(s, s)));
+$('scene').value = st.scene; $('prog').value = st.p; $('progOut').textContent = st.p.toFixed(2); $('pitch').value = st.pitch; $('pitchOut').textContent = st.pitch || 'auto';
+$('dusk').checked = st.tone === 'dusk'; $('reduced').checked = st.reduced; $('params').value = st.params; $('pulse').checked = q.get('pulse') === '1';
+$('scene').onchange = (e) => { st.scene = e.target.value; show(); };
+$('prog').oninput = (e) => { st.p = +e.target.value; $('progOut').textContent = st.p.toFixed(2); field && field.setProgress(st.p); };
+$('pitch').onchange = (e) => { st.pitch = +e.target.value; $('pitchOut').textContent = st.pitch || 'auto'; boot(); };
+$('params').onchange = (e) => { st.params = e.target.value; field && field.set(parseParams()); };
+$('dusk').onchange = (e) => { st.tone = e.target.checked ? 'dusk' : 'paper'; document.documentElement.dataset.tone = st.tone; field && field.setTone(st.tone); };
+$('reduced').onchange = (e) => { st.reduced = e.target.checked; boot(); };
+$('quietOn').onchange = (e) => { document.body.classList.toggle('quiet', e.target.checked); field && field.setQuiet(e.target.checked ? [$('quiet')] : []); };
+$('again').onclick = () => { field.show('tide'); setTimeout(() => show(), 700); };
+$('kill').onclick = boot;
+$('bench').onclick = () => {
+  // synchronous still frames on a reduced-motion field, finished with gl.finish(): CPU + GPU per frame
+  const c = document.createElement('canvas'); c.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;visibility:hidden'; document.body.appendChild(c);
+  const f = createField(c, { reducedMotion: true, pitch: st.pitch || undefined }), gl = c.getContext('webgl2');
+  f.show(st.scene, { stage: st.scene === 'tide' ? null : stage, progress: st.p, params: parseParams() });
+  const n = 60, t0 = performance.now(); for (let i = 0; i < n; i++) { f.resize(); } gl && gl.finish();
+  const ms = (performance.now() - t0) / n; f.destroy(); c.remove(); log(`bench ${st.scene}: ${ms.toFixed(2)} ms/frame`); window.benchResult = ms;
+};
+addEventListener('pointerdown', (e) => { if ($('pulse').checked && !e.target.closest('#panel')) field.pulse({ x: e.clientX, y: e.clientY, tint: e.shiftKey ? 'clay' : 'blue' }); });
+// drag the stage
+let drag = null;
+stage.addEventListener('pointerdown', (e) => { const r = stage.getBoundingClientRect(); if (e.clientX > r.right - 18 && e.clientY > r.bottom - 18) return; drag = { x: e.clientX - r.left, y: e.clientY - r.top }; stage.setPointerCapture(e.pointerId); });
+stage.addEventListener('pointermove', (e) => { if (drag) { stage.style.left = e.clientX - drag.x + 'px'; stage.style.top = e.clientY - drag.y + 'px'; } });
+stage.addEventListener('pointerup', () => { drag = null; });
+addEventListener('resize', layoutStage);
+// readout
+let n = 0, acc = 0, worst = 0, last = performance.now();
+(function loop(now) { const d = now - last; last = now; n++; acc += d; worst = Math.max(worst, d);
+  if (acc > 500) { $('stat').textContent = `v${VERSION} · ${(1000 * n / acc).toFixed(0)} fps · ${(acc / n).toFixed(1)} ms (max ${worst.toFixed(0)}) · ${canvas ? canvas.width + '×' + canvas.height : ''}`; n = acc = worst = 0; }
+  requestAnimationFrame(loop); })(last);
+boot();
+if (q.get('to') != null) setTimeout(() => { st.p = +q.get('to'); $('prog').value = st.p; field && field.setProgress(st.p); }, +(q.get('at') || 1200));
+if (q.get('totone')) setTimeout(() => { st.tone = q.get('totone'); document.documentElement.dataset.tone = st.tone; field && field.setTone(st.tone); }, +(q.get('at') || 1200));
+if (q.get('next')) setTimeout(() => { st.scene = q.get('next'); show(); }, +(q.get('at') || 1200));
+if (q.get('pulse') === '1') setTimeout(() => field && field.pulse({ x: innerWidth / 2, y: innerHeight / 2 }), 2600);
+</script>
+</body>
+</html>
