@@ -83,6 +83,13 @@ Limits of these fixes:
 - **A2 side faces** are about one tile row deep at this resolution, even at thickness 0.4 (the review asked for 0.3; I went thicker because 0.3 projected to under one tile). The solidity reads mainly from the sway and the light, less from the edges.
 - **A5 "relate to the portraits"** is now covered by the additive `anchors` param (see "For the Front-end").
 
+## Round 2 fixes
+
+| Item | What changed |
+|---|---|
+| N1 quiet limit | 6 to 16 in `lattice.js` (`uQuiet[16]`, loop bound) and `field.js` (both truncation points). Off-screen rects are skipped before upload. Checked with 16 rects on screen at 1440×900 and 390×844: every rect clear, no errors. Under software WebGL the tide ran at 52fps at 1440×900 with all 16 active (60 with none) and 60fps at 390×844; on a GPU the loop is 16 cheap iterations over about 13k texels |
+| N3 anchored `pair` | When anchored, both bodies have the same radius and Dom's is lit from the mirrored side, so the two halos are equal crescents on the outer side of each portrait at any moment, with a few clay tiles under Adam's and blue under Dom's. The free orbit (no anchors) is unchanged |
+
 ## For the Front-end
 
 - **`turn` on entry.** If `hourglass` is shown with progress already at or above 0.65 (deep link to slide 4, or `#calc` at fixed 1), it emits `turn {side:'returned'}` once on its first frame, so a `data-say="turn"` statement never waits forever.
@@ -106,7 +113,7 @@ Limits of these fixes:
   - Both `a` and `b` must be given; anything else clears the anchors. They are cleared on every `show()`, so pass them in `params` or call `set` after each show. Without anchors, behaviour is exactly as before.
   - Reduced motion: a still frame with each body slightly off its anchor; it re-renders on `set`, but not on scroll, so on a reduced-motion page prefer no anchors (the free still in the stage) unless the portraits do not scroll relative to the viewport.
   - Lab: `?scene=pair&stage=hire&anchors=1` (two fake diamond portraits; add `&lead=a` or `&lead=b`).
-- **Quiet zones now remove the tide completely** (A3), so any rect passed in `quiet` is fully clear of tiles, with a 48px feather outside it. Still at most six per chapter.
+- **Quiet zones: up to 16 (round 2, N1), and they remove the tide completely.** `show({ quiet })` and `setQuiet()` now keep the first 16 elements (was 6). Rects wholly outside the viewport (beyond the 48px feather) are dropped each frame before upload, but they still count toward the 16, so put on-screen elements first. Any rect passed is fully clear of tiles.
 - **`pulse` is now drawn above everything in the field**, including inside quiet zones, for its 1.6s.
 - **`week` overflows its stage** by up to about 13% in height on wide stages. Leave roughly 32px clear above and below the home week stage.
 - **Reduced-motion `week` still** is now a clean 5 by 8 grid with the sixteen hours already blue (F6 can be re-judged against `?scene=week&motion=reduce&stage=hire`).

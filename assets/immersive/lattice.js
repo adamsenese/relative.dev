@@ -7,7 +7,7 @@ precision highp float;
 uniform sampler2D tA, tB, tPrev;
 uniform vec2 uCells, uView, uRate;
 uniform float uPitch, uTime, uLevel, uKOut, uKOutHi, uKIn, uSeed;
-uniform vec4 uQuiet[6]; uniform int uQuietN;
+uniform vec4 uQuiet[16]; uniform int uQuietN;
 uniform vec3 uPtr;
 ${GLSL_HASH}${GLSL_NOISE}
 // density -> continuous step index over s = {0,.22,.38,.55,.72,.88,1}, and back
@@ -36,7 +36,7 @@ void main(){
   vec4 s = a.r > b.r ? a : b;
   // quiet zones: tiles part around text
   float q = 1.0;
-  for (int i = 0; i < 6; i++) {
+  for (int i = 0; i < 16; i++) {
     if (i >= uQuietN) break;
     vec4 r = uQuiet[i];
     vec2 dd = max(max(r.xy - px, px - (r.xy + r.zw)), 0.0);
@@ -107,7 +107,7 @@ export function createLattice(renderer) {
   const compose = mk(COMPOSE, {
     tA: { value: null }, tB: { value: null }, tPrev: { value: null }, uCells: { value: V2(1, 1) }, uView: { value: V2(1, 1) }, uRate: { value: V2(1, 1) },
     uPitch: { value: 10 }, uTime: { value: 0 }, uLevel: { value: 0.25 }, uKOut: { value: 0 }, uKOutHi: { value: 2 }, uKIn: { value: 1 }, uSeed: { value: 0 },
-    uQuiet: { value: [0, 1, 2, 3, 4, 5].map(V4) }, uQuietN: { value: 0 }, uPtr: { value: new THREE.Vector3() },
+    uQuiet: { value: Array.from({ length: 16 }, V4) }, uQuietN: { value: 0 }, uPtr: { value: new THREE.Vector3() },
   });
   const lattice = mk(LATTICE, {
     tState: { value: null }, uCells: { value: V2(1, 1) }, uView: { value: V2(1, 1) }, uPitch: { value: 10 }, uDpr: { value: 1 }, uFade: { value: 1 },

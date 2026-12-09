@@ -607,9 +607,9 @@ html.im .faq details p { margin: -4px 0 28px; max-width: 40em; color: var(--ink-
 html.im .faq details[open] p { animation: im-done 700ms var(--settle) both; }
 
 /* H10 evening */
-html.im[data-page="hire"] #end { min-height: 86vh; min-height: 86svh; margin-top: 272px; padding-top: 0; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
+html.im[data-page="hire"] #end { min-height: 100vh; min-height: 100svh; margin-top: 168px; padding-top: 0; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
 html.im #end .stage { position: absolute; left: 0; top: 0; width: 100%; height: 100%; align-self: stretch; }
-html.im #end .wrap { width: 100%; padding-top: 52vh; padding-top: 52svh; padding-bottom: 28px; text-align: center; }
+html.im #end .wrap { width: 100%; padding-top: 64vh; padding-top: 64svh; padding-bottom: 28px; text-align: center; }
 html.im #end .say { max-width: 18em; margin: 0 auto; }
 html.im .foot {
     border-top: 0; padding: 0;
@@ -640,7 +640,8 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
     html.im .preview { height: 420px; }
     html.im .answers { margin-top: 40px; }
     html.im #start .formcol { margin-top: 64px; }
-    html.im[data-page="hire"] #end { margin-top: 208px; }
+    html.im[data-page="hire"] #end { min-height: 86vh; min-height: 86svh; margin-top: 208px; }
+    html.im #end .wrap { padding-top: 52vh; padding-top: 52svh; }
     html.im #end .stage { position: absolute; height: 100%; margin: 0; }
 }
 @media (max-width: 760px) {

@@ -6,7 +6,7 @@ const FRAG = /* glsl */`
 precision highp float;
 varying vec2 vUv;
 uniform vec2 uView; uniform vec4 uStage; uniform float uTime;
-uniform vec3 uA, uB; uniform vec2 uDim, uOrb, uCtr; uniform float uPhase, uPitch, uUnit;
+uniform vec3 uA, uB; uniform vec2 uDim, uOrb, uCtr; uniform float uPhase, uPitch, uUnit, uAnch;
 const vec3 L = vec3(-0.557, 0.650, 0.517);
 vec4 body(vec2 q, vec3 c, float r){                      // xyz normal, w depth (or -99)
   vec2 d = q - c.xy; float h = r * r - dot(d, d);
@@ -17,7 +17,7 @@ void main(){
   vec2 px = vec2(vUv.x, 1.0 - vUv.y) * uView;
   float unit = uUnit;
   vec2 q = (px - uCtr) / unit; q.y = -q.y;
-  vec4 a = body(q, uA, 0.62), b = body(q, uB, 0.56);
+  vec4 a = body(q, uA, 0.62), b = body(q, uB, mix(0.56, 0.62, uAnch));     // anchored: equal bodies
   if (a.w < -90.0 && b.w < -90.0) {
     // the orbit itself: a faint ring of single tiles, with a fading wake behind each body, so the two read as one system
     vec2 e = q / max(uOrb, vec2(0.001)); float ring = abs(length(e) - 1.0) * min(uOrb.x, uOrb.y);
@@ -28,7 +28,8 @@ void main(){
     gl_FragColor = vec4(on * mix(0.26, 0.66, wake), 0.0, 0.0, 0.7 + 0.3 * wake); return;
   }
   bool isA = a.w > b.w; vec4 s = isA ? a : b;
-  float lam = max(dot(s.xyz, L), 0.0);
+  // anchored: B is lit from the mirrored side, so both halos carry the same weight around their portraits
+  float lam = max(dot(s.xyz, isA ? L : vec3(L.x * (1.0 - 2.0 * uAnch), L.yz)), 0.0);
   float dens = mix(0.22, 1.0, smoothstep(0.02, 0.6, lam));
   float band = smoothstep(0.06, 0.12, lam) * smoothstep(0.34, 0.26, lam);
   dens = max(dens, 0.8 * band);
@@ -39,7 +40,7 @@ void main(){
 }`;
 
 export default function pair() {
-  const Q = quadScene(FRAG, { uA: { value: new THREE.Vector3() }, uB: { value: new THREE.Vector3() }, uDim: { value: new THREE.Vector2(1, 1) }, uOrb: { value: new THREE.Vector2(1, 1) }, uPhase: { value: 0 }, uPitch: { value: 10 }, uCtr: { value: new THREE.Vector2() }, uUnit: { value: 100 } });
+  const Q = quadScene(FRAG, { uA: { value: new THREE.Vector3() }, uB: { value: new THREE.Vector3() }, uDim: { value: new THREE.Vector2(1, 1) }, uOrb: { value: new THREE.Vector2(1, 1) }, uPhase: { value: 0 }, uPitch: { value: 10 }, uCtr: { value: new THREE.Vector2() }, uUnit: { value: 100 }, uAnch: { value: 0 } });
   const TAU = Math.PI * 2, tilt = 62 * RAD;
   let phase = Math.PI, lead = null, from = 0, to = 0, lt = 1, dimA = 1, dimB = 1, anchors = null, ak = 0;
   // An anchor is an Element, a rect ({left, top, width, height} or {x, y, width, height}), a centre {x, y} or [x, y]. Viewport CSS px.
@@ -79,7 +80,7 @@ export default function pair() {
       }
       const k = lerp(1, 0.22, ak);                                   // orbit size around each anchor
       Q.sync(f); Q.u.uA.value.set(x * k - hx, y * k - hy, z); Q.u.uB.value.set(-x * k + hx, -y * k + hy, -z); Q.u.uDim.value.set(dimA, dimB);
-      Q.u.uCtr.value.set(cx, cy); Q.u.uUnit.value = U;
+      Q.u.uCtr.value.set(cx, cy); Q.u.uUnit.value = U; Q.u.uAnch.value = on ? ak : 0;
       Q.u.uOrb.value.set(ak > 0.02 ? 0 : AX, BX * Math.cos(tilt)); Q.u.uPhase.value = phase; Q.u.uPitch.value = f.pitch;
       renderer.render(Q.scene, Q.cam);
     },

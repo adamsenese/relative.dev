@@ -249,7 +249,7 @@ function playWeekFallback(ch) {
 /* ------------------------------------------------------------------ *
  * 4. Chapters, progress and tone (6.4.2 to 6.4.5)
  * ------------------------------------------------------------------ */
-// chrome that sits over the field on every screen: kept quiet when a chapter has room in its six
+// chrome that sits over the field on every screen: always kept quiet
 const chromeQuiet = ['#edgeTime', '#edgeEvening', '.bar .brand', '.bar nav'].map((q) => document.querySelector(q)).filter(Boolean);
 const chapters = [...document.querySelectorAll('.chapter')].map((el) => {
     let params = {};
@@ -260,7 +260,7 @@ const chapters = [...document.querySelectorAll('.chapter')].map((el) => {
         mode: el.dataset.progress || 'pass',
         tone: el.dataset.tone || 'paper',
         stage: el.querySelector('[data-stage]'),
-        quiet: [...el.querySelectorAll('[data-quiet]'), ...chromeQuiet].slice(0, 6),
+        quiet: [...el.querySelectorAll('[data-quiet]')],
         slides: [...el.querySelectorAll('[data-slide]')],
         anchors: (() => {
             const a = el.querySelector('[data-lead="a"] .face'), b = el.querySelector('[data-lead="b"] .face');
@@ -286,11 +286,37 @@ function calcFill() {
     return el ? clamp((parseFloat(el.textContent) || 0) / 40, 0.12, 1) : 0.78;
 }
 
+// Quiet zones: every [data-quiet] element on screen, whichever chapter it belongs to (two or three chapters
+// are often in view at once). The active chapter's come first, then its neighbours', then the chrome.
+const QUIET_MAX = 16;
+let quietKey = '';
+function quietList(act) {
+    const vh = window.innerHeight, out = [];
+    const add = (ch) => ch.quiet.forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.bottom > -60 && r.top < vh + 60 && r.width > 0) out.push(el);
+    });
+    if (act) add(act);
+    chapters.forEach((ch) => { if (ch !== act) add(ch); });
+    const room = Math.max(0, QUIET_MAX - chromeQuiet.length);
+    return out.slice(0, room).concat(chromeQuiet).slice(0, QUIET_MAX);
+}
+function syncQuiet(act) {
+    const list = quietList(act);
+    const key = list.map((el) => el._q || (el._q = ++syncQuiet.n)).join(',');
+    if (key === quietKey) return;
+    quietKey = key;
+    if (field) field.setQuiet(list);
+}
+syncQuiet.n = 0;
+
 function showChapter(ch, p, extra) {
     const params = Object.assign({}, ch.params, extra);
     if (ch.id === 'calc') params.fill = calcFill();
     if (ch.anchors && !REDUCED) params.anchors = ch.anchors;   // pair: each body sits on its portrait (elements are re-measured by the field every frame; a reduced-motion still is not, so it stays free)
-    if (field) field.show(ch.scene, { stage: ch.stage || null, progress: p, params, quiet: ch.quiet });
+    const quiet = quietList(ch);
+    quietKey = quiet.map((el) => el._q || (el._q = ++syncQuiet.n)).join(',');
+    if (field) field.show(ch.scene, { stage: ch.stage || null, progress: p, params, quiet });
     standin(ch, standinState(ch, p));
     if (ch.scene === 'week' && field && REDUCED) setCount(ch.params.back || 16);   // the still frame shows them all returned
     if (ch.scene === 'week' && !field && html.classList.contains('no-field')) playWeekFallback(ch);
@@ -325,6 +351,7 @@ function measure() {
             if (field) field.setProgress(p);
             standin(act, standinState(act, p));
         }
+        syncQuiet(act);
     }
 
     // tone: the slide under a line a quarter of the way down, else the chapter

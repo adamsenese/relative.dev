@@ -112,7 +112,8 @@ function make(canvas, opt) {
     if (prev) { prev.outT += dt; prev.kOut = ease.sand(clamp(prev.outT / OUT)); if (prev.outT >= OUT) prev = null; }
     // one batch of layout reads
     readRects(cur, dt); if (prev) readRects(prev, dt);
-    const quiet = cur.quiet.slice(0, 6).map(rectOf);
+    // up to 16 quiet rects; those wholly outside the viewport (plus the 48px feather) are dropped before upload
+    const quiet = cur.quiet.slice(0, 16).map(rectOf).filter((r) => r.x < view.w + 48 && r.x + r.w > -48 && r.y < view.h + 48 && r.y + r.h > -48);
     // tweens
     if (toneT < 1) { toneT = Math.min(1, toneT + dt / 0.9); tone = lerp(toneFrom, toneTo, ease.turn(toneT)); }
     if (levelT < 1) { levelT = Math.min(1, levelT + dt / 0.9); level = lerp(levelFrom, levelTo, ease.settle(levelT)); }
@@ -243,7 +244,7 @@ function make(canvas, opt) {
       toneFrom = tone; toneTo = to; toneT = reduced || o.immediate ? 1 : 0; if (toneT) tone = to;
       if (reduced) still();
     }),
-    setQuiet: guard((els) => { cur.quiet = els ? Array.from(els).slice(0, 6) : []; if (reduced) still(); }),
+    setQuiet: guard((els) => { cur.quiet = els ? Array.from(els).slice(0, 16) : []; if (reduced) still(); }),
     setPointer: guard((x, y) => {
       if (x == null) { ptr.over = null; ptr.has = false; return; }
       if (reduced) return;
