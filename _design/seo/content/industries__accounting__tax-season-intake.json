@@ -4,7 +4,7 @@
   "meta_description": "Tax season client intake automation with Claude: organizers sent, uploads checked against last year, missing items chased, all reviewed by your staff.",
   "h1": "Tax season client intake, without the January scramble",
   "eyebrow": "Accounting firms · Small teams",
-  "lede": "Tax season client intake automation means the organizers go out, the uploads get checked against last year, and the missing items get chased without a preparer doing it by hand. For a small CPA firm, that is the difference between starting returns in early February and starting them in March. Claude drafts and compares; your staff review and send.",
+  "lede": "Tax season client intake automation means the organizers go out, the uploads get checked against last year, and the missing items get chased without a preparer doing it by hand. For a small CPA firm, that is the difference between starting returns in early February and starting them in March. Claude (Anthropic's AI assistant) drafts and compares; your staff review and send.",
   "sections": [
     {
       "h2": "Where the hours go in tax season intake",

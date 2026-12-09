@@ -4,7 +4,7 @@
   "meta_description": "Certificate of insurance request automation: requests read, details extracted, missing information chased, replies drafted for your team to issue.",
   "h1": "Certificate and service requests sorted before the service team opens them",
   "eyebrow": "Insurance agencies · Service team",
-  "lede": "Certificate of insurance request automation does not mean software issuing certificates. It means the request is read, the details pulled out, the gaps chased and a ready-to-issue list handed to your service team. This page is for the service manager or operations lead of an agency with 20 to 100 people and a shared service inbox.",
+  "lede": "Certificate of insurance request automation does not mean software issuing certificates. It means Claude (Anthropic's AI assistant) reads the request, pulls out the details, drafts a chaser for gaps and hands your service team a ready-to-issue list. This page is for the service manager or operations lead of an agency with 20 to 100 people and a shared service inbox.",
   "sections": [
     {
       "h2": "Where the hours go in the service inbox",
@@ -96,7 +96,7 @@
     },
     {
       "q": "Can it work from a shared service inbox?",
-      "a": "Yes, that is the usual arrangement. How it connects depends on your email system and what your IT provider permits. Where a direct connection is not allowed, staff forward or export batches. Either way, representatives keep working in the inbox they know, with labels and a list added."
+      "a": "Yes, that is the usual arrangement. How it connects depends on your email system and what your IT provider permits. Otherwise staff forward or export batches. Either way, representatives keep working in the inbox they know, with labels and a list added."
     },
     {
       "q": "How do we avoid errors on holder details?",
@@ -104,7 +104,7 @@
     },
     {
       "q": "What volume makes this worthwhile?",
-      "a": "There is no magic number, but the pattern is clear: a shared inbox, several representatives, and certificate requests arriving every day with contracts attached. If certificates are occasional, a good template and a checklist will serve you better, and we will say so in the free plan."
+      "a": "There is no magic number, but the pattern is clear: a shared inbox, several representatives, and certificate requests arriving every day with contracts attached. If certificates are occasional, a good template and a checklist will serve you better."
     }
   ],
   "cta": {

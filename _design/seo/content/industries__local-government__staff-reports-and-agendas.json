@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/local-government/staff-reports-and-agendas/",
+  "title": "AI for Local Government: Staff Reports and Agendas",
+  "meta_description": "AI for local government staff: council reports, agenda packets and meeting summaries drafted from department input, with a pilot scoped to one department.",
+  "h1": "AI for local government staff reports and agenda packets",
+  "eyebrow": "Local government · Staff reports",
+  "lede": "AI for city council staff reports is a drafting aid for the people who already write them: Claude (Anthropic's AI assistant) turns scattered department input into the jurisdiction's standard format for a director to review. This page is for city and county managers, department heads and clerks in larger agencies. Transparency is treated here as a design requirement.",
+  "sections": [
+    {
+      "h2": "Where the hours go before every meeting",
+      "body": "Every agenda item needs a staff report, and every staff report is assembled from other documents: an engineer's memo, a finance note, a consultant's summary, last year's report on the same subject. An analyst reshapes them into the standard headings, in the house style, for a director who reads it the night before the packet deadline.\n\nThe meeting calendar never stops. Packets are due on a fixed day whatever else is happening. Budget season, the capital programme and development applications stack on top. After the meeting come minutes, action items and follow-up memos. Experienced analysts spend their time on format, not analysis."
+    },
+    {
+      "h2": "A staff report section map",
+      "body": "Most jurisdictions use headings close to these. Map each to its source before drafting, and the report largely assembles itself.\n\n- **Recommendation:** written by the director. Never drafted.\n- **Background:** prior actions and reports, from the record.\n- **Discussion or analysis:** department memos, with each claim traceable to one.\n- **Fiscal impact:** the finance memo, figures unchanged.\n- **Alternatives:** supplied by staff, drafted in parallel form.\n- **Public outreach and notice:** from the project file.\n- **Environmental or legal review:** from the responsible office, quoted.\n- **Attachments:** listed from the packet checklist.\n\nA draft may arrange and condense what the sources say. It may not add a fact that no source contains."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "The recommendation and the professional judgement behind it. Verification: the analyst checks every figure and statement against its source memo. Legal sufficiency belongs to the attorney's office, and notice requirements to the clerk. The director signs the report and answers for it at the dais. A model cannot be accountable to a council, so it is never the author."
+    },
+    {
+      "h2": "Public records, transparency and procurement rules",
+      "body": "Design for disclosure from the first day. Decide, with your attorney, how drafts and prompts are treated under your retention schedule. Adopt a short public statement on how staff use AI. Keep a pilot record that could be handed to a council member or a resident without embarrassment.\n\nClosed-session material, personnel matters and anything privileged stay out of the pilot entirely. IT decides the platform: we use Claude by default, and work on another approved tool where the agency has one. Procurement follows your rules, and no price is published for this work."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "A quote is built from the department's size, the number of report types, the templates and past reports to organise, and the reviews required by IT and the attorney's office. It is fixed for the pilot and agreed in writing, with a stop rule.\n\nWhy a two-person studio? Because the two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nSmaller agencies should start with [public inquiries and records requests](/industries/local-government/public-inquiries-and-records-requests/), which uses published packages. See also the [AI pilot programme](/solutions/ai-pilot-program/), [governance and guardrails](/solutions/ai-governance-guardrails/), the parallel [higher education staff pilot](/industries/higher-education/administrative-staff-pilot/), the [local government overview](/industries/local-government/) and the [small business route](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Staff report first drafts in the standard template",
+      "before": "An analyst cuts and pastes from several memos into the template and rewrites for consistency.",
+      "after": "A first draft in the standard headings, each paragraph marked with the memo it came from.",
+      "how": "Source memos and the template are supplied. Claude drafts every section except the recommendation."
+    },
+    {
+      "name": "Agenda packet assembly checklists",
+      "before": "A missing attachment or notice is found on packet day.",
+      "after": "A checklist per item: required attachments, reviews, signatures and notices, with what is outstanding.",
+      "how": "Built from your agenda procedures and compared with what staff report as received."
+    },
+    {
+      "name": "Meeting summaries and action item lists",
+      "before": "Follow-up direction from the council is captured in several people's notes.",
+      "after": "A summary of direction given and an action list with departments and dates, the next morning.",
+      "how": "Drafted from staff notes of the open session. The clerk's official minutes remain the record."
+    },
+    {
+      "name": "A pilot record for council and the public",
+      "before": "Nobody could say, if asked, where AI was used or with what result.",
+      "after": "A plain log: which reports used a draft, who reviewed, what was changed, what was learned.",
+      "how": "Kept by the pilot lead throughout and summarised at the end."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: a planning staff report from three memos",
+    "body": "For example, picture the planning department of a city of 150,000. A rezoning item is going to council in three weeks.\n\n**The sources.** The analyst gathers three documents: the transportation engineer's memo on traffic, the finance department's note on fee revenue, and the planning commission's summary of its hearing. She also supplies the standard template and the prior council report on the same site.\n\n**The draft.** Claude produces background from the prior report, a discussion section that condenses the traffic memo and the commission summary, a fiscal impact section that repeats the finance figures unchanged, and three alternatives in parallel form from her bullet points. Each paragraph carries a bracketed note naming its source. The recommendation heading is left empty.\n\n**The check.** She reads each paragraph against its memo. One sentence overstates the engineer's conclusion, so she replaces it with his wording. She removes the bracketed notes and completes the notice and attachments sections from the packet checklist.\n\n**The review.** The director writes the recommendation, edits the discussion and signs. The attorney's office reviews as usual.\n\n**The record.** The pilot log notes which sections began as drafts and what was changed.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "A small town with a manager and a clerk writes few enough reports that a good template is sufficient. Start with the records and inquiries workflows.",
+    "mid": "A mid-sized city or district can run this in one department with a short approval path. Not for you if the attorney's office has not been consulted.",
+    "large": "This is written for you: one department, open-session material only, a public pilot record and a stop rule. Scoped and quoted."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 3: Scope and approvals",
+      "detail": "The manager names a department and sponsor. IT and the attorney's office review scope, retention and the public statement."
+    },
+    {
+      "name": "Weeks 4 to 5: Templates and sources",
+      "detail": "The standard template, section map and ten past reports are organised. Staff are trained."
+    },
+    {
+      "name": "Weeks 6 to 13: Meeting cycles",
+      "detail": "Drafts are used for real agenda items across several cycles, with a review after each packet."
+    },
+    {
+      "name": "Week 14: Pilot record",
+      "detail": "The record is summarised for the manager and, if wished, presented to council."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should a city disclose that staff use AI?",
+      "a": "We think so, and many agencies are choosing to. A short public statement that staff may use AI to help draft documents, and that employees review and are responsible for everything published, costs little and builds trust. The decision and the wording belong to your manager, council and attorney."
+    },
+    {
+      "q": "How do records retention rules apply?",
+      "a": "Your attorney decides. The practical questions are whether prompts and drafts are records under your schedule, how long they are kept and where. We set the pilot up to follow that answer, and we assume from the start that anything produced could be requested by the public."
+    },
+    {
+      "q": "Which department should pilot first?",
+      "a": "One that writes frequent, structured reports from several sources and has a director willing to sponsor: planning, public works, parks or finance are typical. Avoid departments whose reports regularly involve litigation, personnel or closed-session matters. Steady volume matters more than size."
+    },
+    {
+      "q": "What do we need from IT and the attorney's office?",
+      "a": "From IT: a decision on the platform, accounts and access. From the attorney: guidance on retention, on what material is excluded, and on the public statement. We prepare a short pack covering scope, data handling and review so both offices can respond to one document."
+    },
+    {
+      "q": "How is a pilot scoped and procured?",
+      "a": "We talk with the sponsor, then write a scope with a fixed quote, a duration and a stop rule. Procurement follows your purchasing policy: depending on your thresholds that may be a quotes process or a formal solicitation. We can respond to either and supply what your process requires."
+    }
+  ],
+  "cta": {
+    "heading": "Name the department and the meeting cycle",
+    "body": "Use the short form to tell us the department and what the pilot should show. We reply with questions, then a written scope."
+  }
+}

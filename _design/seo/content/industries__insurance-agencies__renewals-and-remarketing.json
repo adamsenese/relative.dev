@@ -4,7 +4,7 @@
   "meta_description": "Insurance agency renewal automation: renewal summaries, comparison notes and client emails drafted from your documents for a licensed agent to review.",
   "h1": "Renewals prepared before the client calls you",
   "eyebrow": "Insurance agencies · Renewals",
-  "lede": "Insurance agency renewal automation is mostly about preparation: the summary, the questionnaire, the comparison note and the emails that have to exist before a licensed agent gives advice. This page is for the principal or account manager of a small independent agency. It follows the 90-60-30 day timeline and separates drafting work from advice.",
+  "lede": "Insurance agency renewal automation is mostly about preparation: the summary, the questionnaire, the comparison note and the emails that have to exist before a licensed agent gives advice. This page is for the principal or account manager of a small independent agency. It follows the 90-60-30 day timeline and separates what Claude (Anthropic's AI assistant) can draft from what remains licensed advice.",
   "sections": [
     {
       "h2": "Where the hours go at renewal",
@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nAn agency of five to twenty people usually fits Foundations, with renewals as one workflow of three. Claude is our default; where your agency system's own tools or another model suit a step better, we use them. Service teams should also read about [certificate and service requests](/industries/insurance-agencies/certificates-and-service-requests/). See [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) for the reminder side, the [insurance agencies overview](/industries/insurance-agencies/), and the [enterprise route](/solutions/enterprise/) for large brokerages."
+      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nAn agency of five to twenty people usually fits Foundations, with renewals as one workflow of three. Claude is our default for reading policy documents. Steps your management system already handles well, such as merge emails, stay there. Service teams should also read about [certificate and service requests](/industries/insurance-agencies/certificates-and-service-requests/). See [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) for the reminder side, the [insurance agencies overview](/industries/insurance-agencies/), and the [enterprise route](/solutions/enterprise/) for large brokerages."
     }
   ],
   "workflows": [

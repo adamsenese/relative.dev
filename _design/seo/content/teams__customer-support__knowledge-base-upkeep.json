@@ -4,7 +4,7 @@
   "meta_description": "AI help center maintenance: gaps found from real tickets, articles drafted and updated, contradictions flagged, with content owners approving each change.",
   "h1": "A help centre that keeps up with the product",
   "eyebrow": "Support operations · Large organisations",
-  "lede": "AI help center maintenance closes the loop between what customers ask and what the help centre says. Claude reads ticket themes and release notes, finds missing and stale articles, and drafts the changes. Content owners approve every one. In a large organisation, begin with a single product line.",
+  "lede": "AI help center maintenance closes the loop between what customers ask and what the help centre says. Claude (Anthropic's AI assistant) reads ticket themes and release notes, finds missing and stale articles, and drafts the changes. Content owners approve every one. In a large organisation, begin with a single product line.",
   "sections": [
     {
       "h2": "Where customer support teams lose hours to help centre upkeep",

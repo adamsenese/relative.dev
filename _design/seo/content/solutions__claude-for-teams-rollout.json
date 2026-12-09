@@ -4,7 +4,7 @@
   "meta_description": "Plan a Claude for Teams rollout: seats, shared Projects, guardrails, role-based training and weekly reviews. A practical sequence for teams of 10 to 150.",
   "h1": "A Claude for Teams rollout that people still use in month three",
   "eyebrow": "Claude Team plan · 10 to 150 seats",
-  "lede": "A Claude for Teams rollout fails in a familiar way: forty seats are bought, everyone logs in once, and by month three a handful of people are using it. The fix is not more enthusiasm. It is a seat order, shared Projects that exist on day one, a guide people will read, and a weekly review. Here is the sequence we use.",
+  "lede": "A Claude for Teams rollout, meaning Anthropic's Claude on the Claude Team plan, fails in a familiar way: forty seats are bought, everyone logs in once, and by month three a handful of people are using it. The fix is not more enthusiasm. It is a seat order, shared Projects that exist on day one, a guide people will read, and a weekly review. Here is the sequence we use.",
   "sections": [
     {
       "h2": "What a Claude for Teams rollout looks like in most teams today",
@@ -16,7 +16,7 @@
     },
     {
       "h2": "What Claude drafts and what your people decide",
-      "body": "Claude drafts replies, summaries, letters and notes from what is in the Project. A named person on each team reads the draft against the source before it leaves. Decisions about price, exceptions, complaints and anything unusual stay with staff.\n\nThe acceptable-use guide is one page, written for the person at the desk. It answers four questions: what may I paste, what may I never paste, who checks my output, and who do I ask. If you need a longer formal policy as well, start from our [AI policy template](/guides/ai-policy-template/).\n\nOne limit to be honest about: plan features, admin controls and seat rules are set by Anthropic and change. Confirm with Anthropic before you rely on a specific control, and see [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/) for the questions to ask. And if a particular team's task is better served by a different model, we will tell you; Claude-first does not mean Claude-only."
+      "body": "Claude drafts replies, summaries, letters and notes from what is in the Project. A named person on each team reads the draft against the source before it leaves. Decisions about price, exceptions, complaints and anything unusual stay with staff.\n\nThe acceptable-use guide is one page, written for the person at the desk. It answers four questions: what may I paste, what may I never paste, who checks my output, and who do I ask. If you need a longer formal policy as well, start from our [AI policy template](/guides/ai-policy-template/).\n\nOne limit to be honest about: plan features, admin controls and seat rules are set by Anthropic and change. Confirm with Anthropic before you rely on a specific control, and see [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/) for the questions to ask. And if a particular team's task is better served elsewhere, for instance a team that lives in spreadsheets inside Microsoft 365 or Google Workspace, we will tell you; Claude-first does not mean Claude-only."
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",

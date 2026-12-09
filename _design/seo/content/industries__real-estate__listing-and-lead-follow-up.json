@@ -4,11 +4,11 @@
   "meta_description": "AI for real estate agents: listing descriptions, lead replies, showing feedback and past-client check-ins drafted in your voice for you to approve.",
   "h1": "AI for real estate agents who would rather be showing homes",
   "eyebrow": "Real estate · Agents and teams",
-  "lede": "AI for real estate agents earns its place on the writing that follows every listing and every lead: the description, the captions, the showing follow-ups, the Friday seller update. This page is for solo agents and small teams. It is organised around an agent's week, and it is careful about fair housing in both listing copy and follow-up.",
+  "lede": "AI for real estate agents earns its place on the writing that follows every listing and every lead: the description, the captions, the showing follow-ups, the Friday seller update. This page is for solo agents and small teams. It is organised around an agent's week, with Claude (Anthropic's AI assistant) drafting and you approving, and it is careful about fair housing in both listing copy and follow-up.",
   "sections": [
     {
       "h2": "Where the hours go between showings",
-      "body": "An agent's week has two kinds of time: time with people, and time at a screen making sure nobody feels forgotten.\n\nA new listing needs a description, three social captions and an email to the sphere. A Sunday open house produces a sign-in sheet and fifteen follow-ups owed by Monday. Sellers want a weekly update. Portal leads expect a reply within minutes. Past clients should hear from you on the anniversary of closing. In spring all of it doubles, and gets written at eleven at night or not at all."
+      "body": "An agent's week has two kinds of time: time with people, and time at a screen making sure nobody feels forgotten.\n\nA new listing needs a description, three social captions and an email to the sphere. A Sunday open house produces a sign-in sheet and fifteen follow-ups owed by Monday. Sellers want a weekly update. Portal leads expect a reply within minutes. Past clients should hear from you each anniversary. In spring all of it doubles, and gets written at eleven at night or not at all."
     },
     {
       "h2": "A fair housing wording checklist for listing copy",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Fair housing, brokerage rules and client data",
-      "body": "Follow-up cadences are built to treat every lead alike: the same sequence, timing and information for the same type of inquiry. Never ask an AI to guess who a lead is or what they can afford.\n\nYour brokerage may have its own policy on AI tools, advertising review and where client data may go. Check before you start, and check your MLS rules on descriptions. Client details are used on a business plan where data is not used for model training. Keep identity documents and financial paperwork out of it."
+      "body": "Follow-up cadences are built to treat every lead alike: the same sequence, timing and information for the same type of inquiry. Never ask an AI to guess who a lead is or what they can afford.\n\nYour brokerage may have its own policy on AI tools, advertising review and where client data may go. Check before you start, and check your MLS rules on descriptions. Client details are used on a business plan where data is not used for model training. Keep identity and financial documents out."
     },
     {
       "h2": "What it costs, and whether it fits",

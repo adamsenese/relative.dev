@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/veterinary-clinics/client-communications/",
+  "title": "Veterinary Client Communication, Drafted by Claude",
+  "meta_description": "Veterinary client communication with Claude: reminders, follow-up check-ins and answers to common questions drafted from your protocols for staff to send.",
+  "h1": "Client communication for a vet clinic that is short two people",
+  "eyebrow": "Veterinary clinics · Front desk",
+  "lede": "Veterinary client communication is where a short-staffed clinic feels it first: reminders go late, post-visit check-ins stop, and the phone queue grows. Claude (Anthropic's AI assistant) can draft those messages from your clinic's own protocols for the front desk to send. It never gives medical advice. Anything clinical goes to a technician or a veterinarian.",
+  "sections": [
+    {
+      "h2": "Where the hours go at the front desk",
+      "body": "Veterinary practices have been hard to staff for years, and the front desk absorbs the gap. Two client service representatives are doing the work of four: check-in, check-out, the phone, the pharmacy counter, a grieving family in room three.\n\nWhat slips is the outbound work, because nobody is standing in front of you asking for it. Vaccine reminders go out in a lump at month end. The call to see how yesterday's dental patient is eating does not happen. Clients do not complain about that. They just feel a little less looked after, and some of them stop coming."
+    },
+    {
+      "h2": "The line between front-desk and clinical",
+      "body": "Put this on the wall by the phones. It is the rule every draft follows.\n\n**Front desk may answer, from clinic policy:**\n\n- Hours, location, parking, what to bring\n- Appointment types and how long they take\n- Fasting and drop-off instructions exactly as written in your pre-visit sheet\n- Vaccine and wellness schedules as the clinic's reminder protocol states them\n- Payment options, deposits, refill request process\n\n**Always to a technician or veterinarian:**\n\n- Any symptom, however small: not eating, vomiting, limping, swelling, lethargy\n- Any question about a medication: dose, missed dose, side effects, stopping early\n- \"Is this normal after surgery?\"\n- \"Does she need to be seen?\"\n- Anything about a patient the clinic has not examined\n\nA reply to the second list says one thing: we have passed this to our medical team, here is when you will hear, and here is the emergency number if it cannot wait."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Every clinical judgement, and every decision about whether an animal needs to be seen. The veterinarian's relationship with the client and patient cannot be delegated to software, and your state's practice rules say who may advise. Difficult conversations about money, prognosis and euthanasia are human from the first word. The front desk reads and sends each message."
+    },
+    {
+      "h2": "Client and patient records: what stays in your practice software",
+      "body": "The medical record stays in your practice management system. For reminders and check-ins, the workflow needs a small export: client name, pet name, species, procedure or due item, date. No histories, no lab results. It runs on a business-grade plan where data is not used for model training. Claude is our default; if your practice software includes an AI feature that handles a step well, we will build around it."
+    },
+    {
+      "h2": "What it costs",
+      "body": "Foundations is $9,000, one-time, 6 weeks, including 3 workflows: reminders, check-ins and policy answers fit neatly. Full Studio is $12,000 over 10 weeks with a website redesign. The optional Care Plan is $99 a month, billed annually.\n\nThe doctors' side of the paperwork is covered in [discharge instructions and estimates](/industries/veterinary-clinics/discharge-instructions-and-estimates/). Human-health front desks face a close cousin of this problem; see [the dental front desk](/industries/dental-practices/front-desk/). More on the [veterinary clinic hub](/industries/veterinary-clinics/). Hospital groups: see [mid-sized companies](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Vaccine and wellness reminders in the clinic's voice",
+      "before": "The system sends 'BELLA is due for DHPP'. Clients ignore it.",
+      "after": "A short note by name: what Bella is due for, why it matters in a sentence, how to book.",
+      "how": "From the due-list export and your reminder protocol. Wording follows a few messages your team wrote well."
+    },
+    {
+      "name": "Post-visit check-in messages",
+      "before": "Check-in calls happen when the day is slow, which is never.",
+      "after": "The morning after, a message is drafted for each of yesterday's procedure patients with the right questions for that procedure.",
+      "how": "Questions come from your discharge protocols. Any worrying reply routes to a technician."
+    },
+    {
+      "name": "Answers to common non-medical questions",
+      "before": "The same ten questions take up the phone line.",
+      "after": "Email and portal questions get a drafted answer from clinic policy, with the source noted for the CSR.",
+      "how": "Your policy sheet and pre-visit instructions are the only references."
+    },
+    {
+      "name": "Routing anything clinical",
+      "before": "A CSR, trying to help, answers a symptom question from memory.",
+      "after": "Clinical messages are marked, summarised in two lines and placed in the technicians' queue with a holding reply drafted.",
+      "how": "The wall list above is the instruction. When unsure, it is treated as clinical."
+    }
+  ],
+  "worked_example": {
+    "title": "Wednesday morning: six post-dental check-ins",
+    "body": "Here is how it would run, for example, at a three-doctor practice. Tuesday was dental day: six patients, four with extractions.\n\n**8:05am.** The front desk exports Tuesday's procedure list: client, pet, procedure, doctor.\n\n**8:07am.** Six drafts are ready. For Milo, a cat with three extractions: \"Good morning, Priya. We are checking in on Milo after his dental yesterday. Has he eaten since coming home? Is he taking his pain medication without trouble? Is there any drooling, pawing at his mouth or bleeding? Reply here or call us.\" The two cleaning-only patients get a shorter note.\n\n**8:15am.** The CSR reads all six, changes one greeting for a client she knows prefers a call, and sends five.\n\n**9:40am.** Replies arrive. Four are fine. One says, \"He's eating but won't take the pill.\" That is a medication question. It is marked clinical, summarised for the technicians, and a holding reply is drafted: \"Thank you. I have passed this to our technician, who will call you before noon.\"\n\n**10:10am.** The technician calls with the doctor's guidance.\n\nThe front desk spent about ten minutes. The clinical question reached a clinician within the half hour, with the context attached.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "A good fit for a one-to-five doctor practice with a stretched front desk. Foundations covers it. Not for you if your reminder system already gets a strong response and check-in calls do get made.",
+    "mid": "For a group of several hospitals, the gain is one standard of client care across locations. Start one hospital on a package. Not for you if each site's protocols differ and nobody has authority to align them.",
+    "large": "Corporate groups run client communication through central platforms. We would scope a pilot for one region on message quality and routing, quoted after a conversation. Not a fit for replacing that platform."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We spend a morning at the desk, out of the way. You supply your reminder protocol, pre-visit sheets and discharge handouts."
+    },
+    {
+      "name": "Week 2: Set up",
+      "detail": "Accounts and a Project. The medical director signs off the front-desk and clinical lists."
+    },
+    {
+      "name": "Weeks 3 to 4: Build",
+      "detail": "Check-ins first, on one procedure type. Then reminders, then policy answers."
+    },
+    {
+      "name": "Week 5 on: Train and review",
+      "detail": "Training in two short sessions so the desk stays covered, then review sessions on anything that was routed wrongly."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can Claude answer clients' medical questions?",
+      "a": "No, and we build it so that it does not try. A symptom or medication question gets a holding reply and goes to the medical team's queue. Only a veterinarian who knows the patient should advise on its health."
+    },
+    {
+      "q": "Does it work with our practice management system?",
+      "a": "It works from exports your system already produces: the reminder due list and yesterday's procedures. Messages go out through the channel you use now. Where your system allows a closer connection, we use it; many do not, and the export route is fine."
+    },
+    {
+      "q": "How do we keep messages warm rather than canned?",
+      "a": "Use the pet's name, the client's name and one true detail, such as the procedure. Write in the way your best CSR talks. We collect a dozen messages she has sent and use them as the model. The sender can always add a line."
+    },
+    {
+      "q": "Who approves messages before they are sent?",
+      "a": "A client service representative approves routine batches. A technician approves anything that touches after-care. The medical director approves the templates once. Nothing reaches a client straight from a draft."
+    },
+    {
+      "q": "How much front desk time can this return?",
+      "a": "It depends on how much outbound work is currently being done at all. In many clinics the honest answer is that the time is not returned so much as the dropped work comes back. We measure a week before and a week after, with you."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "A homepage concept and 10 ideas for your clinic, the top 3 doable next week, within 2 business days."
+  }
+}

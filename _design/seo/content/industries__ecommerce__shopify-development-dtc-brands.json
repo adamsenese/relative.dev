@@ -46,7 +46,7 @@
       "name": "Order and support workflows connected to the team",
       "before": "Order questions pile up after each launch and the team answers the same five by hand.",
       "after": "Messages sorted and replies drafted from your policies and order data for an agent to approve.",
-      "how": "An AI workflow, Claude by default, described on our page about [customer service and operations](/industries/ecommerce/customer-support-and-operations/)."
+      "how": "An AI workflow, built on Anthropic's Claude by default, described on our page about [customer service and operations](/industries/ecommerce/customer-support-and-operations/)."
     }
   ],
   "worked_example": {

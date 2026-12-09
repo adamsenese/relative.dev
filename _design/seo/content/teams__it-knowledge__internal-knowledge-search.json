@@ -4,7 +4,7 @@
   "meta_description": "Enterprise knowledge search with Claude, started small: one team's documents curated, answers cited, quality tested, before any organisation-wide plan.",
   "h1": "Internal knowledge search that starts with one team's documents",
   "eyebrow": "Knowledge management · Large organisations",
-  "lede": "Enterprise knowledge search with Claude works best when you resist the urge to index everything. Take one team, curate a few hundred documents they trust, write down fifty questions they really ask, and measure the answers. A small, clean corpus with a named owner will beat a broad index of stale files.",
+  "lede": "Enterprise knowledge search with Claude (Anthropic's AI assistant) works best when you resist the urge to index everything. Take one team, curate a few hundred documents they trust, write down fifty questions they really ask, and measure the answers. A small, clean corpus with a named owner will beat a broad index of stale files.",
   "sections": [
     {
       "h2": "Where IT and knowledge management teams lose hours to internal knowledge search",

@@ -4,11 +4,11 @@
   "meta_description": "An AI automation agency that starts with your week: audit, Claude setup, workflows, training and reviews. Fixed prices for small teams, pilots for large.",
   "h1": "An AI automation agency that starts with your week, not with a tool",
   "eyebrow": "AI automation agency · All sizes",
-  "lede": "An AI automation agency should leave you with fewer things on your plate, not a new tool to babysit. We start with where your week goes, then set up an AI assistant, by default Claude from Anthropic, to draft the repetitive parts while your people keep the decisions.",
+  "lede": "An AI automation agency should leave you with fewer things on your plate, not a new tool to babysit. We start with where your week goes, then set up an AI assistant, by default Anthropic's Claude, to draft the repetitive parts while your people keep the decisions.",
   "sections": [
     {
       "h2": "What an AI automation agency does, and what it does not",
-      "body": "The useful version of this work is unglamorous. Someone sits with your team, lists the tasks that repeat, and picks the few where a drafted first version saves real effort: sorting an inbox, turning notes into a quote, chasing a missing document, writing the Monday report. Then they set those up, train the people who use them, and come back to fix what does not hold.\n\nIt does not replace judgement or mend a process nobody has agreed on. A good [workflow audit](/solutions/ai-workflow-audit/) surfaces that first."
+      "body": "Someone sits with your team, lists the tasks that repeat, and picks the few where a drafted first version saves real effort: sorting an inbox, turning notes into a quote, chasing a missing document, writing the Monday report. Then they set those up, train the people who use them, and come back to fix what does not hold.\n\nIt does not replace judgement or mend a process nobody has agreed on. A good [workflow audit](/solutions/ai-workflow-audit/) surfaces that first."
     },
     {
       "h2": "Five questions to ask any AI automation agency",
@@ -16,7 +16,7 @@
     },
     {
       "h2": "Guardrails: a person reviews before anything goes out",
-      "body": "The assistant drafts; people decide. Drafts land in a review queue or a draft email, never straight in a customer's inbox. Teams work on business-grade plans where your data is not used to train models, and sensitive records stay where they already live.\n\nWe are Claude-first, not Claude-only. Claude is our default and the core of most builds. Where another model suits the task, your data policy or the tools you already run, such as a company standardised on Microsoft 365 Copilot or ChatGPT Enterprise, we build with that instead."
+      "body": "The assistant drafts; people decide. Drafts land in a review queue or a draft email, never straight in a customer's inbox. Teams work on business-grade plans where your data is not used to train models. Sensitive records stay where they live.\n\nWe are Claude-first, not Claude-only. Claude is our default and the core of most builds, because in our experience it is the most dependable at following a team's written instructions over long documents. Where another model suits the task, your data policy or the tools you already run, such as a company standardised on Microsoft 365 Copilot or ChatGPT Enterprise, we build with that instead."
     },
     {
       "h2": "What it costs",
@@ -84,11 +84,11 @@
     },
     {
       "q": "How do I compare agencies?",
-      "a": "Put the five questions above to each one and set the answers side by side. Weigh most heavily who does the work, where a person reviews, and what you keep afterwards. Be wary of anyone who quotes before asking how your team works today."
+      "a": "Put the five questions above to each one and set the answers side by side. Weigh most heavily who does the work, where a person reviews, and what you keep afterwards. Be wary of anyone who quotes before asking how you work today."
     },
     {
       "q": "Do you build with Claude only?",
-      "a": "No. We are Claude-first: it is the default and the centre of most of what we build. We also work with OpenAI models, Grok and other AI systems when one suits a task, a data policy or your existing tools better. You get a recommendation per job, with the reasoning written down."
+      "a": "No. We are Claude-first: it is the default and the centre of most of what we build. We also build with OpenAI's models, Grok (from xAI) and other AI systems when one suits a task, a data policy or your existing tools better. You get a reasoned recommendation per job."
     },
     {
       "q": "What does it cost for a small team, and how are large engagements priced?",

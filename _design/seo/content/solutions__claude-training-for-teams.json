@@ -4,7 +4,7 @@
   "meta_description": "Claude training for teams built on your real documents and tasks, by role, with weekly review sessions so habits stick after the workshop ends.",
   "h1": "Claude training for teams, taught on your own work",
   "eyebrow": "Team training · Mid-sized teams",
-  "lede": "Claude training for teams works when it is taught on the team's own letters, reports and inboxes, by role, with the shared Projects already in place and a review session the week after. Taught any other way it fades within weeks. Below are sample session plans for four roles and the routine that keeps the habit alive.",
+  "lede": "Claude training for teams works when Anthropic's Claude is taught on the team's own letters, reports and inboxes, by role, with the shared Projects already in place and a review session the week after. Taught any other way it fades within weeks. Below are sample session plans for four roles and the routine that keeps the habit alive.",
   "sections": [
     {
       "h2": "What Claude training looks like in most teams today",
@@ -16,7 +16,7 @@
     },
     {
       "h2": "What Claude drafts and what your people decide",
-      "body": "Every session teaches the same review habit, because it is the part people skip: read the draft against the source, check every name, date and figure, and change the tone until you would sign it. Claude can state things confidently that are wrong. Staff need to have seen that happen, in training, on a harmless example.\n\nThree limits. Training cannot fix a missing template or an unclear process; it exposes them. It will not make reluctant people enthusiastic in an hour. And it should never be the place where staff first hear what the company's rules are. Agree those beforehand. For the people side of a bigger programme, see [AI change management](/solutions/ai-change-management/).\n\nSessions are Claude-centred because that is what most of our clients use. Where a team works in a different assistant, the same habits apply and we teach on that."
+      "body": "Every session teaches the same review habit, because it is the part people skip: read the draft against the source, check every name, date and figure, and change the tone until you would sign it. Claude can state things confidently that are wrong. Staff need to have seen that happen, in training, on a harmless example.\n\nThree limits. Training cannot fix a missing template or an unclear process; it exposes them. It will not make reluctant people enthusiastic in an hour. And it should never be the place where staff first hear what the company's rules are. Agree those beforehand. For the people side of a bigger programme, see [AI change management](/solutions/ai-change-management/).\n\nSessions are Claude-centred because Claude is what we recommend and set up by default. Where a team works in ChatGPT, Microsoft 365 Copilot or another assistant, the review habits are the same and we teach on that."
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",
@@ -57,7 +57,7 @@
   "fit": {
     "smb": "Useful, but as part of a package, not alone. With fewer than 15 people one or two sessions cover everyone. Not for you if nobody has Claude set up yet: do that first.",
     "mid": "The intended reader. Best when Projects exist, team leads attend their team's session, and an hour a week is protected for reviews. Not for you if you want a one-off keynote to tick a box.",
-    "large": "Role-based sessions scale through champions: we train them, they train their teams. It is scoped as part of a pilot or department rollout, not sold as a course catalogue. Not for you if you need accredited or certified training."
+    "large": "Role-based sessions scale through champions: we train them, they train their teams. It is scoped as part of a pilot or department rollout, not sold as a course catalogue. Not for you if you need accredited training with a formal qualification."
   },
   "steps": [
     {

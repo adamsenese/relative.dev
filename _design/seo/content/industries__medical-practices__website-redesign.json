@@ -4,11 +4,11 @@
   "meta_description": "Medical practice website redesign: clear service and insurance pages, new patient steps that cut phone calls, and non-clinical inquiries sorted for staff.",
   "h1": "A medical practice website that answers the questions your phones get",
   "eyebrow": "Medical practices · Website",
-  "lede": "A medical practice website redesign should start with your front desk's call log, not a gallery of templates. This page is for the practice manager or physician owner of a small practice whose phones carry questions the website ought to answer. It shows how ten common calls become the site's structure, and why health information stays out of the web forms.",
+  "lede": "A medical practice website redesign should start with your front desk's call log, not a gallery of templates. This page is for the practice manager or physician owner of a small practice whose phones carry questions the website ought to answer. It shows how ten common calls become the site's structure, with Claude (Anthropic's AI assistant) drafting from your staff's answers, and why health information stays out of the web forms.",
   "sections": [
     {
       "h2": "Where the hours go when the website does not answer",
-      "body": "Listen to a front desk for a morning and the same calls repeat. Do you take my insurance? Are you accepting new patients? Where do I park? How do I get a refill? Can I get my records sent? Each interrupts someone checking in a patient.\n\nMost practice websites answer none of this clearly. They have a mission statement, staff photos and a form inviting patients to type symptoms into a box. So the phone stays the only reliable route, and it peaks when the desk is busiest: Monday mornings, a new plan year, school physical season."
+      "body": "Listen to a front desk for a morning and the same calls repeat. Do you take my insurance? Are you accepting new patients? Where do I park? How do I get a refill? Can I get my records sent?\n\nMost practice websites answer none of this clearly. They have a mission statement, staff photos and a form inviting patients to type symptoms into a box. So the phone stays the only reliable route, and it peaks on Monday mornings, at a new plan year and in school physical season."
     },
     {
       "h2": "The call log method",
@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA redesign sits in Full Studio, alongside workflows such as those in [front office administration](/industries/medical-practices/front-office-admin/). Claude is our default for those, and we recommend another model where it fits better. See [website redesign with AI workflows](/solutions/website-redesign-with-ai-workflows/), the [medical practices overview](/industries/medical-practices/) and, for groups, the [mid-sized company route](/solutions/mid-sized-companies/)."
+      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA redesign sits in Full Studio, alongside workflows such as those in [front office administration](/industries/medical-practices/front-office-admin/). Claude is our default for those. We pick another model when your existing tools or data rules make it the simpler choice. See [website redesign with AI workflows](/solutions/website-redesign-with-ai-workflows/), the [medical practices overview](/industries/medical-practices/) and, for groups, the [mid-sized company route](/solutions/mid-sized-companies/)."
     }
   ],
   "workflows": [

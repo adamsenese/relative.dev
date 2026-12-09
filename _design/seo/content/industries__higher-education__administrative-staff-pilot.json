@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/higher-education/administrative-staff-pilot/",
+  "title": "AI for Higher Education Administration: Staff Pilot",
+  "meta_description": "AI for higher education administration: a staff pilot in one unit covering reports, committee papers, procedures and correspondence, with clear data rules.",
+  "h1": "An AI pilot for university administrative staff, not another task force",
+  "eyebrow": "Higher education · Staff pilot",
+  "lede": "AI for higher education administration tends to stall in committee while staff quietly use whatever they can find. This page is for deans' chiefs of staff, unit heads and administrators in decentralised institutions. It shows how to run a bounded pilot of Claude (Anthropic's AI assistant) in one unit under existing data classification rules, and how to hand shared governance a result to examine.",
+  "sections": [
+    {
+      "h2": "Where the hours go in a unit office",
+      "body": "A dean's office or department office produces paper for a living. Committee agendas, papers and minutes. Annual reports and accreditation narratives. Procedures that exist in three versions. Letters for appointments, visitors, events and deadlines. Enrolment and budget summaries pulled from standard reports each term.\n\nThe calendar is fixed and unforgiving: committee cycles, promotion timelines, budget submissions, the start and end of each term. Staff who know the institution best spend their days formatting. The institution's AI task force, where it exists, is debating teaching and research. Administrative work is rarely on its agenda."
+    },
+    {
+      "h2": "A one-page pilot charter",
+      "body": "The document that gets a unit pilot approved is short. Its headings:\n\n1. **Unit and sponsor.**\n2. **The question the pilot answers**, in one sentence.\n3. **Workflows in scope**, three at most.\n4. **Data:** which classification levels are permitted, with examples from this unit.\n5. **Out of scope:** student records, personnel cases, research data, teaching.\n6. **Platform**, and under which agreement.\n7. **Review:** who reads outputs before use.\n8. **Duration:** one term.\n9. **Measures:** what will be reported.\n10. **Stop rule**, and who decides.\n\nOne page, signed by the unit head and acknowledged by IT and the privacy office."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Committee decisions, academic judgement and anything about an individual's appointment, promotion or conduct. Staff read every draft. Minutes are approved by the chair as always. The pilot does not touch teaching, assessment or research, which are faculty matters with their own governance."
+    },
+    {
+      "h2": "Student records, data classification and procurement",
+      "body": "Most institutions already have a data classification policy. The pilot uses it instead of inventing a new rule: public and internal information is in scope, and restricted categories such as student records and personnel files are out. The charter gives examples so staff are not left to interpret.\n\nIT security and procurement decide the platform route. Where an institutional agreement exists for Claude or another assistant, the pilot uses it. We hold no certifications of our own, and we do not publish a price for this work."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "The quote depends on the number of staff, the workflows chosen, the documents to organise and how much support the approvals need. It is a fixed figure for one term, agreed after a scoping conversation.\n\nOn the question of size: the two people who scope the pilot do the work themselves, and have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nRelated: [admissions and student services inboxes](/industries/higher-education/admissions-and-student-services-inboxes/), the [AI pilot programme](/solutions/ai-pilot-program/), [change management](/solutions/ai-change-management/), and a similar approach for [local government staff reports](/industries/local-government/staff-reports-and-agendas/). The [higher education overview](/industries/higher-education/) covers the sector. Small independent schools can use the [small business route](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Committee papers and minutes from notes",
+      "before": "The secretary spends two days after each meeting turning notes into minutes.",
+      "after": "Draft minutes and an action list in the committee's format the same day, for the chair's approval.",
+      "how": "Notes and the agenda go in. The format and past approved minutes guide the draft. Confidential items are excluded."
+    },
+    {
+      "name": "Procedure and policy search for unit staff",
+      "before": "New staff ask a long-serving colleague how purchasing or visitor appointments work.",
+      "after": "Staff ask a question and get the unit or institutional procedure, with its source and date.",
+      "how": "Published procedures and the unit handbook are loaded into a shared Project that answers only from them."
+    },
+    {
+      "name": "Routine reports from standard exports",
+      "before": "Term reports are rebuilt by hand from the same system reports each time.",
+      "after": "A first draft with tables and a short narrative, ready for the administrator to verify.",
+      "how": "Aggregate exports only. Claude drafts and staff check each figure against the source report."
+    },
+    {
+      "name": "Correspondence templates for the unit",
+      "before": "Each letter is adapted from an old one, including its mistakes.",
+      "after": "A reviewed set of templates for common letters and notices in one voice.",
+      "how": "Drafted from the unit's best examples and approved by the unit head."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: a dean's office pilot for one term",
+    "body": "Here is how this could run, for example, in the dean's office of a school within a large university. Six administrative staff take part for the autumn term.\n\n**The charter.** The question: can committee papers and procedure questions be handled faster with review, inside current data rules? The chief of staff sponsors. IT confirms the platform under an existing agreement.\n\n**Committee papers.** After a curriculum committee meeting, the secretary supplies her notes and the agenda. Claude drafts minutes in the committee's format with seven action items, each with an owner. One discussion touched on a named individual, and she had left it out of her notes by rule. She corrects two attributions and sends the draft to the chair the same afternoon.\n\n**Procedure search.** A new coordinator asks how to appoint a visiting scholar. The answer lists the steps from the unit handbook and the institutional procedure, with sources and dates. It also notes that the two documents give different lead times, which goes on a list for the chief of staff.\n\n**The report.** At the end of term a two-page report goes to the dean and the faculty committee that was informed at the start: what was used, what was excluded, and what staff want to keep.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "A small college where one office serves everyone can run the same charter with fewer signatures. Published packages may apply: ask us.",
+    "mid": "A mid-sized institution or a single school within one can treat this as a team project. Not for you if no unit head will sponsor it.",
+    "large": "This is written for you: one unit, one term, existing data rules and a report for governance at the end. Scoped and quoted."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 3: Charter",
+      "detail": "Unit head, sponsor and workflows are settled. The charter goes to IT and the privacy office."
+    },
+    {
+      "name": "Weeks 4 to 5: Setup and training",
+      "detail": "Accounts under the approved agreement, a shared Project and training on the unit's own documents."
+    },
+    {
+      "name": "Weeks 6 to 15: The term",
+      "detail": "Three workflows in use. Fortnightly reviews of real outputs."
+    },
+    {
+      "name": "Week 16: Report to governance",
+      "detail": "A short factual report: what was done, what was not, what staff said, what was learned."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How does a pilot fit with our data classification policy?",
+      "a": "It sits inside it. The charter names which classification levels are permitted, usually public and internal, and lists examples from the unit's real work. Restricted categories stay out. Nothing new is asked of your policy. If the policy is silent on AI, the pilot gives the owners evidence for updating it."
+    },
+    {
+      "q": "Which unit should go first?",
+      "a": "One with a willing head, a small stable staff, plenty of committee and reporting work and little contact with restricted data. A dean's office, a research administration front office or a facilities unit often fits. Avoid units in the middle of a reorganisation or a leadership change."
+    },
+    {
+      "q": "How do we handle shared governance and faculty concerns?",
+      "a": "By being exact about scope. The pilot covers administrative staff work only: no teaching, assessment, research or personnel cases. Inform the relevant committee at the start, invite questions and report back at the end of term. A factual result is easier to discuss than a proposal."
+    },
+    {
+      "q": "Does this involve student data?",
+      "a": "No. The workflows use committee notes, procedures, aggregate reports and correspondence templates. Individual student records are named as out of scope in the charter, and staff are trained on what that means in practice. Reports use aggregate figures from standard exports, checked by staff."
+    },
+    {
+      "q": "How is a pilot scoped without a published price?",
+      "a": "Through a conversation, then a written scope. We ask about the unit, the staff involved, the workflows and your approvals path, and return a fixed quote for one term with the charter attached. Published prices apply only to our small business packages, which do not fit institutional review."
+    }
+  ],
+  "cta": {
+    "heading": "One unit, one term, one page",
+    "body": "Use the short form to tell us the unit and what the pilot should answer. We will come back with questions and a draft charter."
+  }
+}

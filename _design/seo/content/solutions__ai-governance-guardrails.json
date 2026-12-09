@@ -16,7 +16,7 @@
     },
     {
       "h2": "What the assistant drafts and what your people decide",
-      "body": "The controls are the same whichever assistant your organisation has approved. We are Claude-first and build most workflows on Claude; where another model is already licensed and suits the task, the tiers, review points and register apply unchanged.\n\nThe assistant drafts. The reviewer named in the register decides. Accountability for a document stays with the person who signs or sends it, exactly as it did before.\n\nLimits, stated plainly. Relative does not hold security or compliance certifications and does not give legal or regulatory advice. Your counsel, privacy officer and regulator determine what your obligations are; we turn their decisions into working controls. Guardrails reduce the chance of a mistake and make it visible. They do not remove it. And technical settings such as retention, access and sign-in are set by your IT team from the vendor's documentation; [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/) lists the questions to confirm with Anthropic."
+      "body": "The controls are the same whichever assistant your organisation has approved. We are Claude-first and build most workflows on Anthropic's Claude, partly because Projects make it easy to keep a workflow's documents and rules in one governed place. Where another assistant is already licensed, or your data policy calls for a model run on your own infrastructure, the tiers, review points and register apply unchanged.\n\nThe assistant drafts. The reviewer named in the register decides. Accountability for a document stays with the person who signs or sends it, exactly as it did before.\n\nLimits, stated plainly. Relative does not hold security or compliance certifications and does not give legal or regulatory advice. Your counsel, privacy officer and regulator determine what your obligations are; we turn their decisions into working controls. Guardrails reduce the chance of a mistake and make it visible. They do not remove it. And technical settings such as retention, access and sign-in are set by your IT team from the vendor's documentation; [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/) lists the questions to confirm with Anthropic."
     },
     {
       "h2": "How a scoped engagement is priced, and why it starts with a pilot",
@@ -57,7 +57,7 @@
   "fit": {
     "smb": "You need one page, not a framework: what may be pasted, what may not, who checks. That comes with our fixed packages. Not for you if you have fewer than 50 people and no regulator.",
     "mid": "The three controls suit you well in a lighter form, usually one tier list and one register for the company. Not for you if you have no one who can own the register.",
-    "large": "The intended reader. It fits when risk, legal and IT will each send one person to two working sessions. Not for you if you are looking for a certified auditor or a legal opinion; we are neither."
+    "large": "The intended reader. It fits when risk, legal and IT will each send one person to two working sessions. Not for you if you are looking for an external auditor or a legal opinion; we provide neither."
   },
   "steps": [
     {

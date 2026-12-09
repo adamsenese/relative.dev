@@ -4,11 +4,11 @@
   "meta_description": "An AI policy and rollout plan for RIA firms: approved uses, supervision, recordkeeping and training, built with your chief compliance officer.",
   "h1": "Rolling out AI at an advisory firm with the CCO in the room",
   "eyebrow": "RIA firms · Policy and rollout",
-  "lede": "An AI policy for RIA firms works when the chief compliance officer helps write it, not when it is handed over for signature. This page is for the COO, operations lead or CCO of a firm with roughly 20 to 150 people. It structures a rollout around three compliance concerns: approved uses, supervision of AI-assisted communications, and retention.",
+  "lede": "An AI policy for RIA firms works when the chief compliance officer helps write it, not when it is handed over for signature. This page is for the COO, operations lead or CCO of a firm with roughly 20 to 150 people. It structures a rollout of Claude (Anthropic's AI assistant), or whichever assistant the firm chooses, around three compliance concerns: approved uses, supervision of AI-assisted communications, and retention.",
   "sections": [
     {
       "h2": "Where the hours go when there is no policy",
-      "body": "Without a policy, two things happen at once. Some people use whatever AI tool they found, quietly, with client names in it. Others use nothing, because nobody said they could. The CCO spends time answering one-off questions and worrying about the ones not being asked.\n\nMeanwhile operations carries the paper load that AI handles well and that involves no advice at all: onboarding packets, transfer follow-ups, service requests, procedures, meeting logistics. The firm carries the risk of unmanaged use with none of the benefit of managed use."
+      "body": "Without a policy, two things happen at once. Some people use whatever AI tool they found, quietly, with client names in it. Others use nothing, because nobody said they could. The CCO spends time answering one-off questions and worrying about the ones not being asked.\n\nMeanwhile operations carries the paper load that AI handles well and that involves no advice at all: onboarding packets, transfer follow-ups, service requests, procedures, meeting logistics."
     },
     {
       "h2": "An approved-use register by role",

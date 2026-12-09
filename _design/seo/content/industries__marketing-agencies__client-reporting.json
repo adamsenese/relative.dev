@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/marketing-agencies/client-reporting/",
+  "title": "Automate Agency Client Reporting With Claude",
+  "meta_description": "Automate agency client reporting: platform exports become a monthly report with plain-language commentary and next steps, checked by the account manager.",
+  "h1": "Client reports that say what happened and what you will do about it",
+  "eyebrow": "Marketing agencies · Account teams",
+  "lede": "To automate agency client reporting usefully, leave the charts alone and fix the commentary. Dashboards already pull the numbers. What account managers struggle to produce for twenty-five clients every month is the paragraph that says what changed, why, and what you will do next. That paragraph can be drafted from the exports, held to a house structure, and checked before it is sent.",
+  "sections": [
+    {
+      "h2": "Where the hours go in client reporting",
+      "body": "The first week of the month disappears. Each account manager exports from the ad platforms, analytics and the email tool, pastes figures into a deck, and then stares at the notes field. Senior people write good commentary and have no time. Junior people have time and write \"impressions were up 12%\".\n\nClients do not read the charts. They read the first paragraph and the recommendations, and they judge the agency on whether those sound like someone is paying attention. For the wider picture, see our page on [AI for marketing agencies](/industries/marketing-agencies/)."
+    },
+    {
+      "h2": "A house structure for commentary",
+      "body": "Give every report the same five parts, whatever the client's format looks like:\n\n1. **Headline:** one sentence on the month against the goal.\n2. **What changed:** three movements that matter, each with the figure and the comparison period.\n3. **Why:** the most likely cause for each, stated with the confidence it deserves. \"Probably\" is allowed.\n4. **What we did:** work completed that the client paid for.\n5. **What happens next:** two or three actions, with an owner and a date.\n\nA junior account manager can review a draft against this list. A report that skips \"why\" or \"next\" is not finished."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "The explanation of cause, when it is uncertain. The decision about what to recommend. The handling of a bad month. Anything that touches budget. The account manager owns the relationship and signs the report; the draft gives them something to argue with instead of a blank field. Numbers are never taken on trust: reconciliation is a separate step done before sending."
+    },
+    {
+      "h2": "Client confidentiality and brand approvals",
+      "body": "Performance data belongs to the client. Check your contracts and any client AI policy before including an account, and keep an excluded list where needed. Each client's exports and past reports sit in their own workspace so one client's figures cannot surface in another's draft.\n\nTeams work on business-grade plans where data is not used to train models. We build this on Claude (Anthropic's AI assistant) by default, as we find it writes measured, readable commentary and says so when the data does not support a conclusion. Agencies built around Google Workspace sometimes prefer Gemini for the spreadsheet step, and we are comfortable mixing."
+    },
+    {
+      "h2": "What it costs, and whether this fits your agency",
+      "body": "One account team starts on a published package. Foundations: $9,000 over 6 weeks, with 3 workflows, training, 4 review sessions and 30 days of support. Full Studio: $12,000 over 10 weeks, adding a website redesign and 5 workflows in all. Care Plan: $99 a month, billed annually. Rolling out across several account teams is scoped on a call.\n\nSmaller agencies often pair this with [proposals and scopes of work](/industries/marketing-agencies/proposals-and-sows/). The underlying pattern, turning exports into written summaries, is explained under [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/). To begin, [get a free Time-Back Plan](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Commentary drafted from platform exports",
+      "before": "An account manager writes each client's notes from scratch, late, in whatever style comes to mind.",
+      "after": "A five-part draft per client, written from that month's exports and last month's report.",
+      "how": "The assistant reads the exports and prior report in the client's workspace and follows the house structure."
+    },
+    {
+      "name": "A house report structure across clients",
+      "before": "Twenty-five clients, eleven report formats, no shared standard for what good looks like.",
+      "after": "Every report carries the same five parts, even where the visual template differs.",
+      "how": "The structure and tone rules live in shared instructions, with per-client notes on goals and vocabulary."
+    },
+    {
+      "name": "Figure reconciliation before sending",
+      "before": "A wrong number is spotted by the client on the call.",
+      "after": "Every figure in the commentary listed beside its source cell, with mismatches flagged.",
+      "how": "A second pass extracts each number from the draft and compares it with the export. The account manager clears the list."
+    },
+    {
+      "name": "Meeting agendas and recap emails from the report",
+      "before": "The monthly call wanders, and the follow-up email goes out days later.",
+      "after": "An agenda built from the report's next steps, and a recap drafted from call notes within the hour.",
+      "how": "Drafted from the approved report and the account manager's notes."
+    }
+  ],
+  "worked_example": {
+    "title": "Twenty-five monthly reports, one working week",
+    "body": "Here is how reporting week would run at, for example, a 45-person agency with five account managers. The figures are illustrative.\n\n**Monday morning.** Exports for 25 clients are saved into each client's workspace: paid media, analytics, email. By late morning, 25 draft commentaries exist in the house structure.\n\n**A sample draft.** For a furniture retailer: the headline says revenue from paid campaigns fell against last month while cost per order held steady. \"What changed\" lists a drop in sessions from one platform, a rise in email revenue, and a lower conversion rate on mobile. \"Why\" notes that a seasonal promotion ended on the 9th and marks the mobile change as unexplained. \"Next\" proposes checking the mobile checkout and moving budget.\n\n**Monday afternoon.** The reconciliation pass lists 31 figures for that client beside their sources. Two are flagged: one compares against the wrong month, one rounds differently from the dashboard.\n\n**Tuesday to Thursday.** Account managers review five reports each. For the retailer, the manager corrects the two figures, adds that the client changed its delivery pricing mid-month, which probably explains mobile, and rewrites the recommendation.\n\n**Friday.** Reports go out. Agendas for the following week's calls are drafted from each report's next steps.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "A fit once you report to ten or more clients monthly and a founder is still writing commentary. Foundations covers it. Not for you if you have three clients and enjoy writing their reports.",
+    "mid": "The intended reader: an agency with several account managers and a first week of the month that vanishes. Start with one account team. Not for you if your reports are charts only and clients are content with that.",
+    "large": "A fit as a pilot on one client group or office, scoped with legal and client-data owners and quoted without a published price. Not for you if client contracts prohibit AI processing of performance data."
+  },
+  "steps": [
+    {
+      "name": "Week 1: audit",
+      "detail": "We read last month's reports for one account team. You choose the house structure."
+    },
+    {
+      "name": "Week 2: setup",
+      "detail": "A workspace per client with goals, vocabulary and past reports. Excluded accounts listed."
+    },
+    {
+      "name": "Weeks 3 to 5: commentary, reconciliation, agendas",
+      "detail": "Run on a real reporting cycle, with account managers marking every edit they make."
+    },
+    {
+      "name": "Week 6: training",
+      "detail": "Account managers practise reviewing against the five parts."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does this replace our reporting dashboard?",
+      "a": "No. The dashboard keeps doing what it does well: collecting and charting numbers. This sits on top and writes the words. Many agencies link to the live dashboard and send the commentary as a short document or email, which clients are more likely to read."
+    },
+    {
+      "q": "How do we stop wrong numbers reaching a client?",
+      "a": "With a reconciliation step that is separate from drafting. Every figure in the commentary is listed next to the cell it came from, and mismatches are flagged for the account manager, who clears the list before the report can go. It does not make errors impossible, but it catches the common ones: wrong period, wrong column, careless rounding."
+    },
+    {
+      "q": "Can each client have a different format?",
+      "a": "Yes. The visual template, the metrics and the vocabulary can differ per client and are stored in that client's workspace. What stays constant is the five-part logic underneath. A client who wants a one-paragraph email still gets a headline, changes, causes and next steps, just compressed."
+    },
+    {
+      "q": "How does it handle a bad month?",
+      "a": "It reports it plainly, because the instructions tell it to. The draft states the shortfall, offers the likeliest causes without spin and proposes next steps. How to frame that for a nervous client, and whether to phone before the report lands, is the account manager's judgement and should stay so."
+    },
+    {
+      "q": "How do we roll this out across account teams?",
+      "a": "Start with one team for a full reporting cycle on a package. Their edits tune the instructions. Then add teams one cycle at a time, each bringing its clients' goals and formats. The wider rollout, including who maintains the house structure, is planned on a call and scoped separately."
+    }
+  ],
+  "cta": {
+    "heading": "Get a free Time-Back Plan",
+    "body": "Tell us how many client reports you send each month. Several account teams? Mention it in the form and we will set up a call."
+  }
+}

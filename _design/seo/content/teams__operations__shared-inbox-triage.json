@@ -4,7 +4,7 @@
   "meta_description": "Shared inbox automation with Claude: every message categorised, assigned and drafted, with a daily summary so nothing sits unowned in info@.",
   "h1": "Shared inbox automation, so nothing sits unowned",
   "eyebrow": "Operations teams · Mid-sized",
-  "lede": "Shared inbox automation is mostly an ownership fix. Everyone can see info@ or operations@, so everyone assumes someone else has the message. With a routing table, Claude sorts each message to a named owner, drafts the routine replies, and produces a daily list of what has waited longest.",
+  "lede": "Shared inbox automation is mostly an ownership fix. Everyone can see info@ or operations@, so everyone assumes someone else has the message. With a routing table, Claude (Anthropic's AI assistant) sorts each message to a named owner, drafts the routine replies, and produces a daily list of what has waited longest.",
   "sections": [
     {
       "h2": "Where operations teams lose hours to the shared inbox",

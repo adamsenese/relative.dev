@@ -20,7 +20,7 @@
     },
     {
       "h2": "Customer data, store access and who can change what",
-      "body": "The workflow reads from exports or connections your systems allow: order number, items, status, tracking. It does not need payment details and should not be given them. It drafts; it does not issue refunds, edit orders or change stock. Those permissions stay with named staff in your store admin.\n\nTeams work on business-grade plans where your data is not used to train models. Claude is our default. If your company has standardised on another assistant, we design around that."
+      "body": "The workflow reads from exports or connections your systems allow: order number, items, status, tracking. It does not need payment details and should not be given them. It drafts; it does not issue refunds, edit orders or change stock. Those permissions stay with named staff in your store admin.\n\nTeams work on business-grade plans where your data is not used to train models. We default to Anthropic's Claude, which in our experience holds a brand voice and a policy document well. If your company has standardised on ChatGPT Enterprise or another assistant, we design around that."
     },
     {
       "h2": "What it costs, and whether this fits your brand",
@@ -84,11 +84,11 @@
   "faq": [
     {
       "q": "Is this a chatbot on the storefront?",
-      "a": "No. Nothing here talks to customers on its own. The assistant works behind the scenes, sorting incoming messages and preparing replies that a member of your team reads and sends. If you later want a customer-facing assistant, that is a separate decision with its own risks, and we would treat it as a separate project."
+      "a": "No. Nothing here talks to customers on its own. The assistant works behind the scenes, sorting incoming messages and preparing replies that a member of your team reads and sends. A customer-facing assistant would be a separate decision with its own risks."
     },
     {
       "q": "Does it work with our helpdesk and Shopify?",
-      "a": "It works from what your systems can share: exports of orders and tickets at the simplest, direct connections where your tools allow them. We do not promise a specific integration before seeing your setup. During the audit we check what your helpdesk and store can provide and design the workflow around that."
+      "a": "It works from what your systems can share: exports of orders and tickets at the simplest, direct connections where your tools allow them. We promise no specific integration before seeing your setup. The audit checks what your helpdesk and store can provide."
     },
     {
       "q": "How does it handle refunds and exceptions?",

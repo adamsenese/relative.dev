@@ -4,7 +4,7 @@
   "meta_description": "Automate client document requests: Claude tracks what each client owes you, drafts polite reminders and escalations, and your staff approve and send.",
   "h1": "Stop chasing clients for documents by hand",
   "eyebrow": "Accounting firms · Bookkeeping and tax",
-  "lede": "If your bookkeepers spend the first week of every month asking for the same bank statements from the same clients, you can automate client document requests without losing the personal tone. One tracker, a three-step reminder ladder, and a weekly list for the partner. Claude drafts each message; a person on your team sends it.",
+  "lede": "If your bookkeepers spend the first week of every month asking for the same bank statements from the same clients, you can automate client document requests without losing the personal tone. One tracker, a three-step reminder ladder, and a weekly list for the partner. Claude (Anthropic's AI assistant) drafts each message; a person on your team sends it.",
   "sections": [
     {
       "h2": "Where the hours go when you chase documents",

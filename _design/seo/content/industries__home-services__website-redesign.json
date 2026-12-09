@@ -4,7 +4,7 @@
   "meta_description": "Website redesign for contractors: clear service pages, a quote request form that asks the right questions, and leads summarised in your inbox.",
   "h1": "A contractor website that hands you a job-ready lead",
   "eyebrow": "Home services · Website",
-  "lede": "A website redesign for contractors should be built around the quote request, because that is why a homeowner is on the page. Ask for job type, photos, address and timing up front, and your first reply can be an estimate window, not a list of questions. Claude summarises each request and drafts that reply for you to send.",
+  "lede": "A website redesign for contractors should be built around the quote request, because that is why a homeowner is on the page. Ask for job type, photos, address and timing up front, and your first reply can be an estimate window, not a list of questions. Claude (Anthropic's AI assistant) summarises each request and drafts that reply for you to send.",
   "sections": [
     {
       "h2": "Where the hours go on a contractor's website",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A panel upgrade request with photos",
-    "body": "Suppose, for example, a homeowner finds a two-electrician business on a Sunday evening.\n\n**The request.** Job type: panel or service upgrade. Description: \"Adding a heat pump and a car charger, electrician friend says the panel is full.\" Four photos: the open panel, its label, the meter outside, the wall beside the panel. Address given. Timing: this month. Owner.\n\n**The summary, on the owner's phone.** \"Panel upgrade request, inside service area. Existing panel appears to be 100 amp per the label photo, no spare spaces visible. Meter is outdoors on the same wall. Wants capacity for a heat pump and vehicle charger. Timing: this month. Photos are clear. Not shown: the service entrance from the street.\"\n\n**The drafted reply.** Thanks, and yes, this is work we do. Based on the photos, a job like this usually needs a short site visit before a firm price, because the utility connection and permit affect it. Two visit times offered this week. One request: a photo of where the power line reaches the house.\n\n**The check.** The owner reads it over coffee on Monday. He knows that street has overhead service, adds a sentence saying so, and sends.\n\nThe homeowner has a real answer before 8am, and the first visit starts with the facts already known.",
+    "body": "Suppose, for example, a homeowner finds a two-electrician business on a Sunday evening.\n\n**The request.** Job type: panel or service upgrade. Description: \"Adding a heat pump and a car charger, electrician friend says the panel is full.\" Four photos: the open panel, its label, the meter outside, the wall beside the panel. Address given. Timing: this month. Owner.\n\n**The summary, on the owner's phone.** \"Panel upgrade request, inside service area. Existing panel appears to be 100 amp per the label photo, no spare spaces visible. Meter is outdoors on the same wall. Wants capacity for a heat pump and vehicle charger. Timing: this month. Photos are clear. Not shown: the service entrance from the street.\"\n\n**The drafted reply.** Thanks, and yes, this is work we do. Based on the photos, a job like this usually needs a short site visit before a firm price, because the utility connection and permit affect it. Two visit times offered this week. One request: a photo of where the power line reaches the house.\n\n**The check.** The owner reads it over coffee on Monday. He knows that street has overhead service, adds a sentence saying so, and sends.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -88,7 +88,7 @@
   "faq": [
     {
       "q": "What should a contractor website include?",
-      "a": "A page for each main job type, a clear service area, proof you are licensed and insured where that applies, real photos of your work, and a quote request form that asks enough to act on. Fast on a phone. That is the list."
+      "a": "A page for each main job type, a clear service area, proof you are licensed and insured where that applies, real photos of your work, and a quote request form that asks enough to act on. Fast on a phone."
     },
     {
       "q": "Can customers send photos with a quote request?",
@@ -96,7 +96,7 @@
     },
     {
       "q": "Will it show up for searches in my service area?",
-      "a": "We build it properly: clear pages per job type, your real service area stated, fast loading. We do not promise rankings, and you should be wary of anyone who does. Your business listing and reviews matter as much as the site."
+      "a": "We build it properly: clear pages per job type, your real service area stated, fast loading. We do not promise rankings. Your business listing and reviews matter as much as the site."
     },
     {
       "q": "Can I update it myself?",

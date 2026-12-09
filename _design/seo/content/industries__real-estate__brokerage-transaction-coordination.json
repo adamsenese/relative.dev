@@ -4,11 +4,11 @@
   "meta_description": "Transaction coordinator AI support: contract-to-close timelines, deadline reminders and party updates drafted from the contract for coordinators.",
   "h1": "Contract-to-close, with the timeline and the emails already drafted",
   "eyebrow": "Brokerages · Transaction coordination",
-  "lede": "Transaction coordinator AI support starts the moment a contract is executed: the dates are pulled into a timeline, the introductory emails are drafted, and the coordinator checks both against the contract before anything is sent. This page is for brokerages and large teams with a coordination function carrying many open files.",
+  "lede": "Transaction coordinator AI support starts the moment a contract is executed: the dates are pulled into a timeline by Claude (Anthropic's AI assistant), the introductory emails are drafted, and the coordinator checks both against the contract before anything is sent. This page is for brokerages and large teams with a coordination function carrying many open files.",
   "sections": [
     {
       "h2": "Where the hours go from contract to close",
-      "body": "A coordinator with thirty open files runs thirty calendars. Each executed contract has to be read for its dates: earnest money, inspection period, appraisal, loan commitment, title, association documents, walkthrough, closing. Each date is counted from a different starting point, some in calendar days and some in business days, and an amendment can move several at once.\n\nThen come the emails. Buyer, seller, both agents, lender, title or escrow, sometimes an attorney: each needs an introduction, and then a nudge before every deadline. Spring can double the file count without adding a coordinator."
+      "body": "A coordinator with thirty open files runs thirty calendars. Each executed contract has to be read for its dates: earnest money, inspection, appraisal, loan commitment, title, walkthrough, closing. Each date is counted from a different starting point, some in calendar days and some in business days, and an amendment can move several at once.\n\nThen come the emails. Buyer, seller, both agents, lender, title or escrow, sometimes an attorney: each needs an introduction, and then a nudge before every deadline. Spring can double the file count without adding a coordinator."
     },
     {
       "h2": "The date check: a rule for every timeline",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Fair housing, brokerage rules and client data",
-      "body": "Contracts contain names, addresses and financial terms. They are processed on a business plan where data is not used for model training, by named staff, with the transaction system remaining the record. Wire and banking details stay out.\n\nYour broker should set the policy: which documents may be used, who reviews, and how AI-assisted emails are retained with the file. State rules on record retention and on what unlicensed staff may do still apply, and your counsel interprets them. If the brokerage already licenses another AI assistant, we build these workflows there."
+      "body": "Contracts contain names, addresses and financial terms. They are processed on a business plan where data is not used for model training, by named staff, with the transaction system remaining the record. Wire and banking details stay out.\n\nYour broker should set the policy: which documents may be used, who reviews, and how AI-assisted emails are retained with the file. State rules on retention and on what unlicensed staff may do still apply. We prefer Claude for contract reading. If the brokerage already licenses another assistant firm-wide, one tool under one policy is better, and we build there."
     },
     {
       "h2": "What it costs, and whether it fits",
@@ -100,7 +100,7 @@
     },
     {
       "q": "How do we roll this out across agents and coordinators?",
-      "a": "Coordinators first, for four to six weeks, until timelines are trusted. Then agents, in small groups, with a short session on what the coordinator now sends and what agents should and should not do with AI themselves. The broker's policy goes out before the first agent gets access."
+      "a": "Coordinators first, for four to six weeks, until timelines are trusted. Then agents, in small groups, with a short session on what the coordinator now sends and what agents should and should not do with AI themselves."
     },
     {
       "q": "What does a brokerage-wide rollout involve?",

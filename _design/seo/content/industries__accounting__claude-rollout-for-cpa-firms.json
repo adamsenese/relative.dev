@@ -4,7 +4,7 @@
   "meta_description": "Claude for CPA firms with 20 to 200 staff: partner buy-in, a data rule for client information, shared Projects by service line, training and reviews.",
   "h1": "Rolling Claude out across a multi-partner CPA firm",
   "eyebrow": "Accounting firms · 50 to 500 people",
-  "lede": "Claude for CPA firms is rarely a software question. Seats are easy to buy. The hard parts are partners who disagree, a calendar with four months you cannot touch, confidentiality duties to clients, and service lines that need different set-ups. This page is a rollout plan for a multi-partner firm that accounts for all four.",
+  "lede": "Anthropic's Claude for CPA firms is rarely a software question. Seats are easy to buy. The hard parts are partners who disagree, a calendar with four months you cannot touch, confidentiality duties to clients, and service lines that need different set-ups. This page is a rollout plan for a multi-partner firm that accounts for all four.",
   "sections": [
     {
       "h2": "Where the hours go in a firm-wide rollout",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Client financial data: what goes into Claude and what stays put",
-      "body": "Source systems stay the source: tax software, the ledger, the audit file. What enters a Project is what the signed rule allows, typically templates, firm guidance and exports for a named engagement. We set up business-grade plans where data is not used for model training, and we tell you plainly which controls to confirm with Anthropic for the plan you choose. This is a Claude rollout; where a task or an existing firm licence is better served by another model, we will say so."
+      "body": "Source systems stay the source: tax software, the ledger, the audit file. What enters a Project is what the signed rule allows, typically templates, firm guidance and exports for a named engagement. We set up business-grade plans where data is not used for model training, and we tell you plainly which controls to confirm with Anthropic for the plan you choose. This is a Claude rollout because we think Claude suits document-heavy professional work. Where a task is better served elsewhere, for instance spreadsheet work inside Microsoft 365 Copilot the firm already licenses, we will say so."
     },
     {
       "h2": "What it costs",
@@ -61,7 +61,7 @@
   "fit": {
     "smb": "A firm under about thirty people does not need a phased rollout. Take a package and set the whole team up in six weeks. Not for you if you are looking for one workflow only.",
     "mid": "Written for you: 50 to 500 people, several partners, more than one service line. Start one line on a package or plan the sequence on a call. Not for you if no partner will sponsor it; find one first.",
-    "large": "A top-tier or multi-region firm has its own innovation and risk functions. We would work as a scoped engagement with one office or line as the pilot, no package price. Not a fit if the firm requires a vendor with formal certifications we do not hold."
+    "large": "A top-tier or multi-region firm has its own innovation and risk functions. We would work as a scoped engagement with one office or line as the pilot, no package price. Not a fit if the firm requires a vendor with formal security attestations; we are a two-person studio without them."
   },
   "steps": [
     {

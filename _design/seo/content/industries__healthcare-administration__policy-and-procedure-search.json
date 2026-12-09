@@ -4,7 +4,7 @@
   "meta_description": "Hospital policy and procedure search: staff ask a question and get the answer with the source policy cited. Scoped as a pilot on non-patient documents.",
   "h1": "Policy and procedure search for staff who have ninety seconds",
   "eyebrow": "Health systems · Policy search",
-  "lede": "Hospital policy and procedure search fails staff at the moment they need it: a keyword box, forty results and a PDF last revised at an unknown date. This page is for operations, quality and knowledge leaders in hospitals and health systems. It describes a pilot built only on non-patient documents, where every answer cites the governing policy and its revision date.",
+  "lede": "Hospital policy and procedure search fails staff at the moment they need it: a keyword box, forty results and a PDF last revised at an unknown date. This page is for operations, quality and knowledge leaders in hospitals and health systems. It describes a pilot with Claude (Anthropic's AI assistant), built only on non-patient documents, where every answer cites the governing policy and its revision date.",
   "sections": [
     {
       "h2": "Where the hours go looking for policy",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Protected health information stays out: scoping non-clinical work",
-      "body": "The pilot library is limited to administrative documents: HR, facilities, visitor management, supply chain, finance, safety. These contain no patient records, and staff are trained not to type patient details into a question. Your privacy and compliance teams define that boundary and approve the document list before loading.\n\nWe work within your requirements and hold no healthcare certification. Claude is our default model. If your organisation has already approved a different platform, the same method, test set and citation rule apply there."
+      "body": "The pilot library is limited to administrative documents: HR, facilities, visitor management, supply chain, finance, safety. These contain no patient records, and staff are trained not to type patient details into a question. Your privacy and compliance teams define that boundary and approve the document list before loading.\n\nWe work within your requirements and hold no healthcare certification. Claude is our default because, in our experience, it stays close to supplied text. If you have standardised on Microsoft 365 Copilot or another platform, the same test set and citation rule apply."
     },
     {
       "h2": "How a scoped engagement is priced, and why it starts with a pilot",

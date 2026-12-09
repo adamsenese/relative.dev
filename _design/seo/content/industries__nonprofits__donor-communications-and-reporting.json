@@ -1,0 +1,114 @@
+{
+  "slug": "/industries/nonprofits/donor-communications-and-reporting/",
+  "title": "Donor Communication Automation for Nonprofit Teams",
+  "meta_description": "Donor communication automation: acknowledgment letters, stewardship updates and board reports drafted from your CRM exports, reviewed by development staff.",
+  "h1": "Donor communications and board reports for a stretched development team",
+  "eyebrow": "Nonprofits · Development teams",
+  "lede": "Donor communication automation should make letters more personal, not less: a draft for each segment, built from the gift record, read and signed by a person. This page is for the development director of a team of 3 to 15. It covers acknowledgments drafted by Claude (Anthropic's AI assistant) from a gift export, stewardship by giving level and a board report assembled from the same data.",
+  "sections": [
+    {
+      "h2": "Where the hours go in a development office",
+      "body": "Gifts arrive in waves. The last six weeks of the year can bring a large share of annual giving, and a spring appeal or an event brings another surge. Every gift deserves a prompt, accurate acknowledgment. In a busy week, the team chooses between speed and warmth.\n\nAround that sits stewardship: impact updates for mid-level donors, personal notes for major donors, renewal reminders for lapsed ones. And every quarter, the board wants a report. It is rebuilt from CRM exports in the days before the meeting."
+    },
+    {
+      "h2": "A segment grid you can adapt",
+      "body": "Decide once what each kind of donor receives. An example grid to amend:\n\n- **First gift:** welcome letter within two days, what the gift does, one invitation.\n- **Repeat gift:** thanks that mentions their history, a short update.\n- **Monthly donor:** annual summary, occasional note, no letter per payment.\n- **Tribute or memorial gift:** acknowledgment to the donor and notice to the family.\n- **Mid-level gift:** letter with a handwritten line from the director, impact update twice a year.\n- **Major gift:** personal call first. The letter is written by a person, with a draft as a starting point at most.\n- **Lapsed donor returning:** thanks that welcomes them back without remarking on the gap.\n\nThe grid is the instruction. Drafts follow it and people sign."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Relationships. Major donor letters, calls and visits. Decisions about who is asked for what and when. The signature on every letter, and the read before it. Anything involving a bequest, a complaint or a sensitive tribute is written by a person from the first word."
+    },
+    {
+      "h2": "Donor data, funder rules and board comfort",
+      "body": "Use the minimum. An acknowledgment needs a name, a gift amount, a date, a designation and a segment. It does not need a wealth rating or visit notes. Exports are trimmed to those fields before drafting, and the CRM remains the record.\n\nDonor data is handled on a business plan where data is not used for model training. Your own privacy policy and any promises made to donors come first, and your board may want a short written rule on AI use. If your CRM includes its own drafting assistant, some of this may be better done there, and we will say where."
+    },
+    {
+      "h2": "What it costs, and whether it fits",
+      "body": "Two doors. A development team can start on a package:\n\n**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nExtending to programmes, finance and communications is a rollout scoped after a call. The board report uses the method in [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/), and letters follow [document drafting](/solutions/document-drafting/). If grants are your pressure point, read [grant writing from your own record](/industries/nonprofits/grant-writing/). See the [nonprofits overview](/industries/nonprofits/), or the [small business route](/solutions/small-business/) for very small teams."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Acknowledgment letters by segment from a gift export",
+      "before": "One template is mail-merged for everyone, or letters are hand-written and go out three weeks late.",
+      "after": "Each gift gets a draft suited to its segment, within days, ready for review and signature.",
+      "how": "A trimmed weekly export is supplied. Claude drafts by the segment grid from approved sample letters."
+    },
+    {
+      "name": "Stewardship updates by giving level",
+      "before": "Everyone receives the same newsletter, and mid-level donors hear nothing in between.",
+      "after": "Short impact updates written for each level, drawing on the same programme stories.",
+      "how": "Programme staff supply stories and figures once. Claude adapts length and emphasis by level for staff to edit."
+    },
+    {
+      "name": "Board and committee report drafts",
+      "before": "The director spends two days before each meeting turning exports into slides.",
+      "after": "A draft report with totals, comparisons to last year, notable changes and questions for the committee.",
+      "how": "Summary exports are supplied. Claude drafts narrative and tables, and the director verifies every figure."
+    },
+    {
+      "name": "Campaign copy variations for review",
+      "before": "One appeal is written and sent to all segments unchanged.",
+      "after": "Several versions of an appeal for different audiences, for the team to choose from and refine.",
+      "how": "Drafted from the campaign brief and past appeals. Nothing is scheduled without a named approver."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: a week of 140 gifts",
+    "body": "For example, take a regional food bank with a five-person development team. The first week of December brings 140 gifts.\n\n**The export.** On Monday the database coordinator exports the week's gifts with six fields: name, amount, date, designation, segment and tribute name where relevant. Nothing else.\n\n**The drafts.** Claude sorts them by the grid: 46 first gifts, 61 repeat gifts, 18 monthly donors who get no letter this week, 9 tribute gifts, 5 mid-level gifts and 1 major gift. It drafts letters for the 121 that need one. Repeat-gift letters mention the donor's years of giving. Tribute letters come in pairs: one to the donor, one to the family. The major gift is listed for a personal call, with no draft.\n\n**The review.** Two gift officers split the batch and read each letter against the record. They correct a designation, rewrite one tribute letter entirely and add a handwritten line to the mid-level five.\n\n**The signature.** The director signs on Wednesday. Letters go out that day.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "A one-person development shop can use the segment grid today. A package rarely makes sense unless grants and other workflows are included.",
+    "mid": "This is written for you: a team of 3 to 15 and thousands of gifts a year. Not for you if your gift data is unreliable. Clean the CRM first, or the letters will be confidently wrong.",
+    "large": "Universities, health foundations and national charities have advancement services and data governance of their own. That is a scoped engagement starting with one pilot team."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We follow a week of gifts from entry to letter, and review your last board report."
+    },
+    {
+      "name": "Week 2: Grid and data rule",
+      "detail": "The team agrees the segment grid and which export fields may be used."
+    },
+    {
+      "name": "Weeks 3 to 4: Acknowledgments",
+      "detail": "Drafting runs on live gifts. Reviewers mark what they changed and why."
+    },
+    {
+      "name": "Week 5: Stewardship and board report",
+      "detail": "Update templates are built, and the next board report is drafted from exports."
+    },
+    {
+      "name": "Week 6 and after: Review",
+      "detail": "Weekly sessions, then a plan for other departments if wanted."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do we protect donor data?",
+      "a": "By sending only the fields a letter needs and nothing else, on a business plan where data is not used for model training. The CRM stays the system of record. Wealth screening, contact reports and payment details stay out. Your privacy policy governs, and we write the rule down for the team."
+    },
+    {
+      "q": "Can letters stay personal at volume?",
+      "a": "They can become more personal, because the draft already reflects the donor's history and segment and the reviewer's time goes into the one line only a person can add. What makes a letter impersonal is a single template for everyone. The grid ends that."
+    },
+    {
+      "q": "Does this work with our donor CRM?",
+      "a": "It works from exports, which every donor CRM produces, and finished letters go back through your usual mail or email tools. Where your systems allow a closer connection we will consider it. Where your CRM has good built-in drafting, we will tell you to use it."
+    },
+    {
+      "q": "Who should review before sending?",
+      "a": "A gift officer or coordinator reads every letter against the gift record: name, amount, designation, tribute details. The director or executive director signs. Major gift letters are handled by the relationship holder personally. Batches are small enough that a real read is possible."
+    },
+    {
+      "q": "Should we start with a free plan or a team rollout conversation?",
+      "a": "Start with the free plan if one team is involved: it shows the three things to do first. Ask for a rollout conversation if several departments will take part, or if the board wants a policy before any team begins."
+    }
+  ],
+  "cta": {
+    "heading": "Make this year-end easier than the last",
+    "body": "Get a free Time-Back Plan in 2 business days, or tell us in the form that several teams are involved and we will set up a call."
+  }
+}

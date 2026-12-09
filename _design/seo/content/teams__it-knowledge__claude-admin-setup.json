@@ -4,11 +4,11 @@
   "meta_description": "A Claude Enterprise admin setup checklist for IT: identity, roles, Project ownership, usage review and offboarding, with points to confirm with Anthropic.",
   "h1": "Claude Enterprise admin setup: a checklist for IT",
   "eyebrow": "IT administrators · Large organisations",
-  "lede": "This Claude Enterprise admin setup checklist is organised by the decisions IT has to make, not by the menus in the admin console. Menus change. The decisions stay the same: who gets in, who can share what, who owns it, what is retained and what happens when someone leaves. Wherever a point depends on a plan feature, it says confirm with Anthropic.",
+  "lede": "This Claude Enterprise admin setup checklist, for IT teams deploying Anthropic's Claude, is organised by the decisions IT has to make, not by the menus in the admin console. Menus change. The decisions stay the same: who gets in, who can share what, who owns it, what is retained and what happens when someone leaves. Wherever a point depends on a plan feature, it says confirm with Anthropic.",
   "sections": [
     {
       "h2": "Who this checklist is for",
-      "body": "The IT lead or identity administrator who has been told \"we have bought Claude, please set it up\", ahead of a first group of users. It assumes an Enterprise plan and a few hundred seats, though most of it applies to a Team plan as well.\n\nIt tells you what to decide and what to verify. It does not restate Anthropic's documentation, which is the authority on what each plan includes. If part of your organisation runs a different assistant, the same five decisions apply there. Related reading sits under [Claude for IT and knowledge management teams](/teams/it-knowledge/)."
+      "body": "The IT lead or identity administrator who has been told \"we have bought Claude, please set it up\", ahead of a first group of users. It assumes Claude Enterprise and a few hundred seats, though most of it applies to Claude Team as well.\n\nIt tells you what to decide and what to verify. It does not restate Anthropic's documentation, which is the authority on what each plan includes. If part of your organisation runs a different assistant, the same five decisions apply there. Related reading sits under [Claude for IT and knowledge management teams](/teams/it-knowledge/)."
     },
     {
       "h2": "Decision 1: identity, sign-on and provisioning",
@@ -67,7 +67,7 @@
     "note": "Illustrative example, not a client result."
   },
   "fit": {
-    "smb": "More than you need. With a dozen seats on a Team plan, decide who the two admins are and who owns shared Projects, and you are done.",
+    "smb": "More than you need. With a dozen seats on Claude Team, decide who the two admins are and who owns shared Projects, and you are done.",
     "mid": "Use decisions 1 to 3 and 5 as written for 50 to 500 seats. A package covers setup for a first team, and plan choice is covered in our Team versus Enterprise guide.",
     "large": "Written for you. Not for you if no business owner exists for adoption: fix that before configuring anything."
   },

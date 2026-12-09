@@ -1,0 +1,115 @@
+{
+  "slug": "/solutions/small-business/",
+  "title": "AI for Small Business: Fixed Price, Six Weeks | Relative",
+  "meta_description": "AI for small business, set up for you: audit, Claude, three workflows and training in six weeks for $9,000. Start with a free Time-Back Plan in 2 days.",
+  "h1": "AI for small business: your week back, at a fixed price",
+  "eyebrow": "Small business · 1 to 49 people",
+  "lede": "AI for small business does not need a strategy document. It needs someone to find the hours in your week worth handing over, set the tools up around your own templates and prices, and stay until your team uses them without thinking. We do that in six weeks for a fixed price, and the first step is free.",
+  "sections": [
+    {
+      "h2": "What a small business gets back",
+      "body": "In an owner-led business, the owner is the bottleneck. The inbox, the quotes, the follow-ups and the website all wait on one or two people. What comes back first is the routine written work: replies you have written before, proposals built from a template, reminders that depended on memory.\n\nOur typical time-back figures for a small team are about 3 hours a week on the inbox and new inquiries, about 4 on quotes, proposals and letters, about 2 on follow-ups and about 3 on intake and forms. We measure your real numbers with you instead of assuming them.\n\nClaude (Anthropic's AI assistant) is what we set up for most firms, because its drafts tend to need the least rewriting. If you already pay for ChatGPT, Microsoft 365 Copilot or another assistant, or one suits a task better, we use that and say why."
+    },
+    {
+      "h2": "The first workflows",
+      "body": "Each has its own page with the steps, the limits and an example:\n\n- [AI email triage](/solutions/email-inbox-triage/): mail sorted into five piles with routine replies drafted.\n- [Proposals and quotes](/solutions/proposal-and-quote-automation/): call notes to a priced draft from your own list.\n- [Follow-ups](/solutions/scheduling-and-follow-ups/): the five messages firms forget, drafted and waiting.\n- [Client intake](/solutions/client-intake-automation/): from first inquiry to ready-to-start.\n- [Letters and documents](/solutions/document-drafting/): a template plus a fact sheet.\n- [Claude Projects setup](/solutions/claude-projects-setup/): the five Projects a ten-person firm needs.\n\nFor how the whole engagement compares with doing it yourself or hiring a freelancer, read [an AI automation agency sized for a small business](/solutions/ai-automation-agency-small-business/)."
+    },
+    {
+      "h2": "Packages and prices, in full",
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nThat is all of it. No hourly billing and no discovery fee. The [cost guide](/guides/ai-consultant-cost/) explains how these compare with other ways of buying the same help, and the [Care Plan page](/solutions/claude-care-plan/) says what $99 a month does and does not cover."
+    },
+    {
+      "h2": "By industry: where owners like you start",
+      "body": "The first workflows differ by trade. Accountants start with tax-season intake; contractors with estimates and missed calls; clinics with the front desk. We have pages for [accounting firms](/industries/accounting/), [law firms](/industries/law-firms/), [property managers](/industries/property-management/), [home services](/industries/home-services/), [dental practices](/industries/dental-practices/), [medical practices](/industries/medical-practices/) and [veterinary clinics](/industries/veterinary-clinics/), and more on the [industries index](/industries/)."
+    },
+    {
+      "h2": "Websites, Shopify stores and apps, if you need them",
+      "body": "Full Studio includes [a website redesign wired into your intake](/solutions/website-redesign-with-ai-workflows/). Online shops, web apps and mobile apps are separate [development work](/development/), scoped and quoted, and we will tell you when a spreadsheet or a workflow would do instead. Everything else we offer is on the [solutions index](/solutions/). If your company is larger, see [mid-sized companies](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Inbox and inquiry triage",
+      "before": "The owner reads everything to find the three emails that matter.",
+      "after": "Mail arrives sorted, with routine replies drafted to check and send.",
+      "how": "Built from your past replies and standard answers."
+    },
+    {
+      "name": "Proposals, quotes and letters",
+      "before": "Written at night, from the last one.",
+      "after": "Drafted in minutes from your template and current price list. You check scope and price.",
+      "how": "One Project holding templates, prices and good examples."
+    },
+    {
+      "name": "Scheduling and follow-ups",
+      "before": "Sent when remembered.",
+      "after": "A morning list of who is due a message, each one already written.",
+      "how": "A simple tracker and drafts in each person's voice."
+    },
+    {
+      "name": "A searchable team playbook",
+      "before": "One person answers every how-do-we question.",
+      "after": "Staff ask the playbook and get an answer with its source.",
+      "how": "Your procedures gathered into one Project and tested on real questions."
+    },
+    {
+      "name": "A website wired into intake",
+      "before": "A three-box form and a week of back-and-forth.",
+      "after": "A form that asks the office's questions and hands a summary to the inbox.",
+      "how": "Part of Full Studio."
+    }
+  ],
+  "fit": {
+    "smb": "This page is for you if you have up to 49 people and an owner or office manager with an hour or two a week to give. It is not for you if you are a sole operator with a light inbox.",
+    "mid": "With 50 to 499 people, one team can still start on a package, but you will want a seat plan and a policy too. The mid-sized companies page covers that.",
+    "large": "With 500 or more, the packages do not apply. Work is scoped and begins with a pilot team; see the enterprise page."
+  },
+  "steps": [
+    {
+      "name": "Week 1: listen",
+      "detail": "Half-hour interviews and a ranked list of tasks. You pick three."
+    },
+    {
+      "name": "Week 2: set up",
+      "detail": "Accounts, Projects, your documents and a one-page set of rules."
+    },
+    {
+      "name": "Weeks 3 and 4: build",
+      "detail": "Three workflows, each built with the person who will run it."
+    },
+    {
+      "name": "Week 5: train",
+      "detail": "Short sessions by role, on your own work."
+    },
+    {
+      "name": "Week 6: review",
+      "detail": "The first of 4 review sessions, then 30 days of support."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What can a small business hand to Claude first?",
+      "a": "Start with routine written work that has a clear right answer: replies to common questions, first drafts of quotes from your price list, follow-up messages and standard letters. Leave pricing judgement, complaints and anything unusual with a person. A person reads every draft before it is sent."
+    },
+    {
+      "q": "What does it cost and how long does it take?",
+      "a": "Foundations is $9,000 and takes 6 weeks. Full Studio is $12,000, takes 10 weeks and includes a website redesign. Both are one-time fees agreed up front. The optional Care Plan is $99 a month, billed annually. Seats for the AI assistant are billed by its provider."
+    },
+    {
+      "q": "How much of the owner's time does it need?",
+      "a": "About an hour a week, a little more in week 1. The office manager or lead administrator gives around two hours a week because they build the workflows with us. If that hour is impossible right now, wait for a quieter month."
+    },
+    {
+      "q": "What is in the free Time-Back Plan?",
+      "a": "A first concept for your homepage and 10 ideas for getting hours back, ranked for your business, with the top 3 you could have running next week. It is written by Adam or Dom and sent within 2 business days of your form. No call is needed."
+    },
+    {
+      "q": "What if we only want the website?",
+      "a": "We do not sell the redesign alone, because a new site with the old contact form misses most of the benefit. If you want a visual refresh only, a local web designer is the right choice. If the site is fine, take Foundations and keep it."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "A homepage concept and 10 ideas, the top 3 doable next week. Within 2 business days."
+  }
+}

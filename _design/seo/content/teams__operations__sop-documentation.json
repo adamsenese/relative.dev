@@ -4,7 +4,7 @@
   "meta_description": "AI for SOP documentation: turn recordings, notes and old checklists into consistent procedures your team can search, with an owner for each one.",
   "h1": "SOP documentation that gets written, and then gets used",
   "eyebrow": "Operations teams · Mid-sized",
-  "lede": "AI for SOP documentation works when it starts from how procedures are really captured: a screen recording, a voice note, a checklist last edited three years ago. Claude turns that raw material into one standard format. Your people supply what matters: an owner, a review date and a test by someone who has never done the task.",
+  "lede": "AI for SOP documentation works when it starts from how procedures are really captured: a screen recording, a voice note, a checklist last edited three years ago. Claude (Anthropic's AI assistant) turns that raw material into one standard format. Your people supply what matters: an owner, a review date and a test by someone who has never done the task.",
   "sections": [
     {
       "h2": "Where operations teams lose hours to SOP documentation",

@@ -4,7 +4,7 @@
   "meta_description": "AI scheduling help for HVAC and plumbing offices: confirmations, reschedules, on-the-way notes and post-job follow-ups drafted for the office to send.",
   "h1": "The office messages around every job, drafted before you need them",
   "eyebrow": "Home services · Dispatch",
-  "lede": "AI scheduling for HVAC and plumbing shops does not mean a machine building your board. Your dispatcher and your dispatch software do that. It means the messages around every job are drafted from the day's schedule, so the dispatcher approves a batch in ten minutes instead of typing each one between phone calls.",
+  "lede": "AI scheduling for HVAC and plumbing shops does not mean a machine building your board. Your dispatcher and your dispatch software do that. It means Claude (Anthropic's AI assistant) drafts the messages around every job from the day's schedule, so the dispatcher approves a batch in ten minutes instead of typing each one between phone calls.",
   "sections": [
     {
       "h2": "Where the hours go on scheduling and customer updates",

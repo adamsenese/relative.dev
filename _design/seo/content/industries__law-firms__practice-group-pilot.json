@@ -4,7 +4,7 @@
   "meta_description": "Run an AI pilot in one practice group: scope, matter selection, client consent questions, review rules and the evidence the firm needs to expand.",
   "h1": "An AI pilot for one practice group, built to be judged",
   "eyebrow": "Law firms · Large firms",
-  "lede": "An AI pilot for large law firms should be small enough to approve and strict enough to judge. One practice group, a fixed number of weeks, matters chosen after outside counsel guidelines are checked, and a written question the pilot must answer. Adam and Dom scope it and do the work themselves.",
+  "lede": "An AI pilot for large law firms, usually built on Claude (Anthropic's AI assistant), should be small enough to approve and strict enough to judge. One practice group, a fixed number of weeks, matters chosen after outside counsel guidelines are checked, and a written question the pilot must answer. Adam and Dom scope it and do the work themselves.",
   "sections": [
     {
       "h2": "Where the hours go in a practice group pilot",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Confidentiality, privilege and your bar's AI guidance",
-      "body": "The firm's general counsel sets the terms, drawing on bar guidance in each jurisdiction, insurer requirements and client instructions. We work inside the firm's security review and its chosen enterprise plan. Claude is where we start; if the firm has already approved a different platform, the pilot runs on that. We hold no security certifications and will say so in the questionnaire. The firm's [AI policy](/industries/law-firms/ai-policy/) should exist, at least in draft, before kickoff."
+      "body": "The firm's general counsel sets the terms, drawing on bar guidance in each jurisdiction, insurer requirements and client instructions. We work inside the firm's security review and its chosen enterprise plan. Claude Enterprise is where we would start for document-heavy work; if the firm has already cleared a different platform through security review, the pilot runs on that. We are a two-person studio without formal security attestations, and we say so in the questionnaire. The firm's [AI policy](/industries/law-firms/ai-policy/) should exist, at least in draft, before kickoff."
     },
     {
       "h2": "How a scoped engagement is priced",
@@ -61,7 +61,7 @@
   "fit": {
     "smb": "This page is not for a small firm. A five-attorney practice needs a package, not a pilot charter. Start from our small-firm agency page.",
     "mid": "A firm of 50 to 200 lawyers can use the charter with one group, often started on a published package. Not for you if there is no partner willing to sponsor it.",
-    "large": "Written for you: 200 lawyers and up, with a general counsel's office, KM and security review. A scoped, quoted engagement beginning with one group. Not a fit if the firm requires vendors of a minimum size or with specific certifications."
+    "large": "Written for you: 200 lawyers and up, with a general counsel's office, KM and security review. A scoped, quoted engagement beginning with one group. Not a fit if the firm requires vendors of a minimum size or with specific security attestations."
   },
   "steps": [
     {

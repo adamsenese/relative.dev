@@ -4,15 +4,15 @@
   "meta_description": "AI for dental groups: a searchable operations playbook, consistent patient messaging and office manager reporting across locations, set up with Claude.",
   "h1": "One operations playbook across every location in a dental group",
   "eyebrow": "Dental groups · Operations",
-  "lede": "AI for dental groups pays off first in operations, where each office has drifted into its own way of doing the same job. This page is for the operations lead or regional manager of a group with 3 to 30 locations. It covers how to reconcile SOPs into one searchable playbook, give office managers sourced answers, and standardise the weekly report without flattening local judgement.",
+  "lede": "AI for dental groups pays off first in operations, where each office has drifted into its own way of doing the same job. This page is for the operations lead or regional manager of a group with 3 to 30 locations. It covers how Claude (Anthropic's AI assistant) helps reconcile SOPs into one searchable playbook, give office managers sourced answers, and standardise the weekly report without flattening local judgement.",
   "sections": [
     {
       "h2": "Where the hours go in multi-location operations",
-      "body": "Groups grow by acquisition and by opening new offices, and each one arrives with its own habits. One location charges a broken appointment fee on the second miss. Another never charges.\n\nThe cost lands on the operations lead. Office managers text the same questions. New front desk hires are trained by whoever is free, so each location's habits are passed on intact. Monday's numbers arrive in six formats.\n\nNone of this is clinical. It is a documents problem."
+      "body": "Groups grow by acquisition and by opening new offices, and each one arrives with its own habits. One location charges a broken appointment fee on the second miss. Another never charges.\n\nThe cost lands on the operations lead. Office managers text the same questions. New hires are trained by whoever is free, so each location's habits are passed on. Monday's numbers arrive in six formats.\n\nNone of this is clinical. It is a documents problem."
     },
     {
       "h2": "A rule for local differences: core, local, open",
-      "body": "Reconciling SOPs fails when it tries to make every office identical. Sort each procedure into one of three kinds instead.\n\n- **Core.** The group has one answer and every office follows it. Financial policy and complaint escalation usually belong here.\n- **Local.** A named location does it differently for a stated reason: a landlord's hours, a local employer's plan, a specialist on site. The playbook records the variation and the reason.\n- **Open.** Offices differ and nobody has decided. These go on a list for the operations lead, with each office's current practice beside it.\n\nClaude does the comparison and produces the three lists. People make every decision on them."
+      "body": "Reconciling SOPs fails when it tries to make every office identical. Sort each procedure into one of three kinds instead.\n\n- **Core.** The group has one answer and every office follows it. Financial policy and complaint escalation usually belong here.\n- **Local.** A named location does it differently for a stated reason: a landlord's hours, a local employer's plan, a specialist on site. The playbook records the variation and the reason.\n- **Open.** Offices differ and nobody has decided. These go to the operations lead, with each office's practice listed.\n\nClaude does the comparison and produces the three lists. People make every decision on them."
     },
     {
       "h2": "What stays with your people",
@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "Two ways in. A published package covers one team: the operations lead and a first set of office managers.\n\n**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA rollout across many locations is scoped and quoted after a call. Claude is the default; if the group already licenses another assistant, we build the playbook where your people already work. See the [Claude rollout for teams](/solutions/claude-for-teams-rollout/), the [searchable team playbook](/solutions/team-playbook-knowledge-base/), the [small business route](/solutions/small-business/) for a single office, and the [dental practices overview](/industries/dental-practices/)."
+      "body": "Two ways in. A published package covers one team: the operations lead and a first set of office managers.\n\n**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA rollout across many locations is scoped and quoted after a call. Claude is our default for playbooks, since Projects keep answers tied to your documents. A group standardised on Microsoft 365 Copilot or Gemini for Google Workspace may be better served there. See the [Claude rollout for teams](/solutions/claude-for-teams-rollout/), the [searchable team playbook](/solutions/team-playbook-knowledge-base/), the [small business route](/solutions/small-business/) for a single office, and the [dental practices overview](/industries/dental-practices/)."
     }
   ],
   "workflows": [
@@ -100,11 +100,11 @@
     },
     {
       "q": "How do we roll this out without disrupting offices?",
-      "a": "Start with three locations whose managers are willing, and add the rest in small groups. Each office needs about an hour of training and a named person to send questions to. Nothing changes in the practice system, so the schedule and the phones carry on as normal."
+      "a": "Start with three locations whose managers are willing, and add the rest in small groups. Each office needs about an hour of training and a named contact. Nothing changes in the practice system, so the schedule and the phones carry on as normal."
     },
     {
       "q": "Is this a team rollout or a pilot?",
-      "a": "For most groups of this size it is a team rollout: one package for the first team, then a scoped plan for the remaining offices. A formal pilot with a charter and an approvals pack suits larger organisations that have security and procurement review to pass."
+      "a": "For most groups of this size it is a team rollout: one package for the first team, then a scoped plan for the remaining offices. A formal pilot with a charter and approvals pack suits larger organisations with security and procurement review."
     }
   ],
   "cta": {

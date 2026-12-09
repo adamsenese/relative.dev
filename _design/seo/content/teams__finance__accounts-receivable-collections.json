@@ -16,7 +16,7 @@
     },
     {
       "h2": "Controls and systems: who approves, what is logged",
-      "body": "Nothing sends itself. The AR lead reviews the batch, edits where they know something the report does not, and sends from the usual address.\n\nThe draft is only as fresh as the export. The rule we set: pull the aged receivables report and the latest bank receipts on the morning of the run, never the night before. Customer contact details and balances stay in your accounting system. Claude is where we start. If your company has standardised on another AI system, the ladder and the review step carry over unchanged. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+      "body": "Nothing sends itself. The AR lead reviews the batch, edits where they know something the report does not, and sends from the usual address.\n\nThe draft is only as fresh as the export. The rule we set: pull the aged receivables report and the latest bank receipts on the morning of the run, never the night before. Customer contact details and balances stay in your accounting system. Claude (Anthropic's AI assistant) is where we start. If your company has standardised on another AI system, the ladder and the review step carry over unchanged. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
     },
     {
       "h2": "What stays with people",

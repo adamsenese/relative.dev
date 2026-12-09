@@ -4,7 +4,7 @@
   "meta_description": "AI for the dental front desk: recall messages, new patient replies, treatment plan follow-ups and office answers drafted by Claude for staff to send.",
   "h1": "AI for a dental front desk that never gets to the bottom of the list",
   "eyebrow": "Dental practices · Front desk",
-  "lede": "AI for the dental front desk works best on the jobs that sit under the phone: recall messages, new patient replies, treatment plan follow-ups and the same six policy questions. This page is for the office manager or owner dentist of a single-location practice. It maps a front desk day and marks what Claude can draft without anyone opening a chart.",
+  "lede": "AI for the dental front desk works best on the jobs that sit under the phone: recall messages, new patient replies, treatment plan follow-ups and the same six policy questions. This page is for the office manager or owner dentist of a single-location practice. It maps a front desk day and marks what Claude (Anthropic's AI assistant) can draft without anyone opening a chart.",
   "sections": [
     {
       "h2": "Where the hours go at a dental front desk",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nMost single-location practices fit Foundations. Claude is our default assistant; if another model suits a task or your existing software better, we say so. Groups should read the [mid-sized company route](/solutions/mid-sized-companies/). Related reading: [insurance narratives and appeals](/industries/dental-practices/insurance-narratives-and-appeals/), [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) and our overview of [AI for dental practices](/industries/dental-practices/)."
+      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nMost single-location practices fit Foundations. Claude is our default because it holds a practice's tone well. Where your practice software has its own messaging assistant, sending stays there. Groups should read the [mid-sized company route](/solutions/mid-sized-companies/). Related reading: [insurance narratives and appeals](/industries/dental-practices/insurance-narratives-and-appeals/), [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) and our overview of [AI for dental practices](/industries/dental-practices/)."
     }
   ],
   "workflows": [

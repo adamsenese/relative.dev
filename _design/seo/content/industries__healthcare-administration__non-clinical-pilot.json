@@ -4,11 +4,11 @@
   "meta_description": "AI for healthcare administration, started safely: a pilot in one non-clinical team such as HR or supply chain, with compliance involved.",
   "h1": "A first AI pilot for healthcare administration, kept away from patient data",
   "eyebrow": "Health systems · First pilot",
-  "lede": "AI for healthcare administration is easiest to approve, and to prove, in a team that never touches a patient record. This page is for the administrative or operations leader who wants to move before a system-wide programme exists. It ranks ten teams by suitability for a first pilot and sets out the approvals a health system typically needs.",
+  "lede": "AI for healthcare administration is easiest to approve, and to prove, in a team that never touches a patient record. This page is for the administrative or operations leader who wants to move before a system-wide programme exists. It ranks ten teams by suitability for a first pilot with Claude (Anthropic's AI assistant) and sets out the approvals a health system typically needs.",
   "sections": [
     {
       "h2": "Where the hours go in the back office",
-      "body": "Health systems run on correspondence and committees. Supply chain writes to hundreds of vendors. HR answers the same benefits and leave questions every open enrolment. Facilities documents projects for capital committees. Every department produces minutes, action logs, briefing papers and status reports.\n\nA central AI programme, where one exists, is usually and rightly focused on clinical risk. That leaves administrative teams waiting. A bounded pilot in one of them needs less approval, shows results sooner and gives the central programme evidence it can use."
+      "body": "Health systems run on correspondence and committees. Supply chain writes to hundreds of vendors. HR answers the same benefits and leave questions every open enrolment. Facilities documents projects for capital committees. Every department produces minutes, action logs and briefing papers.\n\nA central AI programme, where one exists, is usually and rightly focused on clinical risk. That leaves administrative teams waiting. A bounded pilot in one of them needs less approval and gives the central programme evidence."
     },
     {
       "h2": "Ten teams, ranked for a first pilot",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Protected health information stays out: scoping non-clinical work",
-      "body": "Keeping patient data out is done three ways at once. The team is chosen because its work does not contain it. A written rule lists what may and may not be entered, with examples from that team's real documents. Training covers the rule before anyone gets access, and the pilot lead spot-checks use.\n\nYour compliance and privacy functions approve that design. We hold no healthcare compliance certification and work within your requirements. We build on Claude by default, and on another approved platform where your organisation has already made that choice."
+      "body": "Keeping patient data out is done three ways at once. The team is chosen because its work does not contain it. A written rule lists what may and may not be entered, with examples from that team's real documents. Training comes before access, and the pilot lead spot-checks use.\n\nYour compliance and privacy functions approve that design. We hold no healthcare compliance certification and work within your requirements. We build on Claude by default. Where the system already contracts for ChatGPT Enterprise, Microsoft 365 Copilot or another platform, the pilot should run there: one security review beats two."
     },
     {
       "h2": "How a scoped engagement is priced, and why it starts with a pilot",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "Example: a supply chain team pilots for eight weeks",
-    "body": "Here is how this could run, for example, in the supply chain department of a regional health system.\n\n**The charter.** The sponsor writes one question: can routine vendor correspondence and contract summary preparation be drafted to our standard, with review, and does the team want to keep it?\n\n**The data rule.** Vendor names, products, prices and contract text are in scope. Anything about a patient, and anything about an individual employee, is out. The approvals pack states this with examples.\n\n**The workflows.** A buyer pastes a backorder notice and asks for a reply requesting a delivery date and a substitute. Claude drafts it in the team's tone, and she edits one line and sends it. A coordinator supplies a renewal contract. Claude prepares a summary for the contract manager: term, renewal mechanism, notice period, price change clause, each with a section reference. The manager checks each point against the contract before using it.\n\n**The review.** Each week the team brings three drafts that worked and three that did not.\n\n**The decision.** At week eight the sponsor receives a two-page report against the charter and decides whether facilities goes next.",
+    "body": "Here is how this could run, for example, in the supply chain department of a regional health system.\n\n**The charter.** The sponsor writes one question: can routine vendor correspondence and contract summary preparation be drafted to our standard, with review, and does the team want to keep it?\n\n**The data rule.** Vendor names, products, prices and contract text are in scope. Anything about a patient, and anything about an individual employee, is out. The approvals pack states this with examples.\n\n**The workflows.** A buyer pastes a backorder notice and asks for a reply requesting a delivery date and a substitute. Claude drafts it in the team's tone, and she edits one line and sends it. A coordinator supplies a renewal contract. Claude prepares a summary for the contract manager: term, renewal mechanism, notice period, price change clause, each with a section reference. The manager checks each point against the contract.\n\n**The review.** Each week the team brings three drafts that worked and three that did not.\n\n**The decision.** At week eight the sponsor receives a two-page report against the charter and decides whether facilities goes next.",
     "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
   },
   "fit": {
@@ -88,7 +88,7 @@
   "faq": [
     {
       "q": "Which healthcare teams can pilot AI with the least risk?",
-      "a": "Teams whose daily work contains no patient information and plenty of routine writing: supply chain, facilities, internal communications, learning and development. They also tend to have clear managers who can review drafts. Teams close to patient accounts or clinical records are better as a second or third step."
+      "a": "Teams whose daily work contains no patient information and plenty of routine writing: supply chain, facilities, internal communications, learning and development. They also tend to have clear managers who can review drafts. Teams close to patient accounts or clinical records come later."
     },
     {
       "q": "How do you keep patient data out of the pilot?",

@@ -3258,7 +3258,8 @@
    "/industries/financial-advisors/client-meeting-prep-and-follow-up/",
    "/guides/ai-policy-template/",
    "/solutions/ai-governance-guardrails/",
-   "/solutions/claude-for-teams-rollout/"
+   "/solutions/claude-for-teams-rollout/",
+   "/platforms/ai-model-selection-regulated-industries/"
   ],
   "hub": "/industries/financial-advisors/",
   "writer_group": 3,
@@ -4459,7 +4460,8 @@
    "/solutions/team-playbook-knowledge-base/",
    "/teams/it-knowledge/claude-admin-setup/",
    "/industries/healthcare-administration/policy-and-procedure-search/",
-   "/teams/hr/employee-handbook-answers/"
+   "/teams/hr/employee-handbook-answers/",
+   "/platforms/open-weight-model-deployment/"
   ],
   "hub": "/teams/it-knowledge/",
   "writer_group": 4,
@@ -5188,7 +5190,8 @@
    "/development/custom-web-app-development/",
    "/industries/manufacturing/custom-web-app-development/",
    "/solutions/ai-pilot-program/",
-   "/teams/it-knowledge/internal-knowledge-search/"
+   "/teams/it-knowledge/internal-knowledge-search/",
+   "/platforms/ai-agents-implementation/"
   ],
   "hub": "/development/",
   "writer_group": 5,
@@ -7973,5 +7976,796 @@
   "hub": "/",
   "writer_group": 4,
   "wave": 1
+ },
+ {
+  "slug": "/platforms/",
+  "type": "hub",
+  "size": "all",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "AI platform implementation",
+  "secondary_keywords": [
+   "AI implementation services by platform",
+   "Claude, ChatGPT, Copilot and Gemini rollout",
+   "independent AI implementation studio",
+   "enterprise AI platform rollout",
+   "AI model consulting"
+  ],
+  "search_intent": "commercial",
+  "title": "AI Platform Implementation: Claude-First, Not Only",
+  "meta_description": "AI platform implementation from an independent, Claude-first studio: Claude, ChatGPT Enterprise, Microsoft 365 Copilot, Gemini, Grok, open-weight models.",
+  "h1": "We implement the AI platform you have chosen, and tell you what we would choose",
+  "angle": "The section index and point-of-view statement: Claude-first, flexible, independent of every vendor (no partner or certified status with any of them). One paragraph per platform on when we would reach for it, each linking to its page, plus the cross-platform pages. Plain text names only, no logos; Relative's own name stays the most prominent.",
+  "outline": [
+   "Our position: Claude-first, flexible, independent",
+   "By platform: one paragraph each",
+   "Across platforms: strategy, agents, consolidation, regulated industries",
+   "How we choose a model for a job",
+   "How engagements are scoped and priced",
+   "Brands Adam and Dom have worked with",
+   "FAQ",
+   "Get a free Time-Back Plan, or book a call about a team rollout"
+  ],
+  "worked_example": null,
+  "faq_questions": [
+   "Do you only work with Claude?",
+   "Are you a partner or reseller of any AI company?",
+   "Can you help if we have already bought a different platform?",
+   "How do you decide which model to recommend?",
+   "How is this work priced?"
+  ],
+  "workflows": [
+   "Claude",
+   "ChatGPT Enterprise and the OpenAI API",
+   "Microsoft 365 Copilot and Gemini for Google Workspace",
+   "Grok (from xAI) and open-weight models",
+   "Strategy, agents and consolidation"
+  ],
+  "cta": "team_rollout",
+  "cta_href": "/hire/?ref=seo-platforms#start",
+  "pricing": "scoped",
+  "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
+  "schema_type": "CollectionPage",
+  "related": [
+   "/platforms/multi-model-ai-strategy/",
+   "/platforms/claude-implementation/",
+   "/platforms/chatgpt-enterprise-rollout/",
+   "/platforms/microsoft-365-copilot-rollout/",
+   "/platforms/ai-agents-implementation/"
+  ],
+  "hub": "/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/claude-implementation/",
+  "type": "page",
+  "size": "large",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "Claude implementation",
+  "secondary_keywords": [
+   "Claude implementation for organisations",
+   "implement Claude Enterprise",
+   "Claude Code rollout for engineering teams",
+   "Claude API implementation",
+   "Anthropic Claude deployment"
+  ],
+  "search_intent": "commercial",
+  "title": "Claude Implementation: Team, Enterprise, Code and API",
+  "meta_description": "Claude implementation for organisations: which of Claude Team, Claude Enterprise, Claude Code and the Claude API fits which group, and how to roll out.",
+  "h1": "Claude implementation across an organisation: which Claude for which team",
+  "angle": "Differs from the existing implementation page (a mid-sized, department-by-department service page) by mapping Anthropic's product surface to groups inside one organisation: office teams on Claude Team or Claude Enterprise, engineers on Claude Code, product teams on the Claude API. States our default plainly (this is the platform we know best and reach for first) and when we would add something else. Plan facts to be verified against Anthropic's current documentation.",
+  "outline": [
+   "Why Claude is our default, and where it is not",
+   "The Claude product surface in plain terms: Team, Enterprise, Code, API",
+   "Which group gets which, and in what order",
+   "Worked example: three groups in one organisation",
+   "Shared guardrails across all of them",
+   "What to confirm with Anthropic before you buy",
+   "How a scoped engagement is priced, and why it starts with a pilot",
+   "Is this a fit? By organisation size",
+   "FAQ: questions sponsors and IT leads ask",
+   "Talk to us about a pilot team"
+  ],
+  "worked_example": "A 900-person organisation: operations on Claude Enterprise, a 30-person engineering group on Claude Code, one product team building on the Claude API",
+  "faq_questions": [
+   "How is this different from a Claude Team rollout for one department?",
+   "Do engineers and office staff need different Claude products?",
+   "Who administers all of it?",
+   "When would you recommend something other than Claude?",
+   "Do you have a formal relationship with Anthropic?"
+  ],
+  "workflows": [
+   "Mapping groups to Claude Team, Claude Enterprise, Claude Code or the Claude API",
+   "A pilot per group with its own success measure",
+   "One set of data rules and review points across all groups",
+   "Admin, ownership and offboarding handed to IT"
+  ],
+  "cta": "pilot",
+  "cta_href": "/hire/?ref=seo-platforms-claude-implementation#start",
+  "pricing": "scoped",
+  "proof_angle": "Lead with enterprise-brand experience (the brands row and its caption, nothing more specific) and a scoped engagement that starts with a pilot team. No price on the page.",
+  "schema_type": "Service",
+  "related": [
+   "/solutions/claude-implementation-partner/",
+   "/solutions/claude-enterprise-rollout/",
+   "/teams/it-knowledge/claude-admin-setup/",
+   "/platforms/multi-model-ai-strategy/",
+   "/platforms/ai-agents-implementation/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/chatgpt-enterprise-rollout/",
+  "type": "page",
+  "size": "large",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "ChatGPT Enterprise rollout",
+  "secondary_keywords": [
+   "ChatGPT Enterprise implementation",
+   "ChatGPT Enterprise deployment plan",
+   "ChatGPT Enterprise adoption",
+   "ChatGPT Enterprise consultant",
+   "roll out ChatGPT to employees"
+  ],
+  "search_intent": "commercial",
+  "title": "ChatGPT Enterprise Rollout: Pilot, Train, Measure",
+  "meta_description": "A ChatGPT Enterprise rollout plan from an independent studio: pilot team, shared workspaces and custom GPTs, guardrails, training and usage reviews.",
+  "h1": "A ChatGPT Enterprise rollout that gets past the first month",
+  "angle": "For organisations that have already chosen ChatGPT Enterprise. We do not relitigate the choice: the rollout problems (seats unused, no shared setup, no review habit) are the same on any assistant, and the page shows the method applied to OpenAI's product. One honest paragraph on where we would still add Claude alongside. Product facts to be verified against OpenAI's current documentation; custom versions of ChatGPT are called GPTs, never used to mean models.",
+  "outline": [
+   "You have chosen ChatGPT Enterprise: what decides whether it sticks",
+   "Workspace setup: who owns what",
+   "Shared GPTs and projects built from a team's own documents",
+   "Worked example: restarting a stalled rollout with one pilot team",
+   "Guardrails and review points",
+   "Where we would add a second model, and why",
+   "How a scoped engagement is priced, and why it starts with a pilot",
+   "Is this a fit? By organisation size",
+   "FAQ: questions sponsors and IT leads ask",
+   "Talk to us about a pilot team"
+  ],
+  "worked_example": "A 600-seat licence with patchy usage: one pilot team, five shared GPTs built from its own documents, a review cadence",
+  "faq_questions": [
+   "We already bought ChatGPT Enterprise. Why is usage low?",
+   "You are a Claude-first studio. Why should you run this?",
+   "Should we build custom GPTs for each team?",
+   "What should we confirm with OpenAI directly?",
+   "Can ChatGPT Enterprise and Claude coexist?"
+  ],
+  "workflows": [
+   "Usage review: who uses it, for what, and who has stopped",
+   "Shared GPTs per team with documents and instructions",
+   "Role-based training on real tasks",
+   "Weekly review sessions and an adoption report for the sponsor"
+  ],
+  "cta": "pilot",
+  "cta_href": "/hire/?ref=seo-platforms-chatgpt-enterprise-rollout#start",
+  "pricing": "scoped",
+  "proof_angle": "Lead with enterprise-brand experience (the brands row and its caption, nothing more specific) and a scoped engagement that starts with a pilot team. No price on the page.",
+  "schema_type": "Service",
+  "related": [
+   "/solutions/ai-pilot-program/",
+   "/solutions/ai-change-management/",
+   "/guides/enterprise-ai-rollout-checklist/",
+   "/platforms/consolidating-ai-tools/",
+   "/platforms/microsoft-365-copilot-rollout/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/openai-api-implementation/",
+  "type": "page",
+  "size": "mid",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "OpenAI API implementation",
+  "secondary_keywords": [
+   "build on the OpenAI API",
+   "OpenAI API integration services",
+   "OpenAI API developers for hire",
+   "add AI features to a web app",
+   "LLM API integration for business"
+  ],
+  "search_intent": "commercial",
+  "title": "OpenAI API Implementation for Web Apps and Tools",
+  "meta_description": "OpenAI API implementation by an independent studio: AI features in your web app or internal tool, with evaluation, cost control and a person in the loop.",
+  "h1": "Building on the OpenAI API, by people who also build on Anthropic's",
+  "angle": "For product and operations teams whose stack or procurement already points at OpenAI. Covers what a careful integration needs regardless of provider (a test set, cost and latency budgets, fallbacks, review of outputs) and is opinionated about keeping the model swappable. No model names, prices or limits unless checked on the day of publishing.",
+  "outline": [
+   "When building on an API beats buying an assistant",
+   "What we build: features inside your app or tool",
+   "Keeping the model swappable: why we insist on it",
+   "Worked example: a draft-reply feature with a test set and a cost ceiling",
+   "Evaluation, cost and latency budgets",
+   "Data handling: what to confirm in OpenAI's current terms",
+   "How a project is scoped and quoted",
+   "Is this a fit? By organisation size",
+   "FAQ: questions product and engineering leads ask",
+   "Get a free Time-Back Plan, or book a call about a team rollout"
+  ],
+  "worked_example": "A support tool gains a draft-reply feature: 60 real tickets as a test set, a cost ceiling per reply, a switchable model layer",
+  "faq_questions": [
+   "Why would a Claude-first studio build on the OpenAI API?",
+   "Which model should we use?",
+   "How do we keep costs predictable?",
+   "How do we test that outputs are good enough?",
+   "Can we switch providers later?"
+  ],
+  "workflows": [
+   "A test set from real examples before any build",
+   "A model layer that can be switched between providers",
+   "Cost, latency and failure handling",
+   "Human review where an output reaches a customer"
+  ],
+  "cta": "team_rollout",
+  "cta_href": "/hire/?ref=seo-platforms-openai-api-implementation#start",
+  "pricing": "scoped",
+  "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
+  "schema_type": "Service",
+  "related": [
+   "/development/custom-web-app-development/",
+   "/development/internal-tools/",
+   "/platforms/ai-agents-implementation/",
+   "/platforms/multi-model-ai-strategy/",
+   "/platforms/open-weight-model-deployment/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/grok-implementation/",
+  "type": "page",
+  "size": "mid",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "Grok implementation",
+  "secondary_keywords": [
+   "Grok for business",
+   "implement Grok from xAI",
+   "Grok AI consultant",
+   "xAI Grok for teams",
+   "Grok API integration"
+  ],
+  "search_intent": "commercial",
+  "title": "Grok Implementation for Business Teams | Relative",
+  "meta_description": "Grok implementation for business teams that want it: where Grok (from xAI) fits, where we would pair it with another model, and how a pilot runs.",
+  "h1": "Implementing Grok for a business team, with a second opinion included",
+  "angle": "For teams whose leadership has asked for Grok specifically. Deliberately conservative: describes the implementation method (use-case shortlist, pilot, guardrails, review) and how we decide what belongs on Grok versus our default, and makes no claims about tiers, features or terms; every product fact is something the reader is told to confirm with xAI. Writers must not add product detail that has not been verified.",
+  "outline": [
+   "If your organisation has asked for Grok",
+   "How we decide what belongs on which model",
+   "A four-week pilot: use cases, test tasks, review",
+   "Worked example: a side-by-side pilot in one team",
+   "Guardrails and data questions to put to xAI",
+   "What we do not claim to know",
+   "How a scoped engagement is priced",
+   "Is this a fit? By organisation size",
+   "FAQ: questions team leads ask",
+   "Get a free Time-Back Plan, or book a call about a team rollout"
+  ],
+  "worked_example": "A communications team is asked to pilot Grok: three use cases tested side by side with the team's existing assistant for four weeks",
+  "faq_questions": [
+   "Do you implement Grok, or only Claude?",
+   "What is Grok best used for in a business?",
+   "What should we ask xAI before a pilot?",
+   "Can Grok run alongside the assistant we already have?",
+   "How long does a pilot take?"
+  ],
+  "workflows": [
+   "Shortlisting use cases and test tasks",
+   "A side-by-side pilot against the current assistant",
+   "Data rules and review points",
+   "A recommendation memo: adopt, pair or pass"
+  ],
+  "cta": "team_rollout",
+  "cta_href": "/hire/?ref=seo-platforms-grok-implementation#start",
+  "pricing": "scoped",
+  "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
+  "schema_type": "Service",
+  "related": [
+   "/platforms/multi-model-ai-strategy/",
+   "/platforms/consolidating-ai-tools/",
+   "/solutions/ai-pilot-program/",
+   "/solutions/ai-governance-guardrails/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/gemini-for-google-workspace-rollout/",
+  "type": "page",
+  "size": "mid",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "Gemini for Google Workspace rollout",
+  "secondary_keywords": [
+   "Gemini for Google Workspace implementation",
+   "roll out Gemini to employees",
+   "Google Workspace AI adoption",
+   "Gemini in Gmail and Docs training",
+   "Gemini for Workspace consultant"
+  ],
+  "search_intent": "commercial",
+  "title": "Gemini for Google Workspace Rollout for Teams",
+  "meta_description": "A Gemini for Google Workspace rollout for teams that live in Gmail, Docs and Sheets: setup, guardrails, role-based training and weekly reviews.",
+  "h1": "Rolling out Gemini for Google Workspace to a team that lives in Gmail and Docs",
+  "angle": "Opinionated on existing stack: when a company runs on Google Workspace, the assistant inside the tools people already have open is often the right first step, and we say so. Shows where we would still add Claude (long documents, drafting from a curated playbook) and how the two sit together without confusing staff. Product facts to be confirmed against Google's current documentation.",
+  "outline": [
+   "If you run on Google Workspace, start here",
+   "What staff will use it for, by role",
+   "Setup, sharing settings and guardrails",
+   "Worked example: a 120-person rollout in three waves",
+   "Where we would add Claude alongside, and why",
+   "What to confirm with Google before you roll out",
+   "How a scoped engagement is priced",
+   "Is this a fit? By organisation size",
+   "FAQ: questions operations and IT leads ask",
+   "Get a free Time-Back Plan, or book a call about a team rollout"
+  ],
+  "worked_example": "A 120-person company on Google Workspace: Gemini for in-document work, one Claude Project for the proposals team",
+  "faq_questions": [
+   "Should a Google Workspace company use Gemini or Claude?",
+   "How do sharing permissions affect what the assistant can see?",
+   "What training do staff need?",
+   "Can we run two assistants without confusing people?",
+   "How do we measure whether it is used?"
+  ],
+  "workflows": [
+   "A sharing and permissions check before launch",
+   "Role-based training inside Gmail, Docs and Sheets",
+   "A one-page guide: which assistant for which job",
+   "Weekly review sessions"
+  ],
+  "cta": "team_rollout",
+  "cta_href": "/hire/?ref=seo-platforms-gemini-for-google-workspace-rollout#start",
+  "pricing": "scoped",
+  "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
+  "schema_type": "Service",
+  "related": [
+   "/platforms/microsoft-365-copilot-rollout/",
+   "/platforms/multi-model-ai-strategy/",
+   "/solutions/claude-for-teams-rollout/",
+   "/guides/ai-policy-template/",
+   "/solutions/claude-training-for-teams/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/microsoft-365-copilot-rollout/",
+  "type": "page",
+  "size": "large",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "Microsoft 365 Copilot rollout",
+  "secondary_keywords": [
+   "Microsoft 365 Copilot implementation",
+   "Copilot adoption plan",
+   "Copilot readiness and permissions",
+   "Microsoft 365 Copilot training for employees",
+   "Copilot rollout consultant"
+  ],
+  "search_intent": "commercial",
+  "title": "Microsoft 365 Copilot Rollout: Readiness to Adoption",
+  "meta_description": "A Microsoft 365 Copilot rollout plan from an independent studio: permissions readiness, a pilot team, role-based training and honest adoption measures.",
+  "h1": "A Microsoft 365 Copilot rollout that starts with what people can already see",
+  "angle": "Leads with the issue every Microsoft 365 organisation meets first: an assistant that works across files surfaces whatever permissions already allow, so a file-sharing clean-up comes before licences. Then the same pilot method as our Claude work. Opinionated: for a Microsoft shop Copilot is usually the right base layer, and we say where we would add Claude for specific teams. We are not a Microsoft partner and say so; product facts to be confirmed with Microsoft.",
+  "outline": [
+   "If you run on Microsoft 365, Copilot is probably your base layer",
+   "Before licences: what your permissions already expose",
+   "Choosing the pilot team and its use cases",
+   "Worked example: readiness, pilot, report",
+   "Training by role, inside the apps people use",
+   "Where we would add another model for specific teams",
+   "How a scoped engagement is priced, and why it starts with a pilot",
+   "Is this a fit? By organisation size",
+   "FAQ: questions IT and transformation leads ask",
+   "Talk to us about a pilot team"
+  ],
+  "worked_example": "A 1,500-person organisation: a permissions review with IT, a 40-person pilot in finance operations, an adoption report at week eight",
+  "faq_questions": [
+   "Why would we use an independent studio for a Microsoft product?",
+   "What should be fixed before Copilot is switched on?",
+   "Which teams should pilot first?",
+   "How do we measure adoption honestly?",
+   "Can Copilot and Claude coexist?"
+  ],
+  "workflows": [
+   "A permissions and oversharing review with IT",
+   "A pilot team with three to five use cases and baselines",
+   "Role-based training in Outlook, Word, Excel and Teams",
+   "An adoption and value report for the sponsor"
+  ],
+  "cta": "pilot",
+  "cta_href": "/hire/?ref=seo-platforms-microsoft-365-copilot-rollout#start",
+  "pricing": "scoped",
+  "proof_angle": "Lead with enterprise-brand experience (the brands row and its caption, nothing more specific) and a scoped engagement that starts with a pilot team. No price on the page.",
+  "schema_type": "Service",
+  "related": [
+   "/platforms/gemini-for-google-workspace-rollout/",
+   "/platforms/chatgpt-enterprise-rollout/",
+   "/solutions/ai-pilot-program/",
+   "/solutions/ai-change-management/",
+   "/teams/it-knowledge/internal-knowledge-search/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/multi-model-ai-strategy/",
+  "type": "page",
+  "size": "mid",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "multi-model AI strategy",
+  "secondary_keywords": [
+   "which AI model for which task",
+   "Claude vs ChatGPT vs Gemini vs Copilot for business",
+   "AI model selection for companies",
+   "using multiple AI models at work",
+   "best AI model for each job"
+  ],
+  "search_intent": "informational",
+  "title": "Multi-Model AI Strategy: Which Model for Which Job",
+  "meta_description": "A multi-model AI strategy from a Claude-first studio: what we use by default, when we choose differently, and the five questions that decide it.",
+  "h1": "Which model for which job: a multi-model strategy with an opinion",
+  "angle": "The point-of-view page for the section. States our default (Claude) and the specific conditions under which we choose otherwise: existing stack (Microsoft 365, Google Workspace), data policy, cost, latency, on-premise needs, and a stakeholder mandate. Reasoning in prose with a decision sequence, not a neutral feature table, and no benchmarks or version claims.",
+  "outline": [
+   "Our default, stated plainly",
+   "Five questions that decide the model",
+   "When the existing stack should win",
+   "When data policy or location should win",
+   "When cost and latency should win",
+   "Worked example: one company, four jobs, three models",
+   "How to keep a second model from becoming chaos",
+   "Is this a fit? By organisation size",
+   "FAQ: questions leaders ask",
+   "Get a free Time-Back Plan, or book a call about a team rollout"
+  ],
+  "worked_example": "One company, four jobs: client drafting, in-document help, a high-volume classification feature, and a workload that cannot leave the building",
+  "faq_questions": [
+   "Is it sensible to use more than one AI model?",
+   "Why is Claude your default?",
+   "When would you not use Claude?",
+   "How many tools is too many?",
+   "Who should decide which model a team uses?"
+  ],
+  "workflows": [
+   "An inventory of jobs, data and existing tools",
+   "A default plus named exceptions, written down",
+   "A one-page \"which tool for which job\" guide for staff",
+   "A review date, because the answer changes"
+  ],
+  "cta": "team_rollout",
+  "cta_href": "/hire/?ref=seo-platforms-multi-model-ai-strategy#start",
+  "pricing": "scoped",
+  "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
+  "schema_type": "Article",
+  "related": [
+   "/platforms/consolidating-ai-tools/",
+   "/platforms/ai-model-selection-regulated-industries/",
+   "/guides/claude-vs-chatgpt-for-business/",
+   "/guides/claude-team-vs-enterprise/",
+   "/platforms/claude-implementation/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/open-weight-model-deployment/",
+  "type": "page",
+  "size": "large",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "open-weight model deployment",
+  "secondary_keywords": [
+   "on-premise AI deployment",
+   "private LLM for business",
+   "self-hosted Llama deployment",
+   "Mistral model deployment for enterprise",
+   "run AI models in your own environment"
+  ],
+  "search_intent": "commercial",
+  "title": "Open-Weight Model Deployment for Private AI Needs",
+  "meta_description": "Open-weight model deployment for workloads that must stay in your environment: when Llama or Mistral models are the right call, and what running one takes.",
+  "h1": "Open-weight models for the workloads that cannot leave your environment",
+  "angle": "Starts by trying to talk the reader out of it: most \"we need it on-premise\" requirements are met by a business plan's data terms, and running models yourself is real operational work. Then sets out the cases where open-weight models (Meta's Llama, Mistral AI's models) are right, and how a narrow first workload is scoped with the client's infrastructure team. No hardware, performance or licence claims; licence terms to be checked per model.",
+  "outline": [
+   "Do you need this? The test we apply first",
+   "When open-weight models are the right call",
+   "What running a model yourself involves",
+   "Worked example: one workload, scoped with infrastructure and security",
+   "Choosing a model: licence, size and the job",
+   "Where a hosted model still does the rest",
+   "How a scoped engagement is priced, and why it starts with a pilot",
+   "Is this a fit? By organisation size",
+   "FAQ: questions IT and security leads ask",
+   "Talk to us about a pilot team"
+  ],
+  "worked_example": "A records team with documents that may not leave the network: one classification workload scoped with infrastructure and security",
+  "faq_questions": [
+   "Do we really need an on-premise model?",
+   "Which open-weight model should we use?",
+   "Who runs and maintains it?",
+   "How does quality compare with hosted models for our task?",
+   "Can private and hosted models be used together?"
+  ],
+  "workflows": [
+   "A requirement check: policy, contract or preference?",
+   "One narrow workload with a test set",
+   "Deployment with the client's infrastructure team",
+   "Monitoring, updates and an owner"
+  ],
+  "cta": "pilot",
+  "cta_href": "/hire/?ref=seo-platforms-open-weight-model-deployment#start",
+  "pricing": "scoped",
+  "proof_angle": "Lead with enterprise-brand experience (the brands row and its caption, nothing more specific) and a scoped engagement that starts with a pilot team. No price on the page.",
+  "schema_type": "Service",
+  "related": [
+   "/platforms/ai-model-selection-regulated-industries/",
+   "/platforms/openai-api-implementation/",
+   "/platforms/multi-model-ai-strategy/",
+   "/solutions/ai-governance-guardrails/",
+   "/development/internal-tools/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/ai-agents-implementation/",
+  "type": "page",
+  "size": "mid",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "AI agents implementation",
+  "secondary_keywords": [
+   "AI agents for business",
+   "implement AI agents",
+   "AI agent development services",
+   "agentic workflows for operations",
+   "Claude agents for teams"
+  ],
+  "search_intent": "commercial",
+  "title": "AI Agents Implementation: Start With One Bounded Job",
+  "meta_description": "AI agents implementation for operations teams: one bounded job, clear permissions, a person approving consequential steps, and a log of what it did.",
+  "h1": "AI agents for business: start with one bounded job and a short leash",
+  "angle": "Cuts through the term: distinguishes an assistant a person drives, a workflow with fixed steps, and an agent that chooses its own steps, and argues most teams need the second before the third. For the real agent cases, gives a permission ladder (read, draft, act with approval, act alone) and insists on logs. Claude is our default for agent work; the page says when we would use another model.",
+  "outline": [
+   "Assistant, workflow or agent: which do you need?",
+   "Jobs that suit an agent, and jobs that do not",
+   "The permission ladder: read, draft, act with approval, act alone",
+   "Worked example: an intake agent on a short leash",
+   "Logs, review and what happens when it is wrong",
+   "Which model we build agents on, and when we choose differently",
+   "How a scoped engagement is priced",
+   "Is this a fit? By organisation size",
+   "FAQ: questions operations and IT leads ask",
+   "Get a free Time-Back Plan, or book a call about a team rollout"
+  ],
+  "worked_example": "An intake agent for a service team: reads requests, looks up the account, drafts the reply and the ticket, and waits for approval",
+  "faq_questions": [
+   "What is the difference between an AI agent and an automation?",
+   "What should an agent never be allowed to do alone?",
+   "Which systems does it need access to?",
+   "How do we know what it did?",
+   "Is our team ready for agents, or should we start simpler?"
+  ],
+  "workflows": [
+   "Choosing one bounded job with clear inputs and outputs",
+   "Permissions and approval points per step",
+   "A test set and a dry-run period",
+   "Logs, a weekly review and an owner"
+  ],
+  "cta": "team_rollout",
+  "cta_href": "/hire/?ref=seo-platforms-ai-agents-implementation#start",
+  "pricing": "scoped",
+  "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
+  "schema_type": "Service",
+  "related": [
+   "/solutions/ai-workflow-audit/",
+   "/solutions/client-intake-automation/",
+   "/platforms/openai-api-implementation/",
+   "/platforms/claude-implementation/",
+   "/solutions/ai-governance-guardrails/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/consolidating-ai-tools/",
+  "type": "page",
+  "size": "mid",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "consolidating AI tools",
+  "secondary_keywords": [
+   "consolidate AI tools across a company",
+   "too many AI subscriptions",
+   "switch from ChatGPT to Claude for teams",
+   "AI tool sprawl",
+   "standardise AI tools at work"
+  ],
+  "search_intent": "commercial",
+  "title": "Consolidating AI Tools Across a Company | Relative",
+  "meta_description": "Consolidating AI tools across a company: inventory what people use, choose a default and named exceptions, migrate setups, and retire the rest.",
+  "h1": "Consolidating AI tools: one default, a few named exceptions",
+  "angle": "For the company that finds it is paying for four assistants and governing none. Gives the inventory method (who uses what, for what, with which data, paid by whom), a rule for choosing a default plus exceptions, and a migration checklist for prompts, shared setups and habits. Opinionated: one default and at most two exceptions for most companies; says what we usually recommend and why it depends on the existing stack.",
+  "outline": [
+   "How companies end up with four AI tools",
+   "The inventory: who, what, which data, who pays",
+   "Choosing a default, and the exceptions worth keeping",
+   "Worked example: four tools to two in six weeks",
+   "Migrating shared setups, prompts and habits",
+   "Bringing personal accounts inside the policy",
+   "How a scoped engagement is priced",
+   "Is this a fit? By organisation size",
+   "FAQ: questions operations, IT and finance leads ask",
+   "Get a free Time-Back Plan, or book a call about a team rollout"
+  ],
+  "worked_example": "A 150-person company with four assistants on expense claims: an inventory, one default, one exception, a six-week migration",
+  "faq_questions": [
+   "Should a company standardise on one AI assistant?",
+   "How do we find out what staff are already using?",
+   "What do we lose when we switch tools?",
+   "How do we move shared setups from one assistant to another?",
+   "What will you recommend as the default?"
+  ],
+  "workflows": [
+   "An inventory by survey and expense review",
+   "A default and named exceptions, with reasons",
+   "Migration of shared setups and instructions",
+   "Retraining and a retirement date for old tools"
+  ],
+  "cta": "team_rollout",
+  "cta_href": "/hire/?ref=seo-platforms-consolidating-ai-tools#start",
+  "pricing": "scoped",
+  "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
+  "schema_type": "Service",
+  "related": [
+   "/platforms/multi-model-ai-strategy/",
+   "/guides/ai-policy-template/",
+   "/solutions/claude-for-teams-rollout/",
+   "/guides/roll-out-claude-200-person-team/",
+   "/platforms/chatgpt-enterprise-rollout/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/ai-model-selection-regulated-industries/",
+  "type": "page",
+  "size": "large",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "AI model selection for regulated industries",
+  "secondary_keywords": [
+   "choosing an AI vendor for regulated industries",
+   "AI vendor due diligence checklist",
+   "AI for regulated industries data requirements",
+   "LLM vendor assessment for compliance",
+   "AI procurement questions for healthcare and finance"
+  ],
+  "search_intent": "informational",
+  "title": "AI Model Selection for Regulated Industries",
+  "meta_description": "AI model selection for regulated industries: the questions on data, retention, location and contracts to put to each vendor, and how to decide.",
+  "h1": "Choosing an AI model in a regulated industry: the questions before the demo",
+  "angle": "A due-diligence question list organised by who must be satisfied (privacy, security, legal, records, the regulator-facing function), with the instruction to get each answer from the vendor in writing rather than from a blog, including this one. States our view: the model is rarely the constraint, the deployment route and contract are. Makes no attestation claims for any vendor or for Relative, and directs regulatory calls to the client's own counsel.",
+  "outline": [
+   "Our view: the contract and deployment route matter more than the model",
+   "Questions for privacy and security",
+   "Questions for legal and records",
+   "Hosted, cloud-provider or self-hosted: three routes compared in principle",
+   "Worked example: 20 questions, three vendors, written answers",
+   "What no vendor answer can settle: your own obligations",
+   "Starting with a workload that carries no regulated data",
+   "Is this a fit? By organisation size",
+   "FAQ: questions compliance and IT leads ask",
+   "Talk to us about a pilot team"
+  ],
+  "worked_example": "A compliance officer and an IT lead put the same 20 questions to three vendors and compare written answers",
+  "faq_questions": [
+   "Which AI model is safest for a regulated organisation?",
+   "What should we get in writing from a vendor?",
+   "Does Relative hold compliance certifications?",
+   "Do we need a self-hosted model?",
+   "Where can a regulated organisation start safely?"
+  ],
+  "workflows": [
+   "A question list by stakeholder",
+   "Written vendor answers compared side by side",
+   "A first workload with no regulated data",
+   "A decision memo for the risk owner"
+  ],
+  "cta": "pilot",
+  "cta_href": "/hire/?ref=seo-platforms-ai-model-selection-regulated-industries#start",
+  "pricing": "scoped",
+  "proof_angle": "Lead with enterprise-brand experience (the brands row and its caption, nothing more specific) and a scoped engagement that starts with a pilot team. No price on the page.",
+  "schema_type": "Article",
+  "related": [
+   "/platforms/open-weight-model-deployment/",
+   "/solutions/ai-governance-guardrails/",
+   "/industries/financial-advisors/compliance-friendly-rollout/",
+   "/industries/healthcare-administration/non-clinical-pilot/",
+   "/platforms/multi-model-ai-strategy/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
+ },
+ {
+  "slug": "/platforms/ai-assistant-setup-small-business/",
+  "type": "page",
+  "size": "smb",
+  "industry": null,
+  "function": null,
+  "primary_keyword": "AI assistant setup for small business",
+  "secondary_keywords": [
+   "which AI assistant should my business use",
+   "set up AI for a small office",
+   "Claude or Copilot or Gemini for small business",
+   "AI setup for Microsoft 365 small business",
+   "AI setup for Google Workspace small business"
+  ],
+  "search_intent": "commercial",
+  "title": "AI Assistant Setup for Small Business: Pick and Go",
+  "meta_description": "AI assistant setup for small business: pick one assistant based on the tools you already pay for, set it up properly, and stop comparing.",
+  "h1": "Pick one AI assistant for your small business, and set it up properly",
+  "angle": "Differs from the Claude vs ChatGPT guide (a test to run) by giving a decision in three questions based on what the office already runs on, then moving straight to setup. Opinionated: we set small teams up on Claude through the fixed-price packages; if the business is committed to the assistant inside Microsoft 365 or Google Workspace we say when that is fine, and ask them to mention it in the free plan form. Published package prices apply to the Claude and website offer only.",
+  "outline": [
+   "The short answer for a small office",
+   "Three questions that decide it",
+   "Why we set small teams up on Claude by default",
+   "When the assistant you already pay for is enough",
+   "Worked example: deciding in one meeting",
+   "Setup matters more than the choice",
+   "What it costs: Foundations $9,000, Full Studio $12,000",
+   "Is this a fit? Small business, mid-sized team, large organisation",
+   "FAQ: questions owners ask",
+   "Start with a free Time-Back Plan"
+  ],
+  "worked_example": "A nine-person office on Microsoft 365 decides in one meeting, and has three workflows running six weeks later",
+  "faq_questions": [
+   "Which AI assistant is best for a small business?",
+   "We already pay for Microsoft 365 or Google Workspace. Is that enough?",
+   "Can we use more than one?",
+   "Do your packages work if we do not want Claude?",
+   "How fast can we be set up?"
+  ],
+  "workflows": [
+   "A three-question decision",
+   "Accounts, shared setups and the business's own documents",
+   "Three first workflows",
+   "Training and review sessions"
+  ],
+  "cta": "free_plan",
+  "cta_href": "/hire/?ref=seo-platforms-ai-assistant-setup-small-business#start",
+  "pricing": "packages",
+  "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
+  "schema_type": "Service",
+  "related": [
+   "/guides/claude-vs-chatgpt-for-business/",
+   "/solutions/ai-automation-agency-small-business/",
+   "/solutions/claude-projects-setup/",
+   "/guides/ai-consultant-cost/",
+   "/platforms/multi-model-ai-strategy/"
+  ],
+  "hub": "/platforms/",
+  "writer_group": 6,
+  "wave": 4
  }
 ]

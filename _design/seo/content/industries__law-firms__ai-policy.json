@@ -4,7 +4,7 @@
   "meta_description": "A law firm AI policy outline: approved tools, client data rules, attorney review, disclosure, billing and training. Use it to draft or pressure-test yours.",
   "h1": "A law firm AI policy your attorneys will follow",
   "eyebrow": "Law firms · Policy",
-  "lede": "A law firm AI policy works when attorneys can remember it. Six clauses, one page, each with a reason. This outline gives you the clauses, the decisions only your partnership can make, and the places where you must check your own bar's guidance. It is a working draft to adapt, not legal advice.",
+  "lede": "A law firm AI policy works when attorneys can remember it. Six clauses, one page, each with a reason. This outline gives you the clauses, the decisions only your partnership can make, and the places where you must check your own bar's guidance. It applies whether the firm uses Claude (Anthropic's AI assistant), ChatGPT or another tool, and it is a working draft, not legal advice.",
   "sections": [
     {
       "h2": "Why a one-page policy beats a twelve-page one",
@@ -40,7 +40,7 @@
       "name": "Approved tools and accounts",
       "before": "Lawyers use whatever they signed up for personally, on unknown terms.",
       "after": "One named tool and plan, firm accounts only, and a route to request another.",
-      "how": "We set up the accounts and write the appendix IT keeps current. Claude is our default; the policy works for any provider the firm approves."
+      "how": "We set up the accounts and write the appendix IT keeps current. Claude is our default; the policy works for whichever provider the firm selects."
     },
     {
       "name": "Client information: what may be entered",

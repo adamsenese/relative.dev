@@ -12,7 +12,7 @@
     },
     {
       "h2": "First, clean the macro library",
-      "body": "Drafts are only as good as what they draw on, so this comes before any drafting. For each saved reply, decide one of four things:\n\n- **Keep:** accurate, used in the last 90 days, one clear purpose\n- **Merge:** duplicates the intent of another. Keep the better wording\n- **Rewrite:** right intent, wrong details or tone\n- **Retire:** product changed, or unused for a year\n\nClaude can do the first pass, grouping macros by intent and marking likely duplicates and stale references. A senior agent makes the calls. The result is a smaller library where every entry has an owner and a last-checked date."
+      "body": "Drafts are only as good as what they draw on, so this comes before any drafting. For each saved reply, decide one of four things:\n\n- **Keep:** accurate, used in the last 90 days, one clear purpose\n- **Merge:** duplicates the intent of another. Keep the better wording\n- **Rewrite:** right intent, wrong details or tone\n- **Retire:** product changed, or unused for a year\n\nClaude (Anthropic's AI assistant) can do the first pass, grouping macros by intent and marking likely duplicates and stale references. A senior agent makes the calls. The result is a smaller library where every entry has an owner and a last-checked date."
     },
     {
       "h2": "Drafting with approval, or a customer-facing chatbot?",

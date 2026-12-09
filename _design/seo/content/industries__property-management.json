@@ -1,0 +1,91 @@
+{
+  "slug": "/industries/property-management/",
+  "title": "AI for Property Management | Relative",
+  "meta_description": "AI for property management: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "h1": "AI for property management: where the hours come back",
+  "eyebrow": "Property management · All sizes",
+  "lede": "AI for property management earns its place in the message traffic: maintenance requests, leasing inquiries, owner questions, resident notices. We set up Claude (Anthropic's AI assistant) to sort and draft from your listing sheets, leases and exports. A coordinator or manager approves each one, and emergencies always reach a person.",
+  "sections": [
+    {
+      "h2": "Where the week goes in property management companies",
+      "body": "A manager with 300 doors does not have a job so much as an inbox. Overnight: eleven maintenance requests, most missing the one detail a vendor needs. Morning: leasing messages from the weekend, half already gone cold. Midday: an owner asking why the payout dropped. Afternoon: sixty renewal offers due, each typed from the rent roll. Evening: the text about a leak.\n\nThe work is seasonal too. Leasing surges in spring and summer, heating calls in the first cold week, renewals cluster ninety days before the busiest move-out months, and statements land on the same date every month."
+    },
+    {
+      "h2": "Tenant data, fair housing wording and owner approvals",
+      "body": "Three constraints shape everything here. **Fair housing:** every prospect and resident must get the same criteria and the same treatment, so replies draw on fixed sources, never improvisation. **Legal notices:** timing and content rules differ by state and city, so those come only from counsel-approved templates. **Owner authority:** spend and rent decisions follow each management agreement.\n\nResident data stays in your management software and on business-grade plans where it is not used for model training. Confirm your obligations with counsel; we do not give legal advice.\n\nClaude is our default because it follows a rubric and a template faithfully. If your management platform's built-in assistant already handles a step, we keep that step there."
+    },
+    {
+      "h2": "Guides for property management companies",
+      "body": "**[Maintenance request triage](/industries/property-management/maintenance-request-triage/).** A four-level urgency rubric you can adopt today, follow-up questions by fault type, and the rule that an emergency rating only ever triggers a phone call.\n\n**[Leasing inquiries](/industries/property-management/leasing-inquiries/).** Fast replies drawn from the listing sheet, with six wording rules that keep every answer consistent and fair-housing-safe, and showings offered in the first message.\n\n**[Owner reports](/industries/property-management/owner-reports/).** A four-heading narrative on top of the software statement: what changed, why, what is coming, what the owner must decide. Written for teams with a hundred owners or more.\n\n**[Resident communications](/industries/property-management/resident-communications/).** Every message type sorted into three tiers by legal weight, each with its own approver, and renewal season handled in one sitting."
+    },
+    {
+      "h2": "What working with a two-person studio looks like",
+      "body": "Adam and Dom listen for a week, build for three, then review with you weekly. You will need to supply exports, your lease form and an hour or two a week. It is all documented and stays with you.\n\nClose neighbours: [real estate brokerages](/industries/real-estate/) and [home service businesses](/industries/home-services/), who are often your vendors. The [industries index](/industries/) lists the rest."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Requests and inquiries",
+      "before": "Read in arrival order; urgency judged on the fly; prospects wait until Monday.",
+      "after": "Each item rated or answered in draft within minutes, ready for a person.",
+      "how": "Your rubric, listing sheets and criteria as the only sources."
+    },
+    {
+      "name": "Owner reporting",
+      "before": "A statement and a week of follow-up emails.",
+      "after": "A narrative page per owner, reviewed in a batch.",
+      "how": "From statement and work order exports; figures quoted, never computed."
+    },
+    {
+      "name": "Resident notices and renewals",
+      "before": "Each manager's own wording, typed near the deadline.",
+      "after": "One template library, tiered approvals, offers drafted from the rent roll.",
+      "how": "Legal notices filled from counsel-approved forms without rewording."
+    }
+  ],
+  "fit": {
+    "smb": "About 100 to 500 doors: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a new website. Not for you below a few dozen doors.",
+    "mid": "Roughly 500 to 10,000 doors: start one office or portfolio on a package, or plan a rollout on a call. Not for you if the ledger is unreliable; fix data first.",
+    "large": "Institutional operators: a scoped, quoted pilot for one region or community, working within your platform and compliance teams. No package price. Not a fit as a platform replacement."
+  },
+  "steps": [
+    {
+      "name": "Get the free plan",
+      "detail": "Tell us your door count and where messages pile up. A homepage concept and 10 ideas come back in 2 business days."
+    },
+    {
+      "name": "Gather the sources",
+      "detail": "Listing sheets, lease form, vendor list, approval limits and one month of exports."
+    },
+    {
+      "name": "Start where volume is",
+      "detail": "Usually maintenance or leasing, live on two properties before the rest."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How are property management companies using Claude day to day?",
+      "a": "In our set-ups: rating maintenance requests, drafting work orders and tenant updates, answering leasing questions from the listing sheet, writing owner report narratives and preparing renewal offers. A person approves each message."
+    },
+    {
+      "q": "What should a company never hand to AI?",
+      "a": "Emergency response, screening and approval decisions, accommodation requests, who pays for a repair, and the wording of legal notices. Those need a person, and in the last case, your attorney's template."
+    },
+    {
+      "q": "What does it cost for a small company, and how are larger ones priced?",
+      "a": "$9,000 for Foundations or $12,000 for Full Studio, one-time, plus an optional Care Plan at $99 a month billed annually. Larger portfolios across several offices are scoped and quoted after a call."
+    },
+    {
+      "q": "How long before we see hours back?",
+      "a": "Triage or leasing replies are typically running by week three or four. The owner-report benefit shows at the second statement run, when follow-up questions can be compared."
+    },
+    {
+      "q": "Does it work with the software we already use?",
+      "a": "It runs beside your property management software using exports and forwarded inboxes, connected where your system allows. Ledgers, leases and work orders stay in that software."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "A homepage concept plus 10 ideas for your company, the top 3 doable next week."
+  }
+}

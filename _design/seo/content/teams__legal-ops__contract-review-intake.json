@@ -12,7 +12,7 @@
     },
     {
       "h2": "Intake form and risk tiers",
-      "body": "The form asks only what decides the route: contract type, counterparty, whose paper, value, term, data involved, deadline, business owner.\n\nThen three tiers, defined by your general counsel:\n\n- **Tier 1, routine:** your template, unchanged or within pre-approved fallbacks, below a value threshold. Target: one business day.\n- **Tier 2, standard:** counterparty paper or negotiated changes on a familiar contract type. Attorney review with a first-pass issue list.\n- **Tier 3, complex:** high value, unusual structure, regulated data, new jurisdiction or anything strategic. Senior attorney from the start, and no reliance on a first pass.\n\nClaude proposes a tier from the form and the document. Legal operations confirms it."
+      "body": "The form asks only what decides the route: contract type, counterparty, whose paper, value, term, data involved, deadline, business owner.\n\nThen three tiers, defined by your general counsel:\n\n- **Tier 1, routine:** your template, unchanged or within pre-approved fallbacks, below a value threshold. Target: one business day.\n- **Tier 2, standard:** counterparty paper or negotiated changes on a familiar contract type. Attorney review with a first-pass issue list.\n- **Tier 3, complex:** high value, unusual structure, regulated data, new jurisdiction or anything strategic. Senior attorney from the start, and no reliance on a first pass.\n\nClaude (Anthropic's AI assistant) proposes a tier from the form and the document. Legal operations confirms it."
     },
     {
       "h2": "Controls and systems: who approves, what is logged",

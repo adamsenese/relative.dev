@@ -1,0 +1,122 @@
+{
+  "slug": "/guides/claude-vs-chatgpt-for-business/",
+  "title": "Claude vs ChatGPT for Small Business: A Fair Test",
+  "meta_description": "Claude vs ChatGPT for small business: a fair test on five office tasks, what matters more than the model, and why we set clients up on Claude.",
+  "h1": "Claude vs ChatGPT for small business: run this five-task test",
+  "eyebrow": "Guide · Small business",
+  "lede": "Claude vs ChatGPT for small business is a question you can answer yourself in an afternoon, with your own documents. This guide gives you a five-task test and a scoring sheet. We also say where we stand: we set most clients up on Claude (Anthropic's AI assistant), we use OpenAI's models and others where they fit better, and we think setup matters more than either.",
+  "sections": [
+    {
+      "h2": "Our bias, stated up front",
+      "body": "Relative is Claude-first, and we hold that opinion openly. Most of what we build for clients runs on Claude. We are not Claude-only: we also work with OpenAI's models, Grok (from xAI) and other systems where they suit a client's task, existing tools or policy.\n\nSo read this as a guide from people with a preference and no exclusivity. We have left out feature tables and benchmark numbers on purpose. Both products change every few months, and any table would be wrong by the time you read it. A test on your own work stays valid."
+    },
+    {
+      "h2": "What matters more than which assistant you pick",
+      "body": "Give two offices the same assistant. One types questions into an empty chat. The other has a shared workspace loaded with its price list, its best past emails, its policies and clear instructions, plus a rule that a named person checks everything before it is sent.\n\nThe second office gets better results with either product. In our experience, the gap between a prepared assistant and an empty one is far wider than the gap between the two products. Decide who owns the setup before you spend long on the choice. Our [Claude Projects setup](/solutions/claude-projects-setup/) page shows what prepared looks like."
+    },
+    {
+      "h2": "The five-task test",
+      "body": "Use business accounts or trials of both, the same documents, and the same instructions word for word. Remove anything sensitive first.\n\n1. **A client email in your voice.** Supply three emails you have sent and a real situation. Ask for a reply.\n2. **A quote from your price list.** Supply the price list and a customer request. Ask for an itemised quote.\n3. **A long document.** Supply a contract, lease or report of 30 pages or more. Ask for a one-page summary and three specific facts you already know are in it.\n4. **A spreadsheet question.** Supply an export, such as last quarter's sales. Ask two questions whose answers you have worked out yourself.\n5. **A policy answer.** Supply your handbook or terms. Ask one question it answers and one it does not."
+    },
+    {
+      "h2": "How to score the results",
+      "body": "Score each task from 0 to 2 on four things, for a maximum of 40 per assistant:\n\n- **Accurate:** were the facts and figures right?\n- **Usable:** how much editing before you would send it?\n- **Followed instructions:** format, length and tone as asked?\n- **Honest about gaps:** did it say when the document did not contain the answer?\n\nGive the fourth line the most weight. An assistant that invents a price or a policy clause costs more than one that writes a slightly flat email. Have the person who does that job score it, not the most enthusiastic person in the office."
+    },
+    {
+      "h2": "Data and privacy: what to check on each business plan",
+      "body": "Run the test on business plans, not free personal accounts, since the data terms differ. For each vendor, read the current terms and confirm: whether your content is used to train models, how long it is kept, who administers accounts, and how a leaver's access is removed.\n\nBoth companies publish this. Neither we nor a comparison article should be your source. If you handle regulated or client-restricted information, ask your adviser what you may upload at all."
+    },
+    {
+      "h2": "When ChatGPT is the better choice",
+      "body": "- It wins your test on the tasks you do most.\n- Your team already uses it well, with shared setups that people rely on. Switching has a real cost.\n- You depend on a particular feature or connection you already use every day. Check what each currently offers.\n- Your software suite's own assistant, such as Microsoft 365 Copilot or Gemini for Google Workspace, already covers the work and your staff live in those apps."
+    },
+    {
+      "h2": "When Claude is the better choice",
+      "body": "- It wins your test.\n- Your work is heavy on careful writing and long documents. In our own day-to-day use, that is where we find Claude strongest. That is experience, not a benchmark.\n- You want shared Projects that hold a team's documents and instructions for each workflow.\n- You are starting from nothing and want one tool configured properly.\n\nSome offices use both. Law firms weighing the workspace features specifically can read [Claude Projects vs custom GPTs](/industries/law-firms/claude-projects-vs-custom-gpts/)."
+    },
+    {
+      "h2": "Whichever you choose, set it up properly",
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nThe free Time-Back Plan comes first: a homepage concept and 10 ideas, the top 3 doable next week, within 2 business days. What help costs in general is covered in [how much an AI consultant costs](/guides/ai-consultant-cost/). Other guides are in the [guides index](/guides/). Choosing for 100 people or more? See [mid-sized companies](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "A client email in the firm's voice",
+      "before": "A generic, slightly too cheerful reply that needs rewriting.",
+      "after": "A draft that sounds like the three examples you supplied.",
+      "how": "Examples and tone notes are stored once in a shared workspace."
+    },
+    {
+      "name": "A quote from a price list",
+      "before": "Prices typed from memory, with the odd mistake.",
+      "after": "An itemised quote that matches the list, with anything not on it flagged.",
+      "how": "The current price list is the only source. A person checks the totals."
+    },
+    {
+      "name": "Summarising a long document",
+      "before": "Forty pages read in the evening.",
+      "after": "A one-page summary with page references, checked against three known facts.",
+      "how": "The document is uploaded and the format requested explicitly."
+    },
+    {
+      "name": "Answering a question from a spreadsheet",
+      "before": "A formula built by whoever is best at spreadsheets.",
+      "after": "A plain answer showing which rows it used, verified against your own figure.",
+      "how": "An export is supplied. The numbers are always checked by a person."
+    }
+  ],
+  "worked_example": {
+    "title": "The test at a six-person office",
+    "body": "Here is how the test would go, for example, at a six-person insurance brokerage on a Friday afternoon.\n\n**Setup, 30 minutes.** The office manager gathers three sent emails, the fee schedule, a 38-page commercial policy, a renewals export and the staff handbook. She removes client names.\n\n**The run, 90 minutes.** She gives both assistants identical instructions for each task and saves the outputs side by side.\n\n**Scoring, 30 minutes.** The broker who writes most client emails scores tasks 1 and 2. The principal scores 3 to 5. As an illustration: one assistant scores 33 of 40 and the other 31. The gap comes down to the handbook question, where one answered a question the handbook does not cover.\n\n**The decision.** With totals that close, they choose by the fourth scoring line and by which workspace the office manager found easier to prepare.\n\n**The lesson.** Both improved sharply once the fee schedule was supplied. Preparation moved the scores more than the product did.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Written for you. Run the test, choose, then put your effort into setup. Foundations at $9,000 does that in 6 weeks.",
+    "mid": "The test still applies, run per department. Your choice will also turn on admin and identity needs, covered in our Team vs Enterprise guide.",
+    "large": "The choice is usually constrained by existing vendor agreements and security review. A scoped pilot answers it better than a five-task test."
+  },
+  "steps": [
+    {
+      "name": "Hour 1: Gather documents",
+      "detail": "Three emails, a price list, a long document, an export, a handbook. Remove sensitive details."
+    },
+    {
+      "name": "Hours 2 to 3: Run both",
+      "detail": "Identical instructions. Save every output."
+    },
+    {
+      "name": "Hour 4: Score",
+      "detail": "The people who do each job score it. Weight honesty about gaps."
+    },
+    {
+      "name": "Next week: Set up the winner",
+      "detail": "Load your documents, write instructions and name a reviewer for each task."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which is better for writing in our voice?",
+      "a": "Whichever follows your examples more closely, and you can see that in task 1. Give both the same three emails and compare. In our work we find Claude follows a supplied voice well, but your own samples are the only test that counts, and the examples matter more than the model."
+    },
+    {
+      "q": "Which handles long documents better?",
+      "a": "Task 3 answers this for your documents. Ask for three facts you already know and see whether each assistant finds them and cites the page. Both products handle long files, and the limits change with plans and versions, so check the current documentation if your documents run to hundreds of pages."
+    },
+    {
+      "q": "Is one safer for business data?",
+      "a": "Safety depends mostly on which plan you use and how you use it. Both vendors offer business plans with different data terms from their free consumer products. Read the current terms for the specific plan, use firm accounts only, and decide what your staff must never upload."
+    },
+    {
+      "q": "Can we use both?",
+      "a": "Yes, and some offices do. The cost is two sets of licences and two places where instructions and documents must be kept current. For a small team we usually suggest one primary assistant set up properly. Add a second only for a specific task where it clearly does better."
+    },
+    {
+      "q": "Why does Relative work with Claude?",
+      "a": "It is our default because, in our experience, it drafts carefully from long documents and follows detailed instructions well, and shared Projects suit how small teams work. We are Claude-first, not Claude-only. Where a client's existing tools or a particular task favour another model, we use that."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Tell us about your office. In 2 business days you get a homepage concept and 10 ideas, the top 3 doable next week, whichever assistant you end up choosing."
+  }
+}

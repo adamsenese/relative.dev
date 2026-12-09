@@ -1,0 +1,122 @@
+{
+  "slug": "/guides/enterprise-ai-rollout-checklist/",
+  "title": "Enterprise AI Rollout Checklist: Pilot to Scale",
+  "meta_description": "An enterprise AI rollout checklist: 40 items across sponsorship, security, legal, pilot design, training and measurement, with an owner for each.",
+  "h1": "An enterprise AI rollout checklist, from first pilot to scale",
+  "eyebrow": "Guide · Large organisations",
+  "lede": "This enterprise AI rollout checklist has 40 items, grouped by the person who owns them: sponsor, IT, security and privacy, legal, the pilot team lead, and HR with communications. Each item names the evidence that shows it is done. That lets the list double as a steering-group agenda for taking one pilot to a decision about scale.",
+  "sections": [
+    {
+      "h2": "How to use this checklist",
+      "body": "Assign each group to a named person. At every steering meeting, go through open items and ask for the evidence, not for a status colour. An item with no evidence is not done.\n\nThe list does not depend on the vendor. We run pilots on Claude (Anthropic's AI assistant) by default and on other models where an organisation's existing agreements call for it, and the items hold either way. It is one of several [guides](/guides/) on this site."
+    },
+    {
+      "h2": "Sponsor: scope, budget and the question the pilot must answer",
+      "body": "1. A named executive sponsor. *Evidence:* their name on the charter.\n2. One pilot team chosen. *Evidence:* team lead's written agreement.\n3. The question the pilot must answer, in a sentence. *Evidence:* charter.\n4. A stop rule. *Evidence:* written conditions for ending early.\n5. Budget for licences, staff time and outside help. *Evidence:* approved line.\n6. A steering group with dates. *Evidence:* calendar invitations.\n7. Success measures agreed before the start. *Evidence:* a baseline plan."
+    },
+    {
+      "h2": "IT: identity, access and administration",
+      "body": "8. Sign-on through the identity provider. *Evidence:* tested login.\n9. Provisioning tied to a directory group. *Evidence:* group and membership rule.\n10. Two or more named administrators. *Evidence:* admin list.\n11. Rules on who may create shared workspaces. *Evidence:* written convention.\n12. A register of shared workspaces and owners. *Evidence:* the register.\n13. Leaver and mover process. *Evidence:* updated offboarding checklist.\n14. Usage reporting scheduled. *Evidence:* first monthly report.\n\nDetail for Claude is in our [admin setup checklist](/teams/it-knowledge/claude-admin-setup/)."
+    },
+    {
+      "h2": "Security and privacy: data flows and review",
+      "body": "15. A data flow diagram for the pilot. *Evidence:* the diagram, reviewed.\n16. Vendor security documentation obtained. *Evidence:* documents on file.\n17. Data classification mapped to what may be entered. *Evidence:* a one-page tier table.\n18. Prohibited data listed for the pilot team. *Evidence:* in the team's guidance.\n19. Privacy assessment completed where personal data is involved. *Evidence:* signed assessment.\n20. Connectors to other systems approved one by one. *Evidence:* approval record.\n21. An incident route for misuse or leakage. *Evidence:* named contact and procedure."
+    },
+    {
+      "h2": "Legal: terms, acceptable use and records",
+      "body": "22. Vendor terms reviewed, including data use and retention. *Evidence:* counsel's note.\n23. Acceptable use policy published. *Evidence:* the policy and its date.\n24. Position on records retention and legal hold. *Evidence:* written position.\n25. Intellectual property and confidentiality guidance. *Evidence:* a paragraph in the policy.\n26. Sector rules checked. *Evidence:* compliance sign-off.\n27. Client or contract restrictions on AI use identified. *Evidence:* list of restricted accounts.\n\nYour counsel decides each of these. For designing the rules, see [AI governance and guardrails](/solutions/ai-governance-guardrails/)."
+    },
+    {
+      "h2": "Pilot team lead: workflows, baselines and weekly checkpoints",
+      "body": "28. Three to five workflows chosen. *Evidence:* a one-page description of each.\n29. A named reviewer for every output type. *Evidence:* in each description.\n30. Baselines taken before launch. *Evidence:* dated measurements.\n31. Shared workspaces built from the team's own documents. *Evidence:* listed in the register.\n32. A weekly checkpoint held. *Evidence:* notes with changes made.\n33. An error and near-miss log. *Evidence:* the log.\n34. An end-of-pilot report against the question. *Evidence:* the report."
+    },
+    {
+      "h2": "HR, communications and measurement: training, staff concerns, proof before expansion",
+      "body": "35. Training on the team's real tasks before access. *Evidence:* attendance record.\n36. A staff message on why, what changes and what does not. *Evidence:* the message.\n37. A route for concerns, including about jobs. *Evidence:* named contact and questions received.\n38. Employee representatives consulted where required. *Evidence:* a record of consultation.\n39. Results compared with baseline. *Evidence:* a before-and-after table.\n40. An expansion decision with conditions. *Evidence:* steering minutes.\n\nPeople matters are covered further in [AI change management](/solutions/ai-change-management/)."
+    },
+    {
+      "h2": "If you want the pilot run with you",
+      "body": "We scope each engagement individually and publish no price for organisations of this size. The quote reflects the pilot team, the workflows and the reviews you require. Our [AI pilot programme](/solutions/ai-pilot-program/) and [Claude Enterprise rollout](/solutions/claude-enterprise-rollout/) pages describe it.\n\nThe two people who scope the pilot do the work. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. For a company of 200, this list is heavier than you need: see [mid-sized companies](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Sponsorship and scope items",
+      "before": "A pilot with enthusiasm and no question.",
+      "after": "A one-page charter: team, question, measures, stop rule.",
+      "how": "Items 1 to 7, signed by the sponsor before anything else starts."
+    },
+    {
+      "name": "Security, privacy and legal items",
+      "before": "Reviews begin after the pilot team has already started.",
+      "after": "Data flows, terms and policy settled first, with evidence filed.",
+      "how": "Items 15 to 27, run in parallel during the first weeks."
+    },
+    {
+      "name": "Pilot design and measurement items",
+      "before": "Success claimed from anecdotes.",
+      "after": "Baselines before, the same measures after, and a log of errors.",
+      "how": "Items 28 to 34 and 39, owned by the team lead."
+    },
+    {
+      "name": "Training, communication and expansion items",
+      "before": "Staff hear about it through rumour.",
+      "after": "A clear message, training on real tasks and a recorded decision.",
+      "how": "Items 35 to 38 and 40, owned by HR and the sponsor."
+    }
+  ],
+  "worked_example": {
+    "title": "A steering group's first three meetings",
+    "body": "Here is how this would run, for example, in a 3,000-person organisation piloting with a 25-person claims operations team.\n\n**Meeting 1, week 1.** The sponsor presents a draft charter. The question: \"Can claims correspondence be drafted to current quality standards with less handling time?\" Items 1 to 7 are assigned. Security asks for the data flow diagram before anything else.\n\n**Meeting 2, week 3.** Evidence review. Sign-on is tested. The diagram is reviewed, with one change: attachments containing medical information are excluded from the pilot. Legal has the vendor terms and two open questions on retention. Items 22 and 24 stay open, so the launch date moves by a week.\n\n**Meeting 3, week 5.** Legal closes its items. The team lead presents four workflows, each with a reviewer and a baseline. Training is booked. Items 28 to 31 and 35 show evidence. Launch is approved.\n\nTwenty-six of the 40 items are closed before a single user logs in.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Far too much for a small business. Three decisions cover you: which tool, what data, who reviews.",
+    "mid": "Use the sponsor, IT and pilot lead groups and take the rest in lighter form. Our 200-person rollout guide is closer to your size.",
+    "large": "Written for you. Not for you if no sponsor exists: item 1 is not optional, and nothing after it holds without it."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 2: Charter",
+      "detail": "Sponsor items closed. Owners named for every group."
+    },
+    {
+      "name": "Weeks 2 to 6: Approvals",
+      "detail": "IT, security, privacy and legal items, in parallel."
+    },
+    {
+      "name": "Weeks 6 to 14: Pilot",
+      "detail": "Workflows live, weekly checkpoints, log kept."
+    },
+    {
+      "name": "Weeks 14 to 16: Decision",
+      "detail": "Results against baseline and the expansion decision."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who should own the rollout checklist?",
+      "a": "The sponsor owns the outcome, and a programme lead keeps the list. Each group of items has its own named owner who brings evidence to the steering group. Do not give the whole list to IT. Roughly a third of the items are IT's, and the hard ones belong to the sponsor and the pilot team."
+    },
+    {
+      "q": "What must be done before any pilot starts?",
+      "a": "The charter, identity and access, the data flow review, the vendor terms review, the acceptable use policy and training for the pilot team. In item numbers: 1 to 11, 15 to 18, 22 to 23, 28 to 30 and 35. Other items can be closed during the pilot."
+    },
+    {
+      "q": "How do we measure a pilot?",
+      "a": "Against the question in the charter, using baselines taken before launch. Pick two or three measures the team already understands, such as handling time, turnaround or quality scores, and add a log of errors and near misses. A staff survey helps, but it should not be the only evidence."
+    },
+    {
+      "q": "When is it time to expand?",
+      "a": "When the pilot has answered its question with evidence, the error log shows that problems were caught by review, the approvals cover the next teams' data, and a second team lead is asking to go next. Expand to one or two teams, not to everyone. Each brings different data and different risks."
+    },
+    {
+      "q": "What do large organisations most often miss?",
+      "a": "Baselines, so that success can be shown and not merely asserted. A stop rule, so a weak pilot can end without embarrassment. And a named business owner for adoption once IT has finished. Security and legal reviews are rarely forgotten. They are simply started too late."
+    }
+  ],
+  "cta": {
+    "heading": "Talk to us about a pilot team",
+    "body": "Use the short form. Tell us the team you have in mind and the question the pilot should answer, and we will reply with ours."
+  }
+}

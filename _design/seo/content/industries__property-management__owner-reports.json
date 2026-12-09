@@ -4,11 +4,11 @@
   "meta_description": "Property management owner reports drafted from your exports: income, expenses, vacancies and maintenance in plain language, reviewed by a manager.",
   "h1": "Owner reports that explain the month, not just list it",
   "eyebrow": "Property management · Portfolio teams",
-  "lede": "Property management owner reports usually tell an owner what happened in numbers and leave them to work out why. The statement from your software stays as it is. On top goes a short narrative per owner: what changed, why, what is coming, and what they need to decide. Claude drafts it from your exports and a manager approves it.",
+  "lede": "Property management owner reports usually tell an owner what happened in numbers and leave them to work out why. The statement from your software stays as it is. On top goes a short narrative per owner: what changed, why, what is coming, and what they need to decide. Claude (Anthropic's AI assistant) drafts it from your exports and a manager approves it.",
   "sections": [
     {
       "h2": "Where the hours go on owner reports",
-      "body": "The statement run takes an afternoon. The week after takes longer, because the emails start: why is my payout lower, what is this plumbing charge, is unit 3 still empty? Each answer means a manager opening the ledger and the work order history to explain something the statement already contained, in a form the owner could not read.\n\nOwners rarely leave over fees. They leave when they feel uninformed. A paragraph that anticipates the question is cheaper than the reply, and it is the part of reporting most companies skip because nobody has time to write 150 of them."
+      "body": "The statement run takes an afternoon. The week after takes longer, because the emails start: why is my payout lower, what is this plumbing charge, is unit 3 still empty? Each answer means a manager opening the ledger and the work order history to explain something the statement already contained, in a form the owner could not read.\n\nAn owner who feels uninformed starts to wonder what the fee is for. A paragraph that anticipates the question is cheaper than the reply, and it is the part of reporting most companies skip because nobody has time to write 150 of them."
     },
     {
       "h2": "The narrative layer: a template outline",

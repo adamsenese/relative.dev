@@ -8,19 +8,19 @@
   "sections": [
     {
       "h2": "Where the hours go on a brokerage or 3PL desk",
-      "body": "A quote request rarely arrives in a usable shape. It is a forwarded chain, a spreadsheet of twelve lanes pasted into the body, or one line: \"need a truck Thursday, Dallas to Atlanta, 2 pallets\". Before pricing, the rep works out origin and destination, pickup and delivery dates, equipment, weight, commodity and accessorials, then keys them into the TMS or a rate tool.\n\nThen come the other emails: tenders to accept, customers asking where a load is, carriers who have not sent insurance documents. A desk can spend most of a morning retyping before any judgement is applied. See the [logistics overview](/industries/logistics/) for the rest of the week."
+      "body": "A quote request rarely arrives in a usable shape. It is a forwarded chain, a spreadsheet of twelve lanes pasted into the body, or one line: \"need a truck Thursday, Dallas to Atlanta, 2 pallets\". Before pricing, the rep works out lane, dates, equipment, weight, commodity and accessorials, then keys them into the TMS or a rate tool.\n\nThen come tenders to accept, customers asking where a load is, and carriers who have not sent insurance documents. A desk can spend most of a morning retyping before any judgement is applied. See the [logistics overview](/industries/logistics/) for the rest of the week."
     },
     {
       "h2": "The standard sheet: eleven fields",
-      "body": "Agree one extraction format before automating anything. This one works for most truckload and LTL desks:\n\n- Customer and contact\n- Origin city, state, postcode\n- Destination city, state, postcode\n- Pickup date and window\n- Delivery date and window\n- Equipment type\n- Weight and piece count\n- Commodity\n- Accessorials (liftgate, appointment, hazmat, team)\n- Reference numbers\n- **Missing or ambiguous**, stated plainly\n\nThat last field keeps the workflow honest. An assistant told to mark what it cannot find will leave a postcode blank; one that has no such instruction may guess."
+      "body": "Agree one extraction format before automating anything. This one works for most truckload and LTL desks:\n\n- Customer and contact\n- Origin city, state, postcode\n- Destination city, state, postcode\n- Pickup date and window\n- Delivery date and window\n- Equipment type\n- Weight and piece count\n- Commodity\n- Accessorials (liftgate, appointment, hazmat, team)\n- Reference numbers\n- **Missing or ambiguous**, stated plainly\n\nThat last field keeps the workflow honest. An assistant told to mark what it cannot find leaves a postcode blank; one without that instruction may guess."
     },
     {
       "h2": "What stays with your people",
-      "body": "The rate. Carrier selection. Whether to take a load at all. Credit decisions. Anything said to a customer about a late or damaged shipment. Claude drafts the reply around a blank or a suggested structure; the rep enters the price from their own tools and experience, and sends from their own mailbox. Tender acceptance stays a human click."
+      "body": "The rate. Carrier selection. Whether to take a load at all. Credit decisions. Anything said to a customer about a late or damaged shipment. The assistant drafts the reply around a blank; the rep enters the price and sends from their own mailbox. Tender acceptance stays a human click."
     },
     {
       "h2": "Customer rates, carrier data and the system of record",
-      "body": "Contract rates and carrier costs are the most sensitive numbers in the building. Workflows are set up so rate tables are not needed for extraction or drafting; the rep supplies the figure. The TMS stays the system of record, read through exports and reports where it allows, with nothing written back automatically.\n\nTeams work on business-grade plans where data is not used for model training. Claude is the default. If your company already runs another approved assistant, we will build on it."
+      "body": "Contract rates and carrier costs are the most sensitive numbers in the building. Workflows are set up so rate tables are not needed for extraction or drafting; the rep supplies the figure. The TMS stays the system of record, read through exports and reports where it allows, with nothing written back automatically.\n\nTeams work on business-grade plans where data is not used for model training. We default to Anthropic's Claude because it follows a strict field list and admits what it cannot find. If your company has standardised on ChatGPT Enterprise or Microsoft 365 Copilot, we build there instead."
     },
     {
       "h2": "What it costs, and whether this fits your company",
@@ -32,7 +32,7 @@
       "name": "Extracting lane, equipment and dates from quote emails",
       "before": "A rep reads each email twice and keys eleven fields by hand, including the ones buried in a forwarded chain.",
       "after": "A filled sheet per request, with gaps flagged, ready to check in seconds.",
-      "how": "Claude reads the email and any pasted table against your field list. Reps correct errors, and corrections refine the instructions."
+      "how": "The assistant reads the email and any pasted table against your field list. Reps' corrections refine the instructions."
     },
     {
       "name": "Drafted quote replies for rep pricing and approval",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A morning of 70 quote requests",
-    "body": "Here is how a morning would run on, for example, a six-rep spot desk. The figures are an illustration.\n\n**07:30.** Seventy quote emails have arrived since the previous evening. Each has been read and turned into a row on the standard sheet.\n\n**The breakdown.** Fifty rows are complete. Fourteen are missing something: six have no weight, five no delivery date, three name a city with no state. Six are not quotes at all (two tenders, three tracking questions, one invoice dispute) and have been routed elsewhere.\n\n**07:45.** Reps open the fifty complete requests. Each has a drafted reply restating lane, dates and equipment, with the rate left blank. A rep checks the row against the original email, prices from the usual tools, types the figure and sends. Two rows are corrected first: one pickup date was read from an older message in the chain.\n\n**08:30.** For the fourteen incomplete requests, drafted one-line questions go to the customer: \"Can you confirm weight and piece count for Thursday's Dallas to Atlanta load?\"\n\n**End of morning.** The desk lead looks at the sheet: which customers sent the most requests, and which lanes came up repeatedly. That list goes to the pricing conversation, which remains a human one.",
+    "body": "Here is how a morning would run on, for example, a six-rep spot desk. The figures are an illustration.\n\n**07:30.** Seventy quote emails have arrived since the previous evening. Each has been read and turned into a row on the standard sheet.\n\n**The breakdown.** Fifty rows are complete. Fourteen are missing something: six have no weight, five no delivery date, three name a city with no state. Six are not quotes at all (two tenders, three tracking questions, one invoice dispute) and have been routed elsewhere.\n\n**07:45.** Reps open the fifty complete requests. Each has a drafted reply restating lane, dates and equipment, with the rate left blank. A rep checks the row against the original email, prices from the usual tools, types the figure and sends. Two rows are corrected first: one pickup date was read from an older message in the chain.\n\n**08:30.** For the fourteen incomplete requests, drafted one-line questions go to the customer: \"Can you confirm weight and piece count for Thursday's Dallas to Atlanta load?\"\n\n**End of morning.** The desk lead reviews the sheet for the customers and lanes that came up most. That list feeds the pricing conversation, which remains a human one.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -84,11 +84,11 @@
   "faq": [
     {
       "q": "Does Claude set the price?",
-      "a": "No. The workflow extracts the shipment details and drafts the reply around them. The rate comes from your rep, using the rate tools, history and market feel they already rely on. We deliberately keep rate tables out of the setup, both for confidentiality and because pricing freight is a judgement that should stay with an accountable person."
+      "a": "No. The workflow extracts the shipment details and drafts the reply around them. The rate comes from your rep, using the rate tools, history and market feel they already rely on. We keep rate tables out of the setup, for confidentiality and because pricing freight should stay with an accountable person."
     },
     {
       "q": "Does it work with our TMS?",
-      "a": "It works alongside it. The extracted sheet can be reviewed and keyed or imported as your TMS permits, and status notes are built from reports it already exports. We do not claim a ready-made connection to any particular TMS. The audit establishes what yours can send and receive, and the design follows from that."
+      "a": "It works alongside it. The extracted sheet can be reviewed and keyed or imported as your TMS permits, and status notes are built from reports it already exports. We do not claim a ready-made connection to any particular TMS. The audit establishes what yours can send and receive."
     },
     {
       "q": "How accurate is the extraction from messy emails?",

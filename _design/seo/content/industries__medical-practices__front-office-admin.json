@@ -4,7 +4,7 @@
   "meta_description": "AI for medical office administration: staff policies, patient-facing templates, vendor email and schedules, with records kept where they live.",
   "h1": "AI for the administrative side of a medical practice",
   "eyebrow": "Medical practices · Administration",
-  "lede": "AI for medical office administration is safest, and most useful, when it starts on the work that involves no patient at all. This page is for the practice manager or physician owner of a small private practice. It lists twelve administrative tasks that need no patient health information, and names what you must settle with your own compliance adviser before going further.",
+  "lede": "AI for medical office administration is safest, and most useful, when it starts on the work that involves no patient at all. This page is for the practice manager or physician owner of a small private practice. It lists twelve administrative tasks that Claude (Anthropic's AI assistant) can help with using no patient health information, and names what you must settle with your own compliance adviser before going further.",
   "sections": [
     {
       "h2": "Where the hours go in front office administration",
@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA small practice usually starts with Foundations. We default to Claude and choose another model only where it fits a task or your existing tools better. See also the [website redesign](/industries/medical-practices/website-redesign/) if phones are the bigger problem, [prior authorization letters](/industries/medical-practices/prior-authorization-letters/), the [medical practices overview](/industries/medical-practices/) and, for hospital departments, the [enterprise route](/solutions/enterprise/)."
+      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA small practice usually starts with Foundations. We default to Claude for its careful reading of long manuals. A practice already paying for Microsoft 365 Copilot may not need a second tool for email. See also the [website redesign](/industries/medical-practices/website-redesign/) if phones are the bigger problem, [prior authorization letters](/industries/medical-practices/prior-authorization-letters/), the [medical practices overview](/industries/medical-practices/) and, for hospital departments, the [enterprise route](/solutions/enterprise/)."
     }
   ],
   "workflows": [

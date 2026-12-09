@@ -50,7 +50,7 @@
       "name": "Order, support and inventory messages wired into team workflows",
       "before": "Order questions, low-stock alerts and supplier emails wait for whoever notices.",
       "after": "Messages sorted by type, with replies drafted from your policies and order exports for a person to approve.",
-      "how": "Built with an AI assistant, Claude by default, set up with your policies. It drafts; your team sends."
+      "how": "Built with an AI assistant, Anthropic's Claude by default, set up with your policies. It drafts; your team sends."
     }
   ],
   "worked_example": {

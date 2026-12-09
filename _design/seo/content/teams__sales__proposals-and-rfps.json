@@ -4,7 +4,7 @@
   "meta_description": "AI RFP response with Claude: an answer library built from past submissions, first drafts by question, and a compliance check before the bid goes out.",
   "h1": "RFP responses drafted from your best past answers",
   "eyebrow": "Sales teams · Large organisations",
-  "lede": "AI RFP response works when it draws on an answer library, not on a model's general knowledge. Build the library from past submissions first. Then Claude can summarise a new RFP for the go or no-go call, draft each answer with its source, and check that no requirement went unanswered. Your proposal team and subject experts decide what is submitted.",
+  "lede": "AI RFP response works when it draws on an answer library, not on a model's general knowledge. Build the library from past submissions first. Then Claude (Anthropic's AI assistant) can summarise a new RFP for the go or no-go call, draft each answer with its source, and check that no requirement went unanswered. Your proposal team and subject experts decide what is submitted.",
   "sections": [
     {
       "h2": "Where sales teams lose hours to proposals and RFP responses",

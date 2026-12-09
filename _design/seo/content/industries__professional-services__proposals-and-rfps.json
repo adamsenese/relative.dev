@@ -4,15 +4,15 @@
   "meta_description": "Consulting proposal automation: discovery notes become a proposal and statement of work from your past wins and rate card, reviewed by the partner.",
   "h1": "Consulting proposals built from your past wins, not from scratch",
   "eyebrow": "Professional services · Proposals",
-  "lede": "Consulting proposal automation starts from an asset most firms already own and rarely organise: years of winning proposals, bios and case descriptions. With that library in order, Claude can turn discovery notes into a first draft with scope, team and fees laid out, so the partner spends the evening editing instead of starting from a blank page.",
+  "lede": "Consulting proposal automation starts from an asset most firms already own and rarely organise: years of winning proposals, bios and case descriptions. With that library in order, Claude (Anthropic's AI assistant) can turn discovery notes into a first draft with scope, team and fees laid out, so the partner spends the evening editing instead of starting from a blank page.",
   "sections": [
     {
       "h2": "Where the hours go on proposals",
-      "body": "In a firm of 50 to 300, proposals are written by the most expensive people at the worst time of day. A partner finishes client work, opens the last proposal that looks similar, and starts replacing names. Bios are pasted from a document that was current two years ago. The fee table is rebuilt in a spreadsheet. Somebody junior formats it at midnight.\n\nThe result is slow and inconsistent, and occasionally it carries a previous client's name in a footer. The thinking in a proposal, what the client really needs and how the firm would approach it, takes perhaps a fifth of the time. The rest is assembly. Our [professional services overview](/industries/professional-services/) sets this alongside the firm's other admin load."
+      "body": "In a firm of 50 to 300, proposals are written by the most expensive people at the worst time of day. A partner finishes client work, opens the last proposal that looks similar, and starts replacing names. Bios are pasted from a document that was current two years ago. The fee table is rebuilt in a spreadsheet. Somebody junior formats it at midnight.\n\nThe result is slow, inconsistent, and occasionally carries a previous client's name in a footer. The thinking, what the client needs and how the firm would approach it, is a small share of the effort. The rest is assembly. Our [professional services overview](/industries/professional-services/) sets this alongside the firm's other admin load."
     },
     {
       "h2": "The library: what goes in, and who owns it",
-      "body": "- **Past proposals that won**, with client names and identifying details removed or tagged.\n- **Case descriptions** in a standard shape: situation, what the firm did, outcome as the client allowed it to be described.\n- **Bios** in short and long forms, with sector and method tags.\n- **Methodology and approach text** by service line.\n- **The rate card** and standard assumptions, exclusions and terms.\n\nOne person owns it. In most firms that is a marketing or operations lead, not a partner. Their job is to add each new win within a week and retire anything out of date. A library without an owner decays within a quarter."
+      "body": "- **Past proposals that won**, with client names and identifying details removed or tagged.\n- **Case descriptions** in a standard shape: situation, what the firm did, outcome as the client allowed it to be described.\n- **Bios** in short and long forms, with sector and method tags.\n- **Methodology and approach text** by service line.\n- **The rate card** and standard assumptions, exclusions and terms.\n\nOne person owns it, usually a marketing or operations lead. They add each new win within a week and retire anything out of date. A library without an owner decays within a quarter."
     },
     {
       "h2": "What stays with your people",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Client confidentiality and engagement terms",
-      "body": "Engagement letters and NDAs often restrict how client names, data and deliverables may be reused. Before building the library, have your general counsel or risk partner confirm which past materials may be included and in what form. We set the library up with anonymised case descriptions by default, and with a clear tag on any named reference that has client permission.\n\nThe firm works on a business-grade plan where content is not used to train models. Claude is our default; firms standardised on another approved assistant can have the same workflow built there."
+      "body": "Engagement letters and NDAs often restrict how client names, data and deliverables may be reused. Before building the library, have your general counsel or risk partner confirm which past materials may be included and in what form. The library holds anonymised case descriptions by default, with a tag on any named reference that has client permission.\n\nThe firm works on a business-grade plan where content is not used to train models. Claude is our default because it handles long documents and a house style well. A firm standardised on Microsoft 365 Copilot or ChatGPT Enterprise can have the same workflow built there."
     },
     {
       "h2": "What it costs, and whether this fits your firm",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "Discovery call Monday, proposal in review by Tuesday noon",
-    "body": "Here is how this would run at, for example, a 120-person operations consultancy. Treat the details as a scenario.\n\n**Monday, 15:00.** A partner finishes a discovery call with a regional distributor about warehouse productivity. She dictates ten minutes of notes: the client's situation, three objectives, a rough shape of two phases over twelve weeks, and the names of two colleagues she wants on the team.\n\n**Monday, 16:00.** A proposals coordinator runs the notes through the drafting workflow. The draft follows the firm's outline. It selects three anonymised cases tagged distribution or warehousing, shortens the two named bios to relevant experience, and builds a fee table from the rate card: roles, days per phase, totals. Two items are flagged as questions: whether travel is billed separately, and who the third team member should be.\n\n**Tuesday, 09:00.** The partner reads it. She rewrites the opening section in her own words, swaps one case for a closer one she remembers, adjusts days in phase two and answers the two questions.\n\n**Tuesday, 11:30.** A second partner reviews fees, as firm policy requires above a certain value.\n\n**Tuesday, 12:00.** The proposal is ready to send. After the win, the SOW draft is generated from the final version.",
+    "body": "Here is how this would run at, for example, a 120-person operations consultancy. Treat the details as a scenario.\n\n**Monday, 15:00.** A partner finishes a discovery call with a regional distributor about warehouse productivity. She dictates ten minutes of notes: the client's situation, three objectives, a rough shape of two phases over twelve weeks, and the names of two colleagues she wants on the team.\n\n**Monday, 16:00.** A proposals coordinator runs the notes through the drafting workflow. The draft follows the firm's outline. It selects three anonymised cases tagged distribution or warehousing, shortens the two named bios to relevant experience, and builds a fee table from the rate card: roles, days per phase, totals. Two items are flagged as questions: whether travel is billed separately, and who the third team member should be.\n\n**Tuesday, 09:00.** The partner reads it. She rewrites the opening section in her own words, swaps one case for a closer one she remembers, adjusts days in phase two and answers the two questions.\n\n**Tuesday, 11:30.** A second partner reviews fees, as firm policy requires above a certain value.\n\n**Tuesday, 12:00.** The proposal is ready to send.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -92,11 +92,11 @@
     },
     {
       "q": "Will proposals lose their partner's voice?",
-      "a": "Not if the partner edits the parts that carry it. The draft handles structure, credentials and tables. The opening, the reading of the client's problem and the reasoning behind the approach should be rewritten or written fresh by the partner. Most find they now have the energy to do that well."
+      "a": "Not if the partner edits the parts that carry it. The draft handles structure, credentials and tables. The opening, the reading of the client's problem and the reasoning behind the approach should be rewritten or written fresh by the partner. With the assembly done, there is time to do that well."
     },
     {
       "q": "Who should own the proposal library?",
-      "a": "A named person in marketing, operations or knowledge management, with a partner sponsor. They add new wins promptly, keep bios current and retire stale material. Without that role the library goes out of date and partners quietly return to their own folders, which is the usual way these projects fail."
+      "a": "A named person in marketing, operations or knowledge management, with a partner sponsor. They add new wins promptly, keep bios current and retire stale material. Without that role the library goes stale and partners quietly return to their own folders."
     },
     {
       "q": "How does a firm-wide rollout work?",

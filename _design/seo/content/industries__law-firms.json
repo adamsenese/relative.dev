@@ -1,0 +1,91 @@
+{
+  "slug": "/industries/law-firms/",
+  "title": "AI for Law Firms | Relative",
+  "meta_description": "AI for law firms: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "h1": "AI for law firms: where the hours come back",
+  "eyebrow": "Law firms · All sizes",
+  "lede": "AI for law firms is most useful, and safest, in the work that surrounds legal judgement: intake, letters, status updates, first-pass summaries and the firm's own know-how. We set up Claude (Anthropic's AI assistant) to draft those for attorney review. We do not build unsupervised legal research.",
+  "sections": [
+    {
+      "h2": "Where the week goes in law firms",
+      "body": "Take a managing attorney's Tuesday. Before nine: three weekend inquiries, read in full, one of them urgent in its third paragraph. Mid-morning: an engagement letter adapted from the last one. Lunch: two clients asking for an update. Afternoon: an associate abstracting a lease by hand while a paralegal asks how the firm handles a filing fee. Evening: billing narratives.\n\nEach task sits close to legal work without being it, and each is rule-bound enough to draft. Volume varies by practice: consumer firms drown in intake, transactional groups in documents, litigators in deadlines and correspondence."
+    },
+    {
+      "h2": "Confidentiality, privilege and your bar's AI guidance",
+      "body": "This is the constraint that matters most. Duties of competence, confidentiality, supervision and reasonable fees apply to AI tools, and bar guidance is still developing. Read your own jurisdiction's position. We do not give ethics advice.\n\nOur part is practical: business-grade plans where data is not used for model training, a written rule on what may be entered, matter files left in your practice management system, and attorney review on every output.\n\nWe are Claude-first, mainly for how it handles long documents and a firm's style. Client guidelines or an existing ChatGPT Enterprise agreement are good reasons to choose differently."
+    },
+    {
+      "h2": "Guides for law firms",
+      "body": "**[An AI automation agency for small law firms](/industries/law-firms/ai-automation-agency/).** For two to twenty attorneys: the line between drafting support and legal work, and the six-week package mapped onto a real week.\n\n**[Law firm intake](/industries/law-firms/client-intake/).** Conflict-check prep lists, deadline flags a person must verify, non-engagement letters, and reply wording that avoids forming a relationship by accident.\n\n**[Claude Projects vs custom GPTs](/industries/law-firms/claude-projects-vs-custom-gpts/).** A comparison on legal tasks, not feature lists: a 90-page lease and a clause bank, plus the admin questions to put to each vendor in writing.\n\n**[A law firm AI policy](/industries/law-firms/ai-policy/).** Six clauses on one page, each with its reason, and the five decisions only the partnership can make, from disclosure to billing.\n\n**[A practice group pilot](/industries/law-firms/practice-group-pilot/).** For large firms: a one-page charter, outside counsel guidelines checked before matters are chosen, measures that work under hourly billing, and a stop rule."
+    },
+    {
+      "h2": "What working with a two-person studio looks like",
+      "body": "Adam and Dom do the work themselves: listening in week one, building in weeks two to four, then review sessions until the routines hold. Attorney time is modest and scheduled. You keep everything we build.\n\nRelated sectors: [accounting firms](/industries/accounting/), [professional services](/industries/professional-services/) and in-house [legal operations](/teams/legal-ops/). All sectors are on the [industries index](/industries/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Intake and conflicts prep",
+      "before": "An attorney reads raw inquiries after hours; names are searched from memory.",
+      "after": "Standard summaries, a practice-area match note, a party list and a drafted reply.",
+      "how": "From your form, criteria and partner-approved wording."
+    },
+    {
+      "name": "Letters and client updates",
+      "before": "Old letters are edited; updates wait for a complaint.",
+      "after": "Drafts from current templates and matter notes, approved by the responsible attorney.",
+      "how": "Templates in a shared Project; nothing sent automatically."
+    },
+    {
+      "name": "Document first passes and firm know-how",
+      "before": "Associates abstract from blank forms and email colleagues for precedents.",
+      "after": "First-pass abstracts with section citations to verify, and answers that quote the firm's own documents.",
+      "how": "Controlled Projects with the group's checklist and curated precedents."
+    }
+  ],
+  "fit": {
+    "smb": "Two to fifty lawyers: Foundations at $9,000 over 6 weeks or Full Studio at $12,000 over 10 weeks. Not for you if you want research or briefs written without a lawyer.",
+    "mid": "Fifty to 200: write the policy, then start one practice group on a package or plan several on a call. Not for you if partners have not agreed a data rule.",
+    "large": "Large firms: a scoped, quoted pilot with one practice group, working with your general counsel, security and KM teams. No package price. Not a fit if you need a large vendor bench."
+  },
+  "steps": [
+    {
+      "name": "Request the free plan",
+      "detail": "A homepage concept and 10 ideas for your firm arrive in 2 business days. No call needed."
+    },
+    {
+      "name": "Settle the rule first",
+      "detail": "One page on tools, client information and review, agreed by the partners."
+    },
+    {
+      "name": "Begin with one workflow",
+      "detail": "Usually intake or engagement letters, tested on closed matters before going live."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How are law firms using Claude day to day?",
+      "a": "In the firms' work we set up: summarising inquiries, drafting letters from templates, preparing status updates, first-pass document abstracts and answering staff questions from the procedures manual. A lawyer reviews anything that reaches a client."
+    },
+    {
+      "q": "What should a firm never hand to AI?",
+      "a": "Legal advice, the decision to take a matter, conflict decisions, deadline calculation and anything filed with a court without full verification. Citations must always be checked against the source by a person."
+    },
+    {
+      "q": "What does it cost for a small firm, and how are larger ones priced?",
+      "a": "Small firms pay $9,000 or $12,000, one-time, depending on package, with an optional $99 a month Care Plan billed annually. Large firms receive a fixed quote for a scoped pilot. We publish no price for that."
+    },
+    {
+      "q": "How long before we see hours back?",
+      "a": "Intake summaries are often live in week three. The fuller effect comes after the review sessions, once drafts need few corrections. We would sooner measure it with you than promise a number."
+    },
+    {
+      "q": "Does it work with the software we already use?",
+      "a": "Yes, alongside your practice management and document systems, connected where they permit and by export where they do not. Conflicts, billing and the matter file stay where they are."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Tell us where the week goes at your firm. You will hear back within 2 business days."
+  }
+}

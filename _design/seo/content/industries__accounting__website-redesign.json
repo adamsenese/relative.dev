@@ -4,7 +4,7 @@
   "meta_description": "Website redesign for accounting firms that sorts new inquiries by service and fit, then feeds a drafted reply to your inbox. Part of Full Studio.",
   "h1": "A website redesign for accounting firms that screens inquiries",
   "eyebrow": "Accounting firms · Website",
-  "lede": "A website redesign for accounting firms should do more than look current. It should tell the right prospects they are in the right place, tell the wrong ones kindly, and hand the partner an inquiry that already says entity type, service and deadline. That is what we build, with Claude summarising each inquiry and drafting the reply for a person to send.",
+  "lede": "A website redesign for accounting firms should do more than look current. It should tell the right prospects they are in the right place, tell the wrong ones kindly, and hand the partner an inquiry that already says entity type, service and deadline. That is what we build, with Claude (Anthropic's AI assistant) summarising each inquiry and drafting the reply for a person to send.",
   "sections": [
     {
       "h2": "Where the hours go on an accounting firm's website",

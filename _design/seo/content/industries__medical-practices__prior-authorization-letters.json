@@ -4,7 +4,7 @@
   "meta_description": "Prior authorization letter drafting with Claude: structured templates, payer criteria checklists and appeal drafts, within your compliance rules.",
   "h1": "Prior authorization letters without starting from a blank page",
   "eyebrow": "Medical groups · Authorizations",
-  "lede": "A prior authorization letter template for each high-volume procedure, matched to what the payer says it needs, removes most of the blank-page time from authorizations. This page is for the practice administrator or authorization lead at a group with a dedicated team. It covers what can be built with no patient data, and what must wait for your compliance decisions.",
+  "lede": "A prior authorization letter template for each high-volume procedure, matched to what the payer says it needs, removes most of the blank-page time from authorizations. This page is for the practice administrator or authorization lead at a group with a dedicated team. It covers what can be built with Claude (Anthropic's AI assistant) and no patient data, and what must wait for your compliance decisions.",
   "sections": [
     {
       "h2": "Where the hours go on prior authorizations",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Patient information: what stays out, and what your compliance adviser decides",
-      "body": "For the template library, checklists and tracking counts, patient information stays out entirely. Records stay in the EHR.\n\nYour compliance officer decides whether patient facts may ever be used in drafting, under what agreements, on which plan and with what audit trail. Confirm plan terms with the vendor's current documentation. We default to Claude; if your group has already approved another assistant for sensitive work, layer two may belong there, and we will build to that."
+      "body": "For the template library, checklists and tracking counts, patient information stays out entirely. Records stay in the EHR.\n\nYour compliance officer decides whether patient facts may ever be used in drafting, under what agreements, on which plan and with what audit trail. Confirm plan terms with the vendor's current documentation. Claude is our default for layer one. If compliance has already cleared a different assistant for sensitive work, layer two belongs there."
     },
     {
       "h2": "What it costs, and whether it fits",

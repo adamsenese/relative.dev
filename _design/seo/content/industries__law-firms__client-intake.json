@@ -4,7 +4,7 @@
   "meta_description": "Law firm intake automation: inquiries summarised, screened against your practice criteria, replies and decline letters drafted for attorney approval.",
   "h1": "Law firm intake that answers every inquiry the same day",
   "eyebrow": "Law firms · Intake",
-  "lede": "Law firm intake automation is not a chatbot giving advice at midnight. It is every inquiry summarised in one format, checked against your practice areas, with a careful reply drafted and a list of names ready for the conflict search. A person at your firm reads it and decides. The prospect hears back the same day.",
+  "lede": "Law firm intake automation is not a chatbot giving advice at midnight. It is every inquiry summarised in one format, checked against your practice areas, with a careful reply drafted by Claude (Anthropic's AI assistant) and a list of names ready for the conflict search. A person at your firm reads it and decides. The prospect hears back the same day.",
   "sections": [
     {
       "h2": "Where the hours go in legal intake",

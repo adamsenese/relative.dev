@@ -4,7 +4,7 @@
   "meta_description": "Maintenance request triage with Claude: each request read, rated for urgency, matched to a vendor type, with tenant and vendor messages drafted.",
   "h1": "Maintenance request triage that sorts the urgent from the routine",
   "eyebrow": "Property management · Small portfolios",
-  "lede": "Maintenance request triage is deciding, for each request, how fast it needs a person and which person. For a manager with a few hundred doors, that decision gets made forty times a week from a text that says \"sink broken\". Claude can rate each request against your rubric, ask for the missing photo and draft the work order. Emergencies always go to a human and a phone.",
+  "lede": "Maintenance request triage is deciding, for each request, how fast it needs a person and which person. For a manager with a few hundred doors, that decision gets made forty times a week from a text that says \"sink broken\". Claude (Anthropic's AI assistant) can rate each request against your rubric, ask for the missing photo and draft the work order. Emergencies always go to a human and a phone.",
   "sections": [
     {
       "h2": "Where the hours go on maintenance requests",

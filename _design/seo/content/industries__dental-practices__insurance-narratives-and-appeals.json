@@ -4,7 +4,7 @@
   "meta_description": "Dental insurance narrative letters and appeal drafts from your templates and the clinical facts your team supplies, reviewed by your biller and dentist.",
   "h1": "Insurance narratives and appeals, drafted from the facts you supply",
   "eyebrow": "Dental practices · Billing",
-  "lede": "Dental insurance narrative letters and appeals take a biller's best hours, because each one starts from a blank page and a denial code. This page is for the biller, office manager or owner of a small practice. It sets out a template-and-facts method: the biller supplies a short list of facts, Claude structures the letter to your template, and the dentist confirms every clinical statement.",
+  "lede": "Dental insurance narrative letters and appeals take a biller's best hours, because each one starts from a blank page and a denial code. This page is for the biller, office manager or owner of a small practice. It sets out a template-and-facts method: the biller supplies a short list of facts, Claude (Anthropic's AI assistant) structures the letter to your template, and the dentist confirms every clinical statement.",
   "sections": [
     {
       "h2": "Where the hours go on narratives and appeals",
@@ -16,7 +16,7 @@
     },
     {
       "h2": "What stays with your people",
-      "body": "The dentist decides what is clinically true and signs for it. The biller decides whether a claim is worth appealing, which attachments go with it and when to pick up the phone to the payer. Coding decisions stay with whoever is responsible for them now. A fluent draft that says something the chart does not support is worse than no draft, so confirmation is not optional."
+      "body": "The dentist decides what is clinically true and signs for it. The biller decides whether a claim is worth appealing, which attachments go with it and when to pick up the phone to the payer. A fluent draft that says something the chart does not support is worse than no draft, so confirmation is not optional."
     },
     {
       "h2": "Patient information: what stays in your practice system",
@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nNarratives rarely justify a package alone. They usually sit beside the [front desk workflows](/industries/dental-practices/front-desk/) as one of the three in Foundations. We build on Claude by default and will recommend a different model where your billing tools or policies point that way. See also [prior authorization letters](/industries/medical-practices/prior-authorization-letters/) for medical offices, [document drafting](/solutions/document-drafting/), the [dental practices overview](/industries/dental-practices/) and the [enterprise route](/solutions/enterprise/) for larger organisations."
+      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nNarratives rarely justify a package alone. They usually sit beside the [front desk workflows](/industries/dental-practices/front-desk/) as one of the three in Foundations. We build on Claude by default because it keeps closely to a template. If your billing platform has a drafting tool your team trusts, use that. See also [prior authorization letters](/industries/medical-practices/prior-authorization-letters/) for medical offices, [document drafting](/solutions/document-drafting/), the [dental practices overview](/industries/dental-practices/) and the [enterprise route](/solutions/enterprise/) for larger organisations."
     }
   ],
   "workflows": [

@@ -4,7 +4,7 @@
   "meta_description": "An AI automation agency for law firms: intake, client letters, follow-ups and a firm playbook set up in Claude, with an attorney reviewing every output.",
   "h1": "An AI automation agency for small law firms",
   "eyebrow": "Law firms · 2 to 20 attorneys",
-  "lede": "An AI automation agency for law firms should start by drawing a line. On one side: intake summaries, engagement letters, status updates and the firm's own playbook, all drafted for attorney review. On the other: legal research, advice and anything filed with a court. We are Adam and Dom, and we work on the first side only.",
+  "lede": "An AI automation agency for law firms should start by drawing a line. On one side: intake summaries, engagement letters, status updates and the firm's own playbook, all drafted with Claude (Anthropic's AI assistant) for attorney review. On the other: legal research, advice and anything filed with a court. We are Adam and Dom, and we work on the first side only.",
   "sections": [
     {
       "h2": "Where the hours go in a small firm",
@@ -12,7 +12,7 @@
     },
     {
       "h2": "The line: what an agency should and should not build",
-      "body": "A decision rule you can use with any vendor, including us:\n\n- **Build:** work that starts from the firm's own documents and ends on an attorney's or paralegal's screen for review. Summaries, first drafts from templates, checklists, internal answers from the firm's playbook.\n- **Do not build:** anything that produces legal conclusions without a lawyer, cites authority nobody has read, or sends client communications unreviewed.\n- **Ask every time:** who reviews this, what did it draw on, and where is that written down?\n\nWe choose the model for each job by task, cost, data terms and what the firm already uses. Claude is our default for document-heavy work. If your firm is committed to another provider, we can build on it."
+      "body": "A decision rule you can use with any vendor, including us:\n\n- **Build:** work that starts from the firm's own documents and ends on an attorney's or paralegal's screen for review. Summaries, first drafts from templates, checklists, internal answers from the firm's playbook.\n- **Do not build:** anything that produces legal conclusions without a lawyer, cites authority nobody has read, or sends client communications unreviewed.\n- **Ask every time:** who reviews this, what did it draw on, and where is that written down?\n\nWe are Claude-first: in our experience it is careful with long documents and good at holding a firm's tone. We choose otherwise for honest reasons, such as a firm already standardised on ChatGPT Enterprise or Microsoft 365 Copilot, or a data policy that names a provider."
     },
     {
       "h2": "What stays with your people",

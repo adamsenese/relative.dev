@@ -4,15 +4,15 @@
   "meta_description": "Claude Projects vs custom GPTs for law firms: how each handles firm documents, sharing, long files and confidentiality, and how to choose.",
   "h1": "Claude Projects vs custom GPTs for law firms",
   "eyebrow": "Law firms · Tool comparison",
-  "lede": "Claude Projects vs custom GPTs for law firms comes down to how your lawyers work, not which vendor has the longer feature list. Both let a firm load its own documents and instructions into an assistant. This page compares them on three legal tasks and shows how to run the test yourself. We set up Claude first and work with other models too, so weigh our view accordingly.",
+  "lede": "Claude Projects vs custom GPTs for law firms comes down to how your lawyers work, not which vendor has the longer feature list. Both let a firm load its own documents and instructions into an assistant. This page compares Anthropic's Claude and OpenAI's ChatGPT on real legal tasks and shows how to run the test yourself. We are Claude-first and say why below.",
   "sections": [
     {
       "h2": "The short answer, by firm size",
-      "body": "- **Solo and small firms:** pick one and learn it properly. If the firm already pays for one, that is usually the answer.\n- **Mid-sized firms:** choose on sharing and admin controls, because your problem is consistency across practice groups.\n- **Large firms:** security, client guidelines and existing enterprise agreements decide it. Test within what is approved.\n\nOur own default is Claude Projects for long documents and drafting in a set style. That is a working preference, not a benchmark, so run the tests below."
+      "body": "- **Solo and small firms:** pick one and learn it properly. If the firm already pays for one, that is usually the answer.\n- **Mid-sized firms:** choose on sharing and admin controls, because your problem is consistency across practice groups.\n- **Large firms:** security, client guidelines and existing enterprise agreements decide it. Test within what is approved.\n\nOur own default is Claude Projects. In our work Claude reads long documents closely and holds to a style guide, and the Project model suits how a practice group shares material. We would choose a custom GPT where a firm is already committed to ChatGPT Enterprise, or where its clients' guidelines permit only that. This is a working preference, not a benchmark, so run the tests below."
     },
     {
       "h2": "What each one is",
-      "body": "A **Claude Project** is a workspace inside Claude. You add reference documents and written instructions, and every chat in that Project draws on them. On team plans a Project can be shared with colleagues.\n\nA **custom GPT** is a configured version of ChatGPT. You give it instructions and knowledge files, and it can be shared with others in your workspace.\n\nChatGPT also has a feature named Projects; we compare with custom GPTs because that is the choice firms raise. Both products change often, so check each vendor's current documentation."
+      "body": "A **Claude Project** is a workspace inside Claude. You add reference documents and written instructions, and every chat in that Project draws on them. On team plans a Project can be shared with colleagues.\n\nA **custom GPT** is a custom version of ChatGPT. You give it instructions and knowledge files, and it can be shared with others in your workspace.\n\nChatGPT also has a feature named Projects; we compare with custom GPTs because that is the choice firms raise. Both products change often, so check each vendor's current documentation."
     },
     {
       "h2": "Test 1: a 90-page lease against your checklist",
@@ -88,7 +88,7 @@
   "faq": [
     {
       "q": "Which is better for long documents?",
-      "a": "We lean on Claude for long documents in our own work, but we will not quote a benchmark, and results shift with each release. Run Test 1 on your own lease and count missed clauses and wrong references. Your result on your documents is the one that matters."
+      "a": "We prefer Claude for long documents in our own work. That is experience, not a benchmark, and results shift with each release. Run Test 1 on your own lease and count missed clauses and wrong references. Your result on your documents is the one that matters."
     },
     {
       "q": "Can both be shared across the firm with permissions?",

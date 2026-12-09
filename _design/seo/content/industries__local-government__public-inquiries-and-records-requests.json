@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/local-government/public-inquiries-and-records-requests/",
+  "title": "AI for Public Records Requests and Resident Inquiries",
+  "meta_description": "AI for public records requests and resident inquiries: requests logged and acknowledged, replies drafted from published information for staff.",
+  "h1": "Public inquiries and records requests, acknowledged on time",
+  "eyebrow": "Local government · Clerk's office",
+  "lede": "AI for public records requests is useful on the administrative steps around a request, and should stay away from the decisions inside it. This page is for clerks, records officers and department heads in cities, counties and districts. It covers where Claude (Anthropic's AI assistant) helps, namely logging, scope clarification, acknowledgment letters and deadline tracking, and leaves search, exemption and redaction with the records officer and counsel.",
+  "sections": [
+    {
+      "h2": "Where the hours go on inquiries and records requests",
+      "body": "A clerk's office is the front door for everything. Residents ask about meeting times, permits, fees, rubbish collection and who to call about a streetlight. Alongside those come records requests, each with a legal clock that starts on receipt.\n\nThe clock is the pressure. A request that arrives by email late on Friday, addressed to the wrong department, is still running on Monday. The request may be broad or unclear and need a clarifying letter. Requests spike after a contested council decision and before elections. A small office tracks it all in a spreadsheet."
+    },
+    {
+      "h2": "What Claude may and may not do on a request",
+      "body": "A division of labour to put in your procedures:\n\n**Administrative steps, suitable for drafting:**\n\n- Log the request: requester, date received, description, department likely to hold records.\n- Propose the response deadline under your statute, shown with its working, for staff to confirm.\n- Draft the acknowledgment letter from your template.\n- Draft a clarification letter where the scope is unclear.\n- Draft extension and status letters.\n- Summarise open requests weekly.\n\n**Decisions, never delegated:**\n\n- Whether a record is responsive.\n- Whether an exemption applies.\n- What is redacted.\n- Fee determinations and waivers.\n- Any denial.\n\nThe first list is correspondence and tracking. The second is the law, applied by the records officer with counsel."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "The records officer confirms every deadline, since statutes differ in how days are counted and what pauses the clock. Staff search for records in the systems that hold them. Counsel advises on exemptions. Every letter is read and signed by an employee. Replies to residents on routine questions are approved by staff and drawn only from information the agency has already published."
+    },
+    {
+      "h2": "Public records, transparency and procurement rules",
+      "body": "Assume AI-assisted drafts, and possibly prompts, may themselves be public records, and ask your attorney how your retention schedule treats them. Decide whether and how to tell residents that staff use AI to help draft correspondence.\n\nProcurement follows your purchasing rules. The published packages are usually within the range many agencies can buy through a simple process, but your thresholds govern. We work on Claude by default, or on a platform your IT department has already approved."
+    },
+    {
+      "h2": "What it costs, and whether it fits",
+      "body": "Two doors. A clerk's office or one department can start on a published package:\n\n**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nSeveral departments are scoped and quoted after a call. Departments that write council reports should read [staff reports and agendas](/industries/local-government/staff-reports-and-agendas/). The inbox method is in [email inbox triage](/solutions/email-inbox-triage/) and [shared inbox triage](/teams/operations/shared-inbox-triage/). See the [local government overview](/industries/local-government/), or the [enterprise route](/solutions/enterprise/) for large agencies."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Logging requests with a statutory deadline for staff to confirm",
+      "before": "Requests arrive by email, web form and counter, and are logged when someone has a moment.",
+      "after": "Each request is logged on receipt with a proposed deadline and its calculation, awaiting staff confirmation.",
+      "how": "Claude reads the request and fills your log format. The counting rule is written from your statute by your staff and counsel."
+    },
+    {
+      "name": "Acknowledgment and clarification letters",
+      "before": "Acknowledgments are typed individually, and broad requests get a phone call nobody records.",
+      "after": "A drafted acknowledgment, and where needed a clarification letter, are ready the day the request arrives.",
+      "how": "Drafted from your approved templates. The records officer edits and signs."
+    },
+    {
+      "name": "Answers to routine resident inquiries from published information",
+      "before": "Staff answer the same questions about hours, fees and meetings many times a day.",
+      "after": "A draft reply cites the agency's own published page, for staff to approve and send.",
+      "how": "The library is your website, fee schedule and published notices. Nothing unpublished is used."
+    },
+    {
+      "name": "A weekly open-requests summary",
+      "before": "The clerk checks the spreadsheet by eye and hopes nothing is close to its deadline.",
+      "after": "Every Monday: open requests by department, days remaining, awaiting clarification, at risk.",
+      "how": "Summarised from the log. Department heads receive their own list."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: a records request arrives on Friday",
+    "body": "For example, take a city of 40,000 with a three-person clerk's office. At 4:40 on a Friday, an email arrives at the general address asking for \"all communications about the Elm Street rezoning\".\n\n**The log.** On Monday morning the deputy clerk pastes the email into the office's workspace. Claude fills the log entry: requester, date and time received, description, and planning as the likely department. It proposes a response deadline using the office's written counting rule, and shows the working so she can see which day it treated as day one.\n\n**The confirmation.** She checks the calculation against the statute summary the attorney approved, and confirms it.\n\n**The letters.** Two drafts are ready. An acknowledgment from the template, with the confirmed deadline. And a clarification letter, because \"all communications\" has no date range: it asks the requester for a period and whether they mean email only.\n\n**The check.** The clerk, as records officer, reads both, adjusts the clarification wording and signs. They go out Monday before noon.\n\n**The tracking.** The request appears on the planning director's list in the weekly summary. Searching, and every decision about records, proceeds as before.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "A clerk's office of three in a small town can use the two lists above today. A package fits if the same office also wants help with minutes and resident replies.",
+    "mid": "This is written for you: a city, county or district with steady request volume and a named records officer. Not for you if you want exemptions suggested by software. We will not build that.",
+    "large": "Large cities and counties with records units, legal departments and central IT need a scoped engagement that starts with one pilot department."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We follow three recent requests from receipt to closure and review your templates and log."
+    },
+    {
+      "name": "Week 2: Rules",
+      "detail": "Your records officer and attorney confirm the deadline rule, the two lists and the retention approach."
+    },
+    {
+      "name": "Weeks 3 to 4: Build",
+      "detail": "Logging and acknowledgment drafts run on live requests, beside the current method."
+    },
+    {
+      "name": "Weeks 5 to 6: Train and review",
+      "detail": "Resident replies and the weekly summary are added. Weekly review sessions."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are AI-assisted drafts themselves public records?",
+      "a": "Quite possibly, depending on your state's law and your retention schedule. That is a question for your attorney, and it should be answered before staff start. We design on the assumption that drafts and prompts could be requested, and help you document how they are kept or disposed of under your schedule."
+    },
+    {
+      "q": "Can Claude decide what is exempt from disclosure?",
+      "a": "No. Exemption, responsiveness and redaction are legal determinations made by your records officer with counsel. The workflows on this page stop at logging, letters and tracking. We will not build a workflow that suggests exemptions, because a wrong suggestion that goes unchallenged is worse than none."
+    },
+    {
+      "q": "How does this work for a clerk's office of three people?",
+      "a": "Simply. One shared workspace holds your templates, log format and published information. Whoever receives a request pastes it in, gets a log entry and a draft acknowledgment, checks the deadline and signs. The Monday summary replaces checking the spreadsheet by eye."
+    },
+    {
+      "q": "What procurement route does this take?",
+      "a": "Whatever your purchasing policy requires for a professional service at this price. For many agencies a fixed, published package falls under a small-purchase or quotes process, but thresholds vary and yours govern. We can supply a written scope, a quote and answers to vendor questionnaires."
+    },
+    {
+      "q": "How do we tell residents AI is involved?",
+      "a": "Plainly. A common approach is a short statement in your AI or communications policy and on your website: staff may use AI tools to help draft correspondence, and an employee reviews and is responsible for everything sent. Your council and attorney should approve the wording."
+    }
+  ],
+  "cta": {
+    "heading": "Start with your last three requests",
+    "body": "Get a free Time-Back Plan in 2 business days. If several departments are involved, say so in the form and we will arrange a call."
+  }
+}
