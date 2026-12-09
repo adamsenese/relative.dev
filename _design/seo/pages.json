@@ -440,7 +440,7 @@
   ],
   "search_intent": "transactional",
   "title": "AI Automation Agency for Small Business | Relative",
-  "meta_description": "An AI automation agency for small business: audit, Claude setup, three workflows, training and 30 days of support for $9,000. Start with a free plan.",
+  "meta_description": "An AI automation agency for small business: audit, Claude setup, first workflows, training and support in about six weeks, on a quote agreed up front.",
   "h1": "An AI automation agency sized for a small business",
   "angle": "Contrasts a studio engagement with the three alternatives an owner weighs (DIY, a freelancer, a software subscription) and shows the published price, timeline and what the owner's own week looks like during it.",
   "outline": [
@@ -561,7 +561,7 @@
   ],
   "search_intent": "transactional",
   "title": "Small Business Website Redesign, Wired to Workflows",
-  "meta_description": "A small business website redesign that feeds your intake: forms that sort inquiries, drafted replies, follow-ups. Full Studio, $12,000, 10 weeks.",
+  "meta_description": "A small business website redesign that feeds your intake: forms that sort inquiries, drafted replies and follow-ups. About 10 weeks, quoted up front.",
   "h1": "A website redesign that does some of the office work",
   "angle": "Treats the website as the front end of the intake workflow: shows the path from form submission to sorted inquiry to drafted reply, and what the Full Studio package includes at its published price.",
   "outline": [
@@ -682,8 +682,8 @@
    "Claude help for small teams"
   ],
   "search_intent": "transactional",
-  "title": "Ongoing Claude Support: The Care Plan, $99/mo",
-  "meta_description": "Ongoing Claude support for small teams: the Care Plan keeps your Projects, templates and workflows current for $99 a month, billed annually.",
+  "title": "Ongoing Claude Support: The Care Plan | Relative",
+  "meta_description": "Ongoing Claude support for small teams: the Care Plan keeps your Projects, templates, workflows and website current after we set them up.",
   "h1": "Ongoing Claude support, so the workflows keep working",
   "angle": "Explains what decays after a setup (prices change, staff change, templates drift) and what a small support plan realistically covers and does not cover.",
   "outline": [
@@ -4725,8 +4725,8 @@
    "Claude consultant cost"
   ],
   "search_intent": "commercial",
-  "title": "How Much Does an AI Consultant Cost? Real Prices",
-  "meta_description": "How much does an AI consultant cost? The pricing models you will meet, what drives the number, and our own published prices: $9,000 and $12,000.",
+  "title": "How Much Does an AI Consultant Cost? What Drives It",
+  "meta_description": "How much does an AI consultant cost? The four pricing models you will meet, what drives the number, and eight questions for comparing quotes fairly.",
   "h1": "How much does an AI consultant cost?",
   "angle": "Explains the pricing models a buyer will encounter (hourly, retainer, fixed package, scoped engagement) without quoting invented market rates, and publishes Relative's own prices and inclusions in full.",
   "outline": [
@@ -4848,7 +4848,7 @@
   ],
   "search_intent": "transactional",
   "title": "AI Automation Agency: Workflows People Actually Use",
-  "meta_description": "An AI automation agency that starts with your week: audit, Claude setup, workflows, training and reviews. Fixed prices for small teams, pilots for large.",
+  "meta_description": "An AI automation agency that starts with your week: audit, Claude setup, workflows, training and reviews. Quotes agreed up front; pilots for large teams.",
   "h1": "An AI automation agency that starts with your week, not with a tool",
   "angle": "A buyer's guide to the category from inside it: five questions to ask any AI automation agency, what a fair scope looks like at each company size, and where Relative fits (fixed packages for small teams, scoped pilots for large).",
   "outline": [
@@ -7525,9 +7525,9 @@
    "AI tools for small business owners"
   ],
   "search_intent": "commercial",
-  "title": "AI for Small Business: Fixed Price, Six Weeks | Relative",
-  "meta_description": "AI for small business, set up for you: audit, Claude, three workflows and training in six weeks for $9,000. Start with a free Time-Back Plan in 2 days.",
-  "h1": "AI for small business: your week back, at a fixed price",
+  "title": "AI for Small Business: Six Weeks, Quoted Up Front",
+  "meta_description": "AI for small business, set up for you: audit, Claude, first workflows and training in about six weeks. Start with a free Time-Back Plan in 2 days.",
+  "h1": "AI for small business: your week back, on a clear quote agreed up front",
   "angle": "The size hub for 1 to 49 people. Leads with speed and fixed prices, lists the workflows and industries most relevant to owner-led businesses, and routes to the free Time-Back Plan.",
   "outline": [
    "What a small business gets back",
@@ -7585,7 +7585,7 @@
   ],
   "search_intent": "commercial",
   "title": "AI for Mid-Sized Companies: Team by Team | Relative",
-  "meta_description": "AI for mid-sized companies: start with one team on a fixed package, then roll out department by department with training, guardrails and weekly reviews.",
+  "meta_description": "AI for mid-sized companies: start with one team on a typical package, then roll out department by department with training, guardrails and weekly reviews.",
   "h1": "AI for mid-sized companies: start with one team, then roll out",
   "angle": "The size hub for 50 to 499 people. Explains the two doors (a package for one team, a scoped rollout for several), who needs to be in the room, and routes to function and industry pages.",
   "outline": [
@@ -7644,7 +7644,7 @@
   ],
   "search_intent": "commercial",
   "title": "Claude for Enterprise Teams: Start With A Pilot",
-  "meta_description": "Claude for enterprise teams: a scoped engagement that starts with one pilot team, real work and clear proof before you expand. No published price.",
+  "meta_description": "Claude for enterprise teams: a scoped engagement that starts with one pilot team, real work and clear proof before you expand.",
   "h1": "Claude for enterprise teams: one pilot team, real work, clear proof",
   "angle": "The size hub for 500+ people. Leads with a scoped pilot and enterprise-brand experience (brands row and caption only), states plainly that there is no published price, and routes to pilot, governance and function pages.",
   "outline": [

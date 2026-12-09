@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and how the quote is built",
-      "body": "What a team of five to forty-nine pays depends on headcount, the number of workflows, the systems they touch and whether the website is part of the work. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included). Claude seats are billed separately by Anthropic. How those fees compare with hourly consultants is in our guide to [what an AI consultant costs](/guides/ai-consultant-cost/). Organisations of 500 or more are scoped and quoted instead, starting with one pilot team: see [Claude for enterprise teams](/solutions/enterprise/)."
+      "body": "What a team of five to forty-nine pays depends on headcount, the number of workflows, the systems they touch and whether the website is part of the work. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included). Claude seats are billed separately by Anthropic. How that compares with hourly consultants is in our guide to [what an AI consultant costs](/guides/ai-consultant-cost/). Organisations of 500 or more are scoped and quoted instead, starting with one pilot team: see [Claude for enterprise teams](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -92,7 +92,7 @@
     },
     {
       "q": "What does it cost, and is it a one-time fee?",
-      "a": "We quote it once we know headcount, the number of workflows, the systems they touch and whether the website is part of the work. The figure is agreed before any work begins, and the free Time-Back Plan or a short call is the way to get one. Both are one-time fees agreed up front, not retainers. Large organisations receive a scoped quote instead."
+      "a": "We quote it once we know headcount, the number of workflows, the systems they touch and whether the website is part of the work. The figure is agreed before any work begins, and the free Time-Back Plan or a short call is the way to get one. Each engagement is one-time, not a retainer. Large organisations receive a scoped quote instead."
     },
     {
       "q": "Will you work with our IT person or managed service provider?",

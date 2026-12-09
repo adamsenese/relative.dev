@@ -53,3 +53,29 @@ Builder check after the pass: **0 errors, 92 warnings.** All 92 are word counts 
 - **92 word-count warnings remain.** Most are 5 to 40 words over; the pages are dense and I stopped cutting where it would have meant removing specific content. The coordinator confirmed these may stay.
 - **`guides__ai-consultant-cost` shows as about 240 words over.** It is a guide at roughly 1,640 words, inside the 1,800 guide limit, but its brief has `schema_type: "Service"`, so the builder applies the 1,400 page cap. That is a builder classification, not a content problem. Either the builder treats `/guides/` slugs as guides, or the guide loses 240 words.
 - I did not read every one of the 148 files end to end. Solutions pages, all hubs, the Team vs Enterprise and cost guides were read in full or near full. The rest were checked by corpus-wide searches for prices, brands, certifications, naming, statistics and plan claims.
+
+## Pricing removal (later the same day)
+
+The founders retired all published prices. Every dollar figure for Relative's work is gone from the 148 content files, and no third-party price is quoted.
+
+Checks: `grep -E '\$[0-9]|9,000|12,000|\$99|1,188' content/*.json` returns nothing. Builder check: **0 errors, 111 warnings**, all word counts.
+
+**What changed**
+- **Cost sections (about 90 pages).** The package price block is replaced by a short scoped statement: there is no list price, what drives the quote for that page's reader, that it is agreed up front before work starts, and the typical shapes (Foundations about 6 weeks, Full Studio about 10 with a website). Drivers are written per sector or function (door count for property managers, providers and sites for medical practices, reps and email volume for a freight desk, and so on), and per page for the Solutions pages.
+- **Cost FAQs (about 45).** Same approach: it depends on the named drivers; one quote agreed up front; the free Time-Back Plan or a short call gets a number. Sentences about larger organisations were kept.
+- **"Fixed price" language.** "Fixed-price package", "fixed package", "published package" and "at a fixed price" became "typical package" or "a clear quote agreed up front" (75 files). "No package price" became "no standard package". A scoped pilot's "fixed fee against a written scope" stays, since that is a quote agreed up front.
+- **Headings.** 14 "What it costs: Foundations $9,000, Full Studio $12,000" headings reworded, in four variants.
+- **Fit sections.** 13 small-business fit lines had prices removed and a driver added.
+- **`guides__ai-consultant-cost`.** Rewritten around pricing models, cost drivers and the eight comparison questions. It describes the three shapes and how we quote, with no figures. The worked example now budgets "one figure, agreed before kickoff" plus licences and staff time.
+- **`solutions__claude-care-plan`.** Title, meta, lede, cost section and the billing FAQ rewritten: ongoing hosting, updates and support, quoted to what was built.
+- **`solutions__small-business`.** Title, H1, meta and lede moved from "fixed price" to "a clear quote agreed up front".
+- **Example figures.** Three worked examples used incidental dollar amounts (a variance threshold, a repair bill). They are reworded without numbers so the zero-dollar check holds.
+- **`pages.json`.** `title`, `meta_description` and one `h1` updated to match content for 8 entries: the small-business agency page, website redesign, Care Plan, cost guide, AI automation agency, small business, mid-sized companies and enterprise.
+
+**For the founders and the builder**
+1. **`pages.json` still carries old prices in `angle`, `proof_angle` and `outline`.** These are brief fields and are not rendered, so I left them. Someone should clean them if the briefs are reused.
+2. **`generate.py` still prints the package block with $9,000, $12,000 and $99, and still emits price offers in structured data** for three pages. With every page now `scoped` the block should no longer render, but the builder should confirm and remove the code.
+3. **Word counts went up, from 92 warnings to 111.** The scoped statement is often a little longer than the price block it replaced. Most pages are within 40 words of the cap.
+4. **Sibling pages in one sector share a driver phrase** (for example the four home-services pages all name crew size and the price book). The sentence around it varies. Worth a read if you want each one distinct.
+5. **Workflow and session counts remain** in places (3 workflows, 4 review sessions, 30 days of support). The pricing update keeps the shapes, so I left them. Say if you want those softened too.
+6. **The Care Plan billing FAQ** now says the term and figure are agreed when the package ends. Please confirm that matches how you intend to sell it.

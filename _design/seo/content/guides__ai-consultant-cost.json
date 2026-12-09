@@ -1,30 +1,30 @@
 {
   "slug": "/guides/ai-consultant-cost/",
-  "title": "How Much Does an AI Consultant Cost? Real Prices",
-  "meta_description": "How much does an AI consultant cost? The pricing models you will meet, what drives the number, and our own published prices: $9,000 and $12,000.",
+  "title": "How Much Does an AI Consultant Cost? What Drives It",
+  "meta_description": "How much does an AI consultant cost? The four pricing models you will meet, what drives the number, and eight questions for comparing quotes fairly.",
   "h1": "How much does an AI consultant cost?",
   "eyebrow": "Guide · Pricing",
-  "lede": "How much does an AI consultant cost? It depends on which of four pricing models you are quoted and how much of the work is included. We cannot give you the market's rates without inventing them, so this guide explains the models and what moves the number, and then publishes our own prices in full: $9,000 and $12,000.",
+  "lede": "How much does an AI consultant cost? It depends on which of four pricing models you are quoted and how much of the work is included. We cannot give you the market's rates without inventing them, and we quote our own work to each client's size and scope. So this guide explains the models, what moves the number, and how to compare quotes.",
   "sections": [
     {
       "h2": "The short answer",
-      "body": "You will be quoted in one of four ways: by the hour, by monthly retainer, as a package with a clear quote agreed up front, or as a scoped engagement priced after discovery. Totals vary widely because the work varies widely. \"AI consulting\" covers everything from an afternoon of training to rebuilding a company's systems.\n\nOur own numbers are fixed. Foundations is $9,000 for 6 weeks. Full Studio is $12,000 for 10 weeks and includes a website redesign. Larger organisations get a scoped quote.\n\nThe rest of this guide helps you compare any quote fairly, ours included."
+      "body": "You will be quoted in one of four ways: by the hour, by monthly retainer, as a package with a quote agreed up front, or as a scoped engagement priced after discovery. Totals vary widely because the work varies widely. \"AI consulting\" covers everything from an afternoon of training to rebuilding a company's systems.\n\nWe do not print a figure for our own work, because a five-person office and a 300-person firm are different jobs. We scope, then put one number in writing before anything starts.\n\nThe rest of this guide helps you compare any quote fairly, ours included."
     },
     {
       "h2": "Four pricing models you will meet",
-      "body": "**Hourly.** You pay for time. *Good for:* a narrow question or a second opinion. *Watch for:* no ceiling, and no incentive to finish quickly. Ask for an estimate with a cap.\n\n**Monthly retainer.** A fixed fee for ongoing access or a set number of hours. *Good for:* continuing improvement once the basics are working. *Watch for:* months in which little is delivered. Ask what is produced each month.\n\n**Fixed-price package.** A defined set of deliverables for a set price and duration. *Good for:* a small business that needs to know the total before starting. *Watch for:* vague inclusions. Ask for the list.\n\n**Scoped engagement.** Priced after discovery, for larger or unusual work. *Good for:* many teams, security review, custom systems. *Watch for:* paid discovery with no usable output. Ask what you keep if you stop there."
+      "body": "**Hourly.** You pay for time. *Good for:* a narrow question or a second opinion. *Watch for:* no ceiling, and no incentive to finish quickly. Ask for an estimate with a cap.\n\n**Monthly retainer.** A fixed fee for ongoing access or a set number of hours. *Good for:* continuing improvement once the basics are working. *Watch for:* months in which little is delivered. Ask what is produced each month.\n\n**Package with a quote agreed up front.** A defined set of deliverables for one agreed figure and a set duration. *Good for:* a small business that needs to know the total before starting. *Watch for:* vague inclusions. Ask for the list.\n\n**Scoped engagement.** Priced after discovery, for larger or unusual work. *Good for:* many teams, security review, custom systems. *Watch for:* paid discovery with no usable output. Ask what you keep if you stop there."
     },
     {
       "h2": "What drives the price up or down",
       "body": "- **How many workflows are built.** One inbox workflow costs less than five across the business.\n- **How many people are trained,** and whether training uses your real tasks.\n- **The state of your documents.** Templates and price lists that exist are cheaper to build on than ones that must be written.\n- **Connections to your systems.** Working from exports is cheap. Custom integration is not.\n- **Regulation and review.** Security questionnaires, compliance sign-off and legal review add time.\n- **Seniority.** Whether the person who sells the work also does it.\n- **Aftercare.** Support and review sessions after launch, or none."
     },
     {
-      "h2": "Our prices: Foundations $9,000, Full Studio $12,000, Care Plan $99/mo",
-      "body": "**Foundations: $9,000 one-time, 6 weeks.** A workflow audit, then setup of Claude (Anthropic's AI assistant) for your team: accounts, Projects, your own documents and templates, and guardrails. Also 3 custom workflows, team training, 4 review sessions and 30 days of support.\n\n**Full Studio: $12,000 one-time, 10 weeks.** Everything in Foundations plus a website redesign, 5 workflows in total, 8 review sessions and 60 days of support.\n\n**Care Plan: $99 a month, billed annually.** Ongoing upkeep after either package, described on the [Claude Care Plan](/solutions/claude-care-plan/) page.\n\nAdam and Dom do the work themselves. We build on Claude (Anthropic's AI assistant) by default and choose another model where it suits your tools or the task better, at the same price. What each package looks like week by week is on our [small business AI agency](/solutions/ai-automation-agency-small-business/) page."
+      "h2": "How we quote: Foundations, Full Studio and the Care Plan",
+      "body": "We use three typical shapes and adjust each to the organisation.\n\n**Foundations: about 6 weeks.** A workflow audit, then setup of Claude (Anthropic's AI assistant) for your team: accounts, Projects, your own documents and templates, and guardrails. Then the first workflows, team training, review sessions and follow-up support.\n\n**Full Studio: about 10 weeks.** Everything in Foundations plus a website redesign.\n\n**Care Plan.** Ongoing hosting, updates and support after either, described on the [Claude Care Plan](/solutions/claude-care-plan/) page.\n\nThe quote for each depends on the factors above: headcount, the number of teams and workflows, the systems involved, the website's scope and how much support you want. It is agreed up front, before work starts, with no surprise invoices. The free Time-Back Plan or a short call is how to get a number.\n\nAdam and Dom do the work themselves. We build on Claude by default and choose another model where it suits your tools or the task better. What an engagement looks like week by week is on our [small business AI agency](/solutions/ai-automation-agency-small-business/) page."
     },
     {
       "h2": "The costs beyond the fee: licences and your team's time",
-      "body": "**Licences.** You pay the AI vendor directly, per seat, per month. Check Anthropic's pricing page for current figures. Not everyone needs a seat on day one.\n\n**Your time.** In a 6-week engagement, expect the owner or office manager to spend a couple of hours a week: answering questions, supplying documents, reviewing drafts. Staff attend training and short review sessions.\n\n**Your documents.** If templates, price lists or policies are missing, somebody has to write or approve them.\n\nA consultant who tells you no time is needed from you is describing a project that will not stick."
+      "body": "**Licences.** You pay the AI vendor directly, per seat, per month. It is billed by the vendor on its current terms, so check its pricing page. Not everyone needs a seat on day one.\n\n**Your time.** In a 6-week engagement, expect the owner or office manager to spend a couple of hours a week: answering questions, supplying documents, reviewing drafts. Staff attend training and short review sessions.\n\n**Your documents.** If templates, price lists or policies are missing, somebody has to write or approve them.\n\nA consultant who tells you no time is needed from you is describing a project that will not stick."
     },
     {
       "h2": "How scoped engagements for larger organisations are quoted",
@@ -43,10 +43,10 @@
       "how": "Ask every provider the same eight questions."
     },
     {
-      "name": "What is in Foundations and Full Studio",
-      "before": "'Contact us for pricing.'",
-      "after": "$9,000 and $12,000, with inclusions listed on the page.",
-      "how": "Published, and the same for every small-business client."
+      "name": "How Foundations and Full Studio are quoted",
+      "before": "A figure with no visible basis, or none at all.",
+      "after": "One quote tied to your headcount, workflows, systems and website scope.",
+      "how": "Agreed in writing before work starts."
     },
     {
       "name": "The costs beyond the fee",
@@ -63,11 +63,11 @@
   ],
   "worked_example": {
     "title": "Budgeting a first engagement for a 12-person firm",
-    "body": "Here is how a 12-person bookkeeping firm might budget, as an example.\n\n**The fee.** Foundations: $9,000, once.\n\n**Licences.** They decide eight of the twelve need seats at first. The owner looks up the current per-seat price on Anthropic's pricing page and multiplies by eight, monthly. That figure is theirs to check, and we do not state it here.\n\n**Staff time, as planning figures.** The owner sets aside two hours a week for six weeks. The office manager, who will look after the workflows afterwards, sets aside three. All eight seat holders attend one training session and four short reviews.\n\n**Documents.** Their engagement letter template is out of date, so the owner spends an evening revising it.\n\n**After.** They add the Care Plan at $99 a month, billed annually, which is $1,188 a year.\n\n**The budget line.** One fixed fee, one recurring licence cost and a known number of staff hours. Nothing in it is open-ended.",
+    "body": "Here is how a 12-person bookkeeping firm might budget, as an example.\n\n**The fee.** One figure for Foundations, quoted to twelve people and three workflows, agreed before kickoff.\n\n**Licences.** They decide eight of the twelve need seats at first. The owner looks up the current per-seat price on Anthropic's pricing page and multiplies by eight, monthly. That figure is theirs to check, and we do not state it here.\n\n**Staff time, as planning figures.** The owner sets aside two hours a week for six weeks. The office manager, who will look after the workflows afterwards, sets aside three. All eight seat holders attend one training session and four short reviews.\n\n**Documents.** Their engagement letter template is out of date, so the owner spends an evening revising it.\n\n**After.** They ask for a Care Plan quote for upkeep and add it as a second known line.\n\n**The budget line.** One fixed fee, one recurring licence cost and a known number of staff hours. Nothing in it is open-ended.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
-    "smb": "The typical packages are built for you: one price, one timeline, a person reviewing everything. Start with the free plan to see whether it is worth doing at all.",
+    "smb": "The typical packages are built for you: one quote agreed up front, one timeline, a person reviewing everything. Start with the free plan to see whether it is worth doing at all.",
     "mid": "A package is a sound start for one team. A rollout across several teams is quoted after a call, and the eight questions apply to our quote too.",
     "large": "Expect a scoped proposal beginning with a pilot team, and budget for your own reviewers' time."
   },
@@ -95,8 +95,8 @@
       "a": "Because the label covers very different work. One provider delivers a training afternoon, another builds custom software, a third runs a year-long programme. Pricing models differ too, so an hourly rate and a package price are hard to set side by side. Compare deliverables and total cost, not rates."
     },
     {
-      "q": "What is included in a package with a clear quote agreed up front?",
-      "a": "It depends on the provider, so ask for the list. Ours is public. Foundations at $9,000 includes an audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support over 6 weeks. Full Studio at $12,000 adds a website redesign, 2 more workflows, 4 more review sessions and 30 more days of support."
+      "q": "What is included in a package?",
+      "a": "It depends on the provider, so ask for the list. Ours is public even though the figure is quoted per client. Foundations, about 6 weeks, covers an audit, Claude setup, the first workflows, training, review sessions and follow-up support. Full Studio, about 10 weeks, adds a website redesign and further workflows."
     },
     {
       "q": "What other costs should we budget for?",
@@ -113,6 +113,6 @@
   ],
   "cta": {
     "heading": "Start free: the Time-Back Plan",
-    "body": "A homepage concept and 10 ideas for your business, the top 3 doable next week, within 2 business days. If you go further, the price is already on this page."
+    "body": "A homepage concept and 10 ideas for your business, the top 3 doable next week, within 2 business days. If you go further, you get a clear quote before any work starts."
   }
 }
