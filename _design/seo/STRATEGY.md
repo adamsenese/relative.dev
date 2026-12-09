@@ -482,3 +482,18 @@ Allowed and encouraged: describing what Relative does with these tools, accurate
 
 ## Voice: flexible but opinionated
 The founders use many models and pick by purpose. They are **Claude-first and opinionated about it**, but flexible. Pages should state a clear point of view: what we'd use by default, when we'd choose differently, and why (task, data policy, existing stack such as Microsoft 365 or Google Workspace, cost, latency, on-premise needs). Give real reasoning, not vendor hype and not a neutral comparison table.
+
+## Pricing update from the founders: no published prices (supersedes every earlier pricing rule)
+The founders have retired the $9,000 / $12,000 package prices and the $99/mo Care Plan price. **No dollar figures for Relative's work appear anywhere on the site.** Every engagement is scoped and quoted according to company size, number of teams and workflows, systems involved, website scope and support needs. Every page's `pricing` is now "scoped".
+
+How to talk about cost:
+- **Engagement shapes stay, without prices.**
+  - Foundations: about 6 weeks; audit, setup, first workflows, training, review sessions, follow-up support.
+  - Full Studio: about 10 weeks; everything in Foundations plus a website redesign.
+  - Care Plan: ongoing hosting, updates and support.
+  - Larger organisations start with a pilot team.
+  - Describe these as "typical shapes", adjusted to the organisation.
+- **Cost questions** are answered honestly: it depends on size and scope. Name the main drivers. Say the quote is agreed up front, before work starts, with no surprise invoices. Say the free Time-Back Plan or a short call is how to get a number.
+- **"Fixed price"** claims become "a clear quote agreed up front". "One-time" is fine when describing the shape (not a retainer), but don't promise a price.
+- **Third-party prices** (e.g. Anthropic seat costs) stay out as well. Say they're billed by the vendor on its current terms.
+- **The cost guide** (`/guides/ai-consultant-cost/`) explains pricing models and the factors that drive cost, without quoting Relative's prices or market rates as fact.

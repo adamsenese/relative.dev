@@ -46,7 +46,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-claude-consultant#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "Service",
   "related": [
@@ -106,7 +106,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-solutions-claude-implementation-services#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -167,7 +167,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-ai-workflow-audit#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "Service",
   "related": [
@@ -227,7 +227,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-solutions-claude-team-rollout#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -349,7 +349,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-solutions-claude-training-for-teams#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -410,7 +410,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-claude-projects-setup#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -471,7 +471,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-ai-automation-agency-small-business#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -592,7 +592,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-website-redesign-with-ai-workflows#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -714,7 +714,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-claude-care-plan#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -775,7 +775,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-email-inbox-triage#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -836,7 +836,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-proposal-and-quote-automation#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -897,7 +897,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-solutions-team-playbook-knowledge-base#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -958,7 +958,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-solutions-reporting-from-spreadsheets#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -1019,7 +1019,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-scheduling-and-follow-ups#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -1080,7 +1080,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-document-drafting#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -1141,7 +1141,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-client-intake-automation#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -1263,7 +1263,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-accounting-tax-season-intake#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -1323,7 +1323,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-accounting-client-document-requests#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -1383,7 +1383,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-accounting-website-redesign#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -1443,7 +1443,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-accounting-month-end-close-reporting#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -1503,7 +1503,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-accounting-claude-rollout-for-cpa-firms#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -1564,7 +1564,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-law-firms-ai-automation-agency#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -1625,7 +1625,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-law-firms-client-intake#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -1685,7 +1685,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-law-firms-claude-projects-vs-custom-gpts#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Article",
   "related": [
@@ -1746,7 +1746,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-law-firms-ai-policy#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Article",
   "related": [
@@ -1868,7 +1868,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-property-management-maintenance-request-triage#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -1928,7 +1928,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-property-management-leasing-inquiries#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -1988,7 +1988,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-property-management-owner-reports#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -2048,7 +2048,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-property-management-resident-communications#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -2108,7 +2108,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-home-services-estimates-and-quotes#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -2168,7 +2168,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-home-services-missed-calls-and-lead-follow-up#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -2228,7 +2228,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-home-services-scheduling-and-dispatch-follow-ups#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -2288,7 +2288,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-home-services-website-redesign#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -2348,7 +2348,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-veterinary-clinics-client-communications#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -2408,7 +2408,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-veterinary-clinics-discharge-instructions-and-estimates#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -2468,7 +2468,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-dental-practices-front-desk#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -2528,7 +2528,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-dental-practices-insurance-narratives-and-appeals#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -2588,7 +2588,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-dental-practices-multi-location-playbooks#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -2648,7 +2648,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-medical-practices-front-office-admin#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -2708,7 +2708,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-medical-practices-prior-authorization-letters#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -2768,7 +2768,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-medical-practices-website-redesign#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -2950,7 +2950,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-insurance-agencies-renewals-and-remarketing#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -3010,7 +3010,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-insurance-agencies-certificates-and-service-requests#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -3070,7 +3070,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-real-estate-listing-and-lead-follow-up#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -3130,7 +3130,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-real-estate-brokerage-transaction-coordination#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -3190,7 +3190,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-financial-advisors-client-meeting-prep-and-follow-up#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -3250,7 +3250,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-financial-advisors-compliance-friendly-rollout#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -3311,7 +3311,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-nonprofits-grant-writing#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -3371,7 +3371,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-nonprofits-donor-communications-and-reporting#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -3551,7 +3551,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-local-government-public-inquiries-and-records-requests#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -3671,7 +3671,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-teams-operations-sop-documentation#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -3731,7 +3731,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-teams-operations-shared-inbox-triage#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -3851,7 +3851,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-teams-finance-accounts-receivable-collections#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -3911,7 +3911,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-teams-hr-employee-handbook-answers#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -4091,7 +4091,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-teams-sales-crm-follow-ups#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -4151,7 +4151,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-teams-customer-support-reply-drafting#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -4331,7 +4331,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-teams-legal-ops-nda-and-template-drafting#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -4513,7 +4513,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-guides-roll-out-claude-200-person-team#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Article",
   "related": [
@@ -4574,7 +4574,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-guides-ai-policy-template#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Article",
   "related": [
@@ -4635,7 +4635,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-guides-claude-team-vs-enterprise#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Article",
   "related": [
@@ -4696,7 +4696,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-guides-claude-vs-chatgpt-for-business#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Article",
   "related": [
@@ -4757,7 +4757,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-guides-ai-consultant-cost#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -4879,7 +4879,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-ai-automation-agency#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "Service",
   "related": [
@@ -5423,7 +5423,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-ecommerce-customer-support-and-operations#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -5483,7 +5483,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-manufacturing-back-office#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -5603,7 +5603,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-logistics-quote-and-tender-emails#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -5723,7 +5723,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-professional-services-proposals-and-rfps#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -5843,7 +5843,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-marketing-agencies-proposals-and-sows#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -5903,7 +5903,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-marketing-agencies-client-reporting#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -5963,7 +5963,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-architecture-engineering-rfp-responses#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
@@ -6023,7 +6023,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-architecture-engineering-project-admin#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
@@ -6081,7 +6081,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-accounting#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6140,7 +6140,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-law-firms#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6198,7 +6198,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-property-management#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6256,7 +6256,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-home-services#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6312,7 +6312,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-veterinary-clinics#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6367,7 +6367,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-dental-practices#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6423,7 +6423,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-medical-practices#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6532,7 +6532,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-insurance-agencies#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6586,7 +6586,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-real-estate#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6640,7 +6640,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-financial-advisors#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6694,7 +6694,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-nonprofits#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6857,7 +6857,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-ecommerce#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6912,7 +6912,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-manufacturing#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -6966,7 +6966,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-logistics#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7020,7 +7020,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-industries-professional-services#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7074,7 +7074,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-marketing-agencies#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7128,7 +7128,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries-architecture-engineering#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7181,7 +7181,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-teams-operations#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7234,7 +7234,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-teams-finance#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7287,7 +7287,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-teams-hr#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7340,7 +7340,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-teams-sales#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7393,7 +7393,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-teams-customer-support#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7446,7 +7446,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-teams-legal-ops#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7556,7 +7556,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions-small-business#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7615,7 +7615,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-solutions-mid-sized-companies#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7732,7 +7732,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-solutions#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7791,7 +7791,7 @@
   ],
   "cta": "project_quote",
   "cta_href": "/hire/?ref=seo-development#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7847,7 +7847,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-industries#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7907,7 +7907,7 @@
   ],
   "cta": "team_rollout",
   "cta_href": "/hire/?ref=seo-teams#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "CollectionPage",
   "related": [
@@ -7962,7 +7962,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-guides#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "CollectionPage",
   "related": [
@@ -8753,7 +8753,7 @@
   ],
   "cta": "free_plan",
   "cta_href": "/hire/?ref=seo-platforms-ai-assistant-setup-small-business#start",
-  "pricing": "packages",
+  "pricing": "scoped",
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
