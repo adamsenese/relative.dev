@@ -1,0 +1,91 @@
+{
+  "slug": "/industries/marketing-agencies/",
+  "title": "AI for Marketing Agencies | Relative",
+  "meta_description": "AI for marketing agencies: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "h1": "AI for marketing agencies: where the hours come back",
+  "eyebrow": "Marketing agencies · All sizes",
+  "lede": "AI for marketing agencies is often sold as a way to make more content. We think the better use is the opposite end of the business: proposals, scopes of work and monthly reports, the documents that decide whether an agency is profitable and whether clients stay. This page shows where that time goes and how to get it back.",
+  "sections": [
+    {
+      "h2": "Where the week goes in a marketing agency",
+      "body": "Client work fills Monday to Wednesday. On Thursday night a founder writes the proposal due Friday, from memory and an old deck. The scope of work is a paragraph. In the first week of every month, account managers export from five platforms and write commentary for a dozen clients each. Recap emails after calls go out late or not at all.\n\nThe pattern is the same at ten people and at eighty: the most senior people write the most repetitive documents, and nobody enjoys it."
+    },
+    {
+      "h2": "Client confidentiality and brand approvals",
+      "body": "Briefs arrive under NDA; performance data belongs to the client. Check each contract, and any client AI policy, before an account is included, and keep an excluded list. Each client's material sits in its own workspace so nothing crosses between accounts. Client-facing creative still goes through the brand approvals you already have. Nothing here bypasses them.\n\nOur default is Claude (Anthropic's AI assistant): in our experience it writes in a natural register and says when the data does not support a claim. Agencies built on Google Workspace may prefer Gemini for some steps, and others already use ChatGPT. We choose per task and tell you why."
+    },
+    {
+      "h2": "Guides for marketing agencies",
+      "body": "**[Agency proposals and scopes of work](/industries/marketing-agencies/proposals-and-sows/).** For agencies under 30 people. The core is a service menu: each service with inclusions, price, assumptions and exclusions. From it, a brief becomes a proposal, a scope and an assumptions list in a day, and scope creep has something to be measured against.\n\n**[Client reporting](/industries/marketing-agencies/client-reporting/).** For account teams. Leave the dashboard alone and fix the commentary: a five-part house structure, drafts written from each client's exports, and a reconciliation pass that lists every figure beside its source before anything is sent."
+    },
+    {
+      "h2": "What working with a two-person studio looks like",
+      "body": "We have sat on your side of the table. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. You deal with both of us throughout, and we fit the work around your client deadlines. Other document-heavy firms are covered under [professional services](/industries/professional-services/) and [architecture and engineering](/industries/architecture-engineering/); see the [industries index](/industries/) for the rest."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Agency proposals and scopes of work, out the door in a day",
+      "before": "Thursday night, last quarter's deck, prices from memory.",
+      "after": "A draft from the brief and a written service menu, with exclusions stated.",
+      "how": "The founder writes the idea; the assistant assembles the rest."
+    },
+    {
+      "name": "Client reports that say what happened and what you will do about it",
+      "before": "Commentary written from scratch for every client, every month.",
+      "after": "A five-part draft per client, with figures reconciled before sending.",
+      "how": "Written from exports in each client's own workspace."
+    },
+    {
+      "name": "Meeting agendas and recap emails",
+      "before": "Calls wander; recaps go out days later.",
+      "after": "An agenda from the report's next steps and a recap within the hour.",
+      "how": "Drafted from the approved report and call notes."
+    }
+  ],
+  "fit": {
+    "smb": "An agency under 30 people starts with Foundations for proposals and scopes. Not for you if every engagement is bespoke and no service repeats.",
+    "mid": "An agency with several account teams starts one team on a package for reporting, then plans the rest. Not for you if clients are content with charts alone.",
+    "large": "A network agency gets a scoped pilot in one office with legal and procurement involved and no published price. Not for you if client contracts bar AI tools outright."
+  },
+  "steps": [
+    {
+      "name": "Free plan",
+      "detail": "A short form, then a Time-Back Plan within 2 business days."
+    },
+    {
+      "name": "Write the menu or the structure",
+      "detail": "The service menu, or the house report structure."
+    },
+    {
+      "name": "Set up per-client workspaces",
+      "detail": "Goals, vocabulary, excluded accounts."
+    },
+    {
+      "name": "Run a real cycle",
+      "detail": "One pitch or one reporting month, reviewed weekly."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How are marketing agencies using Claude day to day?",
+      "a": "For proposal and scope drafts from a service menu, report commentary from platform exports, meeting recaps, and first passes at briefs and research summaries. The idea, the strategy and the client relationship stay with the people who are paid for them."
+    },
+    {
+      "q": "What should an agency never hand to AI?",
+      "a": "The creative idea and strategy, pricing judgement, the handling of a bad month, and any client material covered by an NDA that restricts third-party tools. Published work should still pass your normal brand approvals, whoever or whatever drafted it."
+    },
+    {
+      "q": "What does it cost for a small agency, and how are larger ones priced?",
+      "a": "Small teams start on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks, which includes a website redesign. The Care Plan is $99 a month, billed annually. Rollouts across several account teams or offices are scoped on a call."
+    },
+    {
+      "q": "Does it work with the software we already use?",
+      "a": "It works from the exports your ad, analytics and email platforms already produce and drafts in your existing templates. Your dashboard stays. Direct connections depend on your tools, and we promise none before the audit."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Tell us how many proposals and reports you produce each month. Within 2 business days you get a homepage concept and 10 ideas, the top 3 doable next week."
+  }
+}

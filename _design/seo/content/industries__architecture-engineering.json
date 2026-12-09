@@ -1,0 +1,91 @@
+{
+  "slug": "/industries/architecture-engineering/",
+  "title": "AI for Architecture and Engineering Firms",
+  "meta_description": "AI for architecture and engineering firms: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "h1": "AI for architecture and engineering firms: where the hours come back",
+  "eyebrow": "Architecture and engineering · All sizes",
+  "lede": "AI for architecture and engineering firms belongs around the design work, never in it. Qualifications packages, meeting minutes, RFI logs and fee proposals consume principals, project managers and marketing coordinators alike. This page shows where the week goes, what can be drafted safely, and where professional responsibility draws a hard line.",
+  "sections": [
+    {
+      "h2": "Where the week goes in an architecture or engineering firm",
+      "body": "The marketing coordinator is always in the final two days before a submission, hunting for current project sheets and counting pages. Project managers spend site-meeting afternoons writing minutes, then log RFIs and submittals one row at a time. Principals write approach narratives the night before a deadline and fee proposals whenever an enquiry has waited too long.\n\nDesign is why people joined the profession. Paperwork is where the Friday goes. The gap between the two is widest in small firms, where the same person does both."
+    },
+    {
+      "h2": "Project confidentiality and professional sign-off",
+      "body": "The professional remains responsible for everything issued under their name. So the line is clear: an assistant may draft minutes, logs, clarification replies that cite the documents, and proposal text from your own record. It does not make design decisions, interpret code or structure, review submittals, or touch anything signed or sealed. Licence details in public submissions are verified by the individual concerned. Ask your own licensing board and liability insurer how they view AI-assisted drafting; that judgement is theirs.\n\nWe default to Claude (Anthropic's AI assistant) because it stays close to source documents and flags what it cannot find. Firms on Microsoft 365 Copilot can run much of this there."
+    },
+    {
+      "h2": "Guides for architecture and engineering firms",
+      "body": "**[RFP and qualifications responses](/industries/architecture-engineering/rfp-responses/).** For marketing coordinators at firms of 50 to 300. It shows how to build a verified library from your forty most-cited projects, tailor sheets and resumes to selection criteria without changing a fact, and run a compliance check on forms and page limits.\n\n**[Project admin for architects](/industries/architecture-engineering/project-admin/).** For small practices. A plain hand-off list of what an assistant may draft and what stays with the professional, then a site-meeting Thursday in which minutes, an action list and two RFI replies go out the same afternoon."
+    },
+    {
+      "h2": "What working with a two-person studio looks like",
+      "body": "Adam and Dom work with your existing templates and one live project or pursuit, so nothing is theoretical. A single team starts on a fixed-price package; multi-office work is scoped and quoted. Firms that also sell online may find the [ecommerce](/industries/ecommerce/) pages useful, and [professional services](/industries/professional-services/) covers proposal work for consultancies. All sectors are on the [industries index](/industries/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "RFP and qualifications responses assembled from your own project record",
+      "before": "The same ten sheets in every submission, updated by hand.",
+      "after": "Tailored sheets, resumes and narrative drafts from a verified library.",
+      "how": "Facts come from master sheets; only emphasis changes."
+    },
+    {
+      "name": "AI for architects who spend Friday on minutes and logs",
+      "before": "Minutes issued three days late; RFIs logged row by row.",
+      "after": "Minutes the same afternoon and RFI replies drafted with sheet references.",
+      "how": "Drafted from your notes and documents, issued by the professional."
+    },
+    {
+      "name": "Fee proposal drafts from past projects",
+      "before": "An enquiry waits a week for a proposal.",
+      "after": "A draft with scope by phase, exclusions and your fee schedule.",
+      "how": "Built from comparable proposals you choose; the principal sets the fee."
+    }
+  ],
+  "fit": {
+    "smb": "A practice of 3 to 30 starts with Foundations for project admin. Not for you if you run one or two projects a year.",
+    "mid": "A firm of 50 to 300 starts with the marketing team or one studio on a package. Not for you if nobody can verify the project master sheets.",
+    "large": "A large firm runs a scoped pilot on selected projects or one office, with risk, legal and IT involved and no published price. Not for you if client or insurer terms bar AI-assisted drafting."
+  },
+  "steps": [
+    {
+      "name": "Free plan",
+      "detail": "A short form, then a Time-Back Plan within 2 business days."
+    },
+    {
+      "name": "Write the hand-off list",
+      "detail": "What may be drafted, and what never is."
+    },
+    {
+      "name": "Set up on one live project",
+      "detail": "Your templates, your documents, your reviewer."
+    },
+    {
+      "name": "Review weekly",
+      "detail": "Every edit you make improves the instructions."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How are architecture and engineering firms using Claude day to day?",
+      "a": "For meeting minutes and action lists, RFI and submittal log upkeep, clarification replies that cite the drawings and specification, fee proposal drafts, and qualifications packages assembled from a project library. Every item is reviewed and issued by a responsible professional."
+    },
+    {
+      "q": "What should a firm never hand to AI?",
+      "a": "Design decisions, code and life-safety interpretation, review of submittals and shop drawings, site observations, and anything stamped or sealed. Those carry professional liability and need professional judgement. Projects with security or confidentiality restrictions are excluded altogether."
+    },
+    {
+      "q": "What does it cost for a small firm, and how are larger ones priced?",
+      "a": "Small teams start on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks, which includes a website redesign. The Care Plan is $99 a month, billed annually. Multi-office or multi-discipline rollouts are scoped on a call."
+    },
+    {
+      "q": "Does it work with the software we already use?",
+      "a": "It works beside your project management and document systems. Drafts are prepared for you to file in whatever you use, and summaries are built from its exports. We promise no direct connection to a specific product."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Tell us about your firm and where its Fridays go. Within 2 business days you get a homepage concept and 10 ideas, the top 3 doable next week."
+  }
+}

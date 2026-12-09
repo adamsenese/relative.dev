@@ -1,0 +1,87 @@
+{
+  "slug": "/industries/financial-advisors/",
+  "title": "AI for Wealth Management Firms | Relative",
+  "meta_description": "AI for wealth management firms: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "h1": "AI for wealth management firms: where the hours come back",
+  "eyebrow": "Wealth management · Overview",
+  "lede": "AI for wealth management firms is most defensible on the administrative side of advice: meeting preparation, recaps, CRM notes, onboarding paperwork and a written policy. This overview shows where Claude (Anthropic's AI assistant) helps an advisory firm, what the compliance officer must decide, and which guide fits.",
+  "sections": [
+    {
+      "h2": "Where the week goes in financial advisory firms",
+      "body": "Advice takes an hour. The work around it takes several. Before a review meeting someone reads old notes and builds an agenda. Afterwards come the recap, the tasks, the CRM entry and weeks of chasing forms and transfers. Operations staff write the same status emails for every new household.\n\nThe calendar concentrates it: the weeks after tax season, and the run to year end. Meanwhile, in many firms, some people are already using AI tools nobody reviewed, and others are waiting for permission nobody has given."
+    },
+    {
+      "h2": "Compliance review, recordkeeping and client data",
+      "body": "Three questions come before any tool: which client information may be entered where, how AI-assisted communications are supervised, and what must be retained. They belong to the chief compliance officer and the firm's counsel.\n\nWe bring structure, drafts and setup, and we do not provide regulatory advice. No workflow here generates recommendations. Account numbers and identity documents stay out, and client information is handled on a business plan where data is not used for model training."
+    },
+    {
+      "h2": "Guides for financial advisory firms",
+      "body": "**[Client meeting prep and follow-up](/industries/financial-advisors/client-meeting-prep-and-follow-up/).** For advisors and client service staff at smaller firms. It offers an eight-part meeting note format and follows an annual review from agenda to recap, tasks and CRM note. Recommendations are only ever recorded as the advisor gave them. Read it if recaps go out late.\n\n**[A compliance-friendly rollout](/industries/financial-advisors/compliance-friendly-rollout/).** For the COO or CCO of a firm of roughly 20 to 150 people. It sets out an approved-use register by role, the supervision and retention questions to answer in writing, and a phased start where operations goes first. Read it if use is already happening without a policy."
+    },
+    {
+      "h2": "What working with a two-person studio looks like",
+      "body": "Adam and Dom ask your compliance contact to join the first call, not the last. Then they follow real meetings and real operations work, and build within the rules you set. We are Claude-first for notes and long documents. If your firm's approved environment is Microsoft 365 Copilot or a tool supplied through your custodian or CRM, compliance has already done its diligence there, and that usually decides it.\n\nRelated: [insurance agencies](/industries/insurance-agencies/), [accounting firms](/industries/accounting/) and [nonprofits](/industries/nonprofits/). Full list: the [industries index](/industries/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Agendas from prior notes",
+      "before": "Last year's notes skimmed ten minutes before the meeting.",
+      "after": "A one-page agenda the day before, with open items carried forward.",
+      "how": "Prior notes and the task list are supplied. The advisor edits the draft."
+    },
+    {
+      "name": "Recaps and CRM notes",
+      "before": "Late recaps, two-line notes.",
+      "after": "A recap, a task list and a standard note within minutes, for the advisor to review.",
+      "how": "Built from the advisor's own notes. Nothing is added that the advisor did not say."
+    },
+    {
+      "name": "An approved-use register",
+      "before": "Unofficial use, uneven answers.",
+      "after": "A one-page table by role, signed off by the CCO.",
+      "how": "Drafted from interviews, amended by compliance and counsel."
+    }
+  ],
+  "fit": {
+    "smb": "A solo advisor or a firm of up to ten: Foundations at $9,000 over 6 weeks. Not for you if you want AI to write recommendations or market commentary.",
+    "mid": "A firm of 20 to 150: policy and operations first, on a package for one team, then advisors under written supervision.",
+    "large": "Large wealth managers and broker-dealers: supervisory and security review lead, with a scoped pilot team and no published price."
+  },
+  "steps": [
+    {
+      "name": "Free plan",
+      "detail": "A homepage concept and 10 ideas for your firm, top 3 doable next week, in 2 business days."
+    },
+    {
+      "name": "Weeks 1 to 2",
+      "detail": "Your compliance contact sets the rules. We follow two meetings and set up accounts."
+    },
+    {
+      "name": "Weeks 3 to 6",
+      "detail": "Workflows go live on real meetings, with weekly reviews of what was sent and saved."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How are financial advisory firms using Claude day to day?",
+      "a": "To prepare agendas from prior notes, turn meeting notes into recap emails and task lists, format CRM entries consistently, and draft operations emails about onboarding and transfers. Some keep a reviewed library of plain-language explanations. The advisor reads everything, and the firm's normal review applies."
+    },
+    {
+      "q": "What should a firm never hand to AI?",
+      "a": "Recommendations, suitability judgements, portfolio decisions and performance claims. Do not enter account numbers or identity documents. Do not send client communications that have bypassed the review your firm requires. If a task would count as advice when a person did it, it stays with a person."
+    },
+    {
+      "q": "How long before we see hours back?",
+      "a": "Agendas and CRM notes are normally in use by the third week. Recaps follow once the advisor trusts the format. In larger firms the pace is set by compliance review, which is as it should be. We do not quote a number of hours."
+    },
+    {
+      "q": "Does it work with the software we already use?",
+      "a": "It works from what your CRM and any approved note-taker can export, and finished notes go back in by paste or import. Email archiving and review stay as they are. We do not connect to custodial or portfolio systems for this work."
+    }
+  ],
+  "cta": {
+    "heading": "Start with the hour around each meeting",
+    "body": "Ask for a free Time-Back Plan: a homepage concept plus 10 ideas, the top 3 doable next week, within 2 business days."
+  }
+}

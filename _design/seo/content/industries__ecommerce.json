@@ -1,0 +1,91 @@
+{
+  "slug": "/industries/ecommerce/",
+  "title": "Ecommerce Agency for Shopify Brands | Relative",
+  "meta_description": "An ecommerce agency for Shopify brands: store design and development, plus AI workflows for support and operations. Small studio, senior people.",
+  "h1": "Design, development and AI operations for ecommerce brands",
+  "eyebrow": "Ecommerce · Shopify brands",
+  "lede": "We are a two-person ecommerce agency for Shopify brands: Adam and Dom design and build stores, and set up AI workflows for the support and operations work that piles up behind them. This page shows where a brand's week goes, what to fix first, and which of our guides fits your size.",
+  "sections": [
+    {
+      "h2": "Where the week goes in an ecommerce brand",
+      "body": "Monday belongs to the inbox: the weekend's orders produce a wave of where-is-my-order, returns and address changes. Midweek goes to merchandising, which means fighting the theme to launch a collection. Thursday is suppliers and stock. Friday is the campaign, built around whatever the store allowed.\n\nTwo things eat the hours: a storefront that needs a developer for ordinary changes, and correspondence that follows the same five patterns. They are separate problems, and they have separate fixes."
+    },
+    {
+      "h2": "Customer data, store access and who can change what",
+      "body": "An AI workflow needs order numbers, items, status and tracking. It never needs payment details. It drafts replies; it does not issue refunds or edit orders, and those permissions stay with named staff. Build work happens on a duplicate theme, so the live store is untouched until you approve a launch.\n\nOur default assistant is Claude (Anthropic's AI assistant), because we find it holds a brand voice and a policy document well. If your team already runs ChatGPT Enterprise or your helpdesk's own AI, we design around it."
+    },
+    {
+      "h2": "Guides for ecommerce brands",
+      "body": "**[Shopify development for DTC brands](/industries/ecommerce/shopify-development-dtc-brands/).** For brands with a marketer, an ecommerce manager and thirty apps. It gives you an afternoon audit of your theme and app stack, then splits a rebuild into phases that launch in quiet weeks.\n\n**[A Shopify store redesign for small brands](/industries/ecommerce/shopify-store-redesign/).** For owner-run shops. Five page types do the selling, in a set order starting with the product page. It lists what to gather before asking for a quote.\n\n**[Customer service and operations](/industries/ecommerce/customer-support-and-operations/).** Built around the sale calendar: a pre-peak checklist, triage by contact reason, replies drafted from your policies and order export for agents to approve, and a weekly report on why customers write."
+    },
+    {
+      "h2": "What working with a two-person studio looks like",
+      "body": "You talk to the people doing the work. Builds are scoped and quoted per project; AI workflows for one team come as fixed-price packages. We will say when a theme setting or a tidier macro library would do instead. Neighbouring sectors: see [manufacturing](/industries/manufacturing/) and [logistics](/industries/logistics/), or browse [all industries](/industries/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Shopify development for DTC brands that have outgrown their theme",
+      "before": "Campaigns are shaped by what the theme permits.",
+      "after": "Product and collection pages rebuilt on a clean base, launched in phases.",
+      "how": "An audit first, then a quoted first phase."
+    },
+    {
+      "name": "A Shopify store redesign for a small brand that deserves better than its theme",
+      "before": "A default template that undersells a good product.",
+      "after": "Five page types redesigned in order, editable by the owner.",
+      "how": "Scoped from your best sellers and existing photos."
+    },
+    {
+      "name": "Ecommerce customer service that keeps up on a sale weekend",
+      "before": "One queue, answered oldest first, by hand.",
+      "after": "Messages sorted by reason with replies drafted for agents to approve.",
+      "how": "An AI assistant set up with your policies and order data."
+    }
+  ],
+  "fit": {
+    "smb": "A small brand usually needs either a focused redesign, which is quoted, or Foundations for the inbox. Not for you if you are still finding your first hundred customers.",
+    "mid": "A mid-sized brand typically starts with the theme audit or with one support team on a package, then plans the rest. Not for you if you need a retained agency on call daily.",
+    "large": "A brand inside a larger group gets a scoped engagement with central ecommerce, security and data teams involved, and no published price. Not for you if a global platform team owns every change."
+  },
+  "steps": [
+    {
+      "name": "Tell us about the store",
+      "detail": "A short form. Within 2 business days you receive a free Time-Back Plan."
+    },
+    {
+      "name": "Pick the first problem",
+      "detail": "Storefront or operations. We advise; you decide."
+    },
+    {
+      "name": "Scope",
+      "detail": "A package for AI workflows, or a written scope and quote for a build."
+    },
+    {
+      "name": "Work in the open",
+      "detail": "Weekly reviews, a person approving every draft and every launch."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How are ecommerce brands using Claude day to day?",
+      "a": "Mostly behind the support desk: sorting messages by reason, drafting replies from policies and order data, chasing suppliers and summarising why customers got in touch. A person reads every draft before it is used."
+    },
+    {
+      "q": "What should a brand never hand to AI?",
+      "a": "Refund and exception decisions, anything about a damaged or unsafe product, wholesale pricing, and the final word on brand voice. Payment data should never be part of a workflow. An assistant prepares; a named person decides and presses send."
+    },
+    {
+      "q": "What does it cost for a small brand, and how are larger ones priced?",
+      "a": "Small teams start on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks, which includes a website redesign. The Care Plan is $99 a month, billed annually. Store builds and redesigns are quoted per project at every size, and larger organisations are always scoped."
+    },
+    {
+      "q": "Does it work with the software we already use?",
+      "a": "It works with what your systems can share. At the simplest that means order and ticket exports; where your store and helpdesk allow connections, we use them. We check during the audit and promise no specific integration beforehand."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Tell us about your store and your next peak. You get a homepage concept and 10 ideas, the top 3 doable next week, within 2 business days."
+  }
+}

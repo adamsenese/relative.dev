@@ -1,0 +1,87 @@
+{
+  "slug": "/teams/it-knowledge/",
+  "title": "Claude for IT and Knowledge Management Teams | Relative",
+  "meta_description": "Claude for IT and knowledge management teams: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
+  "h1": "Claude for IT and knowledge management teams: the recurring work worth handing over",
+  "eyebrow": "Teams · IT and knowledge",
+  "lede": "Claude for IT and knowledge management teams means two jobs. One is to run the workspace well: identity, roles, ownership, offboarding. The other is to make internal knowledge findable, starting with one team's documents. This page covers both and the handover between them.",
+  "sections": [
+    {
+      "h2": "The recurring work in IT and knowledge management, sorted by risk",
+      "body": "IT is both a user of Claude (Anthropic's AI assistant) and its custodian, so the sort has two halves.\n\n**As custodian, decide once and review monthly.** How people sign in. Which group grants a seat. Who may create shared Projects. Who owns each one. What happens to leavers.\n\n**As a user, hand over the first draft.** Knowledge articles from resolved tickets. How-to guides from a technician's notes. Change announcements. Summaries of long vendor documents. Answers to \"how do I\" questions from a curated set.\n\n**Draft, with an owner checking.** Policy text. Incident communications. Anything describing security controls.\n\n**Keep with people.** Access decisions. Security exceptions. Risk acceptance. What counts as the current version of a document."
+    },
+    {
+      "h2": "Controls: who approves, what is logged",
+      "body": "Access follows your directory. Shared Projects have named business owners and a register. Data use, retention and logging are confirmed with Anthropic in writing and judged by your security, privacy and legal teams, not by us. Knowledge answers cite the document and its date. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nWe are Claude-first for knowledge work, because it reasons well over long documents and cites them. Where your collaboration suite's assistant is already licensed across the organisation, such as Microsoft 365 Copilot, we will tell you which jobs it handles perfectly well."
+    },
+    {
+      "h2": "Guides for IT and knowledge management teams",
+      "body": "**[Claude Enterprise admin setup: a checklist for IT](/teams/it-knowledge/claude-admin-setup/).** Organised by decision, not by menu: identity and provisioning, roles, Project naming and ownership, the six data questions to put to Anthropic, and usage review with offboarding.\n\n**[Internal knowledge search that starts with one team's documents](/teams/it-knowledge/internal-knowledge-search/).** Makes the case against indexing everything first. A four-question curation rule, a 50-question test set with a pass mark, cited answers and a monthly refresh."
+    },
+    {
+      "h2": "How an engagement is scoped",
+      "body": "No price is published for this work. We scope it with you: the pilot team, the reviews security and legal require, the condition of the documents and the training included. It starts with one team and a written question. The two people who scope it do the work. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles.\n\nA company of 100 needs far less: see [mid-sized companies](/solutions/mid-sized-companies/). First workflows usually land in operations: see [Claude for operations teams](/teams/operations/). All functions are in the [teams index](/teams/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Workspace governance",
+      "before": "Accounts by invitation, and Projects called 'Test'.",
+      "after": "Directory-based access, named owners and a register.",
+      "how": "Five decisions made before the first invitations go out."
+    },
+    {
+      "name": "Curated knowledge search",
+      "before": "An index of everything that nobody relies on.",
+      "after": "A few hundred owned documents and answers with sources.",
+      "how": "One team, one corpus and a test set with a pass mark."
+    },
+    {
+      "name": "Knowledge articles from tickets",
+      "before": "The fix lives in a closed ticket.",
+      "after": "A draft article for the service owner to approve.",
+      "how": "Written from resolved tickets in your template."
+    }
+  ],
+  "fit": {
+    "smb": "More than a small business needs. Name two admins and an owner for each shared Project, and you are set up.",
+    "mid": "Use the admin decisions as written. Knowledge search works as a playbook for one department.",
+    "large": "The intended reader. Not for you if adoption has no business owner: IT alone cannot make people use a tool."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Identity and roles",
+      "detail": "Sign-on, the seat group, administrators."
+    },
+    {
+      "name": "Week 2: Ownership and the six questions",
+      "detail": "Register, conventions, and written answers from Anthropic."
+    },
+    {
+      "name": "Weeks 3 to 4: First team",
+      "detail": "Invite the pilot team. Begin curating its documents."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which IT and knowledge management tasks suit Claude, and which do not?",
+      "a": "Drafting knowledge articles, summarising vendor documentation, writing change notices and answering how-to questions from a curated set suit it. Granting access, approving exceptions, accepting risk and deciding which document is authoritative do not. The custodial side is mostly decisions, made once."
+    },
+    {
+      "q": "What controls should stay in place?",
+      "a": "Your identity, access and offboarding processes extend to the workspace unchanged. Add a register of shared Projects with owners, approval of each connector by security, written vendor answers on data handling, and a test set for any knowledge collection, reviewed monthly."
+    },
+    {
+      "q": "Does it work beside the systems we already run?",
+      "a": "Yes. Sign-in runs through your identity provider where your plan supports it, and documents stay in their current repositories unless you choose to curate a copy. Which connections exist and who may enable them should be confirmed with Anthropic and approved by security one at a time."
+    },
+    {
+      "q": "How does one team start, and how is a larger rollout scoped?",
+      "a": "One team starts once the five admin decisions are made: a pilot group, its documents and a test set. A wider rollout is scoped as an engagement covering the teams in sequence and the reviews each needs. It is quoted after scoping, not from a list."
+    }
+  ],
+  "cta": {
+    "heading": "Talk to us about a pilot team",
+    "body": "Use the short form. Tell us the seat count, the first team and the question the pilot should answer."
+  }
+}
