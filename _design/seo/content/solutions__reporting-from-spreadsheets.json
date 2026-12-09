@@ -4,11 +4,11 @@
   "meta_description": "AI reporting from spreadsheets: Claude turns the exports you already keep into a weekly report with plain-language notes, checked against the numbers.",
   "h1": "AI reporting from the spreadsheets you already keep",
   "eyebrow": "Reporting · Mid-sized teams",
-  "lede": "AI reporting from spreadsheets suits the weekly or monthly report someone rebuilds by hand from the same exports: copy, paste, pivot, write three sentences, send. Claude (Anthropic's AI assistant) can turn those exports into the standard report with plain-language notes on what changed. A person reconciles the totals to the source before it goes anywhere. Here is how, and what should stay with an analyst.",
+  "lede": "AI reporting from spreadsheets suits the weekly or monthly report someone rebuilds by hand from the same exports: copy, paste, pivot, write three sentences, send. Claude (Anthropic's AI assistant) can turn those exports into the standard report with plain-language notes on what changed. A person reconciles the totals to the source before it goes anywhere.",
   "sections": [
     {
       "h2": "What reporting from spreadsheets looks like in most teams today",
-      "body": "Every Friday an operations analyst downloads two CSV files, pastes them into last week's workbook, fixes the formulas that broke, updates four charts and writes a paragraph beginning \"Overall, performance was broadly in line\". It takes two hours. The paragraph is the part readers want and the part she has least time for.\n\nNobody decided this should be manual. It grew. In companies of 50 to 500 there are usually a dozen reports like it, and no BI team to absorb them. This workflow is one of those listed on our [solutions page](/solutions/)."
+      "body": "Every Friday an operations analyst downloads two CSV files, pastes them into last week's workbook, fixes the formulas that broke, updates four charts and writes a paragraph beginning \"Overall, performance was broadly in line\". It takes two hours. The paragraph is the part readers want and the part she has least time for.\n\nNobody decided this should be manual. It grew. This workflow is one of those listed on our [solutions page](/solutions/)."
     },
     {
       "h2": "How the workflow runs with Claude",
@@ -16,11 +16,11 @@
     },
     {
       "h2": "What Claude drafts and what your people decide",
-      "body": "Claude assembles, compares and describes. It can also answer follow-up questions from the same files, such as \"which three customers account for most of the drop?\".\n\nIt should not be asked for conclusions it cannot support. Stay with an analyst for: forecasts, cause-and-effect claims, statistical tests, anything feeding statutory accounts or regulatory returns, and decisions about what the business should do. The notes say what changed and where to look. People say why and what next.\n\nLimits. Language models can make arithmetic slips, especially on large files, so calculations are either done in the spreadsheet and described by Claude, or verified by the checks above. Messy exports with merged cells and shifting columns cause errors. And financial data rules come first: agree with your finance lead what may be loaded.\n\nClaude is our default for this work because the written commentary is the hard part, and it is good at plain description. If the figures never leave Excel or Google Sheets and you already license an assistant inside that suite, starting there can be simpler. Very large datasets belong in a proper reporting tool whichever model you use.\n\nSector versions: [owner reports for property managers](/industries/property-management/owner-reports/) and [client reporting for agencies](/industries/marketing-agencies/client-reporting/)."
+      "body": "Claude assembles, compares and describes.\n\nIt should not be asked for conclusions it cannot support. Stay with an analyst for: forecasts, cause-and-effect claims, statistical tests, anything feeding statutory accounts or regulatory returns, and decisions about what the business should do. The notes say what changed and where to look. People say why and what next.\n\nLimits. Language models can make arithmetic slips, especially on large files, so calculations are either done in the spreadsheet and described by Claude, or verified by the checks above. And financial data rules come first: agree with your finance lead what may be loaded.\n\nClaude is our default because the written commentary is the hard part, and it is good at plain description. If the figures never leave Excel or Google Sheets and you already license an assistant there, starting in that suite can be simpler.\n\nSector versions: [owner reports for property managers](/industries/property-management/owner-reports/) and [client reporting for agencies](/industries/marketing-agencies/client-reporting/)."
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",
-      "body": "One team's recurring reports fit inside a package as one or two workflows. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nReporting across several departments, each with its own sources and definitions, is quoted after a call; the [mid-sized companies page](/solutions/mid-sized-companies/) sets out how. For a small firm with one monthly report, the [small business page](/solutions/small-business/) is the place to start."
+      "body": "One team's recurring reports fit inside a package as one or two workflows. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nReporting across several departments, each with its own sources and definitions, is quoted after a call; the [mid-sized companies page](/solutions/mid-sized-companies/) sets out how. For a small firm with one monthly report, the [small business page](/solutions/small-business/) is the place to start."
     }
   ],
   "workflows": [
@@ -46,12 +46,12 @@
       "name": "Reconciling to source",
       "before": "Totals are assumed right because the spreadsheet produced them.",
       "after": "Five control checks are run and initialled before sending.",
-      "how": "A checklist at the foot of every report. See also [accounts payable workflows](/teams/finance/accounts-payable/) for a finance example."
+      "how": "A checklist at the foot of every report."
     }
   ],
   "worked_example": {
     "title": "For example: the Friday report",
-    "body": "Take a 120-person distribution company. The operations analyst produces a weekly service report for the leadership team.\n\n**Two exports in.** Orders shipped, from the warehouse system: 2,140 rows. Support tickets, from the helpdesk: 312 rows.\n\n**The draft.** One page in the usual layout: orders shipped, on-time rate, tickets opened, tickets per hundred orders, average first-response time, each beside last week's figure.\n\n**Three flagged changes.**\n1. On-time rate fell from 96% to 91%. Most late orders shipped from one of the three warehouses on Tuesday and Wednesday.\n2. Tickets about damaged goods roughly doubled, from 14 to 29, concentrated in one product line.\n3. First-response time improved from 5.2 hours to 3.8.\n\n**The check.** The analyst confirms 2,140 rows were used, and that total orders match the warehouse system's own weekly summary. She opens the late orders in the source and sees the Tuesday dip coincided with a carrier collection that was missed. Claude did not know that. She adds it.\n\n**Sent** at 11am under her name, with the cause stated as hers. Preparation took about half an hour.",
+    "body": "Take a 120-person distribution company. The operations analyst produces a weekly service report for the leadership team.\n\n**Two exports in.** Orders shipped, from the warehouse system: 2,140 rows. Support tickets, from the helpdesk: 312 rows.\n\n**The draft.** One page in the usual layout: orders shipped, on-time rate, tickets opened, tickets per hundred orders, average first-response time, each beside last week's figure.\n\n**Three flagged changes.**\n1. On-time rate fell from 96% to 91%. Most late orders shipped from one of the three warehouses on Tuesday and Wednesday.\n2. Tickets about damaged goods roughly doubled, from 14 to 29, concentrated in one product line.\n3. First-response time improved from 5.2 hours to 3.8.\n\n**The check.** The analyst confirms 2,140 rows were used, and that total orders match the warehouse system's own weekly summary. She opens the late orders in the source and sees the Tuesday dip coincided with a carrier collection that was missed. Claude did not know that. She adds it.\n\n**Sent** at 11am under her name, with the cause stated as hers.",
     "note": "Illustrative example, not a client result. The numbers are scenario props."
   },
   "fit": {
@@ -75,10 +75,6 @@
     {
       "name": "Week 4: run in parallel",
       "detail": "The old method and the new one both run. The owner compares."
-    },
-    {
-      "name": "Week 5 onward: live",
-      "detail": "The new method only, with the reconciliation checklist every time."
     }
   ],
   "faq": [

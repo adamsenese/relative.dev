@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "What letters and documents look like in most teams today",
-      "body": "Open the last one, save as, find and replace the name. Miss one. Or start from a blank page because the template is three versions old and nobody trusts it. A two-page letter takes forty minutes, most of it spent on formatting and on remembering what the standard paragraph about fees says.\n\nThe writing is not difficult. It is repetitive, and repetition is where mistakes creep in. Drafting from templates is a staple of the work on our [small business page](/solutions/small-business/)."
+      "body": "Open the last one, save as, find and replace the name. Miss one. Or start from a blank page because the template is three versions old and nobody trusts it. A two-page letter takes forty minutes, most of it spent on formatting and on remembering what the standard paragraph about fees says.\n\nThe writing is repetitive, and repetition is where mistakes creep in. Drafting from templates is a staple of the work on our [small business page](/solutions/small-business/)."
     },
     {
       "h2": "Three risk tiers, and the review each needs",
@@ -16,11 +16,11 @@
     },
     {
       "h2": "What Claude drafts and what your people decide",
-      "body": "Claude merges the template and the fact sheet, adjusts wording so the result reads naturally, and can rewrite dense material into plain language for clients.\n\nThe signer decides, and the signer is responsible. A draft from Claude has the same status as a draft from a junior: useful, and unchecked until someone checks it.\n\nLimits. Claude can state something plausible that is not in your fact sheet, so reviewers check facts against the sheet, not against their memory. Template wording that a lawyer or regulator approved should be marked as fixed so it is reproduced, not paraphrased. Final formatting and letterhead are normally applied in your word processor. And in regulated professions your own body's rules on supervision and client communication apply; ask them, not us.\n\nSpecialist versions: [NDA and template drafting for legal teams](/teams/legal-ops/nda-and-template-drafting/) and [prior authorization letters for medical practices](/industries/medical-practices/prior-authorization-letters/)."
+      "body": "Claude merges the template and the fact sheet, adjusts wording so the result reads naturally, and can rewrite dense material into plain language for clients.\n\nThe signer decides, and the signer is responsible. A draft from Claude has the same status as a draft from a junior: useful, and unchecked until someone checks it.\n\nLimits. Claude can state something plausible that is not in your fact sheet, so reviewers check facts against the sheet, not against their memory. Template wording that a lawyer or regulator approved should be marked as fixed so it is reproduced, not paraphrased. And in regulated professions your own body's rules on supervision and client communication apply; ask them, not us.\n\nSpecialist versions: [NDA and template drafting for legal teams](/teams/legal-ops/nda-and-template-drafting/) and [prior authorization letters for medical practices](/industries/medical-practices/prior-authorization-letters/)."
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "**Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nDocument drafting is usually built together with [proposals and quotes](/solutions/proposal-and-quote-automation/), since they share templates. Our other services are on the [solutions page](/solutions/). A legal or compliance department in a large organisation should start at [the enterprise page](/solutions/enterprise/)."
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nDocument drafting is usually built together with [proposals and quotes](/solutions/proposal-and-quote-automation/), since they share templates. Our other services are on the [solutions page](/solutions/). A legal or compliance department in a large organisation should start at [the enterprise page](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -100,7 +100,7 @@
     },
     {
       "q": "Does it work with Word and Google Docs?",
-      "a": "Yes, in the plain sense that drafts move easily into either for formatting, and existing documents can be given to Claude as source material. The specifics of file handling are set by Anthropic and your own software, so we confirm what works in your setup during week 1."
+      "a": "Yes, in the plain sense that drafts move easily into either for formatting, and existing documents can be given to Claude as source material. We confirm what works in your setup during week 1."
     }
   ],
   "cta": {

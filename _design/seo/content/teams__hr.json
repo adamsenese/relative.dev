@@ -4,11 +4,11 @@
   "meta_description": "Claude for HR and people teams: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
   "h1": "Claude for HR and people teams: the recurring work worth handing over",
   "eyebrow": "Teams · HR and people",
-  "lede": "Claude for HR and people teams works on policy and process, and stays away from people's personal circumstances. Handbook questions, onboarding plans and manager checklists can be drafted from your own documents. Anything about an individual's health, pay or performance goes to a person.",
+  "lede": "Claude (Anthropic's AI assistant) for HR and people teams works on policy and process, and stays away from people's personal circumstances. Handbook questions, onboarding plans and manager checklists can be drafted from your own documents. Anything about an individual's health, pay or performance goes to a person.",
   "sections": [
     {
       "h2": "The recurring work in HR, sorted by risk",
-      "body": "HR has plenty of repeatable writing and very sensitive information. Sorting by risk makes it workable.\n\n**Hand over the first draft.** Answers to policy questions, with the clause cited. Role-based onboarding plans. Welcome notes and first-week schedules. Job descriptions from a template. Manager reminders and checklists.\n\n**Draft, with HR checking every word.** Policy updates. All-staff announcements. Interview question sets. Summaries of anonymous survey comments.\n\n**Keep with people.** Anything about a named employee: performance, pay, health, grievances, investigations, accommodations. Hiring and firing decisions. Legal interpretation.\n\nA simple test: if the document would sit in a personnel file, Claude (Anthropic's AI assistant) should not be drafting it."
+      "body": "HR has plenty of repeatable writing and very sensitive information. Sorting by risk makes it workable.\n\n**Hand over the first draft.** Answers to policy questions, with the clause cited. Role-based onboarding plans. Welcome notes and first-week schedules. Job descriptions from a template. Manager reminders and checklists.\n\n**Draft, with HR checking every word.** Policy updates. All-staff announcements. Interview question sets. Summaries of anonymous survey comments.\n\n**Keep with people.** Anything about a named employee: performance, pay, health, grievances, investigations, accommodations. Hiring and firing decisions. Legal interpretation.\n\nA simple test: if the document would sit in a personnel file, Claude should not be drafting it."
     },
     {
       "h2": "Controls: who approves, what is logged",

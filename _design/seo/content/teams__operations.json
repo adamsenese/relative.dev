@@ -4,7 +4,7 @@
   "meta_description": "Claude for operations teams: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
   "h1": "Claude for operations teams: the recurring work worth handing over",
   "eyebrow": "Teams · Operations",
-  "lede": "Claude for operations teams is most useful on the work that recurs: the same messages, the same procedures, the same weekly summary. This page sorts that work by how safely a draft can be handed over, names the controls to keep, and sets out a first month for one team.",
+  "lede": "Claude (Anthropic's AI assistant) for operations teams is most useful on the work that recurs: the same messages, the same procedures, the same weekly summary. This page sorts that work by how safely a draft can be handed over, names the controls to keep, and sets out a first month for one team.",
   "sections": [
     {
       "h2": "The recurring work in operations, sorted by risk",
@@ -12,7 +12,7 @@
     },
     {
       "h2": "Controls: who approves, what is logged",
-      "body": "A named person reads every draft before it leaves the team, and the draft says what it was built from. Procedures carry an owner and a review date. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nOur default is Claude (Anthropic's AI assistant), because operations work is long documents and careful instructions, where we find it strongest. If your company runs on Microsoft 365 Copilot or Gemini for Google Workspace and staff live in those apps, we may build there instead."
+      "body": "A named person reads every draft before it leaves the team, and the draft says what it was built from. Procedures carry an owner and a review date. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nOur default is Claude, because operations work is long documents and careful instructions, where we find it strongest. If your company runs on Microsoft 365 Copilot or Gemini for Google Workspace and staff live in those apps, we may build there instead."
     },
     {
       "h2": "Guides for operations teams",

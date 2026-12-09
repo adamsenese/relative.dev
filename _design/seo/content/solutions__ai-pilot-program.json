@@ -16,7 +16,7 @@
     },
     {
       "h2": "What the model drafts and what your people decide",
-      "body": "We are Claude-first, so most pilots run on Anthropic's Claude; we find it the strongest for the long-document drafting and summarising that pilots tend to test. The charter itself is model-agnostic. If your organisation has standardised on Microsoft 365 Copilot or ChatGPT Enterprise, or policy requires open-weight models on your own infrastructure, the same structure applies and we will say which fits each workflow.\n\nWhatever the model, it drafts and summarises; people approve. In a pilot, reviewers also record what they corrected, because that record is evidence.\n\nLimits. A pilot shows what happened in one team; it does not prove the result will transfer, which is why a second team follows before a department. Measures are sampled, not exhaustive. And a pilot cannot stand in for your security review: controls are agreed first, as described under [governance and guardrails](/solutions/ai-governance-guardrails/)."
+      "body": "We are Claude-first, so most pilots run on Anthropic's Claude; we find it the strongest for the long-document drafting pilots tend to test. The charter is model-agnostic. If your organisation has standardised on Microsoft 365 Copilot or ChatGPT Enterprise, or requires open-weight models on its own infrastructure, the same structure applies.\n\nWhatever the model, it drafts and summarises; people approve. In a pilot, reviewers also record what they corrected, because that record is evidence.\n\nLimits. A pilot shows what happened in one team; it does not prove the result will transfer, which is why a second team follows before a department. And a pilot cannot stand in for your security review: controls are agreed first, as described under [governance and guardrails](/solutions/ai-governance-guardrails/)."
     },
     {
       "h2": "How a scoped engagement is priced, and why it starts with a pilot",
@@ -51,11 +51,11 @@
   ],
   "worked_example": {
     "title": "For example: a charter for a 25-person claims operations team",
-    "body": "Suppose the head of claims operations at an insurer sponsors a pilot in one regional team of 25.\n\n**The question.** Should AI-assisted drafting be extended to the other three regional teams next year?\n\n**Workflows.** Acknowledgement letters; file summaries for handover between adjusters; requests for missing documents; answers to procedural questions from the claims manual.\n\n**Out of scope.** Coverage decisions, reserve figures, anything in litigation, medical records.\n\n**Baseline.** Over one week, twelve adjusters log time on the four tasks. Say a file summary takes about 25 minutes and a missing-documents request about 10.\n\n**Measures.** Time per task from a second sampled week in week 8; 50 drafts checked by two team leaders against the current quality standard; weekly use by person.\n\n**Stop rule.** Under half the team active by week 6, or any letter sent with a wrong policy detail that review should have caught.\n\n**Decision date.** The Friday of week 10. The sponsor reads the memo and chooses.\n\nWhether the numbers are good is unknown at the start. That is what makes it a pilot.",
+    "body": "Suppose the head of claims operations at an insurer sponsors a pilot in one regional team of 25.\n\n**The question.** Should AI-assisted drafting be extended to the other three regional teams next year?\n\n**Workflows.** Acknowledgement letters; file summaries for handover between adjusters; requests for missing documents; answers to procedural questions from the claims manual.\n\n**Out of scope.** Coverage decisions, reserve figures, anything in litigation, medical records.\n\n**Baseline.** Over one week, twelve adjusters log time on the four tasks. Say a file summary takes about 25 minutes and a missing-documents request about 10.\n\n**Measures.** Time per task from a second sampled week in week 8; 50 drafts checked by two team leaders against the current quality standard; weekly use by person.\n\n**Stop rule.** Under half the team active by week 6, or any letter sent with a wrong policy detail that review should have caught.\n\n**Decision date.** The Friday of week 10. The sponsor reads the memo and chooses.",
     "note": "Illustrative example, not a client result. The numbers are scenario props."
   },
   "fit": {
-    "smb": "You do not need a charter and a sponsor; you need three workflows and a few weeks. The [small business packages](/solutions/small-business/) are built for that. Not for you if the whole company fits in one room.",
+    "smb": "You do not need a charter and a sponsor; you need three workflows and a few weeks. The fixed packages on our small business page are built for that. Not for you if the whole company fits in one room.",
     "mid": "Worth borrowing in lighter form: write the question, the baseline and the decision date on one page before your first team starts. Not for you if a formal pilot would only delay a decision you have already made.",
     "large": "The intended reader. It fits when there is a real decision to inform and someone willing to hear a no. Not for you if expansion is already committed and the pilot is for show."
   },
@@ -96,11 +96,11 @@
     },
     {
       "q": "What happens to the pilot team if we decide not to expand?",
-      "a": "They keep what works. A decision not to expand is about the wider organisation, not a verdict on the team. Workflows that earned their place can continue under the same guardrails, with an internal owner. Anything that did not is switched off cleanly, and the memo says why."
+      "a": "They keep what works. A decision not to expand is about the wider organisation, not a verdict on the team. Workflows that earned their place can continue under the same guardrails, with an internal owner."
     },
     {
       "q": "How do you scope and price a pilot?",
-      "a": "After a first call we send a written scope with the team, workflows, approvals support, duration and deliverables, and a fixed fee for that scope. There is no published rate and no hourly billing. Any later phase is a separate quote, so approving a pilot commits you to the pilot only."
+      "a": "After a first call we send a written scope with the team, workflows, approvals support, duration and deliverables, and a fixed fee for that scope. Any later phase is a separate quote, so approving a pilot commits you to the pilot only."
     }
   ],
   "cta": {

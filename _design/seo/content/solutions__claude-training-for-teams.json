@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "What Claude training looks like in most teams today",
-      "body": "A 90-minute webinar for the whole company. The trainer writes a poem about the office dog, summarises a news article and shows a slide on prompt structure. Feedback forms are positive. On Thursday, a coordinator opens Claude, pastes in a client email, gets a reply that sounds nothing like the firm, and closes the tab.\n\nNothing was wrong with the session. It simply was not about her work, and nobody came back to ask how it went. Training is one part of the rollout work described across our [solutions pages](/solutions/)."
+      "body": "A 90-minute webinar for the whole company. The trainer writes a poem about the office dog, summarises a news article and shows a slide on prompt structure. On Thursday, a coordinator opens Claude, pastes in a client email, gets a reply that sounds nothing like the firm, and closes the tab.\n\nNothing was wrong with the session. It simply was not about her work, and nobody came back to ask how it went. Training is one part of the rollout work described across our [solutions pages](/solutions/)."
     },
     {
       "h2": "Sample session plans by role",
@@ -16,11 +16,11 @@
     },
     {
       "h2": "What Claude drafts and what your people decide",
-      "body": "Every session teaches the same review habit, because it is the part people skip: read the draft against the source, check every name, date and figure, and change the tone until you would sign it. Claude can state things confidently that are wrong. Staff need to have seen that happen, in training, on a harmless example.\n\nThree limits. Training cannot fix a missing template or an unclear process; it exposes them. It will not make reluctant people enthusiastic in an hour. And it should never be the place where staff first hear what the company's rules are. Agree those beforehand. For the people side of a bigger programme, see [AI change management](/solutions/ai-change-management/).\n\nSessions are Claude-centred because Claude is what we recommend and set up by default. Where a team works in ChatGPT, Microsoft 365 Copilot or another assistant, the review habits are the same and we teach on that."
+      "body": "Every session teaches the same review habit, because it is the part people skip: read the draft against the source, check every name, date and figure, and change the tone until you would sign it. Claude can state things confidently that are wrong. Staff need to have seen that happen, in training, on a harmless example.\n\nThree limits. Training cannot fix a missing template or an unclear process; it exposes them. And it should never be the place where staff first hear what the company's rules are. Agree those beforehand. For the people side of a bigger programme, see [AI change management](/solutions/ai-change-management/).\n\nSessions are Claude-centred because Claude is what we recommend and set up by default. Where a team works in ChatGPT, Microsoft 365 Copilot or another assistant, the review habits are the same and we teach on that."
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",
-      "body": "Training is included in both published packages, alongside the setup it depends on. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nTraining for several departments, or training added to a rollout you are running yourselves, is quoted after a short call. Both routes are described on the [mid-sized companies page](/solutions/mid-sized-companies/). A firm of fewer than 50 will find the [small business page](/solutions/small-business/) closer to its needs."
+      "body": "Training is included in both published packages, alongside the setup it depends on. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nTraining for several departments, or training added to a rollout you are running yourselves, is quoted after a short call. Both routes are described on the [mid-sized companies page](/solutions/mid-sized-companies/). A firm of fewer than 50 will find the [small business page](/solutions/small-business/) closer to its needs."
     }
   ],
   "workflows": [
@@ -51,7 +51,7 @@
   ],
   "worked_example": {
     "title": "For example: three sessions for an office team",
-    "body": "Say an operations office of eight has had its Projects set up the week before.\n\n**Session 1, Tuesday: the inbox.** Everyone brings five emails they answered last week. They draft replies in the reply Project and compare them with what they actually sent. Two instructions are corrected live: the sign-off, and how the firm refers to its turnaround times. *Next morning:* routine replies start from a draft.\n\n**Session 2, the following Tuesday: letters and summaries.** The group turns one set of meeting notes into a client summary using the template. One draft contains a wrong date, planted on purpose. Half the room misses it. The review checklist is introduced then, not before. *Next morning:* meeting summaries.\n\n**Session 3, a week later: questions and the weekly report.** People ask the playbook Project things a new starter would ask, and check each answer against its source document. The manager reviews the report draft in front of the group. *Next morning:* the Friday report starts from a draft.\n\nA review session follows each week.",
+    "body": "Say an operations office of eight has had its Projects set up the week before.\n\n**Session 1, Tuesday: the inbox.** Everyone brings five emails they answered last week. They draft replies in the reply Project and compare them with what they actually sent. Two instructions are corrected live: the sign-off, and how the firm refers to its turnaround times. *Next morning:* routine replies start from a draft.\n\n**Session 2, the following Tuesday: letters and summaries.** The group turns one set of meeting notes into a client summary using the template. One draft contains a wrong date, planted on purpose. Half the room misses it. The review checklist is introduced then, not before. *Next morning:* meeting summaries.\n\n**Session 3, a week later: questions and the weekly report.** People ask the playbook Project things a new starter would ask, and check each answer against its source document. The manager reviews the report draft in front of the group. *Next morning:* the Friday report starts from a draft.",
     "note": "Illustrative example, not a client result. The numbers are scenario props."
   },
   "fit": {
@@ -75,10 +75,6 @@
     {
       "name": "Weeks 4 to 8: weekly reviews",
       "detail": "A standing review per team. Instructions are corrected in the session."
-    },
-    {
-      "name": "Handover",
-      "detail": "A named internal chair for reviews and a short written guide per role."
     }
   ],
   "faq": [
@@ -92,7 +88,7 @@
     },
     {
       "q": "Is training remote or in person?",
-      "a": "Remote by default, on video with screens shared, because people then practise at their own desk with their own files. That matters more than being in a room together. Sessions are scheduled around your busy periods, and recordings are kept for people who join later."
+      "a": "Remote by default, on video with screens shared, because people then practise at their own desk with their own files. That matters more than being in a room together. Recordings are kept for people who join later."
     },
     {
       "q": "Can you train only, without the setup and workflow work?",

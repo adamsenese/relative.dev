@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "What proposals and quotes look like in most teams today",
-      "body": "The call goes well. You promise a proposal \"by tomorrow\". Tomorrow has a site visit and two staff questions in it, so the proposal is written at 9pm on Thursday by opening the last one, saving a copy and changing the names. On Monday you notice it still mentions the previous client's start date.\n\nThe delay costs more than the hour of writing. A prospect who waits five days has usually spoken to someone else. Quoting is one of the most common first workflows for the firms on our [small business page](/solutions/small-business/)."
+      "body": "The call goes well. You promise a proposal \"by tomorrow\". Tomorrow has a site visit and two staff questions in it, so the proposal is written at 9pm on Thursday by opening the last one, saving a copy and changing the names. On Monday you notice it still mentions the previous client's start date.\n\nA prospect who waits five days has usually spoken to someone else. Quoting is one of the most common first workflows for the firms on our [small business page](/solutions/small-business/)."
     },
     {
       "h2": "How the workflow runs with Claude",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "**Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nProposals and quotes are usually one of the first three workflows. The other services are on our [solutions page](/solutions/). If you run bids for a large organisation with a formal approval chain, start from [the enterprise page](/solutions/enterprise/)."
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nProposals and quotes are usually one of the first three workflows. The other services are on our [solutions page](/solutions/). If you run bids for a large organisation with a formal approval chain, start from [the enterprise page](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -75,10 +75,6 @@
     {
       "name": "Week 4: live",
       "detail": "Used on real calls, with the checklist. The owner reviews every one."
-    },
-    {
-      "name": "Ongoing: price list upkeep",
-      "detail": "One person owns the price file and replaces it when rates change."
     }
   ],
   "faq": [
@@ -88,7 +84,7 @@
     },
     {
       "q": "Will proposals all sound the same?",
-      "a": "They will share a structure, which clients find reassuring. The opening summary is written from that client's own words in your notes, so it reads as specific to them. If drafts start to feel formulaic, we vary the examples in the Project. You can always rewrite a paragraph yourself."
+      "a": "They will share a structure, which clients find reassuring. The opening summary is written from that client's own words in your notes, so it reads as specific to them. If drafts start to feel formulaic, we vary the examples in the Project."
     },
     {
       "q": "How do we keep old prices from slipping into new quotes?",

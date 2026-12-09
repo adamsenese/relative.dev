@@ -3,12 +3,12 @@
   "title": "Claude for Teams Rollout: Setup, Training, Reviews",
   "meta_description": "Plan a Claude for Teams rollout: seats, shared Projects, guardrails, role-based training and weekly reviews. A practical sequence for teams of 10 to 150.",
   "h1": "A Claude for Teams rollout that people still use in month three",
-  "eyebrow": "Claude Team plan · 10 to 150 seats",
+  "eyebrow": "Claude Team · Mid-sized teams",
   "lede": "A Claude for Teams rollout, meaning Anthropic's Claude on the Claude Team plan, fails in a familiar way: forty seats are bought, everyone logs in once, and by month three a handful of people are using it. The fix is not more enthusiasm. It is a seat order, shared Projects that exist on day one, a guide people will read, and a weekly review. Here is the sequence we use.",
   "sections": [
     {
       "h2": "What a Claude for Teams rollout looks like in most teams today",
-      "body": "An all-staff email goes out with a login link and a line about using it responsibly. People open a blank chat, ask something general, get a general answer and conclude it is a slightly better search engine. Nobody loaded the price list. Nobody said what was allowed. The licence renews and someone in finance asks what it is for.\n\nThe seats were never the hard part. This page is one of several on [how we set Claude up for teams](/solutions/)."
+      "body": "An all-staff email goes out with a login link and a line about using it responsibly. People open a blank chat, ask something general, get a general answer and conclude it is a slightly better search engine. Nobody loaded the price list. Nobody said what was allowed.\n\nThe seats were never the hard part. This page is one of several on [how we set Claude up for teams](/solutions/)."
     },
     {
       "h2": "How the rollout runs: seat order and Project names",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",
-      "body": "A single team of up to about 50 can be set up on a published package. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nSeveral teams, or more than about 50 seats, is a scoped quote after a call. See the [mid-sized companies page](/solutions/mid-sized-companies/) for both routes. If you are 500 people or more, [start with a pilot team](/solutions/enterprise/)."
+      "body": "A single team of up to about 50 can be set up on a published package. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nSeveral teams, or more than about 50 seats, is a scoped quote after a call. See the [mid-sized companies page](/solutions/mid-sized-companies/) for both routes. If you are 500 people or more, [start with a pilot team](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -51,7 +51,7 @@
   ],
   "worked_example": {
     "title": "For example: a 40-seat rollout",
-    "body": "Imagine a company with 40 office staff across operations, sales support, finance and client service.\n\n**Who gets seats first.** Ten builders: three in operations, three in client service, two in sales support, two in finance. They are chosen for volume of written work, not seniority.\n\n**Day-one Projects.** Six exist before the first login: `Ops: Vendor replies`, `Ops: Weekly summary`, `Client service: Reply drafts`, `Sales: Proposal first draft`, `Finance: Collections emails` and `Everyone: How we do things`. Each has an owner named in line one.\n\n**Wave two, week three.** Eighteen daily users join once the first four workflows have survived two weeks of real use.\n\n**Week-four review.** The team looks at which Projects were opened, by how many people, and three sample drafts from each. `Sales: Proposal first draft` is barely used because the template inside is out of date. It is fixed that afternoon. The last twelve seats go out in week five, each with a workflow attached.",
+    "body": "Imagine a company with 40 office staff across operations, sales support, finance and client service.\n\n**Who gets seats first.** Ten builders: three in operations, three in client service, two in sales support, two in finance.\n\n**Day-one Projects.** Six exist before the first login: `Ops: Vendor replies`, `Ops: Weekly summary`, `Client service: Reply drafts`, `Sales: Proposal first draft`, `Finance: Collections emails` and `Everyone: How we do things`.\n\n**Wave two, week three.** Eighteen daily users join once the first four workflows have survived two weeks of real use.\n\n**Week-four review.** The team looks at which Projects were opened, by how many people, and three sample drafts from each. `Sales: Proposal first draft` is barely used because the template inside is out of date. It is fixed that afternoon. The last twelve seats go out in week five, each with a workflow attached.",
     "note": "Illustrative example, not a client result. The numbers are scenario props."
   },
   "fit": {
@@ -84,7 +84,7 @@
   "faq": [
     {
       "q": "How many seats should we buy to start?",
-      "a": "Fewer than you think. Buy for your builders and the daily users of the first few workflows, often a quarter to a half of the eventual total, and add as each wave goes live. Check Anthropic's current minimums and billing terms for the Team plan before you order, since those change."
+      "a": "Fewer than you think. Buy for your builders and the daily users of the first few workflows, often a quarter to a half of the eventual total, and add as each wave goes live. Check Anthropic's current minimums and billing terms for the Team plan before you order."
     },
     {
       "q": "What should we put in shared Projects on day one?",

@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "What a website redesign wired into your workflows does, and what it does not",
-      "body": "Most small business sites end in a form with three boxes: name, email, message. What arrives is \"Hi, can you call me about a quote?\" Someone then spends two emails and a phone call finding out what the person wants, where they are and when they need it.\n\nA wired-in redesign moves that questioning to the form and hands the answers to the inbox workflow, where Claude (Anthropic's AI assistant) drafts a reply for a person to check. The site still has to be clear, quick on a phone and honest about what you do. That part is ordinary good web design, and we do it.\n\nWhat it does not do: answer visitors with a chatbot, promise search rankings, or replace the person who rings the customer back. It is one of the services listed on our [solutions page](/solutions/), and part of our [small business offer](/solutions/small-business/)."
+      "body": "Most small business sites end in a form with three boxes: name, email, message. What arrives is \"Hi, can you call me about a quote?\" Someone then spends two emails and a phone call finding out what the person wants, where they are and when they need it.\n\nA wired-in redesign moves that questioning to the form and hands the answers to the inbox workflow, where Claude (Anthropic's AI assistant) drafts a reply for a person to check.\n\nWhat it does not do: answer visitors with a chatbot, promise search rankings, or replace the person who rings the customer back. It is one of the services listed on our [solutions page](/solutions/), and part of our [small business offer](/solutions/small-business/)."
     },
     {
       "h2": "The busywork this takes off your team",
@@ -16,11 +16,11 @@
     },
     {
       "h2": "Guardrails: a person reviews before anything goes out",
-      "body": "No reply drafted from a web inquiry is sent without someone reading it. The visitor gets an immediate, plain confirmation that the form was received, written by you in advance; the real reply comes from a person.\n\nForms should ask only for what you need at this stage. Do not collect health details, card numbers or identity documents through a contact form. If you are in a regulated field, what the site may say and collect is a question for your own compliance adviser, and we build within the answer. A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training, keep sensitive records where they already live, and work within your compliance requirements."
+      "body": "No reply drafted from a web inquiry is sent without someone reading it.\n\nForms should ask only for what you need at this stage. Do not collect health details, card numbers or identity documents through a contact form. If you are in a regulated field, what the site may say and collect is a question for your own compliance adviser, and we build within the answer. A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training, keep sensitive records where they already live, and work within your compliance requirements."
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "**Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nThe redesign is in Full Studio only. If you need an online shop or a custom application instead of a brochure site, that is [separate development work](/development/), scoped and quoted. We also have trade-specific versions of this page for [accounting firms](/industries/accounting/website-redesign/) and [home services contractors](/industries/home-services/website-redesign/). Larger companies with a marketing team and a content system should read the [mid-sized companies page](/solutions/mid-sized-companies/) first."
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nThe redesign is in Full Studio only. If you need an online shop or a custom application instead of a brochure site, that is [separate development work](/development/), scoped and quoted. We also have trade-specific versions of this page for [accounting firms](/industries/accounting/website-redesign/) and [home services contractors](/industries/home-services/website-redesign/). Larger companies with a marketing team and a content system should read the [mid-sized companies page](/solutions/mid-sized-companies/) first."
     }
   ],
   "workflows": [
@@ -88,7 +88,7 @@
     },
     {
       "q": "Can we keep our current domain, hosting and email?",
-      "a": "Your domain and email stay exactly as they are; nothing about your addresses changes. Hosting depends on what your current site runs on. We will look in week 1 and tell you whether staying put or moving is simpler. The Care Plan covers hosting, updates and basic support if you would like us to look after it."
+      "a": "Your domain and email stay exactly as they are; nothing about your addresses changes. Hosting depends on what your current site runs on. We will look in week 1 and tell you whether staying put or moving is simpler."
     },
     {
       "q": "How long does a redesign take alongside the Claude work?",

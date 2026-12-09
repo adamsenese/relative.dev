@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "What working with an AI automation agency does, and what it does not",
-      "body": "It takes repeatable written work off desks: replies, quotes, letters, reminders, the same question answered for the fortieth time. It does not run your business on autopilot. Nothing we build sends anything without a person reading it first.\n\nWe have a view on tools. Claude (Anthropic's AI assistant) is what we set up for most firms, because in our experience its drafts need the least rewriting and a small team can learn it in an afternoon. We are not Claude-only. If you already pay for Microsoft 365 Copilot or ChatGPT, it can be wasteful to add a second subscription for the same job, and some tasks suit another model better. We choose by the job, the cost and your data rules, and tell you why.\n\nThere is a larger-company version of this service on the [AI automation agency page](/solutions/ai-automation-agency/). This one is written for owners."
+      "body": "It takes repeatable written work off desks: replies, quotes, letters, reminders, the same question answered for the fortieth time. It does not run your business on autopilot. Nothing we build sends anything without a person reading it first.\n\nWe have a view on tools. Claude (Anthropic's AI assistant) is what we set up for most firms, because in our experience its drafts need the least rewriting and a small team can learn it in an afternoon. We are not Claude-only. If you already pay for Microsoft 365 Copilot or ChatGPT, it can be wasteful to add a second subscription for the same job, and some tasks suit another model better. We choose by the job, the cost and your data rules, and tell you why."
     },
     {
       "h2": "Four ways to get this done, compared",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "**Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nChoose Foundations if you like your website and want the busywork gone. Choose Full Studio if the site is part of the problem; the [website redesign page](/solutions/website-redesign-with-ai-workflows/) explains what that adds. Everything on this page belongs to our [small business offer](/solutions/small-business/). If you are reading on behalf of a company of several hundred, go to [Claude for enterprise teams](/solutions/enterprise/) instead."
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nChoose Foundations if you like your website and want the busywork gone. Choose Full Studio if the site is part of the problem; the [website redesign page](/solutions/website-redesign-with-ai-workflows/) explains what that adds. Everything on this page belongs to our [small business offer](/solutions/small-business/) and the wider [solutions index](/solutions/). If you are reading on behalf of a company of several hundred, go to [Claude for enterprise teams](/solutions/enterprise/) instead."
     }
   ],
   "workflows": [
@@ -79,10 +79,6 @@
     {
       "name": "Weeks 5 and 6: train and review",
       "detail": "Training by role, then the first of 4 review sessions."
-    },
-    {
-      "name": "After: support",
-      "detail": "30 days of follow-up support, then the optional Care Plan."
     }
   ],
   "faq": [

@@ -16,11 +16,11 @@
     },
     {
       "h2": "What Claude drafts and what your people decide",
-      "body": "The audit also settles which model does each job. Claude is our default and the core of most builds; we choose by task, cost, data policy and the tools you already pay for, and will use another model where it fits better.\n\nDuring the audit itself Claude does clerical work: turning interview notes into rows, grouping similar tasks, drafting the summary. The scores are set by people, in the room, because only your staff know how bad a wrong answer would be.\n\nLimits worth stating. An audit measures tasks, not people; it is not a performance review and should never be used as one. Times are estimates from interviews and samples, not stopwatch data. And an audit will sometimes show that the best fix is not AI at all: a cleaner template, a shared mailbox rule, or a written procedure. Where a process has never been written down, [SOP documentation](/teams/operations/sop-documentation/) may need to come first."
+      "body": "The audit also settles which model does each job. Claude is our default and the core of most builds; we choose by task, cost, data policy and the tools you already pay for, and will use another model where it fits better.\n\nDuring the audit itself Claude does clerical work: turning interview notes into rows, grouping similar tasks, drafting the summary. The scores are set by people, in the room, because only your staff know how bad a wrong answer would be.\n\nLimits worth stating. An audit measures tasks, not people; it is not a performance review and should never be used as one. And an audit will sometimes show that the best fix is not AI at all: a cleaner template, a shared mailbox rule, or a written procedure. Where a process has never been written down, [SOP documentation](/teams/operations/sop-documentation/) may need to come first."
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "We do not sell the audit by itself, because a ranked list nobody builds from is the slide deck again. It is week 1 of both packages. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nFor a large organisation the audit is scoped to one team and becomes the basis of an [AI pilot programme](/solutions/ai-pilot-program/); see [how we work with enterprise teams](/solutions/enterprise/). Owner-led firms can read the [small business overview](/solutions/small-business/)."
+      "body": "We do not sell the audit by itself, because a ranked list nobody builds from is the slide deck again. It is week 1 of both packages. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nFor a large organisation the audit is scoped to one team and becomes the basis of an [AI pilot programme](/solutions/ai-pilot-program/); see [how we work with enterprise teams](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -61,10 +61,6 @@
   },
   "steps": [
     {
-      "name": "Before: one hour of preparation",
-      "detail": "You send a staff list with roles, the tools you use, and five or six templates or example documents."
-    },
-    {
       "name": "Days 1 and 2: interviews",
       "detail": "Thirty minutes per role. People describe last week, not an ideal week."
     },
@@ -100,7 +96,7 @@
     },
     {
       "q": "Is the free Time-Back Plan a smaller version of the audit?",
-      "a": "It is a first sketch, not an audit. We write it from your form answers and your website, without interviews, so the 10 ideas are informed guesses ranked for a business like yours. The audit replaces guesses with your real week. Many readers use the free plan to decide whether the audit is worth doing."
+      "a": "It is a first sketch, not an audit. We write it from your form answers and your website, without interviews, so the 10 ideas are informed guesses ranked for a business like yours. The audit replaces guesses with your real week."
     }
   ],
   "cta": {

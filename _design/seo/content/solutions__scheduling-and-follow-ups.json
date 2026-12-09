@@ -8,19 +8,19 @@
   "sections": [
     {
       "h2": "What scheduling and follow-ups look like in most teams today",
-      "body": "A quote goes out on Tuesday. The plan is to check in on Friday. Friday is busy. The following Wednesday you remember, feel it is now awkward, and leave it. The client, who was simply waiting to be nudged, goes with the firm that rang.\n\nFollow-ups are easy to write and hard to remember, and each one is too small to feel urgent. They are a standard part of what we set up for firms on our [small business page](/solutions/small-business/)."
+      "body": "A quote goes out on Tuesday. The plan is to check in on Friday. Friday is busy. The following Wednesday you remember, feel it is now awkward, and leave it. The client, who was simply waiting to be nudged, goes with the firm that rang.\n\nThey are a standard part of what we set up for firms on our [small business page](/solutions/small-business/)."
     },
     {
       "h2": "The five follow-ups most firms drop",
-      "body": "For each: the trigger, the timing, and what the draft says.\n\n1. **After a quote.** *Trigger:* quote sent, no reply. *Timing:* day 3 and day 10. *Draft:* a short check-in that refers to the specific job and offers to answer questions. The day-10 message asks whether timing has changed.\n2. **After a meeting.** *Trigger:* meeting ends. *Timing:* same day. *Draft:* recap of decisions, next steps with an owner and date for each.\n3. **Before an appointment.** *Trigger:* appointment in the calendar. *Timing:* two days before. *Draft:* confirmation with time, place and what to bring, plus how to reschedule.\n4. **On an unpaid invoice.** *Trigger:* invoice past due. *Timing:* day 7 and day 21. *Draft:* polite, factual, with the invoice number, amount and how to pay.\n5. **After a job.** *Trigger:* job marked complete. *Timing:* one week later. *Draft:* a thank-you, a check that all is well, and a request for a review if you ask for those.\n\nStart with one. Number 1 pays for itself soonest."
+      "body": "For each: the trigger, the timing, and what the draft says.\n\n1. **After a quote.** *Trigger:* quote sent, no reply. *Timing:* day 3 and day 10. *Draft:* a short check-in that refers to the specific job and offers to answer questions. The day-10 message asks whether timing has changed.\n2. **After a meeting.** *Trigger:* meeting ends. *Timing:* same day. *Draft:* recap of decisions, next steps with an owner and date for each.\n3. **Before an appointment.** *Trigger:* appointment in the calendar. *Timing:* two days before. *Draft:* confirmation with time, place and what to bring, plus how to reschedule.\n4. **On an unpaid invoice.** *Trigger:* invoice past due. *Timing:* day 7 and day 21. *Draft:* polite, factual, with the invoice number, amount and how to pay.\n5. **After a job.** *Trigger:* job marked complete. *Timing:* one week later. *Draft:* a thank-you, a check that all is well, and a request for a review if you ask for those.\n\nStart with one, usually the first."
     },
     {
       "h2": "What Claude drafts and what your people decide",
-      "body": "Claude (Anthropic's AI assistant) writes each message from the facts of that job and examples of how you write. It is our default for this because short messages live or die on tone; if your team already works in ChatGPT or another assistant, the same list-and-approve routine runs there. You approve every one. Nothing is sent on a timer without a person seeing it.\n\nThe rule that prevents embarrassment: **check for a reply before approving.** A follow-up is drafted from what the tracker knows. If the client rang yesterday, only you know. The morning list shows each draft beside the date of last contact so a stale one is obvious.\n\nOther limits. Invoice reminders should come from, or agree with, your accounting records; a reminder for an invoice already paid does real damage. Debt collection has rules in some places, so anything firmer than a polite reminder is for you and your adviser. And marketing messages to lists are a different thing with their own consent rules; this is one-to-one correspondence with people you are already dealing with.\n\nFor teams with a CRM, see [CRM follow-ups for sales teams](/teams/sales/crm-follow-ups/). For trades, see [missed calls and lead follow-up](/industries/home-services/missed-calls-and-lead-follow-up/)."
+      "body": "Claude (Anthropic's AI assistant) writes each message from the facts of that job and examples of how you write. It is our default for this because short messages live or die on tone; if your team already works in ChatGPT or another assistant, the same list-and-approve routine runs there. You approve every one. Nothing is sent on a timer without a person seeing it.\n\nThe rule that prevents embarrassment: **check for a reply before approving.** A follow-up is drafted from what the tracker knows. If the client rang yesterday, only you know. The morning list shows each draft beside the date of last contact so a stale one is obvious.\n\nOther limits. Invoice reminders should come from, or agree with, your accounting records; a reminder for an invoice already paid does real damage. Debt collection has rules in some places, so anything firmer than a polite reminder is for you and your adviser.\n\nFor teams with a CRM, see [CRM follow-ups for sales teams](/teams/sales/crm-follow-ups/). For trades, see [missed calls and lead follow-up](/industries/home-services/missed-calls-and-lead-follow-up/)."
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "**Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nFollow-ups are usually one of the first three workflows, often paired with [proposals and quotes](/solutions/proposal-and-quote-automation/). The full list of what we do is on the [solutions page](/solutions/). For a sales organisation with hundreds of reps, see [the enterprise page](/solutions/enterprise/)."
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nFollow-ups are usually one of the first three workflows, often paired with [proposals and quotes](/solutions/proposal-and-quote-automation/). The full list of what we do is on the [solutions page](/solutions/). For a sales organisation with hundreds of reps, see [the enterprise page](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -51,7 +51,7 @@
   ],
   "worked_example": {
     "title": "For example: a quote sent on Tuesday",
-    "body": "Consider a four-person kitchen fitting firm. On Tuesday the owner sends a quote for a full kitchen refit to a couple who want it done before a family visit in August.\n\n**Friday, day 3.** The morning list shows the quote, with \"last contact: Tuesday, quote sent\". A draft is waiting:\n\n*\"Hi Laura, I wanted to check the quote for the kitchen came through and see if you had any questions, particularly on the worktop options we talked about. Happy to talk it through by phone if that is easier. Best, Dan.\"*\n\nDan reads it, changes nothing, and approves. Thirty seconds.\n\n**The following Friday, day 10.** No reply. The second draft is on the list:\n\n*\"Hi Laura, just a quick note in case the timing has shifted. To finish before August we would need to order units by the end of the month. No pressure either way; if you have decided to wait, let me know and I will close this off.\"*\n\nBefore approving, Dan checks his phone. Laura texted on Wednesday asking about a different worktop. He deletes the draft, replies to the text, and marks the quote as in discussion. The list was right about the date and wrong about the situation, which is why he looks first.",
+    "body": "Consider a four-person kitchen fitting firm. On Tuesday the owner sends a quote for a full kitchen refit to a couple who want it done before a family visit in August.\n\n**Friday, day 3.** The morning list shows the quote, with \"last contact: Tuesday, quote sent\". A draft is waiting:\n\n*\"Hi Laura, I wanted to check the quote for the kitchen came through and see if you had any questions, particularly on the worktop options we talked about. Happy to talk it through by phone if that is easier. Best, Dan.\"*\n\nDan reads it, changes nothing, and approves. Thirty seconds.\n\n**The following Friday, day 10.** No reply. The second draft is on the list:\n\n*\"Hi Laura, just a quick note in case the timing has shifted. To finish before August we would need to order units by the end of the month.\"*\n\nBefore approving, Dan checks his phone. Laura texted on Wednesday asking about a different worktop. He deletes the draft, replies to the text, and marks the quote as in discussion. The list was right about the date and wrong about the situation, which is why he looks first.",
     "note": "Illustrative example, not a client result. The numbers are scenario props."
   },
   "fit": {
@@ -63,10 +63,6 @@
     {
       "name": "Week 1: pick one follow-up",
       "detail": "Usually quotes. You supply ten past follow-ups you were happy with."
-    },
-    {
-      "name": "Week 1: set up the tracker",
-      "detail": "A simple list of open items with dates, built from what you already keep."
     },
     {
       "name": "Week 2: drafts",
@@ -88,7 +84,7 @@
     },
     {
       "q": "Does this connect to our calendar or booking tool?",
-      "a": "Where your tools allow a connection, yes, and we check that in the first week. Where they do not, a regular export or even a simple shared list works. The follow-up only needs to know three things: who, about what, and when. Most small firms already hold that somewhere."
+      "a": "Where your tools allow a connection, yes, and we check that in the first week. Where they do not, a regular export or even a simple shared list works. The follow-up only needs to know three things: who, about what, and when."
     },
     {
       "q": "How do we stop it from nagging a client who already replied?",
@@ -96,7 +92,7 @@
     },
     {
       "q": "Can it match how each of us writes?",
-      "a": "Yes. We load a handful of real messages from each sender and write a short note on their habits: first names or surnames, how they sign off, how formal. Drafts for Dan read like Dan. If one does not, that is the kind of thing fixed in a weekly review."
+      "a": "Yes. We load a handful of real messages from each sender and write a short note on their habits: first names or surnames, how they sign off, how formal. Drafts for Dan read like Dan."
     },
     {
       "q": "What is the simplest version we could start next week?",

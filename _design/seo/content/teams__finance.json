@@ -4,11 +4,11 @@
   "meta_description": "Claude for finance teams: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
   "h1": "Claude for finance teams: the recurring work worth handing over",
   "eyebrow": "Teams · Finance",
-  "lede": "Claude for finance teams belongs around the ledger, not in it. The correspondence, explanations and commentary that surround payables, receivables and the close can be drafted from your own exports. Posting, approving and paying stay exactly where your controls put them.",
+  "lede": "Claude (Anthropic's AI assistant) for finance teams belongs around the ledger, not in it. The correspondence, explanations and commentary that surround payables, receivables and the close can be drafted from your own exports. Posting, approving and paying stay exactly where your controls put them.",
   "sections": [
     {
       "h2": "The recurring work in finance, sorted by risk",
-      "body": "Finance teams are right to be cautious, so sort the work by risk.\n\n**Hand over the first draft.** Payment reminders from the aged receivables report. Replies to vendor status queries. Variance commentary from a trial balance export. Expense policy answers. Meeting packs assembled from existing reports.\n\n**Draft, with a named checker.** Exception summaries for the controller. Board and lender commentary. Messages to customers in dispute. Anything containing a figure that leaves the team.\n\n**Keep with people.** Journal entries, coding decisions, approvals, payment release, vendor bank detail changes, estimates and judgements, and every conclusion your auditors rely on.\n\nThe first band is writing about numbers your systems already hold. Claude (Anthropic's AI assistant) should never be the source of a figure."
+      "body": "Finance teams are right to be cautious, so sort the work by risk.\n\n**Hand over the first draft.** Payment reminders from the aged receivables report. Replies to vendor status queries. Variance commentary from a trial balance export. Expense policy answers. Meeting packs assembled from existing reports.\n\n**Draft, with a named checker.** Exception summaries for the controller. Board and lender commentary. Messages to customers in dispute. Anything containing a figure that leaves the team.\n\n**Keep with people.** Journal entries, coding decisions, approvals, payment release, vendor bank detail changes, estimates and judgements, and every conclusion your auditors rely on.\n\nThe first band is writing about numbers your systems already hold. Claude should never be the source of a figure."
     },
     {
       "h2": "Controls: who approves, what is logged",

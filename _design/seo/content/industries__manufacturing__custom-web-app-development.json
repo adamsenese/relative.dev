@@ -12,7 +12,7 @@
     },
     {
       "h2": "What we build, and what we leave out of a pilot",
-      "body": "A pilot covers one process, on one line or cell, at one plant. It records the event, assigns an owner, tracks a status and shows a simple summary. It is designed for the device on the floor: large touch targets, few fields, usable with gloves on a mounted tablet.\n\nA pilot does not write to the ERP, replace your quality system, or cover a second site with its own habits. Reference data such as part numbers arrives as a scheduled file to begin with. Machine connectivity is out of scope; this is about what people record, not what equipment reports."
+      "body": "A pilot covers one process, on one line or cell, at one plant. It records the event, assigns an owner, tracks a status and shows a simple summary. It is designed for the device on the floor: large touch targets, few fields, usable with gloves on a mounted tablet.\n\nA pilot does not write to the ERP, replace your quality system, or cover a second site with its own habits. Reference data such as part numbers arrives as a scheduled file to begin with. Machine connectivity is out of scope."
     },
     {
       "h2": "Who you work with",
@@ -104,7 +104,7 @@
     },
     {
       "q": "Have you worked with large manufacturers?",
-      "a": "Adam and Dom's background includes agency and in-house work with large brands; the brands row on this page lists them. We do not describe that work or present those companies as clients of this studio. A pilot charter for your own line is the better evidence, and you can judge it before committing."
+      "a": "Adam and Dom's background includes agency and in-house work with large brands, listed in the brands row on this page. We do not describe that work or present those companies as clients of this studio. A pilot charter for your own line is the better evidence."
     }
   ],
   "cta": {

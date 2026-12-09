@@ -4,11 +4,11 @@
   "meta_description": "Client intake automation: inquiries captured, summarised and sorted, with a drafted reply and a checklist of what is missing. A person approves each step.",
   "h1": "Client intake automation, from first inquiry to ready-to-start",
   "eyebrow": "Client intake · Small business",
-  "lede": "Client intake automation covers the stretch between someone getting in touch and that person being ready to start: capturing the inquiry, summarising it, checking fit, replying, asking for documents and handing over. Claude (Anthropic's AI assistant) can draft every step. The decisions about conflicts, eligibility and price stay with a person. This page follows one inquiry from end to end and marks where those decisions fall.",
+  "lede": "Client intake automation covers the stretch between someone getting in touch and that person being ready to start: capturing the inquiry, summarising it, checking fit, replying, asking for documents and handing over. Claude (Anthropic's AI assistant) can draft every step. The decisions about conflicts, eligibility and price stay with a person.",
   "sections": [
     {
       "h2": "What client intake looks like in most teams today",
-      "body": "An inquiry arrives by web form at 9pm. It is read at 10am, between other things. Someone replies asking three questions. The answer comes two days later. A partner is asked whether the firm wants the work and answers on Friday. A list of required documents is typed from memory. By the time the client is ready to start, a fortnight has passed and four people have each held a fragment.\n\nNothing here is difficult. It is slow because it is scattered. Intake is one of the workflows indexed on our [solutions page](/solutions/)."
+      "body": "An inquiry arrives by web form at 9pm. It is read at 10am, between other things. Someone replies asking three questions. The answer comes two days later. A partner is asked whether the firm wants the work and answers on Friday. A list of required documents is typed from memory. By the time the client is ready to start, a fortnight has passed and four people have each held a fragment.\n\nIntake is one of the workflows indexed on our [solutions page](/solutions/)."
     },
     {
       "h2": "How the workflow runs: six stages, three decisions",
@@ -16,11 +16,11 @@
     },
     {
       "h2": "What Claude drafts and what your people decide",
-      "body": "Claude drafts the summary, the fit label, the reply, the checklist and the handoff note. Your people make the three decisions above and send everything.\n\nThe fit label is a sorting aid, not a verdict. It never declines anyone. A person reads every \"likely not\" before a polite no is sent, because the costliest intake mistake is turning away good work on a misreading.\n\nLimits. Conflict checks, identity verification and anti-money-laundering or eligibility screening follow your profession's rules and stay in your existing process. Intake forms should not gather more sensitive detail than this stage needs. And phone inquiries enter the workflow only once someone has typed or dictated a note.\n\nWhich model sits underneath is ours to justify. We default to Claude because intake depends on faithful summaries, and it is careful about saying what is missing. Where your form, CRM or email suite already includes an assistant you pay for, or your policy names a provider, we build on that.\n\nProfession-specific versions: [client intake for law firms](/industries/law-firms/client-intake/) and [tax season intake for accounting firms](/industries/accounting/tax-season-intake/)."
+      "body": "Claude drafts the summary, the fit label, the reply, the checklist and the handoff note. Your people make the three decisions above and send everything.\n\nThe fit label is a sorting aid, not a verdict. It never declines anyone. A person reads every \"likely not\" before a polite no is sent, because the costliest intake mistake is turning away good work on a misreading.\n\nLimits. Conflict checks, identity verification and anti-money-laundering or eligibility screening follow your profession's rules and stay in your existing process.\n\nWe default to Claude because intake depends on faithful summaries, and it is careful about saying what is missing. Where your CRM or email suite already includes an assistant you pay for, or your policy names a provider, we build on that.\n\nProfession-specific versions: [client intake for law firms](/industries/law-firms/client-intake/) and [tax season intake for accounting firms](/industries/accounting/tax-season-intake/)."
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "**Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nIntake is commonly built alongside [inbox triage](/solutions/email-inbox-triage/), because new inquiries are one of the piles. Take Full Studio if the form itself needs rebuilding. More for owner-led firms is on the [small business page](/solutions/small-business/); intake across many offices or business units is a scoped engagement, described on [the enterprise page](/solutions/enterprise/)."
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nIntake is commonly built alongside [inbox triage](/solutions/email-inbox-triage/), because new inquiries are one of the piles. More for owner-led firms is on the [small business page](/solutions/small-business/); intake across many offices or business units is a scoped engagement, described on [the enterprise page](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -51,7 +51,7 @@
   ],
   "worked_example": {
     "title": "For example: a web inquiry at 9pm",
-    "body": "Take a seven-person immigration consultancy.\n\n**9:04pm.** A web inquiry arrives: a software engineer wants help with a work visa for a job starting in ten weeks. The employer is named. He mentions a previous application that was refused.\n\n**9:05pm.** The summary is filed: \"New client. Work visa, employer-sponsored. Start date in 10 weeks: tight. Previous refusal mentioned, no details. Found us by search. Flags: deadline; prior refusal needs review. Suggested next step: consultation call this week.\" Fit label: likely fit, with a note that prior refusals are on the firm's \"senior review\" list.\n\n**8:00am.** The office manager opens the sorted inquiries. This one is at the top because of the deadline. A reply is drafted: acknowledgement, two consultation slots, the consultation fee from the fee sheet, and a request for the refusal letter and passport details page before the call.\n\n**8:10am.** She checks the fee against the sheet, removes the passport request because the firm collects identity documents through its secure portal instead, and sends.\n\n**8:12am.** She forwards the summary to the senior consultant, who decides whether to take the case after the call. The employer name goes through the firm's usual conflict check, by hand.",
+    "body": "Take a seven-person immigration consultancy.\n\n**9:04pm.** A web inquiry arrives: a software engineer wants help with a work visa for a job starting in ten weeks. The employer is named. He mentions a previous application that was refused.\n\n**9:05pm.** The summary is filed: \"New client. Work visa, employer-sponsored. Start date in 10 weeks: tight. Previous refusal mentioned, no details. Flags: deadline; prior refusal needs review. Suggested next step: consultation call this week.\" Fit label: likely fit, with a note that prior refusals are on the firm's \"senior review\" list.\n\n**8:00am.** The office manager opens the sorted inquiries. A reply is drafted: acknowledgement, two consultation slots, the consultation fee from the fee sheet, and a request for the refusal letter and passport details page before the call.\n\n**8:10am.** She checks the fee against the sheet, removes the passport request because the firm collects identity documents through its secure portal instead, and sends.\n\n**8:12am.** She forwards the summary to the senior consultant, who decides whether to take the case after the call. The employer name goes through the firm's usual conflict check, by hand.",
     "note": "Illustrative example, not a client result. The numbers are scenario props."
   },
   "fit": {
@@ -75,10 +75,6 @@
     {
       "name": "Week 4: live",
       "detail": "Used on new inquiries. Every label and reply is checked by a person."
-    },
-    {
-      "name": "Weeks 5 and 6: review",
-      "detail": "Overridden labels are examined and the criteria tightened."
     }
   ],
   "faq": [
@@ -88,11 +84,11 @@
     },
     {
       "q": "Does it replace our intake form or work with it?",
-      "a": "It works with it. A better form makes everything downstream easier, so we often suggest two or three added questions. If the form is the weak point and the site around it is dated, the Full Studio package rebuilds both. Otherwise the form stays as it is."
+      "a": "It works with it. A better form makes everything downstream easier, so we often suggest two or three added questions. If the form is the weak point and the site around it is dated, the Full Studio package rebuilds both."
     },
     {
       "q": "What about inquiries that arrive by phone?",
-      "a": "Whoever takes the call types or dictates a few lines afterwards, and that note enters the same workflow: summary, fit label, drafted follow-up, checklist. It takes a minute and means phone inquiries are no longer the ones that go missing. We do not record or transcribe calls unless you already do so lawfully."
+      "a": "Whoever takes the call types or dictates a few lines afterwards, and that note enters the same workflow: summary, fit label, drafted follow-up, checklist. It takes a minute and means phone inquiries are no longer the ones that go missing."
     },
     {
       "q": "How do we handle sensitive information in intake?",
@@ -100,7 +96,7 @@
     },
     {
       "q": "How quickly can a basic intake workflow be running?",
-      "a": "The summary and drafted reply can be in real use by about week 4 of an engagement. A do-it-yourself first version is quicker: write your six-line summary format, paste in the next inquiry and ask for the summary and a reply. You will learn in a day whether it helps."
+      "a": "The summary and drafted reply can be in real use by about week 4 of an engagement. A do-it-yourself first version is quicker: write your six-line summary format, paste in the next inquiry and ask for the summary and a reply."
     }
   ],
   "cta": {

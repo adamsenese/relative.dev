@@ -8,11 +8,11 @@
   "sections": [
     {
       "h2": "What a Claude Enterprise rollout looks like in most organisations today",
-      "body": "Two patterns are common. In the first, a central programme has spent months on vendor selection and policy, and no team is yet using the tool for daily work. In the second, licences were switched on widely, usage is thin and uneven, and security is uneasy about what is being pasted where.\n\nBoth lack the same thing: one team whose results are documented well enough to justify the next step. Our wider approach for organisations your size is on the [enterprise page](/solutions/enterprise/)."
+      "body": "In the first, a central programme has spent months on vendor selection and policy, and no team is yet using the tool for daily work. In the second, licences were switched on widely, usage is thin and uneven, and security is uneasy about what is being pasted where.\n\nBoth lack the same thing: one team whose results are documented well enough to justify the next step. Our wider approach for organisations your size is on the [enterprise page](/solutions/enterprise/); every service is on the [solutions index](/solutions/)."
     },
     {
       "h2": "The four phases, and what each must produce",
-      "body": "1. **Pilot team.** One team, three to five workflows, a named sponsor. *Produces:* a signed pilot charter and a security and legal review pack.\n2. **Proof.** Six to eight weeks of live use. *Produces:* an evidence pack with baseline and current times, quality checks, adoption by person, and incidents or near misses.\n3. **Second team.** A different function, chosen to test whether the method transfers. *Produces:* a reusable playbook and a revised guardrail set.\n4. **Department.** Rollout across a department, run increasingly by your own people. *Produces:* an internal owner, a champions network and an expansion memo for the budget holder.\n\nA phase does not start until the previous one has delivered its documents. The [enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/) lists every item, and [the pilot programme page](/solutions/ai-pilot-program/) gives the charter in full."
+      "body": "1. **Pilot team.** One team, three to five workflows, a named sponsor. *Produces:* a signed pilot charter and a security and legal review pack.\n2. **Proof.** Six to eight weeks of live use. *Produces:* an evidence pack with baseline and current times, quality checks, adoption by person, and incidents or near misses.\n3. **Second team.** A different function, chosen to test whether the method transfers. *Produces:* a reusable playbook and a revised guardrail set.\n4. **Department.** Rollout across a department, run increasingly by your own people. *Produces:* an internal owner, a champions network and an expansion memo for the budget holder.\n\nThe [enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/) lists every item, and [the pilot programme page](/solutions/ai-pilot-program/) gives the charter in full."
     },
     {
       "h2": "What Claude drafts and what your people decide",
@@ -51,11 +51,11 @@
   ],
   "worked_example": {
     "title": "For example: a 30-person pilot in a 2,000-person organisation",
-    "body": "Consider a 30-person customer operations team inside a 2,000-person organisation.\n\n**Scope.** Four workflows: drafting replies to routine account queries, summarising long case histories for handover, preparing the weekly service report, and answering staff questions from the procedures manual. Excluded: payment details, complaints under formal review, and anything flagged legal.\n\n**Gate 1, week 3.** Security and legal sign the review pack. Sign-in is configured by IT. Nothing is built on live data before this.\n\n**Gate 2, week 6.** Mid-point check with the sponsor. The service report workflow is working; case summaries need a tighter template. One workflow is paused.\n\n**Gate 3, week 10.** The evidence pack is delivered: time per task before and after from a sampled week, 40 drafts quality-checked by team leads, and use by person. Twenty-four of the 30 are using at least one workflow weekly.\n\n**The expansion memo.** Two pages for the budget holder: what was shown, what risks appeared, the recommended second team and what it would need.",
+    "body": "Consider a 30-person customer operations team inside a 2,000-person organisation.\n\n**Scope.** Four workflows: drafting replies to routine account queries, summarising long case histories for handover, preparing the weekly service report, and answering staff questions from the procedures manual. Excluded: payment details, complaints under formal review, and anything flagged legal.\n\n**Gate 1, week 3.** Security and legal sign the review pack. Nothing is built on live data before this.\n\n**Gate 2, week 6.** Mid-point check with the sponsor. The service report workflow is working; case summaries need a tighter template.\n\n**Gate 3, week 10.** The evidence pack is delivered: time per task before and after from a sampled week, 40 drafts quality-checked by team leads, and use by person. Twenty-four of the 30 are using at least one workflow weekly.\n\n**The expansion memo.** Two pages for the budget holder: what was shown, what risks appeared, the recommended second team and what it would need.",
     "note": "Illustrative example, not a client result. The numbers are scenario props."
   },
   "fit": {
-    "smb": "Not the right page. A business under 50 people does not need phases and gates; the [fixed packages](/solutions/small-business/) will serve you better.",
+    "smb": "Not the right page. A business under 50 people does not need phases and gates; the fixed packages on our small business page will serve you better.",
     "mid": "Partly. If you have 200 to 499 people and a formal security review, borrow the pilot and evidence pack and skip the rest. Not for you if you can simply start with one department on a package.",
     "large": "Written for you. It fits when a sponsor in a business unit can name a pilot team and get security and legal to a meeting. Not for you if no one is willing to stop the pilot should the evidence be weak."
   },
@@ -66,7 +66,7 @@
     },
     {
       "name": "Weeks 2 to 4: approvals",
-      "detail": "Review pack through security, legal and privacy. Timing here is set by your process, not ours."
+      "detail": "Review pack through security, legal and privacy."
     },
     {
       "name": "Weeks 4 to 6: build and train",
@@ -96,11 +96,11 @@
     },
     {
       "q": "How is a scoped engagement priced when there is no published rate?",
-      "a": "After a call, we send a written scope: team, workflows, approvals support, duration and deliverables, with a fixed fee for that scope. It is not hourly and not open-ended. Each later phase is quoted separately, so you are never committed beyond the phase you have approved."
+      "a": "After a call, we send a written scope: team, workflows, approvals support, duration and deliverables, with a fixed fee for that scope. Each later phase is quoted separately, so you are never committed beyond the phase you have approved."
     },
     {
       "q": "Can you work alongside our internal AI or digital team?",
-      "a": "Yes. Often they set the standards and tenant configuration while we do the close work with the pilot team. We document everything so your team can run phase three and four with less of us. Handing the method over is a goal of the engagement, not a risk to it."
+      "a": "Yes. Often they set the standards and tenant configuration while we do the close work with the pilot team. We document everything so your team can run phase three and four with less of us."
     }
   ],
   "cta": {

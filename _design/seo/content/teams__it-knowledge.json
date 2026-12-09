@@ -4,11 +4,11 @@
   "meta_description": "Claude for IT and knowledge management teams: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
   "h1": "Claude for IT and knowledge management teams: the recurring work worth handing over",
   "eyebrow": "Teams · IT and knowledge",
-  "lede": "Claude for IT and knowledge management teams means two jobs. One is to run the workspace well: identity, roles, ownership, offboarding. The other is to make internal knowledge findable, starting with one team's documents. This page covers both and the handover between them.",
+  "lede": "Claude (Anthropic's AI assistant) for IT and knowledge management teams means two jobs. One is to run the workspace well: identity, roles, ownership, offboarding. The other is to make internal knowledge findable, starting with one team's documents. This page covers both and the handover between them.",
   "sections": [
     {
       "h2": "The recurring work in IT and knowledge management, sorted by risk",
-      "body": "IT is both a user of Claude (Anthropic's AI assistant) and its custodian, so the sort has two halves.\n\n**As custodian, decide once and review monthly.** How people sign in. Which group grants a seat. Who may create shared Projects. Who owns each one. What happens to leavers.\n\n**As a user, hand over the first draft.** Knowledge articles from resolved tickets. How-to guides from a technician's notes. Change announcements. Summaries of long vendor documents. Answers to \"how do I\" questions from a curated set.\n\n**Draft, with an owner checking.** Policy text. Incident communications. Anything describing security controls.\n\n**Keep with people.** Access decisions. Security exceptions. Risk acceptance. What counts as the current version of a document."
+      "body": "IT is both a user of Claude and its custodian, so the sort has two halves.\n\n**As custodian, decide once and review monthly.** How people sign in. Which group grants a seat. Who may create shared Projects. Who owns each one. What happens to leavers.\n\n**As a user, hand over the first draft.** Knowledge articles from resolved tickets. How-to guides from a technician's notes. Change announcements. Summaries of long vendor documents. Answers to \"how do I\" questions from a curated set.\n\n**Draft, with an owner checking.** Policy text. Incident communications. Anything describing security controls.\n\n**Keep with people.** Access decisions. Security exceptions. Risk acceptance. What counts as the current version of a document."
     },
     {
       "h2": "Controls: who approves, what is logged",
