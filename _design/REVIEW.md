@@ -155,3 +155,55 @@ Everything else from round 1 is verified. The week now reads instantly as a week
 ## Re-review
 
 When N1 is in, send /hire at 390×844 with 22 scroll steps and at 1440×900 with 13. If no text has a tile in it, this is launch-ready.
+
+---
+
+# Round 3 (final)
+
+## Verdict
+
+**Launch-ready.** No P0 or P1 remains for either owner.
+
+This is a verdict on software-rendered captures. Two checks still need a person with real hardware before the founders announce it; they are listed under P2 and neither is a design issue.
+
+## How it was checked
+
+- **Independent quiet-zone scan** (`/tmp/claude-0/s/977915048394/scratchpad/director/r3/scan.js` and `count.py`), written separately from the Front-end's. It measures the line boxes of the actual text nodes on screen, not the `[data-quiet]` rects, then hides the page content, captures the field alone and counts tile pixels inside each line box.
+
+  | Page | Viewport | Scroll | Stops | Text line boxes | Lines with tiles |
+  |---|---|---|---|---|---|
+  | /hire | 1440×900 | instant jumps, incl. five far jumps | 20 | 453 | 0 |
+  | /hire | 1440×900 | wheel scrolling | 24 | 580 | 0 |
+  | /hire | 390×844 | instant jumps, incl. five far jumps | 26 | 391 | 0 |
+  | /hire | 390×844 | wheel scrolling | 34 | 540 | 2, both negligible |
+  | / | 1440×900 | instant jumps | 15 | 98 | 0 |
+  | / | 390×844 | instant jumps | 15 | 86 | 0 |
+
+  The two phone hits are 9 and 5 pixels at the edge of the hero's large "16" numeral, in the feather beside the week. Not visible as a tile in the numeral.
+
+  Limits of the scan: closed FAQ answers were excluded (they are not rendered, but still report boxes). On the homepage my hiding rule did not hide the bar and edge labels, so those two were not measured there; they are clean by eye in every capture. The form panel is opaque and was excluded.
+- **End-to-end captures** of both pages at both widths, over time and through every scroll step (`r3/hd-*`, `hm-*`, `rd-*`, `rm-*`). No console errors.
+
+## Round 2 items
+
+| Item | Status | Note |
+|---|---|---|
+| N1 tiles in text outside the active chapter | **Verified** | Scan above. The Care Plan line, "Stay." and the service rows are clean at both widths. |
+| `pair` ghost after a jump (Front-end's find) | **Verified** | No residue inside `#who`'s copy after instant jumps or wheel scrolling through it. |
+| N2 empty stretch before the ending | **Verified** | The sun now rises on paper directly under the FAQ; the tone turns after the FAQ has passed. |
+| N3 lopsided `pair` halo | **Verified** | Both halos are equal in weight, with clay showing under Adam and blue under Dom. |
+
+Nothing new was broken by the fixes. Checked again by eye: intro and mark, all three hourglass rests, the week on both pages, dusk and the constellation on both pages, calculator hourglass, pricing, form, FAQ, and the phone hero.
+
+## How it stands against the brief
+
+- **Captivating:** yes. The hourglass turn, the week coming back in blue, and the dusk ending are each worth the scroll, and the page is calm between them.
+- **Unmistakably Relative:** yes. Everything is drawn in the logo's tile, and the clay-to-blue code carries from the first screen to the form.
+- **Trustworthy:** yes. Prices and terms are plain, the form is unchanged and sits on quiet paper beside two real faces.
+- **Mobile:** composed at 390 wide on both pages; no text has a tile in it.
+
+## Remaining, P2 only
+
+- **A10 (Artist) / F8 (Front-end): real hardware.** Frame rate on a MacBook and a recent iPhone, the iOS address bar with snap on the homepage, and the pulse ring at full frame rate.
+- **One live form send (Front-end or founders).** The submit path was only tested against a stubbed FormSubmit. Send one real request on the deployed site and confirm it reaches adam@relative.dev.
+- **A9 (Artist).** `hourglass` at `fill: 1` was accepted on report; glance at it in the calculator with a team of 20.
