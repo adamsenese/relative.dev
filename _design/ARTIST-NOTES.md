@@ -90,6 +90,13 @@ Limits of these fixes:
 | N1 quiet limit | 6 to 16 in `lattice.js` (`uQuiet[16]`, loop bound) and `field.js` (both truncation points). Off-screen rects are skipped before upload. Checked with 16 rects on screen at 1440×900 and 390×844: every rect clear, no errors. Under software WebGL the tide ran at 52fps at 1440×900 with all 16 active (60 with none) and 60fps at 390×844; on a GPU the loop is 16 cheap iterations over about 13k texels |
 | N3 anchored `pair` | When anchored, both bodies have the same radius and Dom's is lit from the mirrored side, so the two halos are equal crescents on the outer side of each portrait at any moment, with a few clay tiles under Adam's and blue under Dom's. The free orbit (no anchors) is unchanged |
 
+## Round 2 follow-up: ghosts in quiet zones
+
+- **Quiet zones now clear the persistence history too** (`lattice.js`): inside a quiet rect the stored state is clamped to the current target every frame, so a rect that has just become quiet is empty on the next frame instead of fading out. The 48px feather still fades.
+- **Jumps snap** (`field.js`, `pair.js`): if the active stage rect, or a `pair` anchor, moves more than 12% of the viewport height in one frame (anchor link, instant scroll jump, scroll restore), that frame skips persistence, so the subject appears at its new place with no trail.
+- **Scrolling shortens the `pair` trail**: while its stage or anchors are moving, `pair` uses the normal 260ms decay instead of its 700ms orbit trail.
+- Reproduced in the lab by moving the fake portraits and the quiet text in one step (and over 500ms) at 390×844 and 1440×900: after a jump the next captured frame (60ms) has the bodies at the new position and nothing in the text; during a fast smooth move a short trail follows the bodies outside the text and is gone on settling. No console errors. Not re-run against the real /hire page.
+
 ## For the Front-end
 
 - **`turn` on entry.** If `hourglass` is shown with progress already at or above 0.65 (deep link to slide 4, or `#calc` at fixed 1), it emits `turn {side:'returned'}` once on its first frame, so a `data-say="turn"` statement never waits forever.

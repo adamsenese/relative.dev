@@ -42,7 +42,7 @@ void main(){
 export default function pair() {
   const Q = quadScene(FRAG, { uA: { value: new THREE.Vector3() }, uB: { value: new THREE.Vector3() }, uDim: { value: new THREE.Vector2(1, 1) }, uOrb: { value: new THREE.Vector2(1, 1) }, uPhase: { value: 0 }, uPitch: { value: 10 }, uCtr: { value: new THREE.Vector2() }, uUnit: { value: 100 }, uAnch: { value: 0 } });
   const TAU = Math.PI * 2, tilt = 62 * RAD;
-  let phase = Math.PI, lead = null, from = 0, to = 0, lt = 1, dimA = 1, dimB = 1, anchors = null, ak = 0;
+  let phase = Math.PI, lead = null, from = 0, to = 0, lt = 1, dimA = 1, dimB = 1, anchors = null, ak = 0, lastA = null;
   // An anchor is an Element, a rect ({left, top, width, height} or {x, y, width, height}), a centre {x, y} or [x, y]. Viewport CSS px.
   const centre = (v) => {
     if (!v) return null;
@@ -71,6 +71,7 @@ export default function pair() {
       // free: one orbit in the stage. anchored: each body circles its own anchor (a portrait), on the same orbit made small
       const ca = anchors && centre(anchors.a), cb = anchors && centre(anchors.b), on = !!(ca && cb);
       ak = f.still ? +on : damp(ak, +on, 0.2, f.dt);
+      self.moved = on && lastA ? Math.hypot(ca.x - lastA.x, ca.y - lastA.y) : 0; lastA = on ? ca : null;   // the field snaps on a jump, shortens the trail on a scroll
       const s = f.stage, U0 = Math.min(s.w / 3.05, s.h / 2.25), C0x = s.x + s.w / 2, C0y = s.y + s.h / 2;
       let U = U0, cx = C0x, cy = C0y, hx = 0, hy = 0;
       if (on) {

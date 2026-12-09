@@ -58,6 +58,7 @@ void main(){
   d *= step((cell.x + 1.0) * uPitch, uView.x + 0.5) * step((cell.y + 1.0) * uPitch, uView.y + 0.5);
   vec4 tgt = vec4(d, clamp(warm, 0.0, 1.0), clamp(cool, 0.0, 1.0), clamp(near, 0.0, 1.0));
   vec4 prev = texture2D(tPrev, gl_FragCoord.xy / uCells);
+  prev.r = min(prev.r, tgt.r + q * q);                        // quiet zones also clear the history: no ghost fades inside text
   if (tgt.r < 0.01) tgt.gba = prev.gba;                       // vanishing tiles keep their colour
   float k = tgt.r >= prev.r - 0.004 ? uRate.x : uRate.y;
   vec4 o = mix(prev, tgt, k);

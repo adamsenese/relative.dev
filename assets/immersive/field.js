@@ -111,7 +111,11 @@ function make(canvas, opt) {
     }
     if (prev) { prev.outT += dt; prev.kOut = ease.sand(clamp(prev.outT / OUT)); if (prev.outT >= OUT) prev = null; }
     // one batch of layout reads
+    const was = cur.rect;
     readRects(cur, dt); if (prev) readRects(prev, dt);
+    // an instant jump (anchor link, scroll restore) snaps the field instead of leaving a trail across the page
+    let moved = was && cur.scene ? Math.hypot(cur.rect.x - was.x, cur.rect.y - was.y) : 0;
+    let jump = cur.fromT >= 1 && moved > 0.12 * view.h;
     // up to 16 quiet rects; those wholly outside the viewport (plus the 48px feather) are dropped before upload
     const quiet = cur.quiet.slice(0, 16).map(rectOf).filter((r) => r.x < view.w + 48 && r.x + r.w > -48 && r.y < view.h + 48 && r.y + r.h > -48);
     // tweens
@@ -128,10 +132,13 @@ function make(canvas, opt) {
     if (cur.scene && cur.entered) {
       cur.t += dt; cur.sp.step(dt); renderer.setRenderTarget(lattice.begin(1));
       cur.scene.draw(renderer, info(cur, dt, isStill)); hasB = true; u.uKIn.value = cur.k; tauDown = cur.scene.tauDown || tauDown;
+      if (cur.scene.moved) { moved = Math.max(moved, cur.scene.moved); if (cur.scene.moved > 0.12 * view.h) jump = true; cur.scene.moved = 0; }
+      if (moved > 1.5) tauDown = Math.min(tauDown, 0.26);          // a long trail is for the orbit, not for scrolling
     }
     // persistence + compose
     u.uTime.value = time; u.uLevel.value = lerp(0.12, 0.38, level);
-    u.uRate.value.set(isStill ? 1 : 1 - Math.exp(-dt / 0.09), isStill ? 1 : 1 - Math.exp(-dt / tauDown));
+    const snapNow = isStill || jump;
+    u.uRate.value.set(snapNow ? 1 : 1 - Math.exp(-dt / 0.09), snapNow ? 1 : 1 - Math.exp(-dt / tauDown));
     u.uQuietN.value = quiet.length; quiet.forEach((r, i) => u.uQuiet.value[i].set(r.x, r.y, r.w, r.h));
     ptr.energy = damp(ptr.energy, 0, 0.5, dt);
     u.uPtr.value.set(ptr.x, ptr.y, ptr.has && !isStill ? 0.25 + 0.75 * ptr.energy : 0);
