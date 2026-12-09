@@ -99,3 +99,59 @@ Nothing was edited. Every issue above sits in a file one builder owns, and none 
 ## Re-review
 
 When A1–A3 and F1 are in, send the same eight captures (home and /hire, both widths, with and without `?field=off`) plus `?scene=week`, `?scene=mark` at 3s and 5s, and `?scene=tide&pulse=1`.
+
+---
+
+# Round 2
+
+Same method: home and /hire at 1440×900 and 390×844 over time and through every scroll step; `?field=off`; `?motion=reduce`; lab states for pulse, pair (anchored), dusk and sort. Captures are in `/tmp/claude-0/s/977915048394/scratchpad/director/r2/`. No console errors in any capture. Still judged from software-rendered stills: real-GPU frame rate, a real phone and a live form send remain unverified (A10, F8).
+
+## Verdict
+
+**Not launch-ready yet, by one issue: 0 P0, 2 P1 (Artist 1, Front-end 1), both halves of the same fix.**
+
+Everything else from round 1 is verified. The week now reads instantly as a week and is a real hero on /hire. The mark visibly turns. The pulse is a crisp ring. Dusk is clean on both pages. The /hire phone layout is composed. The one remaining flaw is tide tiles inside text that belongs to a chapter other than the active one, most visibly through the Care Plan price line on a phone.
+
+## Round 1 items
+
+| Item | Status | Note |
+|---|---|---|
+| A1 week reads as a week | **Verified** | Clear 5×8 on home and /hire, both widths. The lift and hover carry the depth. |
+| A2 mark depth and motion | **Verified** | Frames at 1.5s, 3s and 5s differ clearly; silhouette holds at the sway's extremes. Thickness 0.4 approved. |
+| A3 tide cut in quiet zones | **Verified** | No tiles inside any rect that is passed. See N1 for rects that are not passed. |
+| A4 pulse | **Verified** | Crisp blue ring, empty centre (`lpulse-t3000.png`). |
+| A5 pair | **Verified** | Superseded by the anchors work; see N3. |
+| A6 dusk second glow | **Verified** | Gone. |
+| A7 dusk horizon on /hire | **Verified** | Horizon row and short reflection at both widths. |
+| A8 sort entry density | **Verified** | |
+| A9 hourglass fill cap | Accepted on the Artist's report | Not captured at `fill: 1`. |
+| A10 hardware | **Open (P2)** | Needs a real machine. |
+| F1 all running text quiet | **Partly** | True for the active chapter. Fails for text of neighbouring chapters in view. See N1. |
+| F2 phone hero | **Verified** | h1, body, button, link and the whole week on the first screen. |
+| F3 Dom's portrait | **Verified** | Faces match in size and eye line. |
+| F4 `#who` layout | **Verified** | Portraits and copy in one row on desktop; label, portraits, copy on phones. |
+| F5 dusk trigger | **Verified** | FAQ leaves in daylight. See N2 for the space it cost. |
+| F6 reduced-motion hero | **Verified** | The still 5×8 with sixteen blue is as clear as the DOM week. Keep it. |
+| F7 screen 6 statement | **Verified** | |
+| F8 real-device pass | **Open (P2)** | |
+| Home week stage (addition) | **Verified** | 7-tile slabs, clear of the bar and the statement at 1440×900. |
+| `pair` anchors (addition) | **Verified, with N3** | Bodies track the portraits after scroll; reduced motion is clean. |
+
+## New items
+
+### P1
+
+- **N1 (Artist + Front-end). Tide tiles inside text outside the active chapter.** Seen on a phone through "Hosting, updates & basic support · $99/mo, billed annually" (`rm-s9.png`), through the "Stay." paragraph (`rm-s7.png`), and on desktop through "What leaves your desk" and the first service row while `#who` is active (`rd-s2.png`). Cause: quiet rects come only from the active chapter and are capped at six, but two or three chapters are often in view at once.
+  - *Artist, `lattice.js` and `field.js`:* raise the quiet-zone limit from 6 to 16 (`uQuiet[16]`, the loop bound, and wherever the list is truncated). Rects fully outside the viewport can be skipped before upload.
+  - *Front-end, `site.js`:* build the quiet list each time the active chapter or the set of visible chapters changes, from every `[data-quiet]` element in any chapter intersecting the viewport (active chapter's first), up to 16. Keep the bar and edge labels in the list.
+  - *Right:* scroll /hire top to bottom at 390 and 1440, stopping anywhere: no tile inside any line of text, label or price.
+
+### P2
+
+- **N2 (Front-end). Empty stretch before the ending on desktop.** After the last FAQ row there is most of a screen of bare paper before dusk (`rd-s8.png`). Bring the gap above `#end` down to about 168px at ≥960px while keeping the rule that the tone turns only after the FAQ has passed under the bar.
+- **N3 (Artist). Anchored `pair` halo is lopsided.** Adam's body shows as a heavy checkered crescent on the left; Dom's as a thin one on the right. It reads as intended only once it moves. Make the two crescents equal in weight at any moment (same radius, opposite phase), and let a tile or two of the clay and blue terminators show, so the colour code is visible in a still.
+- **A10, F8.** Hardware and real-device verification, including one live FormSubmit send.
+
+## Re-review
+
+When N1 is in, send /hire at 390×844 with 22 scroll steps and at 1440×900 with 13. If no text has a tile in it, this is launch-ready.
