@@ -1,91 +1,91 @@
 {
-  "slug": "/industries/accounting/",
-  "title": "AI for Accounting Firms | Relative",
-  "meta_description": "AI for accounting firms: document chasing, intake and close commentary drafted by Claude from your own exports, with staff review. Where to start.",
-  "h1": "AI for accounting firms: where the hours come back",
-  "eyebrow": "Accounting firms · All sizes",
-  "lede": "AI for accounting firms pays off in the work around the numbers: chasing documents, sorting intake, writing the note that explains the report. We set up Claude (Anthropic's AI assistant) to draft that work from your own templates and exports, with your staff reviewing everything before a client sees it.",
-  "sections": [
-    {
-      "h2": "Where the week goes in accounting firms",
-      "body": "Follow a senior through a week in February. Monday: an hour finding out which of forty clients have uploaded anything. Tuesday: two hours of reminder emails, each slightly rewritten. Wednesday: a prospect inquiry that takes three exchanges to understand. Thursday: flux commentary for six clients, typed from last month's. Friday: a junior's question that a lost memo already answers.\n\nOnly part of that needed an accountant. The rest was reading, sorting and first drafts, and it is seasonal: intake peaks January to March, close comes monthly, extensions in September and October."
-    },
-    {
-      "h2": "Client financial data: what goes into Claude and what stays put",
-      "body": "Tax software, ledgers and portals stay the system of record. Workflows use exports and document lists, on business-grade plans where data is not used for model training by default. Your confidentiality duties, the rules on tax return information and your written security plan are yours and your counsel's to interpret.\n\nWe are Claude-first because it is strong at long documents and at writing in a firm's voice. A firm deep in Microsoft 365 may sensibly keep spreadsheet tasks in Copilot, and we will say so."
-    },
-    {
-      "h2": "Guides for accounting firms",
-      "body": "**[Tax season client intake](/industries/accounting/tax-season-intake/).** Built on the tax calendar: what to prepare in November, what runs January to March, and a per-client missing-items checklist drawn from last year's documents.\n\n**[Client document requests](/industries/accounting/client-document-requests/).** A tracker layout for the spreadsheet you already have and a three-rung reminder ladder with sample wording. Most useful for monthly bookkeeping.\n\n**[A website redesign that screens inquiries](/industries/accounting/website-redesign/).** How clients choose a firm, the seven intake fields worth asking, and how to decline poor-fit work politely before a partner spends an hour on it.\n\n**[Month-end close and client reports](/industries/accounting/month-end-close-reporting/).** For CAS teams: variance commentary drafted from two exports, with a staff, manager and partner review ladder and thresholds per client.\n\n**[Rolling Claude out across a CPA firm](/industries/accounting/claude-rollout-for-cpa-firms/).** For multi-partner firms: blackout dates, a client data rule the partners sign, and different Projects for tax, CAS, audit and advisory."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "You work with Adam and Dom from the first email to the last review session. Week one we listen, weeks two to four we build, then weekly reviews, paused for your deadlines. Everything is documented and yours.\n\nNeighbouring sectors: [law firms](/industries/law-firms/), [financial advisors](/industries/financial-advisors/) and [professional services](/industries/professional-services/), or the full [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Intake and document collection",
-      "before": "Staff compare uploads with last year's file by eye and chase from memory.",
-      "after": "Each client has an expected list, a gap list and a drafted reminder.",
-      "how": "Built from document lists and your wording, reviewed by an admin."
-    },
-    {
-      "name": "Close and reporting commentary",
-      "before": "Seniors retype last month's notes with new figures.",
-      "after": "First-draft commentary with sources and confidence marks, then a fixed review ladder.",
-      "how": "One Project per client, fed by trial balance exports."
-    },
-    {
-      "name": "Inquiries and firm knowledge",
-      "before": "Partners screen vague web inquiries; juniors ask the same questions repeatedly.",
-      "after": "Inquiries arrive summarised with a drafted reply; firm memos are searchable.",
-      "how": "A structured website form, plus shared Projects holding firm guidance."
-    }
-  ],
-  "fit": {
-    "smb": "Under about fifty people: Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website, quoted to your headcount and service lines. Not for you if you want software that prepares returns.",
-    "mid": "Fifty to 500: start one service line on a package, or plan a sequenced rollout on a call. Not for you without a partner sponsor.",
-    "large": "Large firms: a scoped, quoted engagement starting with one pilot team; no standard package. See our enterprise page. Not a fit if you require a large vendor."
+ "slug": "/industries/accounting/",
+ "title": "AI for Accounting Firms | Relative",
+ "meta_description": "AI for accounting firms: document chasing, intake and close commentary drafted by Claude from your own exports, with staff review. Where to start.",
+ "h1": "AI for accounting firms: where the hours come back",
+ "eyebrow": "Accounting firms · All sizes",
+ "lede": "AI for accounting firms pays off in the work around the numbers: chasing documents, sorting intake, writing the note that explains the report. We set up Claude (Anthropic's AI assistant) to draft that work from your own templates and exports, with your staff reviewing everything before a client sees it.",
+ "sections": [
+  {
+   "h2": "Where the week goes in accounting firms",
+   "body": "Follow a senior through a week in February. Monday: an hour finding out which of forty clients have uploaded anything. Tuesday: two hours of reminder emails, each slightly rewritten. Wednesday: a prospect inquiry that takes three exchanges to understand. Thursday: flux commentary for six clients, typed from last month's. Friday: a junior's question that a lost memo already answers.\n\nOnly part of that needed an accountant. The rest was reading, sorting and first drafts, and it is seasonal: intake peaks January to March, close comes monthly, extensions in September and October."
   },
-  "steps": [
-    {
-      "name": "Ask for the free plan",
-      "detail": "Tell us about your week. Within 2 business days you receive a homepage concept and 10 ideas, the top 3 doable next week."
-    },
-    {
-      "name": "Pick the season",
-      "detail": "Choose a start that avoids January to April and the autumn deadlines."
-    },
-    {
-      "name": "Start with one team",
-      "detail": "Three workflows for one group, reviewed weekly, before anything spreads."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are accounting firms using Claude day to day?",
-      "a": "For drafting and sorting: missing-item lists, reminder emails, variance commentary, cover notes, answers from firm memos. Each has a named reviewer. It is not preparing returns or posting entries."
-    },
-    {
-      "q": "What should a firm never hand to AI?",
-      "a": "Professional judgement and sign-off. Treatment of an item, an audit conclusion, advice to a client, and the final word on whether a file is complete all stay with qualified people."
-    },
-    {
-      "q": "What does it cost for a small firm, and how are larger ones priced?",
-      "a": "There is no list price. For a small accounting firm the quote turns on headcount, the service lines involved, how many workflows you want and whether the website is part of it, and it is agreed up front with no surprise invoices. Ask for the free Time-Back Plan or a short call to get a number. Large firms get a scoped quote after a conversation, usually for a pilot team first."
-    },
-    {
-      "q": "How soon does a firm notice the difference?",
-      "a": "The first workflow is usually in use by week three or four of a package. Expect the first live cycle to feel slower while people check everything."
-    },
-    {
-      "q": "Does it work with our tax, ledger and portal software?",
-      "a": "It works beside your tax, ledger and portal software, using their exports and logs, connected where those systems allow it. Nothing is replaced."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "A homepage concept and 10 ideas for your firm, in 2 business days."
+  {
+   "h2": "Client financial data: what goes into Claude and what stays put",
+   "body": "Tax software, ledgers and portals stay the system of record. Workflows use exports and document lists, on business-grade plans where data is not used for model training by default. Your confidentiality duties, the rules on tax return information and your written security plan are yours and your counsel's to interpret.\n\nWe are Claude-first because it is strong at long documents and at writing in a firm's voice. A firm deep in Microsoft 365 may sensibly keep spreadsheet tasks in Copilot, and we will say so."
+  },
+  {
+   "h2": "Guides for accounting firms",
+   "body": "**[Tax season client intake](/industries/accounting/tax-season-intake/).** Built on the tax calendar: what to prepare in November, what runs January to March, and a per-client missing-items checklist drawn from last year's documents.\n\n**[Client document requests](/industries/accounting/client-document-requests/).** A tracker layout for the spreadsheet you already have and a three-rung reminder ladder with sample wording. Most useful for monthly bookkeeping.\n\n**[A website redesign that screens inquiries](/industries/accounting/website-redesign/).** How clients choose a firm, the seven intake fields worth asking, and how to decline poor-fit work politely before a partner spends an hour on it.\n\n**[Month-end close and client reports](/industries/accounting/month-end-close-reporting/).** For CAS teams: variance commentary drafted from two exports, with a staff, manager and partner review ladder and thresholds per client.\n\n**[Rolling Claude out across a CPA firm](/industries/accounting/claude-rollout-for-cpa-firms/).** For multi-partner firms: blackout dates, a client data rule the partners sign, and different Projects for tax, CAS, audit and advisory."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "You work with Adam and Dom from the first email to the last review session. Week one we listen, weeks two to four we build, then weekly reviews, paused for your deadlines. Everything is documented and yours.\n\nNeighboring sectors: [law firms](/industries/law-firms/), [financial advisors](/industries/financial-advisors/) and [professional services](/industries/professional-services/), or the full [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Intake and document collection",
+   "before": "Staff compare uploads with last year's file by eye and chase from memory.",
+   "after": "Each client has an expected list, a gap list and a drafted reminder.",
+   "how": "Built from document lists and your wording, reviewed by an admin."
+  },
+  {
+   "name": "Close and reporting commentary",
+   "before": "Seniors retype last month's notes with new figures.",
+   "after": "First-draft commentary with sources and confidence marks, then a fixed review ladder.",
+   "how": "One Project per client, fed by trial balance exports."
+  },
+  {
+   "name": "Inquiries and firm knowledge",
+   "before": "Partners screen vague web inquiries; juniors ask the same questions repeatedly.",
+   "after": "Inquiries arrive summarized with a drafted reply; firm memos are searchable.",
+   "how": "A structured website form, plus shared Projects holding firm guidance."
+  }
+ ],
+ "fit": {
+  "smb": "Under about fifty people: Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website, quoted to your headcount and service lines. Not for you if you want software that prepares returns.",
+  "mid": "Fifty to 500: start one service line on a package, or plan a sequenced rollout on a call. Not for you without a partner sponsor.",
+  "large": "Large firms: a scoped, quoted engagement starting with one pilot team; no standard package. See our enterprise page. Not a fit if you require a large vendor."
+ },
+ "steps": [
+  {
+   "name": "Ask for the free plan",
+   "detail": "Tell us about your week. Within 2 business days you receive a homepage concept and 10 ideas, the top 3 doable next week."
+  },
+  {
+   "name": "Pick the season",
+   "detail": "Choose a start that avoids January to April and the autumn deadlines."
+  },
+  {
+   "name": "Start with one team",
+   "detail": "Three workflows for one group, reviewed weekly, before anything spreads."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are accounting firms using Claude day to day?",
+   "a": "For drafting and sorting: missing-item lists, reminder emails, variance commentary, cover notes, answers from firm memos. Each has a named reviewer. It is not preparing returns or posting entries."
+  },
+  {
+   "q": "What should a firm never hand to AI?",
+   "a": "Professional judgment and sign-off. Treatment of an item, an audit conclusion, advice to a client, and the final word on whether a file is complete all stay with qualified people."
+  },
+  {
+   "q": "What does it cost for a small firm, and how are larger ones priced?",
+   "a": "There is no list price. For a small accounting firm the quote turns on headcount, the service lines involved, how many workflows you want and whether the website is part of it, and it is agreed up front with no surprise invoices. Ask for the free Time-Back Plan or a short call to get a number. Large firms get a scoped quote after a conversation, usually for a pilot team first."
+  },
+  {
+   "q": "How soon does a firm notice the difference?",
+   "a": "The first workflow is usually in use by week three or four of a package. Expect the first live cycle to feel slower while people check everything."
+  },
+  {
+   "q": "Does it work with our tax, ledger and portal software?",
+   "a": "It works beside your tax, ledger and portal software, using their exports and logs, connected where those systems allow it. Nothing is replaced."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "A homepage concept and 10 ideas for your firm, in 2 business days."
+ }
 }

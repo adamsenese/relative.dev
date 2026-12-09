@@ -1,87 +1,87 @@
 {
-  "slug": "/industries/insurance-agencies/",
-  "title": "AI for Independent Insurance Agencies | Relative",
-  "meta_description": "AI for independent insurance agencies: renewal summaries, questionnaires, certificate requests and the service inbox, with advice left to licensed staff.",
-  "h1": "AI for independent insurance agencies: where the hours come back",
-  "eyebrow": "Insurance agencies · Overview",
-  "lede": "AI for independent insurance agencies belongs in preparation and service work: renewal summaries, questionnaires, comparison notes, certificate requests and the service inbox. Advice stays with licensed people. The sections below show where Claude (Anthropic's AI assistant) takes work off account managers and service staff, and which guide to read.",
-  "sections": [
-    {
-      "h2": "Where the week goes in insurance agencies",
-      "body": "An agency runs on two clocks. The renewal clock counts down on every account, with commercial accounts clustering on the 1 January and 1 July dates. The service clock never stops: certificates wanted today, vehicles added, endorsements requested, billing queried.\n\nAccount managers end up processing renewals when they should be reviewing them. Service representatives open every email to find out what it is. Producers wait for comparisons. The knowledge to do it well is all there. The hours are not."
-    },
-    {
-      "h2": "Client data, errors and omissions exposure and carrier rules",
-      "body": "The discipline that protects an agency is unchanged: a licensed person reviews anything describing coverage, and the file is documented. Well-built workflows strengthen both. Nothing reaches a client unread, certificates are issued only by staff in the management system, and special wording is routed to a licence holder.\n\nAsk your E&O carrier and the carriers you represent about any guidance on AI-assisted work. Client documents are handled on a business plan where data is not used for model training by default."
-    },
-    {
-      "h2": "Guides for insurance agencies",
-      "body": "**[Renewals and remarketing](/industries/insurance-agencies/renewals-and-remarketing/).** For principals and account managers at smaller agencies. It follows the 90-60-30 day timeline and marks which steps are drafting and which are licensed advice, with a commercial package renewal worked through from summary to file note. Read it if renewals are processed and not reviewed.\n\n**[Certificates and service requests](/industries/insurance-agencies/certificates-and-service-requests/).** For service managers at agencies of 20 to 100 people. It gives a request taxonomy with the fields each type needs, and shows forty Monday emails becoming a ready-to-issue list. Read it if your team opens every message to learn what it is."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "Adam and Dom start by following real work: one renewal from 90 days to file note, or two weeks of the service inbox. Then they build, and review real drafts with your team each week. We are Claude-first here because policy forms are long and it reads long documents closely. Where your agency management system already handles a step, such as merge emails, that step stays put.\n\nRelated sectors: [real estate](/industries/real-estate/) and [financial advisors](/industries/financial-advisors/), or see the [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Renewal preparation",
-      "before": "The questionnaire goes out late and the comparison is built the night before.",
-      "after": "Summary, questionnaire and comparison note drafted on a 90-60-30 schedule.",
-      "how": "Drafted from the expiring policy and quotes. A licensed agent verifies every line."
-    },
-    {
-      "name": "Service inbox triage",
-      "before": "Everything arrives in one queue.",
-      "after": "Messages labelled by type and urgency, with claims notices first.",
-      "how": "Claude classifies against your taxonomy and marks what it is unsure of."
-    },
-    {
-      "name": "Certificate request extraction",
-      "before": "Holder details are re-keyed from a long contract.",
-      "after": "A ready-to-issue row with each field beside its source text.",
-      "how": "Staff check the row and issue the certificate themselves."
-    }
-  ],
-  "fit": {
-    "smb": "An agency of five to twenty people: Foundations, about 6 weeks, usually starting with renewals, on a quote sized to your staff and lines. Not for you if you want to remove the licensed review.",
-    "mid": "An agency of 20 to 100 with a service team: a package for that team, then a rollout scoped after a call.",
-    "large": "A large brokerage: compliance, legal and system owners first, then a scoped pilot team."
+ "slug": "/industries/insurance-agencies/",
+ "title": "AI for Independent Insurance Agencies | Relative",
+ "meta_description": "AI for independent insurance agencies: renewal summaries, questionnaires, certificate requests and the service inbox, with advice left to licensed staff.",
+ "h1": "AI for independent insurance agencies: where the hours come back",
+ "eyebrow": "Insurance agencies · Overview",
+ "lede": "AI for independent insurance agencies belongs in preparation and service work: renewal summaries, questionnaires, comparison notes, certificate requests and the service inbox. Advice stays with licensed people. The sections below show where Claude (Anthropic's AI assistant) takes work off account managers and service staff, and which guide to read.",
+ "sections": [
+  {
+   "h2": "Where the week goes in insurance agencies",
+   "body": "An agency runs on two clocks. The renewal clock counts down on every account, with commercial accounts clustering on the 1 January and 1 July dates. The service clock never stops: certificates wanted today, vehicles added, endorsements requested, billing queried.\n\nAccount managers end up processing renewals when they should be reviewing them. Service representatives open every email to find out what it is. Producers wait for comparisons. The knowledge to do it well is all there. The hours are not."
   },
-  "steps": [
-    {
-      "name": "Free plan",
-      "detail": "A homepage concept and 10 ideas for your agency, the top 3 doable next week, in 2 business days."
-    },
-    {
-      "name": "Weeks 1 to 2",
-      "detail": "We follow real files, agree who reviews what, and set up accounts and a Project."
-    },
-    {
-      "name": "Weeks 3 to 6",
-      "detail": "Workflows run on live renewals or the live inbox, with weekly review sessions."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are insurance agencies using Claude day to day?",
-      "a": "Account managers use it to summarise expiring policies, draft renewal questionnaires and prepare comparison notes for an agent to verify. Service teams use it to sort the inbox, extract certificate details and draft requests for missing information. Agents use it to turn rough notes into file notes."
-    },
-    {
-      "q": "What should an agency never hand to AI?",
-      "a": "Coverage advice, recommendations, binding, and any statement that a loss would be covered. Certificate issuance stays with staff, and requests for special wording go to a licence holder. Claims notices should reach a person immediately, without a drafted reply in between."
-    },
-    {
-      "q": "What does it cost for a small agency, and how are larger ones priced?",
-      "a": "It depends on the number of account managers and service staff, the lines you write, the workflows chosen and your management system. You get one quote, agreed before work starts; the free Time-Back Plan or a short call is how to get it. Mid-sized agencies start one team on a package. Large brokerages are scoped and quoted."
-    },
-    {
-      "q": "When does renewal prep start to feel lighter?",
-      "a": "Renewal preparation is typically in use by week three or four of a six-week engagement, and inbox triage runs in parallel with the team before it is relied on. We do not quote hours saved. You will see the effect in your own renewal calendar."
-    }
-  ],
-  "cta": {
-    "heading": "See where your agency could start",
-    "body": "Ask for a free Time-Back Plan: a homepage concept plus 10 ideas, the top 3 doable next week, within 2 business days."
+  {
+   "h2": "Client data, errors and omissions exposure and carrier rules",
+   "body": "The discipline that protects an agency is unchanged: a licensed person reviews anything describing coverage, and the file is documented. Well-built workflows strengthen both. Nothing reaches a client unread, certificates are issued only by staff in the management system, and special wording is routed to a license holder.\n\nAsk your E&O carrier and the carriers you represent about any guidance on AI-assisted work. Client documents are handled on a business plan where data is not used for model training by default."
+  },
+  {
+   "h2": "Guides for insurance agencies",
+   "body": "**[Renewals and remarketing](/industries/insurance-agencies/renewals-and-remarketing/).** For principals and account managers at smaller agencies. It follows the 90-60-30 day timeline and marks which steps are drafting and which are licensed advice, with a commercial package renewal worked through from summary to file note. Read it if renewals are processed and not reviewed.\n\n**[Certificates and service requests](/industries/insurance-agencies/certificates-and-service-requests/).** For service managers at agencies of 20 to 100 people. It gives a request taxonomy with the fields each type needs, and shows forty Monday emails becoming a ready-to-issue list. Read it if your team opens every message to learn what it is."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "Adam and Dom start by following real work: one renewal from 90 days to file note, or two weeks of the service inbox. Then they build, and review real drafts with your team each week. We are Claude-first here because policy forms are long and it reads long documents closely. Where your agency management system already handles a step, such as merge emails, that step stays put.\n\nRelated sectors: [real estate](/industries/real-estate/) and [financial advisors](/industries/financial-advisors/), or see the [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Renewal preparation",
+   "before": "The questionnaire goes out late and the comparison is built the night before.",
+   "after": "Summary, questionnaire and comparison note drafted on a 90-60-30 schedule.",
+   "how": "Drafted from the expiring policy and quotes. A licensed agent verifies every line."
+  },
+  {
+   "name": "Service inbox triage",
+   "before": "Everything arrives in one queue.",
+   "after": "Messages labeled by type and urgency, with claims notices first.",
+   "how": "Claude classifies against your taxonomy and marks what it is unsure of."
+  },
+  {
+   "name": "Certificate request extraction",
+   "before": "Holder details are re-keyed from a long contract.",
+   "after": "A ready-to-issue row with each field beside its source text.",
+   "how": "Staff check the row and issue the certificate themselves."
+  }
+ ],
+ "fit": {
+  "smb": "An agency of five to twenty people: Foundations, about 6 weeks, usually starting with renewals, on a quote sized to your staff and lines. Not for you if you want to remove the licensed review.",
+  "mid": "An agency of 20 to 100 with a service team: a package for that team, then a rollout scoped after a call.",
+  "large": "A large brokerage: compliance, legal and system owners first, then a scoped pilot team."
+ },
+ "steps": [
+  {
+   "name": "Free plan",
+   "detail": "A homepage concept and 10 ideas for your agency, the top 3 doable next week, in 2 business days."
+  },
+  {
+   "name": "Weeks 1 to 2",
+   "detail": "We follow real files, agree who reviews what, and set up accounts and a Project."
+  },
+  {
+   "name": "Weeks 3 to 6",
+   "detail": "Workflows run on live renewals or the live inbox, with weekly review sessions."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are insurance agencies using Claude day to day?",
+   "a": "Account managers use it to summarize expiring policies, draft renewal questionnaires and prepare comparison notes for an agent to verify. Service teams use it to sort the inbox, extract certificate details and draft requests for missing information. Agents use it to turn rough notes into file notes."
+  },
+  {
+   "q": "What should an agency never hand to AI?",
+   "a": "Coverage advice, recommendations, binding, and any statement that a loss would be covered. Certificate issuance stays with staff, and requests for special wording go to a license holder. Claims notices should reach a person immediately, without a drafted reply in between."
+  },
+  {
+   "q": "What does it cost for a small agency, and how are larger ones priced?",
+   "a": "It depends on the number of account managers and service staff, the lines you write, the workflows chosen and your management system. You get one quote, agreed before work starts; the free Time-Back Plan or a short call is how to get it. Mid-sized agencies start one team on a package. Large brokerages are scoped and quoted."
+  },
+  {
+   "q": "When does renewal prep start to feel lighter?",
+   "a": "Renewal preparation is typically in use by week three or four of a six-week engagement, and inbox triage runs in parallel with the team before it is relied on. We do not quote hours saved. You will see the effect in your own renewal calendar."
+  }
+ ],
+ "cta": {
+  "heading": "See where your agency could start",
+  "body": "Ask for a free Time-Back Plan: a homepage concept plus 10 ideas, the top 3 doable next week, within 2 business days."
+ }
 }

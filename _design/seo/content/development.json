@@ -1,97 +1,97 @@
 {
-  "slug": "/development/",
-  "title": "Web, Shopify and App Development Studio | Relative",
-  "meta_description": "A small development studio for Shopify stores, custom web apps and mobile apps. Two senior people, design-led, every project scoped and quoted.",
-  "h1": "Shopify stores, web apps and mobile apps, built by two senior people",
-  "eyebrow": "Development · Shopify, web, mobile",
-  "lede": "We are a small web and app development studio: Adam and Dom design and build Shopify stores, custom web apps and mobile apps. Every project is scoped and quoted. This page helps you work out which kind of build fits your problem, or whether you need one at all.",
-  "sections": [
-    {
-      "h2": "Which build fits which problem",
-      "body": "- **You sell products online and the store is holding you back.** Start with [Shopify development](/development/shopify-development/): new stores, redesigns and single features, with an honest test of whether the theme editor would do.\n- **You are leaving another ecommerce platform.** The [Shopify migration](/development/shopify-migration/) page is a seven-item checklist, from data map to first-week watch list, that you can hold any agency to.\n- **A shared spreadsheet runs a process and frightens everyone.** [Custom web app development](/development/custom-web-app-development/) walks through four options, cheapest first, before scoping a first version.\n- **Staff or customers need it on a phone.** [Mobile app development](/development/mobile-app-development/) has a four-point test for app versus mobile-friendly web page.\n- **You work in a large organisation and IT cannot reach your request.** [Internal tools](/development/internal-tools/) explains a pilot that IT can approve, adopt or retire.\n- **You are a founder with an idea and a long feature list.** [MVP development](/development/mvp-development/) gives a one-sentence method for cutting it."
-    },
-    {
-      "h2": "How a project is scoped and quoted",
-      "body": "There is no standard package for build work, because its size depends on things we cannot see from outside: screens or templates, roles, data, connected systems and the state of your content. So the sequence is fixed. You describe the problem. We ask questions. We write a scope with an exclusions list and attach one figure. A later change is priced before it is built. Design and build are done by the same two people."
-    },
-    {
-      "h2": "Who you work with",
-      "body": "Two senior people, on the first call and on every one after. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. We take few projects at a time."
-    },
-    {
-      "h2": "Builds wired into AI workflows",
-      "body": "A store or an app often sits next to an inbox. We also set up AI assistants, Anthropic's Claude by default, to sort messages and draft replies, reports and documents from your own data, with a person approving each one. Sometimes that replaces the need for a build, and we will say so. That side of the studio has typical packages; see the [AI automation agency](/solutions/ai-automation-agency/) page. For Shopify brands, the [ecommerce hub](/industries/ecommerce/) brings both together."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Shopify development by a small, design-minded studio",
-      "before": "A theme that fights every campaign.",
-      "after": "Selling pages redesigned and editable by your team.",
-      "how": "Scoped from templates, features and content."
-    },
-    {
-      "name": "Custom web apps for the process your spreadsheet can no longer hold",
-      "before": "Fourteen tabs and a warning not to sort.",
-      "after": "A few screens around one process, with roles and history.",
-      "how": "A first version, built in reviewed steps."
-    },
-    {
-      "name": "Mobile app development by the two people who will build it",
-      "before": "Twenty-two requested features.",
-      "after": "Five that matter, tested by real users.",
-      "how": "Only when a web page would not do."
-    },
-    {
-      "name": "Internal tools for the team that central IT cannot get to this year",
-      "before": "A departmental request stuck in the backlog.",
-      "after": "A pilot tool with sign-on, security review and a handover plan.",
-      "how": "Chartered with IT from the first meeting."
-    }
-  ],
-  "fit": {
-    "smb": "Small businesses and founders get a narrow first version, scoped and quoted. Not for you if a spreadsheet, a bought product or a theme setting would solve it; we will tell you.",
-    "mid": "Mid-sized teams get one process or one storefront phase at a time, each with its own quote. Not for you if you need a large retained team.",
-    "large": "Departments in large organisations get a scoped pilot with IT and security involved from the start. Not for you if the need is a multi-year platform programme."
+ "slug": "/development/",
+ "title": "Web, Shopify and App Development Studio | Relative",
+ "meta_description": "A small development studio for Shopify stores, custom web apps and mobile apps. Two senior people, design-led, every project scoped and quoted.",
+ "h1": "Shopify stores, web apps and mobile apps, built by two senior people",
+ "eyebrow": "Development · Shopify, web, mobile",
+ "lede": "We are a small web and app development studio: Adam and Dom design and build Shopify stores, custom web apps and mobile apps. Every project is scoped and quoted. This page helps you work out which kind of build fits your problem, or whether you need one at all.",
+ "sections": [
+  {
+   "h2": "Which build fits which problem",
+   "body": "- **You sell products online and the store is holding you back.** Start with [Shopify development](/development/shopify-development/): new stores, redesigns and single features, with an honest test of whether the theme editor would do.\n- **You are leaving another ecommerce platform.** The [Shopify migration](/development/shopify-migration/) page is a seven-item checklist, from data map to first-week watch list, that you can hold any agency to.\n- **A shared spreadsheet runs a process and frightens everyone.** [Custom web app development](/development/custom-web-app-development/) walks through four options, cheapest first, before scoping a first version.\n- **Staff or customers need it on a phone.** [Mobile app development](/development/mobile-app-development/) has a four-point test for app versus mobile-friendly web page.\n- **You work in a large organization and IT cannot reach your request.** [Internal tools](/development/internal-tools/) explains a pilot that IT can approve, adopt or retire.\n- **You are a founder with an idea and a long feature list.** [MVP development](/development/mvp-development/) gives a one-sentence method for cutting it."
   },
-  "steps": [
-    {
-      "name": "Tell us about the project",
-      "detail": "The short form. A few sentences on the problem is enough."
-    },
-    {
-      "name": "Questions",
-      "detail": "We reply with questions, often including whether you need a build."
-    },
-    {
-      "name": "Scope and quote",
-      "detail": "A written scope, exclusions and one figure."
-    },
-    {
-      "name": "Build in reviewed steps",
-      "detail": "Something to see every week or two, then launch and handover."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are development projects priced?",
-      "a": "Each one is scoped and quoted. We write down what will be built, what is excluded and the assumptions, then attach a single figure. We publish no price for build work because scope varies too much, and we do not estimate before understanding the problem."
-    },
-    {
-      "q": "What size of project do you take on?",
-      "a": "First versions and focused phases: a store's key templates, a web app around one process, a mobile app with a few screens, a pilot tool for one team. If a project needs a large standing team, we are the wrong choice and will say so early."
-    },
-    {
-      "q": "Do you support what you build?",
-      "a": "Every project includes a settling-in period, training and written notes. Ongoing upkeep is agreed before the build starts, either with us or handed to your own team with documentation. Accounts and hosting are set up in your organisation's name."
-    },
-    {
-      "q": "Can a build be combined with Claude workflows?",
-      "a": "Yes, and it is often the most useful combination: a store with drafted support replies behind it, or a portal alongside drafted status updates. The workflow side is offered as packages with a clear quote agreed up front for one team; the build is quoted separately."
-    }
-  ],
-  "cta": {
-    "heading": "Tell us about your project",
-    "body": "Use the short form to describe the problem. We reply with questions, then a scoped quote."
+  {
+   "h2": "How a project is scoped and quoted",
+   "body": "There is no standard package for build work, because its size depends on things we cannot see from outside: screens or templates, roles, data, connected systems and the state of your content. So the sequence is fixed. You describe the problem. We ask questions. We write a scope with an exclusions list and attach one figure. A later change is priced before it is built. Design and build are done by the same two people."
+  },
+  {
+   "h2": "Who you work with",
+   "body": "Two senior people, on the first call and on every one after. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. We take few projects at a time."
+  },
+  {
+   "h2": "Builds wired into AI workflows",
+   "body": "A store or an app often sits next to an inbox. We also set up AI assistants, Anthropic's Claude by default, to sort messages and draft replies, reports and documents from your own data, with a person approving each one. Sometimes that replaces the need for a build, and we will say so. That side of the studio has typical packages; see the [AI automation agency](/solutions/ai-automation-agency/) page. For Shopify brands, the [ecommerce hub](/industries/ecommerce/) brings both together."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Shopify development by a small, design-minded studio",
+   "before": "A theme that fights every campaign.",
+   "after": "Selling pages redesigned and editable by your team.",
+   "how": "Scoped from templates, features and content."
+  },
+  {
+   "name": "Custom web apps for the process your spreadsheet can no longer hold",
+   "before": "Fourteen tabs and a warning not to sort.",
+   "after": "A few screens around one process, with roles and history.",
+   "how": "A first version, built in reviewed steps."
+  },
+  {
+   "name": "Mobile app development by the two people who will build it",
+   "before": "Twenty-two requested features.",
+   "after": "Five that matter, tested by real users.",
+   "how": "Only when a web page would not do."
+  },
+  {
+   "name": "Internal tools for the team that central IT cannot get to this year",
+   "before": "A departmental request stuck in the backlog.",
+   "after": "A pilot tool with sign-on, security review and a handover plan.",
+   "how": "Chartered with IT from the first meeting."
+  }
+ ],
+ "fit": {
+  "smb": "Small businesses and founders get a narrow first version, scoped and quoted. Not for you if a spreadsheet, a bought product or a theme setting would solve it; we will tell you.",
+  "mid": "Mid-sized teams get one process or one storefront phase at a time, each with its own quote. Not for you if you need a large retained team.",
+  "large": "Departments in large organizations get a scoped pilot with IT and security involved from the start. Not for you if the need is a multi-year platform program."
+ },
+ "steps": [
+  {
+   "name": "Tell us about the project",
+   "detail": "The short form. A few sentences on the problem is enough."
+  },
+  {
+   "name": "Questions",
+   "detail": "We reply with questions, often including whether you need a build."
+  },
+  {
+   "name": "Scope and quote",
+   "detail": "A written scope, exclusions and one figure."
+  },
+  {
+   "name": "Build in reviewed steps",
+   "detail": "Something to see every week or two, then launch and handover."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are development projects priced?",
+   "a": "Each one is scoped and quoted. We write down what will be built, what is excluded and the assumptions, then attach a single figure. We publish no price for build work because scope varies too much, and we do not estimate before understanding the problem."
+  },
+  {
+   "q": "What size of project do you take on?",
+   "a": "First versions and focused phases: a store's key templates, a web app around one process, a mobile app with a few screens, a pilot tool for one team. If a project needs a large standing team, we are the wrong choice and will say so early."
+  },
+  {
+   "q": "Do you support what you build?",
+   "a": "Every project includes a settling-in period, training and written notes. Ongoing upkeep is agreed before the build starts, either with us or handed to your own team with documentation. Accounts and hosting are set up in your organization's name."
+  },
+  {
+   "q": "Can a build be combined with Claude workflows?",
+   "a": "Yes, and it is often the most useful combination: a store with drafted support replies behind it, or a portal alongside drafted status updates. The workflow side is offered as packages with a clear quote agreed up front for one team; the build is quoted separately."
+  }
+ ],
+ "cta": {
+  "heading": "Tell us about your project",
+  "body": "Use the short form to describe the problem. We reply with questions, then a scoped quote."
+ }
 }

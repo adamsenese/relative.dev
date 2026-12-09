@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/marketing-agencies/proposals-and-sows/",
-  "title": "AI Proposals for Agencies: Brief to Scope of Work",
-  "meta_description": "AI proposals for agencies: a client brief becomes a proposal and scope of work from your services, prices and past pitches, reviewed before it goes out.",
-  "h1": "Agency proposals and scopes of work, out the door in a day",
-  "eyebrow": "Marketing agencies · Under 30 people",
-  "lede": "AI proposals for agencies work when there is something solid to draft from. For a small agency that something is a service menu: every service you sell, with its price, what is included, and the assumptions behind it. With that written down, a client brief can become a proposal and a scope of work in a day.",
-  "sections": [
-    {
-      "h2": "Where the hours go on proposals and scopes",
-      "body": "In an agency of ten or twenty, the founder writes every proposal. The brief lands on Tuesday; the pitch is Friday; the document gets written Thursday night from the last deck that resembles it. Prices are recalled, not looked up. The scope of work is whatever the proposal implied, so six weeks in, the client is surprised that a third round of revisions costs extra.\n\nThe creative idea deserves your evening. Retyping what \"monthly social management\" includes does not. Our [marketing agencies overview](/industries/marketing-agencies/) shows how this sits beside reporting and account admin."
-    },
-    {
-      "h2": "The service menu: build it once",
-      "body": "For each thing you sell, write six lines:\n\n- **Service name**, as the client would say it\n- **What is included**, in countable terms: posts per month, rounds of revisions, meetings\n- **Price or price range**, and the unit (monthly, per project, per day)\n- **Assumptions**: what the client must supply, and by when\n- **Exclusions**: what people often expect that is not included\n- **Typical timeline**\n\nTwelve to twenty entries covers most small agencies. It takes a founder and an account lead about two sittings, and it is worth doing with or without AI."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "The idea, the strategy, and the read on what this client is really worried about. Pricing decisions, including when to discount. The pitch itself. An assistant assembles the commercial parts from your menu; the founder approves every document before it leaves."
-    },
-    {
-      "h2": "Client confidentiality and brand approvals",
-      "body": "Briefs often arrive under NDA and may describe unreleased products or campaigns. Check what each NDA says about third-party tools, and keep a list of clients whose material is excluded. Past pitches are reused as structure, never as another client's strategy or figures.\n\nWe set agencies up on business-grade plans where content is not used for model training by default. Our default is Anthropic's Claude, because it writes closer to a human register than most and takes a house style well. If your team already lives in ChatGPT or Gemini for Google Workspace, we will build the same workflow there."
-    },
-    {
-      "h2": "What it costs, and whether this fits your agency",
-      "body": "There is no price list. For an agency, the quote depends on headcount, the number of client accounts, the workflows chosen and whether your own site is redesigned. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign. **Full Studio** adds a redesign of your own website and further workflows, such as [client reporting](/industries/marketing-agencies/client-reporting/).\n\nThe general version of this workflow is described under [proposal and quote automation](/solutions/proposal-and-quote-automation/). The first step costs nothing: [ask for a Time-Back Plan](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "A service menu with prices and assumptions",
-      "before": "Prices live in the founder's head and vary with mood and memory.",
-      "after": "A written menu of every service with inclusions, price, assumptions and exclusions.",
-      "how": "We interview you and read past proposals; the assistant drafts entries for you to correct."
-    },
-    {
-      "name": "Proposal drafts from the client brief",
-      "before": "Thursday night, last quarter's deck, find and replace.",
-      "after": "A draft the next morning: the client's situation restated, recommended services from the menu, timeline and investment.",
-      "how": "Drafted from the brief and the menu in your house outline. The idea section is left for you."
-    },
-    {
-      "name": "Scopes of work with exclusions written down",
-      "before": "The scope is a paragraph, and \"revisions\" is undefined.",
-      "after": "A scope listing deliverables, quantities, rounds, client responsibilities, exclusions and what a change request costs.",
-      "how": "Generated from the accepted proposal and the menu's assumptions. An account lead checks it against what was promised in the room."
-    },
-    {
-      "name": "Follow-ups after the pitch",
-      "before": "The proposal is sent and then nobody chases, because it feels awkward.",
-      "after": "A short follow-up drafted at three and seven days, referring to something specific from the meeting.",
-      "how": "Drafted from your meeting notes. You send it from your own email."
-    }
-  ],
-  "worked_example": {
-    "title": "A brief on Tuesday, in the review queue by Wednesday",
-    "body": "A day at a 14-person agency, as a scenario and not a record.\n\n**Tuesday, 14:00.** A regional gym chain sends a two-page brief: launch three new locations, a modest budget, start next month. The founder has a twenty-minute call and jots notes.\n\n**Tuesday, 16:00.** An account lead drops the brief and notes into the proposal workflow. The draft restates the client's goal, then recommends four menu items: launch campaign concept, paid social set-up and management, local landing pages, and monthly reporting. Each carries its menu price and inclusions. A timeline is built from the menu's typical durations. The creative idea section holds a placeholder and three prompts from the call notes.\n\n**The assumptions list.** Generated alongside: the client supplies photography of each location two weeks before launch; two rounds of revisions on creative; media spend is billed separately; landing pages use the client's existing site platform.\n\n**Wednesday, 09:30.** The founder writes the idea section herself, drops one service she thinks the client is not ready for, and trims the price on reporting.\n\n**Wednesday, 11:00.** Proposal, scope of work and assumptions list are ready. If the client later asks for a fourth location, the change has a written scope to be priced against.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/marketing-agencies/proposals-and-sows/",
+ "title": "AI Proposals for Agencies: Brief to Scope of Work",
+ "meta_description": "AI proposals for agencies: a client brief becomes a proposal and scope of work from your services, prices and past pitches, reviewed before it goes out.",
+ "h1": "Agency proposals and scopes of work, out the door in a day",
+ "eyebrow": "Marketing agencies · Under 30 people",
+ "lede": "AI proposals for agencies work when there is something solid to draft from. For a small agency that something is a service menu: every service you sell, with its price, what is included, and the assumptions behind it. With that written down, a client brief can become a proposal and a scope of work in a day.",
+ "sections": [
+  {
+   "h2": "Where the hours go on proposals and scopes",
+   "body": "In an agency of ten or twenty, the founder writes every proposal. The brief lands on Tuesday; the pitch is Friday; the document gets written Thursday night from the last deck that resembles it. Prices are recalled, not looked up. The scope of work is whatever the proposal implied, so six weeks in, the client is surprised that a third round of revisions costs extra.\n\nThe creative idea deserves your evening. Retyping what \"monthly social management\" includes does not. Our [marketing agencies overview](/industries/marketing-agencies/) shows how this sits beside reporting and account admin."
   },
-  "fit": {
-    "smb": "The intended reader: an agency under 30 people where a founder writes every proposal. Foundations covers it in six weeks. Not for you if every engagement is so bespoke that no service repeats.",
-    "mid": "A fit for one new-business team inside a larger agency, starting on a package, with a wider rollout planned separately. Not for you if a pricing committee must approve each line and will not adopt a menu.",
-    "large": "A network or holding-company agency should treat this as a scoped pilot in one office, with legal and procurement involved and no published price. Not for you if client contracts bar AI tools outright."
+  {
+   "h2": "The service menu: build it once",
+   "body": "For each thing you sell, write six lines:\n\n- **Service name**, as the client would say it\n- **What is included**, in countable terms: posts per month, rounds of revisions, meetings\n- **Price or price range**, and the unit (monthly, per project, per day)\n- **Assumptions**: what the client must supply, and by when\n- **Exclusions**: what people often expect that is not included\n- **Typical timeline**\n\nTwelve to twenty entries covers most small agencies. It takes a founder and an account lead about two sittings, and it is worth doing with or without AI."
   },
-  "steps": [
-    {
-      "name": "Week 1: audit",
-      "detail": "We read your last ten proposals and scopes. You block two sittings for the menu."
-    },
-    {
-      "name": "Week 2: menu and setup",
-      "detail": "The service menu is written and approved. Accounts, house outline and excluded-client list set up."
-    },
-    {
-      "name": "Weeks 3 to 5: three workflows",
-      "detail": "Proposal, scope of work and follow-ups, each run on a live opportunity and corrected in review."
-    },
-    {
-      "name": "Week 6: training",
-      "detail": "The founder and account leads practise on a real brief."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Will our proposals lose their creative voice?",
-      "a": "They should gain it. The workflow drafts the parts that never had a voice: service descriptions, inclusions, timelines, terms. The idea and the opening argument are left open for you to write, and you now have the hours to write them properly."
-    },
-    {
-      "q": "Can it price from our rate card?",
-      "a": "Yes, in the sense that it pulls prices and units from your service menu and totals them. It does not decide what to charge. Bundling, discounts and the judgement that a client will pay more for speed stay with the founder, who sees and can change every figure before the document goes out."
-    },
-    {
-      "q": "How do we stop scope creep with better scopes?",
-      "a": "By writing down quantities and exclusions at the start. A scope that says two rounds of revisions, twelve posts a month and photography supplied by the client gives your account lead something to point to. It also needs a stated change-request process. The scope cannot enforce itself, but it makes the conversation short."
-    },
-    {
-      "q": "Is client brief information safe?",
-      "a": "Briefs are handled on a business-grade plan where content is not used to train models by default, and only your team has access. Before using any brief, check its NDA for restrictions on third-party tools. An excluded-clients list keeps sensitive accounts out by rule, not by memory."
-    },
-    {
-      "q": "Is the Foundations package right for a small agency?",
-      "a": "For most, yes. Three workflows is enough to cover proposal, scope and follow-up, and six weeks fits around client work. Choose Full Studio if your own website also needs redesigning or you want reporting included; either is quoted to your headcount and accounts before you commit. If you send fewer than one proposal a month, neither is worth it yet."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "Tell us how many proposals you write in a month and who writes them. You get a homepage concept and 10 ideas within 2 business days."
+  {
+   "h2": "What stays with your people",
+   "body": "The idea, the strategy, and the read on what this client is really worried about. Pricing decisions, including when to discount. The pitch itself. An assistant assembles the commercial parts from your menu; the founder approves every document before it leaves."
+  },
+  {
+   "h2": "Client confidentiality and brand approvals",
+   "body": "Briefs often arrive under NDA and may describe unreleased products or campaigns. Check what each NDA says about third-party tools, and keep a list of clients whose material is excluded. Past pitches are reused as structure, never as another client's strategy or figures.\n\nWe set agencies up on business-grade plans where content is not used for model training by default. Our default is Anthropic's Claude, because it writes closer to a human register than most and takes a house style well. If your team already lives in ChatGPT or Gemini for Google Workspace, we will build the same workflow there."
+  },
+  {
+   "h2": "What it costs, and whether this fits your agency",
+   "body": "There is no price list. For an agency, the quote depends on headcount, the number of client accounts, the workflows chosen and whether your own site is redesigned. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign. **Full Studio** adds a redesign of your own website and further workflows, such as [client reporting](/industries/marketing-agencies/client-reporting/).\n\nThe general version of this workflow is described under [proposal and quote automation](/solutions/proposal-and-quote-automation/). The first step costs nothing: [ask for a Time-Back Plan](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "A service menu with prices and assumptions",
+   "before": "Prices live in the founder's head and vary with mood and memory.",
+   "after": "A written menu of every service with inclusions, price, assumptions and exclusions.",
+   "how": "We interview you and read past proposals; the assistant drafts entries for you to correct."
+  },
+  {
+   "name": "Proposal drafts from the client brief",
+   "before": "Thursday night, last quarter's deck, find and replace.",
+   "after": "A draft the next morning: the client's situation restated, recommended services from the menu, timeline and investment.",
+   "how": "Drafted from the brief and the menu in your house outline. The idea section is left for you."
+  },
+  {
+   "name": "Scopes of work with exclusions written down",
+   "before": "The scope is a paragraph, and \"revisions\" is undefined.",
+   "after": "A scope listing deliverables, quantities, rounds, client responsibilities, exclusions and what a change request costs.",
+   "how": "Generated from the accepted proposal and the menu's assumptions. An account lead checks it against what was promised in the room."
+  },
+  {
+   "name": "Follow-ups after the pitch",
+   "before": "The proposal is sent and then nobody chases, because it feels awkward.",
+   "after": "A short follow-up drafted at three and seven days, referring to something specific from the meeting.",
+   "how": "Drafted from your meeting notes. You send it from your own email."
+  }
+ ],
+ "worked_example": {
+  "title": "A brief on Tuesday, in the review queue by Wednesday",
+  "body": "A day at a 14-person agency, as a scenario and not a record.\n\n**Tuesday, 14:00.** A regional gym chain sends a two-page brief: launch three new locations, a modest budget, start next month. The founder has a twenty-minute call and jots notes.\n\n**Tuesday, 16:00.** An account lead drops the brief and notes into the proposal workflow. The draft restates the client's goal, then recommends four menu items: launch campaign concept, paid social set-up and management, local landing pages, and monthly reporting. Each carries its menu price and inclusions. A timeline is built from the menu's typical durations. The creative idea section holds a placeholder and three prompts from the call notes.\n\n**The assumptions list.** Generated alongside: the client supplies photography of each location two weeks before launch; two rounds of revisions on creative; media spend is billed separately; landing pages use the client's existing site platform.\n\n**Wednesday, 09:30.** The founder writes the idea section herself, drops one service she thinks the client is not ready for, and trims the price on reporting.\n\n**Wednesday, 11:00.** Proposal, scope of work and assumptions list are ready. If the client later asks for a fourth location, the change has a written scope to be priced against.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "The intended reader: an agency under 30 people where a founder writes every proposal. Foundations covers it in six weeks. Not for you if every engagement is so bespoke that no service repeats.",
+  "mid": "A fit for one new-business team inside a larger agency, starting on a package, with a wider rollout planned separately. Not for you if a pricing committee must approve each line and will not adopt a menu.",
+  "large": "A network or holding-company agency should treat this as a scoped pilot in one office, with legal and procurement involved and no published price. Not for you if client contracts bar AI tools outright."
+ },
+ "steps": [
+  {
+   "name": "Week 1: audit",
+   "detail": "We read your last ten proposals and scopes. You block two sittings for the menu."
+  },
+  {
+   "name": "Week 2: menu and setup",
+   "detail": "The service menu is written and approved. Accounts, house outline and excluded-client list set up."
+  },
+  {
+   "name": "Weeks 3 to 5: three workflows",
+   "detail": "Proposal, scope of work and follow-ups, each run on a live opportunity and corrected in review."
+  },
+  {
+   "name": "Week 6: training",
+   "detail": "The founder and account leads practice on a real brief."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Will our proposals lose their creative voice?",
+   "a": "They should gain it. The workflow drafts the parts that never had a voice: service descriptions, inclusions, timelines, terms. The idea and the opening argument are left open for you to write, and you now have the hours to write them properly."
+  },
+  {
+   "q": "Can it price from our rate card?",
+   "a": "Yes, in the sense that it pulls prices and units from your service menu and totals them. It does not decide what to charge. Bundling, discounts and the judgment that a client will pay more for speed stay with the founder, who sees and can change every figure before the document goes out."
+  },
+  {
+   "q": "How do we stop scope creep with better scopes?",
+   "a": "By writing down quantities and exclusions at the start. A scope that says two rounds of revisions, twelve posts a month and photography supplied by the client gives your account lead something to point to. It also needs a stated change-request process. The scope cannot enforce itself, but it makes the conversation short."
+  },
+  {
+   "q": "Is client brief information safe?",
+   "a": "Briefs are handled on a business-grade plan where content is not used to train models by default, and only your team has access. Before using any brief, check its NDA for restrictions on third-party tools. An excluded-clients list keeps sensitive accounts out by rule, not by memory."
+  },
+  {
+   "q": "Is the Foundations package right for a small agency?",
+   "a": "For most, yes. Three workflows is enough to cover proposal, scope and follow-up, and six weeks fits around client work. Choose Full Studio if your own website also needs redesigning or you want reporting included; either is quoted to your headcount and accounts before you commit. If you send fewer than one proposal a month, neither is worth it yet."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "Tell us how many proposals you write in a month and who writes them. You get a homepage concept and 10 ideas within 2 business days."
+ }
 }

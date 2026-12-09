@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/higher-education/admissions-and-student-services-inboxes/",
-  "title": "AI for University Admissions and Student Services",
-  "meta_description": "AI for university admissions and student services inboxes: questions sorted, answers drafted from published policy, staff approve. Scoped as a pilot team.",
-  "h1": "Student-facing inboxes answered from published policy, by staff with time to care",
-  "eyebrow": "Higher education · Student inboxes",
-  "lede": "AI for university admissions offices and student services is safest where the answer is already public: deadlines, requirements, processes. This page is for directors of admissions, registrars and student services leads. It describes a pilot in which Claude (Anthropic's AI assistant) drafts replies only to general inquiries answerable from published policy, with anything touching an individual student's record routed to staff.",
-  "sections": [
-    {
-      "h2": "Where the hours go in student-facing inboxes",
-      "body": "The admissions inbox in the weeks before a deadline looks the same every year. Is the test optional? Can my recommender submit late? Do you accept this English qualification? What counts as residency? Each answer is on the website. Each email still needs a person to find the page and reply.\n\nStudent services has its own calendar: registration opening, add and drop deadlines, financial aid priority dates, graduation applications. Volume multiplies at exactly the moments when staff are also processing files. The questions that need care, from a worried applicant or a student in difficulty, wait in the same queue behind two hundred that needed a link."
-    },
-    {
-      "h2": "Three lanes: a sorting rule to adopt",
-      "body": "Sort every incoming message into one of three lanes before anyone drafts anything.\n\n1. **General.** The answer is in published policy and is the same for everyone. A draft may be prepared, citing the page.\n2. **Record-specific.** The answer depends on this person's application, enrolment, aid or account. No draft. It is routed to the right staff member, who answers from the system of record.\n3. **Sensitive.** Distress, a complaint, a disclosure, a safety concern or an appeal. No draft. It goes to a named person at once.\n\nWhen in doubt, a message moves down the list, never up."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Every reply is approved by a member of staff. Admissions decisions, exceptions, appeals, aid determinations and anything about an individual's status stay entirely with staff and systems of record. So does judgement about tone when a person is upset. Claude answers from published pages and says so. It does not interpret policy beyond the text."
-    },
-    {
-      "h2": "Student records, data classification and procurement",
-      "body": "The pilot is scoped so that education records are not needed. The library is public policy pages. Lane two and three messages are routed without drafting. Your registrar, privacy office and counsel decide how student records law applies to incoming email itself and which data classification covers the pilot.\n\nProcurement and IT security review take the time they take. We supply the documentation and work with the platform your institution approves: Claude by default, or another model already under an institutional agreement, since an existing agreement usually shortens review. No price is published for this work."
-    },
-    {
-      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
-      "body": "A quote reflects the inbox volume, the size of the policy library, the number of staff approving replies and the reviews your institution requires. It is fixed for the pilot and agreed after a scoping call, with a stop rule set in advance.\n\nA reasonable question is why a two-person studio. The two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nSee also the [administrative staff pilot](/industries/higher-education/administrative-staff-pilot/), [reply drafting for support teams](/teams/customer-support/reply-drafting/), [shared inbox triage](/teams/operations/shared-inbox-triage/), the [AI pilot programme](/solutions/ai-pilot-program/) and our [higher education overview](/industries/higher-education/). Small schools: the [small business route](/solutions/small-business/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Sorting inquiries by topic and urgency",
-      "before": "Messages are read in arrival order, and a distressed student waits behind routine questions.",
-      "after": "Each message is placed in a lane and tagged by topic, with sensitive items surfaced first.",
-      "how": "Claude classifies against your lane rule and topic list. Uncertain messages default to staff."
-    },
-    {
-      "name": "Drafted answers citing the published policy page",
-      "before": "Staff retype the same answers or paste from a personal document that may be out of date.",
-      "after": "A draft quotes the current published policy, links the page and waits for approval.",
-      "how": "The library is your public pages and catalogue. Drafts may use nothing else, and say when no page answers."
-    },
-    {
-      "name": "Routing record-specific questions to staff",
-      "before": "Questions about an individual file sit in the general inbox until someone recognises them.",
-      "after": "They are routed to the right queue with a one-line summary and no drafted reply.",
-      "how": "Routing follows a table you define by topic. Staff answer from the student system."
-    },
-    {
-      "name": "Weekly report on what people are asking",
-      "before": "Nobody knows which web pages are failing until the phones ring.",
-      "after": "A weekly list of top questions, questions with no published answer, and pages that confuse.",
-      "how": "Summarised by topic without personal details, for the web and policy owners."
-    }
-  ],
-  "worked_example": {
-    "title": "Example: peak week in admissions",
-    "body": "For example, picture the undergraduate admissions office of a university in the week before its main application deadline. The general inbox receives 600 messages.\n\n**Sorting.** Claude places 410 in the general lane, 160 in the record-specific lane and 30 in the sensitive lane. The 30 are at the top of a counsellor's queue within minutes.\n\n**Drafting.** Of the 410 general messages, 380 have a clear answer in the published policy library: test policy, recommendation deadlines, fee waivers, accepted qualifications. Each draft cites its page. The other 30 ask things the site does not cover, and are passed to staff with a note saying so.\n\n**Approving.** Four admissions officers review drafts in batches. They approve most as written, edit some for tone and reject a handful where the question was subtly about the applicant's own file. Those move to lane two.\n\n**Routing.** The 160 record-specific messages go to the processing team with one-line summaries. Staff answer from the application system.\n\n**Reporting.** Friday's report shows that 70 people asked whether a recommender can submit after the deadline.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/higher-education/admissions-and-student-services-inboxes/",
+ "title": "AI for University Admissions and Student Services",
+ "meta_description": "AI for university admissions and student services inboxes: questions sorted, answers drafted from published policy, staff approve. Scoped as a pilot team.",
+ "h1": "Student-facing inboxes answered from published policy, by staff with time to care",
+ "eyebrow": "Higher education · Student inboxes",
+ "lede": "AI for university admissions offices and student services is safest where the answer is already public: deadlines, requirements, processes. This page is for directors of admissions, registrars and student services leads. It describes a pilot in which Claude (Anthropic's AI assistant) drafts replies only to general inquiries answerable from published policy, with anything touching an individual student's record routed to staff.",
+ "sections": [
+  {
+   "h2": "Where the hours go in student-facing inboxes",
+   "body": "The admissions inbox in the weeks before a deadline looks the same every year. Is the test optional? Can my recommender submit late? Do you accept this English qualification? What counts as residency? Each answer is on the website. Each email still needs a person to find the page and reply.\n\nStudent services has its own calendar: registration opening, add and drop deadlines, financial aid priority dates, graduation applications. Volume multiplies at exactly the moments when staff are also processing files. The questions that need care, from a worried applicant or a student in difficulty, wait in the same queue behind two hundred that needed a link."
   },
-  "fit": {
-    "smb": "A small college or a single graduate programme with one inbox can run a lighter version. Not for you if your published policies are out of date: fix the pages first.",
-    "mid": "A mid-sized institution can pilot in one office with a short approvals path. The three-lane rule applies unchanged.",
-    "large": "This is written for you: one office, public policy only, staff approval on every reply, and the reviews your institution requires. Scoped and quoted."
+  {
+   "h2": "Three lanes: a sorting rule to adopt",
+   "body": "Sort every incoming message into one of three lanes before anyone drafts anything.\n\n1. **General.** The answer is in published policy and is the same for everyone. A draft may be prepared, citing the page.\n2. **Record-specific.** The answer depends on this person's application, enrolment, aid or account. No draft. It is routed to the right staff member, who answers from the system of record.\n3. **Sensitive.** Distress, a complaint, a disclosure, a safety concern or an appeal. No draft. It goes to a named person at once.\n\nWhen in doubt, a message moves down the list, never up."
   },
-  "steps": [
-    {
-      "name": "Weeks 1 to 3: Scope and approvals",
-      "detail": "Sponsor, office and lane rule are agreed. Documentation goes to privacy, IT security and procurement."
-    },
-    {
-      "name": "Weeks 4 to 5: Library and test set",
-      "detail": "Public pages are loaded. A hundred past general questions with correct answers form the test."
-    },
-    {
-      "name": "Weeks 6 to 7: Parallel run",
-      "detail": "Sorting and drafts run without being sent. Staff score them."
-    },
-    {
-      "name": "Weeks 8 to 14: Live through a peak",
-      "detail": "Staff approve drafted replies during one real deadline period."
-    },
-    {
-      "name": "Week 15: Report",
-      "detail": "Results against the stop rule, the weekly question reports, and a recommendation."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How do you keep student records out of the workflow?",
-      "a": "The library contains only public policy. Messages that depend on an individual's file are routed to staff without a draft, and staff answer from the system of record as now. How records law treats the incoming emails themselves is for your registrar and counsel to determine, and the pilot is configured to their ruling."
-    },
-    {
-      "q": "Does a drafted answer cite its source?",
-      "a": "Yes, always. Each draft quotes or paraphrases the published policy and links the page it came from, so the approver can check it in seconds and the recipient can read the full text. If no published page answers the question, the draft says so and the message goes to staff."
-    },
-    {
-      "q": "Who approves answers at peak volume?",
-      "a": "The same staff who answer now. Approving a sourced draft is faster than writing a reply, so the team clears general questions sooner and has time for the rest. We do not recommend automatic sending for any category during a pilot, and that choice is your institution's to make later."
-    },
-    {
-      "q": "How does this fit with procurement and IT review?",
-      "a": "It goes through them like any other service. We provide a description of scope, data flow, access and the platform's published terms, and answer security questionnaires. Timelines are yours. If an institutional agreement with an AI vendor already exists, building on it usually shortens the path."
-    },
-    {
-      "q": "How is a pilot team chosen?",
-      "a": "Look for an office with a high share of general questions, a well-maintained set of public pages, a director willing to sponsor, and a peak period inside the pilot window. Undergraduate admissions and the registrar's general inbox are common candidates."
-    }
-  ],
-  "cta": {
-    "heading": "Tell us the inbox and the deadline",
-    "body": "Use the short form to name the office and the peak period you want to be ready for. We reply with questions, then a scoped proposal."
+  {
+   "h2": "What stays with your people",
+   "body": "Every reply is approved by a member of staff. Admissions decisions, exceptions, appeals, aid determinations and anything about an individual's status stay entirely with staff and systems of record. So does judgment about tone when a person is upset. Claude answers from published pages and says so. It does not interpret policy beyond the text."
+  },
+  {
+   "h2": "Student records, data classification and procurement",
+   "body": "The pilot is scoped so that education records are not needed. The library is public policy pages. Lane two and three messages are routed without drafting. Your registrar, privacy office and counsel decide how student records law applies to incoming email itself and which data classification covers the pilot.\n\nProcurement and IT security review take the time they take. We supply the documentation and work with the platform your institution approves: Claude by default, or another model already under an institutional agreement, since an existing agreement usually shortens review. No price is published for this work."
+  },
+  {
+   "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+   "body": "A quote reflects the inbox volume, the size of the policy library, the number of staff approving replies and the reviews your institution requires. It is fixed for the pilot and agreed after a scoping call, with a stop rule set in advance.\n\nA reasonable question is why a two-person studio. The two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nSee also the [administrative staff pilot](/industries/higher-education/administrative-staff-pilot/), [reply drafting for support teams](/teams/customer-support/reply-drafting/), [shared inbox triage](/teams/operations/shared-inbox-triage/), the [AI pilot program](/solutions/ai-pilot-program/) and our [higher education overview](/industries/higher-education/). Small schools: the [small business route](/solutions/small-business/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Sorting inquiries by topic and urgency",
+   "before": "Messages are read in arrival order, and a distressed student waits behind routine questions.",
+   "after": "Each message is placed in a lane and tagged by topic, with sensitive items surfaced first.",
+   "how": "Claude classifies against your lane rule and topic list. Uncertain messages default to staff."
+  },
+  {
+   "name": "Drafted answers citing the published policy page",
+   "before": "Staff retype the same answers or paste from a personal document that may be out of date.",
+   "after": "A draft quotes the current published policy, links the page and waits for approval.",
+   "how": "The library is your public pages and catalog. Drafts may use nothing else, and say when no page answers."
+  },
+  {
+   "name": "Routing record-specific questions to staff",
+   "before": "Questions about an individual file sit in the general inbox until someone recognizes them.",
+   "after": "They are routed to the right queue with a one-line summary and no drafted reply.",
+   "how": "Routing follows a table you define by topic. Staff answer from the student system."
+  },
+  {
+   "name": "Weekly report on what people are asking",
+   "before": "Nobody knows which web pages are failing until the phones ring.",
+   "after": "A weekly list of top questions, questions with no published answer, and pages that confuse.",
+   "how": "Summarized by topic without personal details, for the web and policy owners."
+  }
+ ],
+ "worked_example": {
+  "title": "Example: peak week in admissions",
+  "body": "For example, picture the undergraduate admissions office of a university in the week before its main application deadline. The general inbox receives 600 messages.\n\n**Sorting.** Claude places 410 in the general lane, 160 in the record-specific lane and 30 in the sensitive lane. The 30 are at the top of a counsellor's queue within minutes.\n\n**Drafting.** Of the 410 general messages, 380 have a clear answer in the published policy library: test policy, recommendation deadlines, fee waivers, accepted qualifications. Each draft cites its page. The other 30 ask things the site does not cover, and are passed to staff with a note saying so.\n\n**Approving.** Four admissions officers review drafts in batches. They approve most as written, edit some for tone and reject a handful where the question was subtly about the applicant's own file. Those move to lane two.\n\n**Routing.** The 160 record-specific messages go to the processing team with one-line summaries. Staff answer from the application system.\n\n**Reporting.** Friday's report shows that 70 people asked whether a recommender can submit after the deadline.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A small college or a single graduate program with one inbox can run a lighter version. Not for you if your published policies are out of date: fix the pages first.",
+  "mid": "A mid-sized institution can pilot in one office with a short approvals path. The three-lane rule applies unchanged.",
+  "large": "This is written for you: one office, public policy only, staff approval on every reply, and the reviews your institution requires. Scoped and quoted."
+ },
+ "steps": [
+  {
+   "name": "Weeks 1 to 3: Scope and approvals",
+   "detail": "Sponsor, office and lane rule are agreed. Documentation goes to privacy, IT security and procurement."
+  },
+  {
+   "name": "Weeks 4 to 5: Library and test set",
+   "detail": "Public pages are loaded. A hundred past general questions with correct answers form the test."
+  },
+  {
+   "name": "Weeks 6 to 7: Parallel run",
+   "detail": "Sorting and drafts run without being sent. Staff score them."
+  },
+  {
+   "name": "Weeks 8 to 14: Live through a peak",
+   "detail": "Staff approve drafted replies during one real deadline period."
+  },
+  {
+   "name": "Week 15: Report",
+   "detail": "Results against the stop rule, the weekly question reports, and a recommendation."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do you keep student records out of the workflow?",
+   "a": "The library contains only public policy. Messages that depend on an individual's file are routed to staff without a draft, and staff answer from the system of record as now. How records law treats the incoming emails themselves is for your registrar and counsel to determine, and the pilot is configured to their ruling."
+  },
+  {
+   "q": "Does a drafted answer cite its source?",
+   "a": "Yes, always. Each draft quotes or paraphrases the published policy and links the page it came from, so the approver can check it in seconds and the recipient can read the full text. If no published page answers the question, the draft says so and the message goes to staff."
+  },
+  {
+   "q": "Who approves answers at peak volume?",
+   "a": "The same staff who answer now. Approving a sourced draft is faster than writing a reply, so the team clears general questions sooner and has time for the rest. We do not recommend automatic sending for any category during a pilot, and that choice is your institution's to make later."
+  },
+  {
+   "q": "How does this fit with procurement and IT review?",
+   "a": "It goes through them like any other service. We provide a description of scope, data flow, access and the platform's published terms, and answer security questionnaires. Timelines are yours. If an institutional agreement with an AI vendor already exists, building on it usually shortens the path."
+  },
+  {
+   "q": "How is a pilot team chosen?",
+   "a": "Look for an office with a high share of general questions, a well-maintained set of public pages, a director willing to sponsor, and a peak period inside the pilot window. Undergraduate admissions and the registrar's general inbox are common candidates."
+  }
+ ],
+ "cta": {
+  "heading": "Tell us the inbox and the deadline",
+  "body": "Use the short form to name the office and the peak period you want to be ready for. We reply with questions, then a scoped proposal."
+ }
 }

@@ -1,87 +1,87 @@
 {
-  "slug": "/teams/sales/",
-  "title": "Claude for Sales and Proposal Teams | Relative",
-  "meta_description": "Claude for sales and proposal teams: call recaps, CRM notes, follow-ups and RFP first drafts. Sellers keep the price, the promise and the relationship.",
-  "h1": "Claude for sales and proposal teams: the recurring work worth handing over",
-  "eyebrow": "Teams · Sales and proposals",
-  "lede": "Claude (Anthropic's AI assistant) for sales and proposal teams takes the writing that follows a conversation: the recap, the CRM note, the next touch, the first draft of an RFP answer. Sellers keep the conversation, the price and every promise made to a buyer.",
-  "sections": [
-    {
-      "h2": "The recurring work in sales, sorted by risk",
-      "body": "A slow reply loses a deal. A wrong promise costs far more. So the sort looks like this.\n\n**Hand over the first draft.** Call recaps. CRM notes in a fixed format. Follow-up emails on a cadence. Summaries of an RFP for the bid decision. Account research from public sources and your own notes.\n\n**Draft, with a named checker.** RFP and questionnaire answers from a verified library. Proposals from templates. Anything describing what your product does or what you will deliver.\n\n**Keep with people.** Pricing and discounts. Contract terms. Reference customers. Qualification. The decision to bid, and the relationship itself.\n\nThe dividing line is a commitment. Once a sentence promises something, a person owns it."
-    },
-    {
-      "h2": "Controls: who approves, what is logged",
-      "body": "Reps send from their own accounts. RFP answers come only from library entries with an owner and a verification date, and the bid manager signs the compliance matrix. Price lists can be supplied as a source, and discounts never are. A person reviews before anything goes out. Teams work on business-grade Claude plans where data is not used for model training by default, and sensitive records stay where they already live.\n\nClaude is our first choice for proposal work, since it handles long RFP documents and holds a supplied voice well. Where a CRM's built-in assistant already writes decent call notes, we leave that alone and build round it."
-    },
-    {
-      "h2": "Guides for sales teams",
-      "body": "**[RFP responses drafted from your best past answers](/teams/sales/proposals-and-rfps/).** For bid teams in larger organisations. Argues for building the answer library first, then shows a go or no-go summary, first drafts with sources and a compliance matrix check. Scoped, and piloted on live RFPs.\n\n**[Sales follow-ups written while the call is still fresh](/teams/sales/crm-follow-ups/).** For small teams with no sales operations support. A five-line call note becomes the recap email, the CRM entry and a dated next-touch draft, with a Monday list of deals that have gone quiet. Runs under a package with a clear quote agreed up front."
-    },
-    {
-      "h2": "Starting, and what it costs",
-      "body": "What a sales team pays depends on the number of sellers, the workflows chosen, your CRM and whether proposals or the website are included. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included). Large bid organisations get a scoped pilot, never a list price: see [the enterprise page](/solutions/enterprise/). After the sale, see [Claude for customer support teams](/teams/customer-support/). All functions are in the [teams index](/teams/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "After-call follow-up",
-      "before": "The recap goes out days late and the CRM says 'good call'.",
-      "after": "Recap, CRM note and next-touch draft within minutes.",
-      "how": "From the rep's note or transcript. The rep edits and sends."
-    },
-    {
-      "name": "RFP first drafts",
-      "before": "Answers copied from last quarter's bid.",
-      "after": "Drafts tied to verified library entries, with gaps listed for experts.",
-      "how": "Library owners verify. Writers tailor to the buyer."
-    },
-    {
-      "name": "Quiet-deal review",
-      "before": "Stalled deals surface at quarter end.",
-      "after": "A Monday list with the last contact and a suggested next line.",
-      "how": "From a CRM export. The manager decides what to chase."
-    }
-  ],
-  "fit": {
-    "smb": "A fit for two to ten people selling without support staff. Foundations covers follow-ups and proposals.",
-    "mid": "Good for a sales team of 10 to 40, or one answering RFPs monthly. A package covers one team.",
-    "large": "A scoped pilot with one bid team on live RFPs. The answer library is yours to keep whatever you decide."
+ "slug": "/teams/sales/",
+ "title": "Claude for Sales and Proposal Teams | Relative",
+ "meta_description": "Claude for sales and proposal teams: call recaps, CRM notes, follow-ups and RFP first drafts. Sellers keep the price, the promise and the relationship.",
+ "h1": "Claude for sales and proposal teams: the recurring work worth handing over",
+ "eyebrow": "Teams · Sales and proposals",
+ "lede": "Claude (Anthropic's AI assistant) for sales and proposal teams takes the writing that follows a conversation: the recap, the CRM note, the next touch, the first draft of an RFP answer. Sellers keep the conversation, the price and every promise made to a buyer.",
+ "sections": [
+  {
+   "h2": "The recurring work in sales, sorted by risk",
+   "body": "A slow reply loses a deal. A wrong promise costs far more. So the sort looks like this.\n\n**Hand over the first draft.** Call recaps. CRM notes in a fixed format. Follow-up emails on a cadence. Summaries of an RFP for the bid decision. Account research from public sources and your own notes.\n\n**Draft, with a named checker.** RFP and questionnaire answers from a verified library. Proposals from templates. Anything describing what your product does or what you will deliver.\n\n**Keep with people.** Pricing and discounts. Contract terms. Reference customers. Qualification. The decision to bid, and the relationship itself.\n\nThe dividing line is a commitment. Once a sentence promises something, a person owns it."
   },
-  "steps": [
-    {
-      "name": "Week 1: Collect examples",
-      "detail": "Five good recaps, a CRM export and three past proposals."
-    },
-    {
-      "name": "Week 2: Build the note format and templates",
-      "detail": "Agree what a good recap always contains."
-    },
-    {
-      "name": "Weeks 3 to 4: Live calls",
-      "detail": "Drafts on every call, reps marking edits. Then add the Monday list."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Which sales tasks suit Claude, and which do not?",
-      "a": "Recaps, CRM notes, follow-ups, RFP summaries and first drafts from an approved library suit it well. Setting a price, offering a discount, naming a reference customer or deciding whether a lead is qualified do not. Those belong to a person."
-    },
-    {
-      "q": "What should a sales manager keep control of?",
-      "a": "The rep reviews and sends everything under their own name. Product claims come from approved sources only. RFP answers carry a named reviewer. Legal still reads terms. Add one rule: where the source material does not contain the answer, the draft leaves a visible gap instead of filling it."
-    },
-    {
-      "q": "Does it work with our CRM and proposal tool?",
-      "a": "Yes. It works from call notes or transcripts and CRM exports, and produces text shaped for your CRM's fields and your proposal tool. Whether anything passes across directly depends on what those systems and your plan allow. Pasting works on day one."
-    },
-    {
-      "q": "How does a sales team start, and how is a bid organisation scoped?",
-      "a": "A small sales team starts with Foundations and follow-ups as the first workflow. A large bid team starts with a scoped pilot on two or three live RFPs, quoted after a call. The free Time-Back Plan is the first step for either."
-    }
-  ],
-  "cta": {
-    "heading": "Find the sales admin you could stop doing",
-    "body": "Get a free Time-Back Plan in 2 business days: a homepage concept and 10 ideas, the top 3 doable next week. Bid team at a larger organisation? Tell us and we will talk about a pilot."
+  {
+   "h2": "Controls: who approves, what is logged",
+   "body": "Reps send from their own accounts. RFP answers come only from library entries with an owner and a verification date, and the bid manager signs the compliance matrix. Price lists can be supplied as a source, and discounts never are. A person reviews before anything goes out. Teams work on business-grade Claude plans where data is not used for model training by default, and sensitive records stay where they already live.\n\nClaude is our first choice for proposal work, since it handles long RFP documents and holds a supplied voice well. Where a CRM's built-in assistant already writes decent call notes, we leave that alone and build round it."
+  },
+  {
+   "h2": "Guides for sales teams",
+   "body": "**[RFP responses drafted from your best past answers](/teams/sales/proposals-and-rfps/).** For bid teams in larger organizations. Argues for building the answer library first, then shows a go or no-go summary, first drafts with sources and a compliance matrix check. Scoped, and piloted on live RFPs.\n\n**[Sales follow-ups written while the call is still fresh](/teams/sales/crm-follow-ups/).** For small teams with no sales operations support. A five-line call note becomes the recap email, the CRM entry and a dated next-touch draft, with a Monday list of deals that have gone quiet. Runs under a package with a clear quote agreed up front."
+  },
+  {
+   "h2": "Starting, and what it costs",
+   "body": "What a sales team pays depends on the number of sellers, the workflows chosen, your CRM and whether proposals or the website are included. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included). Large bid organizations get a scoped pilot, never a list price: see [the enterprise page](/solutions/enterprise/). After the sale, see [Claude for customer support teams](/teams/customer-support/). All functions are in the [teams index](/teams/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "After-call follow-up",
+   "before": "The recap goes out days late and the CRM says 'good call'.",
+   "after": "Recap, CRM note and next-touch draft within minutes.",
+   "how": "From the rep's note or transcript. The rep edits and sends."
+  },
+  {
+   "name": "RFP first drafts",
+   "before": "Answers copied from last quarter's bid.",
+   "after": "Drafts tied to verified library entries, with gaps listed for experts.",
+   "how": "Library owners verify. Writers tailor to the buyer."
+  },
+  {
+   "name": "Quiet-deal review",
+   "before": "Stalled deals surface at quarter end.",
+   "after": "A Monday list with the last contact and a suggested next line.",
+   "how": "From a CRM export. The manager decides what to chase."
+  }
+ ],
+ "fit": {
+  "smb": "A fit for two to ten people selling without support staff. Foundations covers follow-ups and proposals.",
+  "mid": "Good for a sales team of 10 to 40, or one answering RFPs monthly. A package covers one team.",
+  "large": "A scoped pilot with one bid team on live RFPs. The answer library is yours to keep whatever you decide."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Collect examples",
+   "detail": "Five good recaps, a CRM export and three past proposals."
+  },
+  {
+   "name": "Week 2: Build the note format and templates",
+   "detail": "Agree what a good recap always contains."
+  },
+  {
+   "name": "Weeks 3 to 4: Live calls",
+   "detail": "Drafts on every call, reps marking edits. Then add the Monday list."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which sales tasks suit Claude, and which do not?",
+   "a": "Recaps, CRM notes, follow-ups, RFP summaries and first drafts from an approved library suit it well. Setting a price, offering a discount, naming a reference customer or deciding whether a lead is qualified do not. Those belong to a person."
+  },
+  {
+   "q": "What should a sales manager keep control of?",
+   "a": "The rep reviews and sends everything under their own name. Product claims come from approved sources only. RFP answers carry a named reviewer. Legal still reads terms. Add one rule: where the source material does not contain the answer, the draft leaves a visible gap instead of filling it."
+  },
+  {
+   "q": "Does it work with our CRM and proposal tool?",
+   "a": "Yes. It works from call notes or transcripts and CRM exports, and produces text shaped for your CRM's fields and your proposal tool. Whether anything passes across directly depends on what those systems and your plan allow. Pasting works on day one."
+  },
+  {
+   "q": "How does a sales team start, and how is a bid organization scoped?",
+   "a": "A small sales team starts with Foundations and follow-ups as the first workflow. A large bid team starts with a scoped pilot on two or three live RFPs, quoted after a call. The free Time-Back Plan is the first step for either."
+  }
+ ],
+ "cta": {
+  "heading": "Find the sales admin you could stop doing",
+  "body": "Get a free Time-Back Plan in 2 business days: a homepage concept and 10 ideas, the top 3 doable next week. Bid team at a larger organization? Tell us and we will talk about a pilot."
+ }
 }

@@ -1,111 +1,111 @@
 {
-  "slug": "/solutions/",
-  "title": "Claude Consulting Services and AI Workflows | Relative",
-  "meta_description": "Claude consulting services from a two-person studio: audits, setup, custom workflows, training and website redesigns. Browse by service, workflow or size.",
-  "h1": "What we do: hand your busywork to Claude, and stay until it sticks",
-  "eyebrow": "Solutions · Services and workflows",
-  "lede": "Relative Industries offers Claude consulting services from a two-person studio: we audit your week, set up Claude (Anthropic's AI assistant) for your team, build the workflows that return the most hours, train people on their own work and come back weekly until it sticks. This index is arranged around three questions: what do you need done, how big are you, and what industry are you in.",
-  "sections": [
-    {
-      "h2": "Services",
-      "body": "- [Claude consultant](/solutions/claude-consultant/): what the first six weeks involve, and when not to hire one.\n- [AI workflow audit](/solutions/ai-workflow-audit/): the scoring sheet we use, free to copy.\n- [Claude Projects setup](/solutions/claude-projects-setup/): which Projects to create and what goes in each.\n- [Claude Team rollout](/solutions/claude-team-rollout/): seat order, naming and the weekly review.\n- [Claude implementation for mid-sized teams](/solutions/claude-implementation-services/): who does what, department by department.\n- [Claude training for teams](/solutions/claude-training-for-teams/): session plans by role.\n- [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/): four phases and their gates.\n- [AI pilot programme](/solutions/ai-pilot-program/): the charter, with a stop rule.\n- [AI governance and guardrails](/solutions/ai-governance-guardrails/): controls staff can apply at the desk.\n- [AI change management](/solutions/ai-change-management/): champions, and what managers should say.\n- [AI automation agency](/solutions/ai-automation-agency/) and its [small business version](/solutions/ai-automation-agency-small-business/): the engagement compared with the alternatives.\n- [Website redesign](/solutions/website-redesign-with-ai-workflows/): a site that feeds your intake.\n- [Care Plan](/solutions/claude-care-plan/): small, ongoing upkeep.\n\nClaude is our default because we think it writes the best first drafts, but it is not the only thing we set up. We also work with ChatGPT and the OpenAI API, Grok (from xAI), Microsoft 365 Copilot, Google's Gemini and open-weight models, and choose by task, data policy, cost and the tools you already run. Relative is an independent studio with no affiliation to any of these companies."
-    },
-    {
-      "h2": "Workflows we set up most often",
-      "body": "- [Email and inbox triage](/solutions/email-inbox-triage/): five piles and drafted replies.\n- [Client intake](/solutions/client-intake-automation/): six stages, three human decisions.\n- [Proposals and quotes](/solutions/proposal-and-quote-automation/): notes to a priced draft.\n- [Letters and documents](/solutions/document-drafting/): three risk tiers.\n- [Scheduling and follow-ups](/solutions/scheduling-and-follow-ups/): the five firms forget.\n- [Reporting from spreadsheets](/solutions/reporting-from-spreadsheets/): exports in, a checked report out.\n- [Team playbook](/solutions/team-playbook-knowledge-base/): sourced answers to how-do-we questions."
-    },
-    {
-      "h2": "By company size",
-      "body": "[Small business](/solutions/small-business/), 1 to 49 people: a clear quote agreed up front and about six weeks. [Mid-sized companies](/solutions/mid-sized-companies/), 50 to 499: one team first, then a rollout. [Enterprise teams](/solutions/enterprise/), 500 and up: a scoped pilot. Or browse by [industry](/industries/) or by [team function](/teams/). Practical reading is under [guides](/guides/)."
-    },
-    {
-      "h2": "Packages and prices",
-      "body": "The honest answer on cost: it depends on how many people you have, how many workflows you want, which systems are involved and whether the website is in scope. A small business typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built. Claude seats are billed separately by Anthropic. Large organisations are scoped and quoted."
-    },
-    {
-      "h2": "Design and development work",
-      "body": "We also build Shopify stores, web apps and mobile apps. That work has no standard package: each project is scoped and quoted, and we will tell you when a workflow would do instead. See [development](/development/)."
-    },
-    {
-      "h2": "Brands Adam and Dom have worked with",
-      "body": "Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Workflow audits",
-      "before": "Guesses about where the week goes.",
-      "after": "A ranked list of tasks with owners and dates.",
-      "how": "Interviews and a scoring sheet."
-    },
-    {
-      "name": "Claude setup for teams",
-      "before": "A shared login and scattered prompts.",
-      "after": "Seats, shared Projects, your documents, written rules.",
-      "how": "Built in week 2 of every engagement."
-    },
-    {
-      "name": "Custom workflows",
-      "before": "Blank-page drafting.",
-      "after": "A trigger, a draft, a reviewer and a place to save it.",
-      "how": "Built with the people who will run them."
-    },
-    {
-      "name": "Training and weekly reviews",
-      "before": "A one-off webinar.",
-      "after": "Role-based sessions, then a standing review.",
-      "how": "On your team's real work."
-    },
-    {
-      "name": "Website redesigns",
-      "before": "A three-box contact form.",
-      "after": "A site that sorts and summarises inquiries.",
-      "how": "Included in Full Studio."
-    }
-  ],
-  "fit": {
-    "smb": "Up to 49 people: a typical package, starting with the free Time-Back Plan. Not for you if you work alone and admin is light.",
-    "mid": "50 to 499 people: one team on a package, then a scoped rollout. Not for you if no one can own it internally.",
-    "large": "500 or more: a scoped engagement that begins with a pilot team. Not for you if you need a large consulting bench."
+ "slug": "/solutions/",
+ "title": "Claude Consulting Services and AI Workflows | Relative",
+ "meta_description": "Claude consulting services from a two-person studio: audits, setup, custom workflows, training and website redesigns. Browse by service, workflow or size.",
+ "h1": "What we do: hand your busywork to Claude, and stay until it sticks",
+ "eyebrow": "Solutions · Services and workflows",
+ "lede": "Relative Industries offers Claude consulting services from a two-person studio: we audit your week, set up Claude (Anthropic's AI assistant) for your team, build the workflows that return the most hours, train people on their own work and come back weekly until it sticks. This index is arranged around three questions: what do you need done, how big are you, and what industry are you in.",
+ "sections": [
+  {
+   "h2": "Services",
+   "body": "- [Claude consultant](/solutions/claude-consultant/): what the first six weeks involve, and when not to hire one.\n- [AI workflow audit](/solutions/ai-workflow-audit/): the scoring sheet we use, free to copy.\n- [Claude Projects setup](/solutions/claude-projects-setup/): which Projects to create and what goes in each.\n- [Claude Team rollout](/solutions/claude-team-rollout/): seat order, naming and the weekly review.\n- [Claude implementation for mid-sized teams](/solutions/claude-implementation-services/): who does what, department by department.\n- [Claude training for teams](/solutions/claude-training-for-teams/): session plans by role.\n- [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/): four phases and their gates.\n- [AI pilot program](/solutions/ai-pilot-program/): the charter, with a stop rule.\n- [AI governance and guardrails](/solutions/ai-governance-guardrails/): controls staff can apply at the desk.\n- [AI change management](/solutions/ai-change-management/): champions, and what managers should say.\n- [AI automation agency](/solutions/ai-automation-agency/) and its [small business version](/solutions/ai-automation-agency-small-business/): the engagement compared with the alternatives.\n- [Website redesign](/solutions/website-redesign-with-ai-workflows/): a site that feeds your intake.\n- [Care Plan](/solutions/claude-care-plan/): small, ongoing upkeep.\n\nClaude is our default because we think it writes the best first drafts, but it is not the only thing we set up. We also work with ChatGPT and the OpenAI API, Grok (from xAI), Microsoft 365 Copilot, Google's Gemini and open-weight models, and choose by task, data policy, cost and the tools you already run. Relative is an independent studio with no affiliation to any of these companies."
   },
-  "steps": [
-    {
-      "name": "Ask for the free plan",
-      "detail": "A short form. A homepage concept and 10 ideas arrive within 2 business days."
-    },
-    {
-      "name": "Listen",
-      "detail": "Week 1: we audit a real week."
-    },
-    {
-      "name": "Build",
-      "detail": "Setup and workflows, with your team."
-    },
-    {
-      "name": "Stay",
-      "detail": "Weekly reviews until it is routine."
-    }
-  ],
-  "faq": [
-    {
-      "q": "What does Relative Industries do?",
-      "a": "We help organisations hand busywork to Claude, Anthropic's AI assistant: audits, setup, custom workflows, training and weekly reviews. We also redesign websites and build Shopify stores, web apps and mobile apps. The studio is two people, Adam and Dom, and you work with both."
-    },
-    {
-      "q": "What does it cost?",
-      "a": "That depends on scope: how many people you have, how many workflows you want, which systems are involved and whether the website is in scope. We give a small business a clear quote, agreed up front, after the free Time-Back Plan or a short call. Large organisations and all development work are scoped and quoted, with no published price."
-    },
-    {
-      "q": "Do you work with large organisations?",
-      "a": "Yes, through a scoped engagement that starts with one pilot team and a written charter. The enterprise page explains what a pilot includes and how it is quoted."
-    },
-    {
-      "q": "What is the free Time-Back Plan?",
-      "a": "A personalised plan we write for any business that asks: a first concept for your homepage and 10 ideas for getting hours back, with the top 3 you could run next week. It arrives within 2 business days and needs no call."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "A homepage concept and 10 ideas, the top 3 doable next week. Within 2 business days."
+  {
+   "h2": "Workflows we set up most often",
+   "body": "- [Email and inbox triage](/solutions/email-inbox-triage/): five piles and drafted replies.\n- [Client intake](/solutions/client-intake-automation/): six stages, three human decisions.\n- [Proposals and quotes](/solutions/proposal-and-quote-automation/): notes to a priced draft.\n- [Letters and documents](/solutions/document-drafting/): three risk tiers.\n- [Scheduling and follow-ups](/solutions/scheduling-and-follow-ups/): the five firms forget.\n- [Reporting from spreadsheets](/solutions/reporting-from-spreadsheets/): exports in, a checked report out.\n- [Team playbook](/solutions/team-playbook-knowledge-base/): sourced answers to how-do-we questions."
+  },
+  {
+   "h2": "By company size",
+   "body": "[Small business](/solutions/small-business/), 1 to 49 people: a clear quote agreed up front and about six weeks. [Mid-sized companies](/solutions/mid-sized-companies/), 50 to 499: one team first, then a rollout. [Enterprise teams](/solutions/enterprise/), 500 and up: a scoped pilot. Or browse by [industry](/industries/) or by [team function](/teams/). Practical reading is under [guides](/guides/)."
+  },
+  {
+   "h2": "Packages and prices",
+   "body": "The honest answer on cost: it depends on how many people you have, how many workflows you want, which systems are involved and whether the website is in scope. A small business typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built. Claude seats are billed separately by Anthropic. Large organizations are scoped and quoted."
+  },
+  {
+   "h2": "Design and development work",
+   "body": "We also build Shopify stores, web apps and mobile apps. That work has no standard package: each project is scoped and quoted, and we will tell you when a workflow would do instead. See [development](/development/)."
+  },
+  {
+   "h2": "Brands Adam and Dom have worked with",
+   "body": "Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Workflow audits",
+   "before": "Guesses about where the week goes.",
+   "after": "A ranked list of tasks with owners and dates.",
+   "how": "Interviews and a scoring sheet."
+  },
+  {
+   "name": "Claude setup for teams",
+   "before": "A shared login and scattered prompts.",
+   "after": "Seats, shared Projects, your documents, written rules.",
+   "how": "Built in week 2 of every engagement."
+  },
+  {
+   "name": "Custom workflows",
+   "before": "Blank-page drafting.",
+   "after": "A trigger, a draft, a reviewer and a place to save it.",
+   "how": "Built with the people who will run them."
+  },
+  {
+   "name": "Training and weekly reviews",
+   "before": "A one-off webinar.",
+   "after": "Role-based sessions, then a standing review.",
+   "how": "On your team's real work."
+  },
+  {
+   "name": "Website redesigns",
+   "before": "A three-box contact form.",
+   "after": "A site that sorts and summarizes inquiries.",
+   "how": "Included in Full Studio."
+  }
+ ],
+ "fit": {
+  "smb": "Up to 49 people: a typical package, starting with the free Time-Back Plan. Not for you if you work alone and admin is light.",
+  "mid": "50 to 499 people: one team on a package, then a scoped rollout. Not for you if no one can own it internally.",
+  "large": "500 or more: a scoped engagement that begins with a pilot team. Not for you if you need a large consulting bench."
+ },
+ "steps": [
+  {
+   "name": "Ask for the free plan",
+   "detail": "A short form. A homepage concept and 10 ideas arrive within 2 business days."
+  },
+  {
+   "name": "Listen",
+   "detail": "Week 1: we audit a real week."
+  },
+  {
+   "name": "Build",
+   "detail": "Setup and workflows, with your team."
+  },
+  {
+   "name": "Stay",
+   "detail": "Weekly reviews until it is routine."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Relative Industries do?",
+   "a": "We help organizations hand busywork to Claude, Anthropic's AI assistant: audits, setup, custom workflows, training and weekly reviews. We also redesign websites and build Shopify stores, web apps and mobile apps. The studio is two people, Adam and Dom, and you work with both."
+  },
+  {
+   "q": "What does it cost?",
+   "a": "That depends on scope: how many people you have, how many workflows you want, which systems are involved and whether the website is in scope. We give a small business a clear quote, agreed up front, after the free Time-Back Plan or a short call. Large organizations and all development work are scoped and quoted, with no published price."
+  },
+  {
+   "q": "Do you work with large organizations?",
+   "a": "Yes, through a scoped engagement that starts with one pilot team and a written charter. The enterprise page explains what a pilot includes and how it is quoted."
+  },
+  {
+   "q": "What is the free Time-Back Plan?",
+   "a": "A personalized plan we write for any business that asks: a first concept for your homepage and 10 ideas for getting hours back, with the top 3 you could run next week. It arrives within 2 business days and needs no call."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "A homepage concept and 10 ideas, the top 3 doable next week. Within 2 business days."
+ }
 }

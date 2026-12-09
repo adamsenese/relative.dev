@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/ecommerce/shopify-development-dtc-brands/",
-  "title": "Shopify Development for Mid-Sized DTC Brands",
-  "meta_description": "Shopify development for mid-sized DTC brands: a design-led storefront, faster product pages and an operations layer that keeps up. Scoped and quoted.",
-  "h1": "Shopify development for DTC brands that have outgrown their theme",
-  "eyebrow": "Ecommerce · Mid-sized DTC brands",
-  "lede": "Shopify development for DTC brands at the mid-sized stage is mostly subtraction. The store that got you here carries a theme bought years ago, a layer of apps added one campaign at a time, and edits nobody remembers making. This page shows how to audit what that stack costs you, and how a rebuild is phased so the store never stops trading.",
-  "sections": [
-    {
-      "h2": "Has your brand outgrown its theme? An honest test",
-      "body": "Run this audit yourself before speaking to any agency. It takes an afternoon.\n\n- **List every installed app** with its monthly cost, what it does, and who asked for it. Mark the ones nobody can explain.\n- **Load your best-selling product page on a mid-range phone** on mobile data. Time it. Note everything that jumps or pops up.\n- **Count the workarounds.** How many launches last quarter needed a developer for something that should have been an edit?\n- **Ask your marketer** what they wanted to test and could not.\n\nIf the list is short and the page is quick, you do not need a rebuild; prune two or three apps and carry on. If campaigns are regularly shaped by what the theme permits, the theme is now setting your marketing calendar, and that is the signal."
-    },
-    {
-      "h2": "What we build, and what we leave out of a first phase",
-      "body": "Phase one is the product page and the collection page, because that is where revenue is decided. They are rebuilt on a clean base, with features that previously needed an app built into the theme where that is sensible, and with sections your team can rearrange without help.\n\nLeft for later phases: the home page, editorial content, account pages, internationalisation and anything involving checkout customisation. Each is scoped separately once phase one is live and measured. If you are also changing platform, start with the [migration checklist](/development/shopify-migration/) instead."
-    },
-    {
-      "h2": "Who you work with, and what we need from you",
-      "body": "Adam and Dom do the audit, the design and the build, and work comfortably alongside an in-house marketer or developer. We agree at the start who owns which parts of the theme so nobody overwrites anybody.\n\nFrom you: collaborator access, the app list with costs, analytics access, your trading calendar for the next two quarters with promotions marked, and a single approver. If you have a developer, an hour of their time to walk us through past customisations saves days."
-    },
-    {
-      "h2": "How the project is scoped and quoted",
-      "body": "Build work has no standard package. The audit comes first and produces the scope: templates to rebuild, apps to replace or retire, features to bring into the theme, and the phases with their launch windows. We quote phase one as a fixed piece and give each later phase its own quote when you reach it, so you are never committed to the whole programme up front.\n\nMore context sits on our [ecommerce hub](/industries/ecommerce/) and the general [Shopify development](/development/shopify-development/) page. To start with the audit, [send us your store address](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Theme and app stack audit",
-      "before": "Thirty apps, several doing overlapping jobs, each adding scripts to every page.",
-      "after": "A table of every app: keep, replace with theme code, or remove, with the upkeep each choice carries.",
-      "how": "We read the theme code and test pages with apps toggled on a copy of the store."
-    },
-    {
-      "name": "Product and collection page rebuild",
-      "before": "A product page assembled from app widgets that load in sequence and shift the layout.",
-      "after": "One designed page where reviews, bundles and sizing are part of the template and appear together.",
-      "how": "Designed on your top sellers first, built on a duplicate theme, reviewed by your team."
-    },
-    {
-      "name": "Phased launch planned around the trading calendar",
-      "before": "A big-bang relaunch scheduled without regard to the promotional plan.",
-      "after": "Phases that go live in quiet weeks, with a freeze before each major sale.",
-      "how": "We plan backwards from your peak dates and write the freeze into the schedule."
-    },
-    {
-      "name": "Order and support workflows connected to the team",
-      "before": "Order questions pile up after each launch and the team answers the same five by hand.",
-      "after": "Messages sorted and replies drafted from your policies and order data for an agent to approve.",
-      "how": "An AI workflow, built on Anthropic's Claude by default, described on our page about [customer service and operations](/industries/ecommerce/customer-support-and-operations/)."
-    }
-  ],
-  "worked_example": {
-    "title": "30 apps and a slow product page: a phased plan",
-    "body": "Suppose an apparel brand with a team of 60 has a product page that feels heavy on a phone. The figures are illustrative.\n\n**Audit.** Thirty apps are installed. Six are unused but still loading code. Four pairs overlap: two review tools, two pop-up tools, two upsell tools, two analytics tags doing the same job. Nine provide features a modern theme can handle natively, such as size charts and colour swatches. Eleven are worth keeping.\n\n**Plan.** Phase one: rebuild the product and collection templates with swatches, size guide and a bundle block in the theme; remove the six dead apps and the duplicates. Phase two: home page and landing-page sections for the marketing team. Phase three: account area and post-purchase pages.\n\n**Calendar.** The brand's peak runs from early November to the end of December. Phase one is scheduled to go live in September, leaving October for observation and fixes, with a full freeze from 1 November. Phase two waits until late January.\n\n**Check.** Before and after each phase, the same three pages are timed on the same phone, and the marketing lead confirms she can build a campaign landing page without a developer.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/ecommerce/shopify-development-dtc-brands/",
+ "title": "Shopify Development for Mid-Sized DTC Brands",
+ "meta_description": "Shopify development for mid-sized DTC brands: a design-led storefront, faster product pages and an operations layer that keeps up. Scoped and quoted.",
+ "h1": "Shopify development for DTC brands that have outgrown their theme",
+ "eyebrow": "Ecommerce · Mid-sized DTC brands",
+ "lede": "Shopify development for DTC brands at the mid-sized stage is mostly subtraction. The store that got you here carries a theme bought years ago, a layer of apps added one campaign at a time, and edits nobody remembers making. This page shows how to audit what that stack costs you, and how a rebuild is phased so the store never stops trading.",
+ "sections": [
+  {
+   "h2": "Has your brand outgrown its theme? An honest test",
+   "body": "Run this audit yourself before speaking to any agency. It takes an afternoon.\n\n- **List every installed app** with its monthly cost, what it does, and who asked for it. Mark the ones nobody can explain.\n- **Load your best-selling product page on a mid-range phone** on mobile data. Time it. Note everything that jumps or pops up.\n- **Count the workarounds.** How many launches last quarter needed a developer for something that should have been an edit?\n- **Ask your marketer** what they wanted to test and could not.\n\nIf the list is short and the page is quick, you do not need a rebuild; prune two or three apps and carry on. If campaigns are regularly shaped by what the theme permits, the theme is now setting your marketing calendar, and that is the signal."
   },
-  "fit": {
-    "smb": "Probably too much for a small shop. An owner-run store is better served by a focused redesign of its key pages. Not for you if you have fewer than a dozen apps and a theme you like.",
-    "mid": "The reader this page is for: a brand with an ecommerce manager, a marketer and a store shaped by years of additions. Not for you if a relaunch must land in the six weeks before peak.",
-    "large": "A fit for a single brand within a group, with the audit shared with your central ecommerce and security teams and each phase quoted separately. Not for you if a global platform team already owns the theme."
+  {
+   "h2": "What we build, and what we leave out of a first phase",
+   "body": "Phase one is the product page and the collection page, because that is where revenue is decided. They are rebuilt on a clean base, with features that previously needed an app built into the theme where that is sensible, and with sections your team can rearrange without help.\n\nLeft for later phases: the home page, editorial content, account pages, internationalization and anything involving checkout customization. Each is scoped separately once phase one is live and measured. If you are also changing platform, start with the [migration checklist](/development/shopify-migration/) instead."
   },
-  "steps": [
-    {
-      "name": "Audit",
-      "detail": "Access, app list and analytics. You receive the keep, replace, remove table and a phase plan."
-    },
-    {
-      "name": "Design",
-      "detail": "Product and collection pages designed on your best sellers. Two review rounds."
-    },
-    {
-      "name": "Build",
-      "detail": "On a duplicate theme, with your team previewing each template."
-    },
-    {
-      "name": "Phase one launch",
-      "detail": "In a quiet week, followed by an observation period before any freeze."
-    },
-    {
-      "name": "Later phases",
-      "detail": "Each scoped and quoted when you are ready for it."
-    }
-  ],
-  "faq": [
-    {
-      "q": "When has a brand outgrown its theme?",
-      "a": "When the theme starts making decisions for you. Typical signs: a simple campaign needs a developer, the marketing team avoids tests because they are too hard to set up, and the app list has grown to cover things the theme should do itself. A slow product page on a phone usually accompanies all three."
-    },
-    {
-      "q": "How do you avoid disrupting sales during a rebuild?",
-      "a": "All work happens on a duplicate theme, so the live store is untouched until launch. Launches are scheduled for quiet weeks agreed against your calendar, and there is a freeze before major promotions. Phasing helps too: replacing two templates at a time is far easier to check, and to reverse, than replacing everything."
-    },
-    {
-      "q": "Can you work with our in-house marketer or developer?",
-      "a": "Yes, and it is the arrangement we prefer. Your marketer tells us what they need to change weekly, and we build those parts as editable sections. With a developer, we agree who owns which files and how changes are merged, then document the build so they can carry on after us."
-    },
-    {
-      "q": "How is the project quoted?",
-      "a": "The audit defines the phases, and each phase is quoted on its own written scope. You commit to phase one only. That keeps the first decision small and means later quotes are informed by what phase one taught everyone, including us."
-    },
-    {
-      "q": "Have you worked with large brands?",
-      "a": "Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. That is background, not a client list for this studio. For your store, the audit is the proof we would point you to: it is specific, and you can check every line of it."
-    }
-  ],
-  "cta": {
-    "heading": "Start with the audit",
-    "body": "Send your store address and your next peak date through the short form. We reply with questions, then a scoped quote."
+  {
+   "h2": "Who you work with, and what we need from you",
+   "body": "Adam and Dom do the audit, the design and the build, and work comfortably alongside an in-house marketer or developer. We agree at the start who owns which parts of the theme so nobody overwrites anybody.\n\nFrom you: collaborator access, the app list with costs, analytics access, your trading calendar for the next two quarters with promotions marked, and a single approver. If you have a developer, an hour of their time to walk us through past customizations saves days."
+  },
+  {
+   "h2": "How the project is scoped and quoted",
+   "body": "Build work has no standard package. The audit comes first and produces the scope: templates to rebuild, apps to replace or retire, features to bring into the theme, and the phases with their launch windows. We quote phase one as a fixed piece and give each later phase its own quote when you reach it, so you are never committed to the whole program up front.\n\nMore context sits on our [ecommerce hub](/industries/ecommerce/) and the general [Shopify development](/development/shopify-development/) page. To start with the audit, [send us your store address](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Theme and app stack audit",
+   "before": "Thirty apps, several doing overlapping jobs, each adding scripts to every page.",
+   "after": "A table of every app: keep, replace with theme code, or remove, with the upkeep each choice carries.",
+   "how": "We read the theme code and test pages with apps toggled on a copy of the store."
+  },
+  {
+   "name": "Product and collection page rebuild",
+   "before": "A product page assembled from app widgets that load in sequence and shift the layout.",
+   "after": "One designed page where reviews, bundles and sizing are part of the template and appear together.",
+   "how": "Designed on your top sellers first, built on a duplicate theme, reviewed by your team."
+  },
+  {
+   "name": "Phased launch planned around the trading calendar",
+   "before": "A big-bang relaunch scheduled without regard to the promotional plan.",
+   "after": "Phases that go live in quiet weeks, with a freeze before each major sale.",
+   "how": "We plan backwards from your peak dates and write the freeze into the schedule."
+  },
+  {
+   "name": "Order and support workflows connected to the team",
+   "before": "Order questions pile up after each launch and the team answers the same five by hand.",
+   "after": "Messages sorted and replies drafted from your policies and order data for an agent to approve.",
+   "how": "An AI workflow, built on Anthropic's Claude by default, described on our page about [customer service and operations](/industries/ecommerce/customer-support-and-operations/)."
+  }
+ ],
+ "worked_example": {
+  "title": "30 apps and a slow product page: a phased plan",
+  "body": "Suppose an apparel brand with a team of 60 has a product page that feels heavy on a phone. The figures are illustrative.\n\n**Audit.** Thirty apps are installed. Six are unused but still loading code. Four pairs overlap: two review tools, two pop-up tools, two upsell tools, two analytics tags doing the same job. Nine provide features a modern theme can handle natively, such as size charts and color swatches. Eleven are worth keeping.\n\n**Plan.** Phase one: rebuild the product and collection templates with swatches, size guide and a bundle block in the theme; remove the six dead apps and the duplicates. Phase two: home page and landing-page sections for the marketing team. Phase three: account area and post-purchase pages.\n\n**Calendar.** The brand's peak runs from early November to the end of December. Phase one is scheduled to go live in September, leaving October for observation and fixes, with a full freeze from 1 November. Phase two waits until late January.\n\n**Check.** Before and after each phase, the same three pages are timed on the same phone, and the marketing lead confirms she can build a campaign landing page without a developer.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Probably too much for a small shop. An owner-run store is better served by a focused redesign of its key pages. Not for you if you have fewer than a dozen apps and a theme you like.",
+  "mid": "The reader this page is for: a brand with an ecommerce manager, a marketer and a store shaped by years of additions. Not for you if a relaunch must land in the six weeks before peak.",
+  "large": "A fit for a single brand within a group, with the audit shared with your central ecommerce and security teams and each phase quoted separately. Not for you if a global platform team already owns the theme."
+ },
+ "steps": [
+  {
+   "name": "Audit",
+   "detail": "Access, app list and analytics. You receive the keep, replace, remove table and a phase plan."
+  },
+  {
+   "name": "Design",
+   "detail": "Product and collection pages designed on your best sellers. Two review rounds."
+  },
+  {
+   "name": "Build",
+   "detail": "On a duplicate theme, with your team previewing each template."
+  },
+  {
+   "name": "Phase one launch",
+   "detail": "In a quiet week, followed by an observation period before any freeze."
+  },
+  {
+   "name": "Later phases",
+   "detail": "Each scoped and quoted when you are ready for it."
+  }
+ ],
+ "faq": [
+  {
+   "q": "When has a brand outgrown its theme?",
+   "a": "When the theme starts making decisions for you. Typical signs: a simple campaign needs a developer, the marketing team avoids tests because they are too hard to set up, and the app list has grown to cover things the theme should do itself. A slow product page on a phone usually accompanies all three."
+  },
+  {
+   "q": "How do you avoid disrupting sales during a rebuild?",
+   "a": "All work happens on a duplicate theme, so the live store is untouched until launch. Launches are scheduled for quiet weeks agreed against your calendar, and there is a freeze before major promotions. Phasing helps too: replacing two templates at a time is far easier to check, and to reverse, than replacing everything."
+  },
+  {
+   "q": "Can you work with our in-house marketer or developer?",
+   "a": "Yes, and it is the arrangement we prefer. Your marketer tells us what they need to change weekly, and we build those parts as editable sections. With a developer, we agree who owns which files and how changes are merged, then document the build so they can carry on after us."
+  },
+  {
+   "q": "How is the project quoted?",
+   "a": "The audit defines the phases, and each phase is quoted on its own written scope. You commit to phase one only. That keeps the first decision small and means later quotes are informed by what phase one taught everyone, including us."
+  },
+  {
+   "q": "Have you worked with large brands?",
+   "a": "Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. That is background, not a client list for this studio. For your store, the audit is the proof we would point you to: it is specific, and you can check every line of it."
+  }
+ ],
+ "cta": {
+  "heading": "Start with the audit",
+  "body": "Send your store address and your next peak date through the short form. We reply with questions, then a scoped quote."
+ }
 }

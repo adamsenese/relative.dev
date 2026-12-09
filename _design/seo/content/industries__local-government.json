@@ -1,91 +1,91 @@
 {
-  "slug": "/industries/local-government/",
-  "title": "Generative AI for Local Government Agencies",
-  "meta_description": "Generative AI for local government agencies: inquiry replies, records request logging, staff reports and agenda packets drafted for a public employee.",
-  "h1": "Generative AI for local government agencies: where the hours come back",
-  "eyebrow": "Local government · Pilot teams",
-  "lede": "Generative AI for local government agencies earns its place in the written work around public service: acknowledging inquiries, logging records requests, assembling staff reports and agenda packets. An assistant drafts; a public employee reviews and signs.",
-  "sections": [
-    {
-      "h2": "Where the week goes in local government",
-      "body": "The same resident questions arrive by email, web form and phone: trash schedules, permit status, how to speak at a meeting. Records requests come with statutory clocks. Every council or board meeting needs a packet, and every item needs a staff report in the house format: background, analysis, fiscal impact, recommendation.\n\nNone of that is policy-making. It is assembly and correspondence, and it peaks before each packet and during budget season."
-    },
-    {
-      "h2": "Public records, transparency and procurement rules",
-      "body": "This is the constraint that matters most, and it is yours to interpret with your counsel and clerk.\n\n- **Records.** Prompts, drafts and outputs may be public records under your state's law, with retention schedules attached. Decide where AI-assisted drafts are kept before anyone starts.\n- **Confidential material.** Personnel, law enforcement, juvenile and health records, sealed bids and privileged material stay out unless counsel has cleared a specific use.\n- **Decisions.** Determinations, denials, exemptions and recommendations are made by named officials.\n- **Disclosure and purchasing.** Know your jurisdiction's rules on disclosing AI use.\n\nRelative holds no government certifications and gives no legal advice."
-    },
-    {
-      "h2": "Guides for local government",
-      "body": "**[Public inquiries and records requests](/industries/local-government/public-inquiries-and-records-requests/).** For clerks and front-counter supervisors: sorting incoming inquiries, drafting acknowledgements that meet your response deadlines, and keeping a request log with due dates. Every exemption and redaction decision stays with the records officer and counsel.\n\n**[Staff reports and agenda packets](/industries/local-government/staff-reports-and-agendas/).** For department analysts and the clerk's office: drafting a staff report from source documents into your template, a packet checklist that catches missing attachments, and the department head's review before publication."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "You work with Adam and Dom from the first call to the last review session. They have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles. A government engagement is scoped and quoted, and usually begins with one pilot team; [Claude for enterprise teams](/solutions/enterprise/) explains how pilots run.\n\nWe start from Claude (Anthropic's AI assistant), the tool we find most dependable on long, formal documents. Many agencies already license Microsoft 365 Copilot or Gemini for Google Workspace, and some must keep data on their own infrastructure, so we choose by task, data policy and what you are permitted to use.\n\nNeighbouring sectors: [higher education](/industries/higher-education/) and [healthcare administration](/industries/healthcare-administration/). All sectors are on the [industries index](/industries/). Very small offices can start from our [small business page](/solutions/small-business/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Public inquiries, acknowledged on time",
-      "before": "Routine questions wait behind complex ones in a shared mailbox.",
-      "after": "Each is sorted and a reply drafted from published information. Staff check and send.",
-      "how": "Built from your website content, fee schedules and past replies."
-    },
-    {
-      "name": "Records request logging",
-      "before": "A spreadsheet updated when someone remembers.",
-      "after": "Each request is summarised, logged with its due date and acknowledged by a drafted letter.",
-      "how": "The records officer reviews every entry. Exemptions are never drafted as decisions."
-    },
-    {
-      "name": "Staff reports and agenda packets",
-      "before": "The same structure rebuilt for every item, the night before the deadline.",
-      "after": "A first draft in the house template, and a checklist of required attachments.",
-      "how": "Past reports are loaded as reference. The department head reviews and signs."
-    }
-  ],
-  "fit": {
-    "smb": "A town or special district with a few office staff can start on a typical package; see our small business page. Not for you without a records custodian for AI-assisted drafts.",
-    "mid": "A department of 50 to a few hundred fits well, one pilot team first. Not for you until counsel has given a view on records and retention.",
-    "large": "A large city, county or state agency: a scoped pilot in one department, with security, counsel and procurement involved early. Not for you if you need a vendor on a specific contract vehicle."
+ "slug": "/industries/local-government/",
+ "title": "Generative AI for Local Government Agencies",
+ "meta_description": "Generative AI for local government agencies: inquiry replies, records request logging, staff reports and agenda packets drafted for a public employee.",
+ "h1": "Generative AI for local government agencies: where the hours come back",
+ "eyebrow": "Local government · Pilot teams",
+ "lede": "Generative AI for local government agencies earns its place in the written work around public service: acknowledging inquiries, logging records requests, assembling staff reports and agenda packets. An assistant drafts; a public employee reviews and signs.",
+ "sections": [
+  {
+   "h2": "Where the week goes in local government",
+   "body": "The same resident questions arrive by email, web form and phone: trash schedules, permit status, how to speak at a meeting. Records requests come with statutory clocks. Every council or board meeting needs a packet, and every item needs a staff report in the house format: background, analysis, fiscal impact, recommendation.\n\nNone of that is policy-making. It is assembly and correspondence, and it peaks before each packet and during budget season."
   },
-  "steps": [
-    {
-      "name": "First call",
-      "detail": "The team, the pressure point, your records rules and permitted tools."
-    },
-    {
-      "name": "Scope and approvals",
-      "detail": "A written scope for one pilot team, reviewed on your timeline."
-    },
-    {
-      "name": "Build and train",
-      "detail": "Two or three workflows, with review points named."
-    },
-    {
-      "name": "Run and decide",
-      "detail": "Several weeks of live use, then a memo: continue, extend or stop."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are local governments using Claude day to day?",
-      "a": "Mostly for first drafts of routine correspondence, summaries of long documents, staff reports in a set template and answers to staff questions from adopted policies. A public employee reviews each draft against the source and remains the author of record."
-    },
-    {
-      "q": "What should an agency never hand to AI?",
-      "a": "Decisions. Determinations on permits, benefits, enforcement, exemptions and redactions belong to named officials. Keep out confidential categories your counsel has not cleared. When in doubt, the clerk and counsel decide, not the vendor."
-    },
-    {
-      "q": "What does it cost for a small agency, and how are larger ones priced?",
-      "a": "There is no published price here. Government work is scoped and quoted against a written statement of work, usually for one pilot team, so it can pass through purchasing. Very small offices may suit one of our typical packages."
-    },
-    {
-      "q": "How long before staff notice a difference?",
-      "a": "Once a workflow is live, staff usually notice within weeks, on routine replies and report first drafts. The longer part comes before: records, security and purchasing reviews. Start those early."
-    }
-  ],
-  "cta": {
-    "heading": "Talk to us about a pilot team",
-    "body": "Use the same short form. Tell us the department and the question the pilot should answer."
+  {
+   "h2": "Public records, transparency and procurement rules",
+   "body": "This is the constraint that matters most, and it is yours to interpret with your counsel and clerk.\n\n- **Records.** Prompts, drafts and outputs may be public records under your state's law, with retention schedules attached. Decide where AI-assisted drafts are kept before anyone starts.\n- **Confidential material.** Personnel, law enforcement, juvenile and health records, sealed bids and privileged material stay out unless counsel has cleared a specific use.\n- **Decisions.** Determinations, denials, exemptions and recommendations are made by named officials.\n- **Disclosure and purchasing.** Know your jurisdiction's rules on disclosing AI use.\n\nRelative holds no government certifications and gives no legal advice."
+  },
+  {
+   "h2": "Guides for local government",
+   "body": "**[Public inquiries and records requests](/industries/local-government/public-inquiries-and-records-requests/).** For clerks and front-counter supervisors: sorting incoming inquiries, drafting acknowledgments that meet your response deadlines, and keeping a request log with due dates. Every exemption and redaction decision stays with the records officer and counsel.\n\n**[Staff reports and agenda packets](/industries/local-government/staff-reports-and-agendas/).** For department analysts and the clerk's office: drafting a staff report from source documents into your template, a packet checklist that catches missing attachments, and the department head's review before publication."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "You work with Adam and Dom from the first call to the last review session. They have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles. A government engagement is scoped and quoted, and usually begins with one pilot team; [Claude for enterprise teams](/solutions/enterprise/) explains how pilots run.\n\nWe start from Claude (Anthropic's AI assistant), the tool we find most dependable on long, formal documents. Many agencies already license Microsoft 365 Copilot or Gemini for Google Workspace, and some must keep data on their own infrastructure, so we choose by task, data policy and what you are permitted to use.\n\nNeighboring sectors: [higher education](/industries/higher-education/) and [healthcare administration](/industries/healthcare-administration/). All sectors are on the [industries index](/industries/). Very small offices can start from our [small business page](/solutions/small-business/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Public inquiries, acknowledged on time",
+   "before": "Routine questions wait behind complex ones in a shared mailbox.",
+   "after": "Each is sorted and a reply drafted from published information. Staff check and send.",
+   "how": "Built from your website content, fee schedules and past replies."
+  },
+  {
+   "name": "Records request logging",
+   "before": "A spreadsheet updated when someone remembers.",
+   "after": "Each request is summarized, logged with its due date and acknowledged by a drafted letter.",
+   "how": "The records officer reviews every entry. Exemptions are never drafted as decisions."
+  },
+  {
+   "name": "Staff reports and agenda packets",
+   "before": "The same structure rebuilt for every item, the night before the deadline.",
+   "after": "A first draft in the house template, and a checklist of required attachments.",
+   "how": "Past reports are loaded as reference. The department head reviews and signs."
+  }
+ ],
+ "fit": {
+  "smb": "A town or special district with a few office staff can start on a typical package; see our small business page. Not for you without a records custodian for AI-assisted drafts.",
+  "mid": "A department of 50 to a few hundred fits well, one pilot team first. Not for you until counsel has given a view on records and retention.",
+  "large": "A large city, county or state agency: a scoped pilot in one department, with security, counsel and procurement involved early. Not for you if you need a vendor on a specific contract vehicle."
+ },
+ "steps": [
+  {
+   "name": "First call",
+   "detail": "The team, the pressure point, your records rules and permitted tools."
+  },
+  {
+   "name": "Scope and approvals",
+   "detail": "A written scope for one pilot team, reviewed on your timeline."
+  },
+  {
+   "name": "Build and train",
+   "detail": "Two or three workflows, with review points named."
+  },
+  {
+   "name": "Run and decide",
+   "detail": "Several weeks of live use, then a memo: continue, extend or stop."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are local governments using Claude day to day?",
+   "a": "Mostly for first drafts of routine correspondence, summaries of long documents, staff reports in a set template and answers to staff questions from adopted policies. A public employee reviews each draft against the source and remains the author of record."
+  },
+  {
+   "q": "What should an agency never hand to AI?",
+   "a": "Decisions. Determinations on permits, benefits, enforcement, exemptions and redactions belong to named officials. Keep out confidential categories your counsel has not cleared. When in doubt, the clerk and counsel decide, not the vendor."
+  },
+  {
+   "q": "What does it cost for a small agency, and how are larger ones priced?",
+   "a": "There is no published price here. Government work is scoped and quoted against a written statement of work, usually for one pilot team, so it can pass through purchasing. Very small offices may suit one of our typical packages."
+  },
+  {
+   "q": "How long before staff notice a difference?",
+   "a": "Once a workflow is live, staff usually notice within weeks, on routine replies and report first drafts. The longer part comes before: records, security and purchasing reviews. Start those early."
+  }
+ ],
+ "cta": {
+  "heading": "Talk to us about a pilot team",
+  "body": "Use the same short form. Tell us the department and the question the pilot should answer."
+ }
 }

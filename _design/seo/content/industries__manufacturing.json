@@ -1,91 +1,91 @@
 {
-  "slug": "/industries/manufacturing/",
-  "title": "AI for Manufacturing Companies | Relative",
-  "meta_description": "AI for manufacturing companies: RFQ intake sheets, quote letters, acknowledgments and supplier chasers drafted around the ERP, every figure signed off.",
-  "h1": "AI for manufacturing companies: where the hours come back",
-  "eyebrow": "Manufacturing · All sizes",
-  "lede": "AI for manufacturing companies pays off first in the office, not on the line. The people who quote, acknowledge, expedite and chase are buried in email around the ERP. This page shows where their week goes, what to hand over first, what must stay with your people, and when a small custom app is the better answer.",
-  "sections": [
-    {
-      "h2": "Where the week goes in a manufacturer",
-      "body": "Inside sales starts each morning with RFQs: an email, a drawing, a specification, and a deadline. Reading them properly, down to material, finish, tolerances and quantity breaks, takes most of the morning. Afternoons go to quote letters and order acknowledgments. Customer service fields ship-date questions and certificate requests. Purchasing spends Tuesday confirming promise dates and Thursday chasing the ones that slipped. Monday's meeting is spreadsheets read aloud.\n\nOn the floor, a different kind of busywork: changeover logs, nonconformance tags and maintenance requests, written on paper and typed up later."
-    },
-    {
-      "h2": "Customer drawings, controlled documents and the system of record",
-      "body": "Three rules shape everything we set up. First, your compliance lead decides which document classes may be used with AI at all; export-controlled and contractually restricted work stays out. Second, the ERP remains the system of record: workflows read exports and write nothing back. Third, price, lead time and manufacturability are human decisions.\n\nWe default to Anthropic's Claude for its careful reading of long specifications. Where IT policy, existing Microsoft 365 Copilot licences or an on-premise requirement point elsewhere, we build on that, including open-weight models where data cannot leave the building."
-    },
-    {
-      "h2": "Guides for manufacturers",
-      "body": "**[AI for the manufacturing back office](/industries/manufacturing/back-office/).** For inside sales, customer service and purchasing at a 50 to 500 person plant. It includes a nine-line RFQ intake sheet you can adopt tomorrow, and walks one RFQ from inbox to signed quote letter with the estimator's figures untouched.\n\n**[Custom web apps for manufacturing operations](/industries/manufacturing/custom-web-app-development/).** For plant and operations leaders with a process stuck in a shared spreadsheet. It names the usual candidates, tells you to check your unused ERP modules first, and shows a nonconformance log piloted on one line with plant IT involved from day one."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "Adam and Dom do the interviews, the setup and the builds. We spend time with the people at the desks and, for app work, on the floor across shifts. Office workflows for one team come as a package quoted up front; apps and multi-plant work are scoped and quoted. Related sectors: [logistics](/industries/logistics/) and [ecommerce](/industries/ecommerce/). The full list is on the [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "AI for the office that keeps the plant running",
-      "before": "RFQs retyped, quote letters edited from last month's, suppliers chased late.",
-      "after": "Intake sheets, letters and chasers drafted for the people who own them.",
-      "how": "Built from your templates and ERP exports, with every figure signed off."
-    },
-    {
-      "name": "Custom web apps for the gaps between your ERP and the shop floor",
-      "before": "A paper tag, then a shared spreadsheet, a day behind.",
-      "after": "A tablet form at the line and an open list for quality.",
-      "how": "A pilot on one line, scoped with plant IT."
-    },
-    {
-      "name": "A weekly open-quotes and late-orders summary",
-      "before": "The Monday meeting is spent reading out numbers.",
-      "after": "One page circulated beforehand.",
-      "how": "Compiled from the quote log and exports, reviewed by a lead."
-    }
-  ],
-  "fit": {
-    "smb": "A small shop where the owner handles every RFQ can start with Foundations. Not for you if you quote a few jobs a month.",
-    "mid": "A manufacturer of 50 to 500 starts with one office team on a package, then plans further teams. Not for you if most work is under restrictions that rule out AI tools.",
-    "large": "A multi-site company gets a scoped pilot at one plant or office, with IT, security and compliance involved and no published price. Not for you if the aim is to replace the ERP."
+ "slug": "/industries/manufacturing/",
+ "title": "AI for Manufacturing Companies | Relative",
+ "meta_description": "AI for manufacturing companies: RFQ intake sheets, quote letters, acknowledgments and supplier chasers drafted around the ERP, every figure signed off.",
+ "h1": "AI for manufacturing companies: where the hours come back",
+ "eyebrow": "Manufacturing · All sizes",
+ "lede": "AI for manufacturing companies pays off first in the office, not on the line. The people who quote, acknowledge, expedite and chase are buried in email around the ERP. This page shows where their week goes, what to hand over first, what must stay with your people, and when a small custom app is the better answer.",
+ "sections": [
+  {
+   "h2": "Where the week goes in a manufacturer",
+   "body": "Inside sales starts each morning with RFQs: an email, a drawing, a specification, and a deadline. Reading them properly, down to material, finish, tolerances and quantity breaks, takes most of the morning. Afternoons go to quote letters and order acknowledgments. Customer service fields ship-date questions and certificate requests. Purchasing spends Tuesday confirming promise dates and Thursday chasing the ones that slipped. Monday's meeting is spreadsheets read aloud.\n\nOn the floor, a different kind of busywork: changeover logs, nonconformance tags and maintenance requests, written on paper and typed up later."
   },
-  "steps": [
-    {
-      "name": "Free plan",
-      "detail": "Name the office team under most pressure. The Time-Back Plan arrives within 2 business days."
-    },
-    {
-      "name": "Audit",
-      "detail": "We sit with the office teams and read real RFQs and reports."
-    },
-    {
-      "name": "Rules first",
-      "detail": "Which documents are allowed, who reviews what."
-    },
-    {
-      "name": "Build and review",
-      "detail": "Workflows on live work, corrected weekly."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are manufacturers using Claude day to day?",
-      "a": "To summarise RFQs into a standard sheet, draft clarifying questions, prepare quote cover letters and acknowledgments from approved figures, and chase late purchase orders. The estimator, engineer and buyer still make every decision; the assistant removes the retyping around them."
-    },
-    {
-      "q": "What should a company never hand to AI?",
-      "a": "Pricing, lead-time commitments, manufacturability judgements, interpretation of dimensions and tolerances, and any document your contracts or export rules restrict. Decide the restricted classes with your own compliance lead before starting. We work within that rule."
-    },
-    {
-      "q": "What does it cost for a small company, and how are larger ones priced?",
-      "a": "We quote it once we know team size, the workflows chosen, what your ERP can export and which document classes are in scope. The figure is agreed before any work begins, and the free Time-Back Plan or a short call is the way to get one. Custom apps and work across several plants are scoped and quoted, with no price given in advance."
-    },
-    {
-      "q": "Does it work with our ERP?",
-      "a": "It works beside your ERP using the reports and exports it already produces. Nothing is written back. We do not claim ready-made connections to particular systems; the audit establishes what yours can provide."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "Tell us which office team is most stretched. Within 2 business days you get a homepage concept and 10 ideas, the top 3 doable next week."
+  {
+   "h2": "Customer drawings, controlled documents and the system of record",
+   "body": "Three rules shape everything we set up. First, your compliance lead decides which document classes may be used with AI at all; export-controlled and contractually restricted work stays out. Second, the ERP remains the system of record: workflows read exports and write nothing back. Third, price, lead time and manufacturability are human decisions.\n\nWe default to Anthropic's Claude for its careful reading of long specifications. Where IT policy, existing Microsoft 365 Copilot licenses or an on-premise requirement point elsewhere, we build on that, including open-weight models where data cannot leave the building."
+  },
+  {
+   "h2": "Guides for manufacturers",
+   "body": "**[AI for the manufacturing back office](/industries/manufacturing/back-office/).** For inside sales, customer service and purchasing at a 50 to 500 person plant. It includes a nine-line RFQ intake sheet you can adopt tomorrow, and walks one RFQ from inbox to signed quote letter with the estimator's figures untouched.\n\n**[Custom web apps for manufacturing operations](/industries/manufacturing/custom-web-app-development/).** For plant and operations leaders with a process stuck in a shared spreadsheet. It names the usual candidates, tells you to check your unused ERP modules first, and shows a nonconformance log piloted on one line with plant IT involved from day one."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "Adam and Dom do the interviews, the setup and the builds. We spend time with the people at the desks and, for app work, on the floor across shifts. Office workflows for one team come as a package quoted up front; apps and multi-plant work are scoped and quoted. Related sectors: [logistics](/industries/logistics/) and [ecommerce](/industries/ecommerce/). The full list is on the [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "AI for the office that keeps the plant running",
+   "before": "RFQs retyped, quote letters edited from last month's, suppliers chased late.",
+   "after": "Intake sheets, letters and chasers drafted for the people who own them.",
+   "how": "Built from your templates and ERP exports, with every figure signed off."
+  },
+  {
+   "name": "Custom web apps for the gaps between your ERP and the shop floor",
+   "before": "A paper tag, then a shared spreadsheet, a day behind.",
+   "after": "A tablet form at the line and an open list for quality.",
+   "how": "A pilot on one line, scoped with plant IT."
+  },
+  {
+   "name": "A weekly open-quotes and late-orders summary",
+   "before": "The Monday meeting is spent reading out numbers.",
+   "after": "One page circulated beforehand.",
+   "how": "Compiled from the quote log and exports, reviewed by a lead."
+  }
+ ],
+ "fit": {
+  "smb": "A small shop where the owner handles every RFQ can start with Foundations. Not for you if you quote a few jobs a month.",
+  "mid": "A manufacturer of 50 to 500 starts with one office team on a package, then plans further teams. Not for you if most work is under restrictions that rule out AI tools.",
+  "large": "A multi-site company gets a scoped pilot at one plant or office, with IT, security and compliance involved and no published price. Not for you if the aim is to replace the ERP."
+ },
+ "steps": [
+  {
+   "name": "Free plan",
+   "detail": "Name the office team under most pressure. The Time-Back Plan arrives within 2 business days."
+  },
+  {
+   "name": "Audit",
+   "detail": "We sit with the office teams and read real RFQs and reports."
+  },
+  {
+   "name": "Rules first",
+   "detail": "Which documents are allowed, who reviews what."
+  },
+  {
+   "name": "Build and review",
+   "detail": "Workflows on live work, corrected weekly."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are manufacturers using Claude day to day?",
+   "a": "To summarize RFQs into a standard sheet, draft clarifying questions, prepare quote cover letters and acknowledgments from approved figures, and chase late purchase orders. The estimator, engineer and buyer still make every decision; the assistant removes the retyping around them."
+  },
+  {
+   "q": "What should a company never hand to AI?",
+   "a": "Pricing, lead-time commitments, manufacturability judgments, interpretation of dimensions and tolerances, and any document your contracts or export rules restrict. Decide the restricted classes with your own compliance lead before starting. We work within that rule."
+  },
+  {
+   "q": "What does it cost for a small company, and how are larger ones priced?",
+   "a": "We quote it once we know team size, the workflows chosen, what your ERP can export and which document classes are in scope. The figure is agreed before any work begins, and the free Time-Back Plan or a short call is the way to get one. Custom apps and work across several plants are scoped and quoted, with no price given in advance."
+  },
+  {
+   "q": "Does it work with our ERP?",
+   "a": "It works beside your ERP using the reports and exports it already produces. Nothing is written back. We do not claim ready-made connections to particular systems; the audit establishes what yours can provide."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "Tell us which office team is most stretched. Within 2 business days you get a homepage concept and 10 ideas, the top 3 doable next week."
+ }
 }

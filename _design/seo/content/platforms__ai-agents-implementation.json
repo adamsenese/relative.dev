@@ -1,118 +1,118 @@
 {
-  "slug": "/platforms/ai-agents-implementation/",
-  "title": "AI Agents Implementation: Start With One Bounded Job",
-  "meta_description": "AI agents implementation for operations teams: one bounded job, clear permissions, a person approving consequential steps, and a log of what it did.",
-  "h1": "AI agents for business: start with one bounded job and a short leash",
-  "eyebrow": "AI agents · Operations teams",
-  "lede": "AI agents implementation goes well when the agent has one bounded job, limited permissions and a person approving anything consequential. Most teams that ask for an agent need a fixed workflow first. This page separates the three things the word covers, gives a permission ladder for real agent work, and shows one agent on a short leash.",
-  "sections": [
-    {
-      "h2": "Assistant, workflow or agent: which do you need?",
-      "body": "- **An assistant** is driven by a person, one request at a time.\n- **A workflow** has fixed steps in a fixed order. A model fills in the drafts, and the path never changes.\n- **An agent** is given a goal and some tools, and chooses its own steps.\n\nMost office busywork is a workflow: the same intake, the same quote, the same report. Workflows are cheaper to build, easier to check and fail in predictable ways. An agent is worth it only when the steps differ from case to case and cannot be listed in advance. An [AI workflow audit](/solutions/ai-workflow-audit/) will tell you which you have."
-    },
-    {
-      "h2": "Jobs that suit an agent, and jobs that do not",
-      "body": "**Suits an agent:** varied inputs, lookups across two or three systems, a clear finish, results a person can check in under a minute, and mistakes that can be undone.\n\n**Does not:** anything irreversible, such as payments, deletions or messages sent unreviewed. Judgement that belongs to a professional. And any job where nobody can say what \"done\" looks like.\n\nIf you cannot write the job on half a page, it is not ready for an agent."
-    },
-    {
-      "h2": "The permission ladder: read, draft, act with approval, act alone",
-      "body": "1. **Read.** The agent can look things up. It changes nothing.\n2. **Draft.** It prepares replies, tickets or updates for a person to use.\n3. **Act with approval.** It proposes an action, and a person clicks to allow it.\n4. **Act alone.** It acts and logs what it did.\n\nEvery agent starts at rung 2. It moves up one rung at a time, one action at a time, on evidence from the logs. Rung 4 is for actions that are low-stakes, reversible and recorded. Many useful agents stay on rung 3 for good."
-    },
-    {
-      "h2": "Logs, review and what happens when it is wrong",
-      "body": "Every run records the input, each step taken, each tool called, the output and who approved it.\n\nA person samples the log weekly. When the agent is wrong, the fix is specific: tighten an instruction, remove a permission, and add the case to the test set. There is always an off switch and a manual path that staff still know. Our [governance and guardrails](/solutions/ai-governance-guardrails/) page covers the wider controls."
-    },
-    {
-      "h2": "Which model we build agents on, and when we choose differently",
-      "body": "Claude (Anthropic's AI assistant) is our default for agent work. In our use it follows long instructions and handles tools dependably. That is experience, not a benchmark.\n\nWe choose differently when your contract or codebase is already built around another provider, as on our [OpenAI API page](/platforms/openai-api-implementation/). Or when the data may not leave your environment, which means an open-weight model and a narrower job. Or when a high-volume step passes its tests on a smaller model. We keep the model layer switchable in every case. Everything we work with is on the [platforms index](/platforms/)."
-    },
-    {
-      "h2": "How a scoped engagement is priced",
-      "body": "Agent work has no standard package. We quote after seeing the job, the systems it touches and who approves what. The quote covers one agent, its test set, a dry-run period and the first month of reviews.\n\nIf the audit shows a workflow would do, that costs less, and for a single team it may fit a typical package: see [mid-sized companies](/solutions/mid-sized-companies/). [Tell us about the job](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Choosing one bounded job",
-      "before": "The brief is \"an agent for operations\".",
-      "after": "Half a page: the trigger, the inputs, the systems involved, the finished output and what is out of scope.",
-      "how": "Written with the people who do the job now, from ten recent cases."
-    },
-    {
-      "name": "Permissions and approval points",
-      "before": "The agent is given a general login and asked to be careful.",
-      "after": "A table of every action it can take, the rung each sits on and who approves.",
-      "how": "Access is granted per tool and per action, read-only first, through accounts IT controls."
-    },
-    {
-      "name": "A test set and a dry run",
-      "before": "It works in the demo and goes live on Monday.",
-      "after": "Fifty past cases replayed, then two weeks running beside the team with nothing sent.",
-      "how": "Outputs are compared with what staff did."
-    },
-    {
-      "name": "Logs, a weekly review and an owner",
-      "before": "Nobody can say what it did last Tuesday.",
-      "after": "A readable log, a weekly sample and a named person who can switch it off.",
-      "how": "Logging is built before the agent, not added after."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: an intake agent on a short leash",
-    "note": "Illustrative example, not a client result.",
-    "body": "Consider an 80-person company whose service team handles about 300 requests a week by email and web form.\n\n**The job, on half a page.** For each request: read it, find the customer's account, check the contract level and open orders, draft a reply and draft a ticket with the right category. Out of scope: refunds, complaints and anything mentioning legal action. Those go straight to a person.\n\n**Permissions.** Read on the inbox, the account system and the order system. Draft for the reply and the ticket. Nothing sends or saves without a click from a team member. That is rung 3 for two actions and rung 1 for everything else.\n\n**Dry run.** Fifty past requests are replayed. On 41, the draft ticket matches what staff did. The nine misses are mostly one confusing category, which is renamed. Then two weeks alongside the team.\n\n**Week 6 review.** The log shows which drafts were discarded and why. One action, adding an internal note to the account, is moved to rung 4. Sending replies stays on rung 3."
+ "slug": "/platforms/ai-agents-implementation/",
+ "title": "AI Agents Implementation: Start With One Bounded Job",
+ "meta_description": "AI agents implementation for operations teams: one bounded job, clear permissions, a person approving consequential steps, and a log of what it did.",
+ "h1": "AI agents for business: start with one bounded job and a short leash",
+ "eyebrow": "AI agents · Operations teams",
+ "lede": "AI agents implementation goes well when the agent has one bounded job, limited permissions and a person approving anything consequential. Most teams that ask for an agent need a fixed workflow first. This page separates the three things the word covers, gives a permission ladder for real agent work, and shows one agent on a short leash.",
+ "sections": [
+  {
+   "h2": "Assistant, workflow or agent: which do you need?",
+   "body": "- **An assistant** is driven by a person, one request at a time.\n- **A workflow** has fixed steps in a fixed order. A model fills in the drafts, and the path never changes.\n- **An agent** is given a goal and some tools, and chooses its own steps.\n\nMost office busywork is a workflow: the same intake, the same quote, the same report. Workflows are cheaper to build, easier to check and fail in predictable ways. An agent is worth it only when the steps differ from case to case and cannot be listed in advance. An [AI workflow audit](/solutions/ai-workflow-audit/) will tell you which you have."
   },
-  "fit": {
-    "smb": "Usually a workflow is enough. A small office gets more from three well-built workflows than one agent. Not for you if the job runs fewer than a few dozen times a week.",
-    "mid": "Written for you: an operations team with one repetitive, variable job and IT willing to grant narrow access. Not for you if the systems involved cannot give read-only access.",
-    "large": "The same ladder applies, with security review of every permission and a pilot in one team. It is scoped separately: see [enterprise teams](/solutions/enterprise/)."
+  {
+   "h2": "Jobs that suit an agent, and jobs that do not",
+   "body": "**Suits an agent:** varied inputs, lookups across two or three systems, a clear finish, results a person can check in under a minute, and mistakes that can be undone.\n\n**Does not:** anything irreversible, such as payments, deletions or messages sent unreviewed. Judgment that belongs to a professional. And any job where nobody can say what \"done\" looks like.\n\nIf you cannot write the job on half a page, it is not ready for an agent."
   },
-  "steps": [
-    {
-      "name": "Week 1: define",
-      "detail": "The half-page job and ten real cases. You supply the team that does the job and an IT contact."
-    },
-    {
-      "name": "Week 2: permissions",
-      "detail": "The action table, the rungs and the approvers."
-    },
-    {
-      "name": "Weeks 3 to 4: build and test",
-      "detail": "The agent, its logging and a replay of past cases."
-    },
-    {
-      "name": "Weeks 5 to 6: dry run",
-      "detail": "It runs beside the team. Nothing is sent."
-    },
-    {
-      "name": "Week 7 on: live with review",
-      "detail": "Approvals in place, a weekly log sample, changes one rung at a time."
-    }
-  ],
-  "faq": [
-    {
-      "q": "What is the difference between an AI agent and an automation?",
-      "a": "An automation follows steps someone wrote in advance, the same way every time. An agent is given a goal and decides which steps to take for each case."
-    },
-    {
-      "q": "What should an agent never be allowed to do alone?",
-      "a": "Move money, delete records, send anything to a customer or regulator, change permissions, or make a decision that a professional is accountable for. Those stay behind a person's approval however well the agent performs."
-    },
-    {
-      "q": "Which systems does it need access to?",
-      "a": "Only those the half-page job names, and read-only wherever that is enough. IT grants each one."
-    },
-    {
-      "q": "How do we know what it did?",
-      "a": "From the log, which a manager should be able to read. If a supplier cannot show you one, do not let their agent near a live system."
-    },
-    {
-      "q": "Is our team ready for agents, or should we start simpler?",
-      "a": "Start simpler if you have no shared assistant setup yet, no written data rule, or no one to review a weekly log. A team that already runs a few workflows well, with a person checking outputs, is ready to try one agent."
-    }
-  ],
-  "cta": {
-    "heading": "Get a free Time-Back Plan, or talk to us about one agent",
-    "body": "Use the same short form. Describe the job in a few lines and we will tell you whether it needs an agent at all."
+  {
+   "h2": "The permission ladder: read, draft, act with approval, act alone",
+   "body": "1. **Read.** The agent can look things up. It changes nothing.\n2. **Draft.** It prepares replies, tickets or updates for a person to use.\n3. **Act with approval.** It proposes an action, and a person clicks to allow it.\n4. **Act alone.** It acts and logs what it did.\n\nEvery agent starts at rung 2. It moves up one rung at a time, one action at a time, on evidence from the logs. Rung 4 is for actions that are low-stakes, reversible and recorded. Many useful agents stay on rung 3 for good."
+  },
+  {
+   "h2": "Logs, review and what happens when it is wrong",
+   "body": "Every run records the input, each step taken, each tool called, the output and who approved it.\n\nA person samples the log weekly. When the agent is wrong, the fix is specific: tighten an instruction, remove a permission, and add the case to the test set. There is always an off switch and a manual path that staff still know. Our [governance and guardrails](/solutions/ai-governance-guardrails/) page covers the wider controls."
+  },
+  {
+   "h2": "Which model we build agents on, and when we choose differently",
+   "body": "Claude (Anthropic's AI assistant) is our default for agent work. In our use it follows long instructions and handles tools dependably. That is experience, not a benchmark.\n\nWe choose differently when your contract or codebase is already built around another provider, as on our [OpenAI API page](/platforms/openai-api-implementation/). Or when the data may not leave your environment, which means an open-weight model and a narrower job. Or when a high-volume step passes its tests on a smaller model. We keep the model layer switchable in every case. Everything we work with is on the [platforms index](/platforms/)."
+  },
+  {
+   "h2": "How a scoped engagement is priced",
+   "body": "Agent work has no standard package. We quote after seeing the job, the systems it touches and who approves what. The quote covers one agent, its test set, a dry-run period and the first month of reviews.\n\nIf the audit shows a workflow would do, that costs less, and for a single team it may fit a typical package: see [mid-sized companies](/solutions/mid-sized-companies/). [Tell us about the job](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Choosing one bounded job",
+   "before": "The brief is \"an agent for operations\".",
+   "after": "Half a page: the trigger, the inputs, the systems involved, the finished output and what is out of scope.",
+   "how": "Written with the people who do the job now, from ten recent cases."
+  },
+  {
+   "name": "Permissions and approval points",
+   "before": "The agent is given a general login and asked to be careful.",
+   "after": "A table of every action it can take, the rung each sits on and who approves.",
+   "how": "Access is granted per tool and per action, read-only first, through accounts IT controls."
+  },
+  {
+   "name": "A test set and a dry run",
+   "before": "It works in the demo and goes live on Monday.",
+   "after": "Fifty past cases replayed, then two weeks running beside the team with nothing sent.",
+   "how": "Outputs are compared with what staff did."
+  },
+  {
+   "name": "Logs, a weekly review and an owner",
+   "before": "Nobody can say what it did last Tuesday.",
+   "after": "A readable log, a weekly sample and a named person who can switch it off.",
+   "how": "Logging is built before the agent, not added after."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: an intake agent on a short leash",
+  "note": "Illustrative example, not a client result.",
+  "body": "Consider an 80-person company whose service team handles about 300 requests a week by email and web form.\n\n**The job, on half a page.** For each request: read it, find the customer's account, check the contract level and open orders, draft a reply and draft a ticket with the right category. Out of scope: refunds, complaints and anything mentioning legal action. Those go straight to a person.\n\n**Permissions.** Read on the inbox, the account system and the order system. Draft for the reply and the ticket. Nothing sends or saves without a click from a team member. That is rung 3 for two actions and rung 1 for everything else.\n\n**Dry run.** Fifty past requests are replayed. On 41, the draft ticket matches what staff did. The nine misses are mostly one confusing category, which is renamed. Then two weeks alongside the team.\n\n**Week 6 review.** The log shows which drafts were discarded and why. One action, adding an internal note to the account, is moved to rung 4. Sending replies stays on rung 3."
+ },
+ "fit": {
+  "smb": "Usually a workflow is enough. A small office gets more from three well-built workflows than one agent. Not for you if the job runs fewer than a few dozen times a week.",
+  "mid": "Written for you: an operations team with one repetitive, variable job and IT willing to grant narrow access. Not for you if the systems involved cannot give read-only access.",
+  "large": "The same ladder applies, with security review of every permission and a pilot in one team. It is scoped separately: see [enterprise teams](/solutions/enterprise/)."
+ },
+ "steps": [
+  {
+   "name": "Week 1: define",
+   "detail": "The half-page job and ten real cases. You supply the team that does the job and an IT contact."
+  },
+  {
+   "name": "Week 2: permissions",
+   "detail": "The action table, the rungs and the approvers."
+  },
+  {
+   "name": "Weeks 3 to 4: build and test",
+   "detail": "The agent, its logging and a replay of past cases."
+  },
+  {
+   "name": "Weeks 5 to 6: dry run",
+   "detail": "It runs beside the team. Nothing is sent."
+  },
+  {
+   "name": "Week 7 on: live with review",
+   "detail": "Approvals in place, a weekly log sample, changes one rung at a time."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the difference between an AI agent and an automation?",
+   "a": "An automation follows steps someone wrote in advance, the same way every time. An agent is given a goal and decides which steps to take for each case."
+  },
+  {
+   "q": "What should an agent never be allowed to do alone?",
+   "a": "Move money, delete records, send anything to a customer or regulator, change permissions, or make a decision that a professional is accountable for. Those stay behind a person's approval however well the agent performs."
+  },
+  {
+   "q": "Which systems does it need access to?",
+   "a": "Only those the half-page job names, and read-only wherever that is enough. IT grants each one."
+  },
+  {
+   "q": "How do we know what it did?",
+   "a": "From the log, which a manager should be able to read. If a supplier cannot show you one, do not let their agent near a live system."
+  },
+  {
+   "q": "Is our team ready for agents, or should we start simpler?",
+   "a": "Start simpler if you have no shared assistant setup yet, no written data rule, or no one to review a weekly log. A team that already runs a few workflows well, with a person checking outputs, is ready to try one agent."
+  }
+ ],
+ "cta": {
+  "heading": "Get a free Time-Back Plan, or talk to us about one agent",
+  "body": "Use the same short form. Describe the job in a few lines and we will tell you whether it needs an agent at all."
+ }
 }

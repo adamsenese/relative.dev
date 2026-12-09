@@ -1,87 +1,87 @@
 {
-  "slug": "/teams/customer-support/",
-  "title": "Claude for Customer Support Teams | Relative",
-  "meta_description": "Claude for customer support teams: reply drafts from your help content, ticket tagging and help centre upkeep. Agents send; content owners approve.",
-  "h1": "Claude for customer support teams: the recurring work worth handing over",
-  "eyebrow": "Teams · Customer support",
-  "lede": "Claude (Anthropic's AI assistant) for customer support teams works best behind the agent, not in front of the customer. It drafts replies from your help content, tags and summarises tickets, and keeps the help centre current. Agents send, and content owners approve.",
-  "sections": [
-    {
-      "h2": "The recurring work in customer support, sorted by risk",
-      "body": "Support is repetitive, which makes it tempting to automate from the customer's side first. We sort it the other way.\n\n**Hand over the first draft.** Replies to how-to questions from help articles. Ticket tags and urgency. Handover summaries for tier two. Macro clean-up. Weekly theme reports.\n\n**Draft, with an owner approving.** New and updated help articles. Replies that explain a policy. Release-day customer notices.\n\n**Keep with people.** Refunds, credits and exceptions. Account-specific answers that need a lookup. Upset customers. Anything legal, safety-related or likely to be quoted back to you.\n\nA draft that is wrong costs an agent thirty seconds. A wrong answer sent straight to a customer costs a good deal more, which is why we start with drafts."
-    },
-    {
-      "h2": "Controls: who approves, what is logged",
-      "body": "Every reply is sent by an agent from the helpdesk. Drafts cite the article or macro they came from, so a bad draft points to the content that needs fixing. A lead reviews a sample each week. Help centre changes go to the article's named owner. A person reviews before anything goes out. Teams work on business-grade Claude plans where data is not used for model training by default, and sensitive records stay where they already live.\n\nWe start with Claude because it writes naturally in a supplied tone and admits when the content has no answer. Where the assistant built into your helpdesk drafts well once the content is clean, keep it. The content work is then where we would help."
-    },
-    {
-      "h2": "Guides for customer support teams",
-      "body": "**[Support replies drafted from your own answers, sent by your own people](/teams/customer-support/reply-drafting/).** For teams of five to forty agents. Sets drafting-with-approval against a customer-facing chatbot, begins with a keep, merge, rewrite or retire pass through the macro library, and adds a weekly quality sample. Quoted up front for one team.\n\n**[A help centre that keeps up with the product](/teams/customer-support/knowledge-base-upkeep/).** For support operations in larger organisations. A ticket-to-article loop finds gaps, a five-signal audit finds stale and contradictory articles, and every draft goes to its owner. Scoped, and piloted on one product line."
-    },
-    {
-      "h2": "Starting, and what it costs",
-      "body": "What a support team pays depends on the number of agents, ticket volume, the state of your help content and the helpdesk you use. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included). Contact centres and multi-product help centres are scoped with a pilot and no published price: see [the enterprise page](/solutions/enterprise/). Contract queues are covered in [Claude for legal operations](/teams/legal-ops/). Every function is in the [teams index](/teams/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Reply drafts",
-      "before": "Agents hunt for a macro they do not trust.",
-      "after": "A draft with its source attached, ready to edit.",
-      "how": "Clean macros, articles and exemplary replies in a shared Project."
-    },
-    {
-      "name": "Escalation summaries",
-      "before": "Tier two rereads the whole thread.",
-      "after": "Five lines: problem, tried, wanted, account facts, open question.",
-      "how": "Drafted on escalation. The agent confirms."
-    },
-    {
-      "name": "Ticket-to-article loop",
-      "before": "The same answer is typed forty times and never published.",
-      "after": "A monthly list of gaps with draft articles for owners.",
-      "how": "Ticket themes compared with the article index."
-    }
-  ],
-  "fit": {
-    "smb": "It pays once answering customers is most of the day for two or three people. Foundations covers reply drafting.",
-    "mid": "The core reader: a helpdesk, a macro library and five to forty agents. One package, one team.",
-    "large": "A scoped pilot on one queue or product line. Not for you if nobody owns help content, which comes first."
+ "slug": "/teams/customer-support/",
+ "title": "Claude for Customer Support Teams | Relative",
+ "meta_description": "Claude for customer support teams: reply drafts from your help content, ticket tagging and help center upkeep. Agents send; content owners approve.",
+ "h1": "Claude for customer support teams: the recurring work worth handing over",
+ "eyebrow": "Teams · Customer support",
+ "lede": "Claude (Anthropic's AI assistant) for customer support teams works best behind the agent, not in front of the customer. It drafts replies from your help content, tags and summarizes tickets, and keeps the help center current. Agents send, and content owners approve.",
+ "sections": [
+  {
+   "h2": "The recurring work in customer support, sorted by risk",
+   "body": "Support is repetitive, which makes it tempting to automate from the customer's side first. We sort it the other way.\n\n**Hand over the first draft.** Replies to how-to questions from help articles. Ticket tags and urgency. Handover summaries for tier two. Macro clean-up. Weekly theme reports.\n\n**Draft, with an owner approving.** New and updated help articles. Replies that explain a policy. Release-day customer notices.\n\n**Keep with people.** Refunds, credits and exceptions. Account-specific answers that need a lookup. Upset customers. Anything legal, safety-related or likely to be quoted back to you.\n\nA draft that is wrong costs an agent thirty seconds. A wrong answer sent straight to a customer costs a good deal more, which is why we start with drafts."
   },
-  "steps": [
-    {
-      "name": "Week 1: Read 200 tickets",
-      "detail": "List the top topics and name a content owner."
-    },
-    {
-      "name": "Week 2: Clean the sources",
-      "detail": "Macros and the articles behind the top topics."
-    },
-    {
-      "name": "Weeks 3 to 4: Draft, then widen",
-      "detail": "Three agents first, then the team, with a weekly sample."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Which customer support tasks suit Claude, and which do not?",
-      "a": "Drafting answers to common questions, tagging, summarising long threads and proposing article updates all suit it. Deciding a refund, judging an exception, calming an angry customer and answering anything that needs the account open do not. We also advise against starting with an unsupervised customer-facing bot."
-    },
-    {
-      "q": "What should stay under a support lead's control?",
-      "a": "Agents send every reply. Refunds and credits follow your existing approval. Add a weekly review of a sample of sent replies, a source shown on every draft, and a named owner for each help article. Your privacy lead decides which ticket fields may be processed."
-    },
-    {
-      "q": "Does it work with our helpdesk?",
-      "a": "Yes. Your helpdesk remains where tickets live and where replies are sent from. How closely drafts sit to the ticket view depends on your helpdesk and plan, which we confirm before designing anything. Help centre changes are published through your normal workflow by your own people."
-    },
-    {
-      "q": "How does a support team start, and how is a contact centre scoped?",
-      "a": "One support team starts with a package: macro clean-up, reply drafting and one more workflow. Larger operations are scoped after a call and begin with a single queue or product line, a baseline and an agreed measure. The free Time-Back Plan is the usual first step."
-    }
-  ],
-  "cta": {
-    "heading": "See what your queue could look like",
-    "body": "Ask for the free Time-Back Plan: 10 ideas within 2 business days, the top 3 doable next week. Larger support organisation? Tell us the queue you would pilot on."
+  {
+   "h2": "Controls: who approves, what is logged",
+   "body": "Every reply is sent by an agent from the helpdesk. Drafts cite the article or macro they came from, so a bad draft points to the content that needs fixing. A lead reviews a sample each week. Help center changes go to the article's named owner. A person reviews before anything goes out. Teams work on business-grade Claude plans where data is not used for model training by default, and sensitive records stay where they already live.\n\nWe start with Claude because it writes naturally in a supplied tone and admits when the content has no answer. Where the assistant built into your helpdesk drafts well once the content is clean, keep it. The content work is then where we would help."
+  },
+  {
+   "h2": "Guides for customer support teams",
+   "body": "**[Support replies drafted from your own answers, sent by your own people](/teams/customer-support/reply-drafting/).** For teams of five to forty agents. Sets drafting-with-approval against a customer-facing chatbot, begins with a keep, merge, rewrite or retire pass through the macro library, and adds a weekly quality sample. Quoted up front for one team.\n\n**[A help center that keeps up with the product](/teams/customer-support/knowledge-base-upkeep/).** For support operations in larger organizations. A ticket-to-article loop finds gaps, a five-signal audit finds stale and contradictory articles, and every draft goes to its owner. Scoped, and piloted on one product line."
+  },
+  {
+   "h2": "Starting, and what it costs",
+   "body": "What a support team pays depends on the number of agents, ticket volume, the state of your help content and the helpdesk you use. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included). Contact centers and multi-product help centers are scoped with a pilot and no published price: see [the enterprise page](/solutions/enterprise/). Contract queues are covered in [Claude for legal operations](/teams/legal-ops/). Every function is in the [teams index](/teams/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Reply drafts",
+   "before": "Agents hunt for a macro they do not trust.",
+   "after": "A draft with its source attached, ready to edit.",
+   "how": "Clean macros, articles and exemplary replies in a shared Project."
+  },
+  {
+   "name": "Escalation summaries",
+   "before": "Tier two rereads the whole thread.",
+   "after": "Five lines: problem, tried, wanted, account facts, open question.",
+   "how": "Drafted on escalation. The agent confirms."
+  },
+  {
+   "name": "Ticket-to-article loop",
+   "before": "The same answer is typed forty times and never published.",
+   "after": "A monthly list of gaps with draft articles for owners.",
+   "how": "Ticket themes compared with the article index."
+  }
+ ],
+ "fit": {
+  "smb": "It pays once answering customers is most of the day for two or three people. Foundations covers reply drafting.",
+  "mid": "The core reader: a helpdesk, a macro library and five to forty agents. One package, one team.",
+  "large": "A scoped pilot on one queue or product line. Not for you if nobody owns help content, which comes first."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Read 200 tickets",
+   "detail": "List the top topics and name a content owner."
+  },
+  {
+   "name": "Week 2: Clean the sources",
+   "detail": "Macros and the articles behind the top topics."
+  },
+  {
+   "name": "Weeks 3 to 4: Draft, then widen",
+   "detail": "Three agents first, then the team, with a weekly sample."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which customer support tasks suit Claude, and which do not?",
+   "a": "Drafting answers to common questions, tagging, summarizing long threads and proposing article updates all suit it. Deciding a refund, judging an exception, calming an angry customer and answering anything that needs the account open do not. We also advise against starting with an unsupervised customer-facing bot."
+  },
+  {
+   "q": "What should stay under a support lead's control?",
+   "a": "Agents send every reply. Refunds and credits follow your existing approval. Add a weekly review of a sample of sent replies, a source shown on every draft, and a named owner for each help article. Your privacy lead decides which ticket fields may be processed."
+  },
+  {
+   "q": "Does it work with our helpdesk?",
+   "a": "Yes. Your helpdesk remains where tickets live and where replies are sent from. How closely drafts sit to the ticket view depends on your helpdesk and plan, which we confirm before designing anything. Help center changes are published through your normal workflow by your own people."
+  },
+  {
+   "q": "How does a support team start, and how is a contact center scoped?",
+   "a": "One support team starts with a package: macro clean-up, reply drafting and one more workflow. Larger operations are scoped after a call and begin with a single queue or product line, a baseline and an agreed measure. The free Time-Back Plan is the usual first step."
+  }
+ ],
+ "cta": {
+  "heading": "See what your queue could look like",
+  "body": "Ask for the free Time-Back Plan: 10 ideas within 2 business days, the top 3 doable next week. Larger support organization? Tell us the queue you would pilot on."
+ }
 }

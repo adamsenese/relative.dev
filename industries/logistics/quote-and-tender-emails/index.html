@@ -55,15 +55,15 @@
 <div class="hd"><h2 id="s1">Where the hours go on a brokerage or 3PL desk</h2></div>
 <div class="prose">
 <p>A quote request rarely arrives in a usable shape. It is a forwarded chain, a spreadsheet of twelve lanes pasted into the body, or one line: &quot;need a truck Thursday, Dallas to Atlanta, 2 pallets&quot;. Before pricing, the rep works out lane, dates, equipment, weight, commodity and accessorials, then keys them into the TMS or a rate tool.</p>
-<p>Then come tenders to accept, customers asking where a load is, and carriers who have not sent insurance documents. A desk can spend most of a morning retyping before any judgement is applied. See the <a href="/industries/logistics/">logistics overview</a> for the rest of the week.</p>
+<p>Then come tenders to accept, customers asking where a load is, and carriers who have not sent insurance documents. A desk can spend most of a morning retyping before any judgment is applied. See the <a href="/industries/logistics/">logistics overview</a> for the rest of the week.</p>
 </div>
 </section>
 <section class="block split" aria-labelledby="s2">
 <div class="hd"><h2 id="s2">The standard sheet: eleven fields</h2></div>
 <div class="prose">
 <p>Agree one extraction format before automating anything. This one works for most truckload and LTL desks:</p>
-<ul><li>Customer and contact</li><li>Origin city, state, postcode</li><li>Destination city, state, postcode</li><li>Pickup date and window</li><li>Delivery date and window</li><li>Equipment type</li><li>Weight and piece count</li><li>Commodity</li><li>Accessorials (liftgate, appointment, hazmat, team)</li><li>Reference numbers</li><li><strong>Missing or ambiguous</strong>, stated plainly</li></ul>
-<p>That last field keeps the workflow honest. An assistant told to mark what it cannot find leaves a postcode blank; one without that instruction may guess.</p>
+<ul><li>Customer and contact</li><li>Origin city, state, ZIP code</li><li>Destination city, state, ZIP code</li><li>Pickup date and window</li><li>Delivery date and window</li><li>Equipment type</li><li>Weight and piece count</li><li>Commodity</li><li>Accessorials (liftgate, appointment, hazmat, team)</li><li>Reference numbers</li><li><strong>Missing or ambiguous</strong>, stated plainly</li></ul>
+<p>That last field keeps the workflow honest. An assistant told to mark what it cannot find leaves a ZIP code blank; one without that instruction may guess.</p>
 </div>
 </section>
 <section class="block split" aria-labelledby="s3">
@@ -76,7 +76,7 @@
 <div class="hd"><h2 id="s4">Customer rates, carrier data and the system of record</h2></div>
 <div class="prose">
 <p>Contract rates and carrier costs are the most sensitive numbers in the building. Workflows are set up so rate tables are not needed for extraction or drafting; the rep supplies the figure. The TMS stays the system of record, read through exports and reports where it allows, with nothing written back automatically.</p>
-<p>Teams work on business-grade plans where data is not used for model training by default. We default to Anthropic&#x27;s Claude because it follows a strict field list and admits what it cannot find. If your company has standardised on ChatGPT Enterprise or Microsoft 365 Copilot, we build there instead.</p>
+<p>Teams work on business-grade plans where data is not used for model training by default. We default to Anthropic&#x27;s Claude because it follows a strict field list and admits what it cannot find. If your company has standardized on ChatGPT Enterprise or Microsoft 365 Copilot, we build there instead.</p>
 </div>
 </section>
 <section class="block split" aria-labelledby="s5">
@@ -126,7 +126,7 @@
 <div class="cols">
 <div><h3>Small business</h3><p>A fit for a small brokerage where the owner still quotes. Foundations covers extraction, drafted replies and one more workflow. Not for you if you see fewer than a dozen quote emails a day.</p></div>
 <div><h3>Mid-sized company</h3><p>The intended reader: a broker, carrier sales desk or 3PL with several reps and a shared quote inbox. Start with one desk. Not for you if nearly all your freight moves on portals and EDI.</p></div>
-<div><h3>Large organisation</h3><p>A fit as a pilot on one desk or region, scoped with IT and security and quoted. Not for you if you want automated pricing; that is a different project with different risks.</p></div>
+<div><h3>Large organization</h3><p>A fit as a pilot on one desk or region, scoped with IT and security and quoted. Not for you if you want automated pricing; that is a different project with different risks.</p></div>
 </div>
 </section>
 <section class="block split" aria-labelledby="steps-h">
@@ -142,7 +142,7 @@
 <section class="block" aria-labelledby="rel-h">
 <p class="lab">Keep reading</p>
 <h2 id="rel-h">Related</h2>
-<ul class="links"><li><a href="/industries/logistics/customer-portal-development/"><span class="t">A customer portal that answers &quot;where is my shipment?&quot; before they ask</span><span class="arr" aria-hidden="true">→</span><span class="d">Logistics customer portal development: a clean web app where customers see shipments, documents and invoices without emailing your team. Scoped and quoted.</span></a></li><li><a href="/industries/manufacturing/back-office/"><span class="t">AI for the office that keeps the plant running</span><span class="arr" aria-hidden="true">→</span><span class="d">AI for the manufacturing back office: RFQ emails summarised, quote letters and order acknowledgments drafted, supplier follow-ups chased.</span></a></li><li><a href="/teams/operations/shared-inbox-triage/"><span class="t">Shared inbox automation, so nothing sits unowned</span><span class="arr" aria-hidden="true">→</span><span class="d">Shared inbox automation with Claude: every message categorised, assigned and drafted, with a daily summary so nothing sits unowned in info@.</span></a></li><li><a href="/industries/insurance-agencies/certificates-and-service-requests/"><span class="t">Certificate and service requests sorted before the service team opens them</span><span class="arr" aria-hidden="true">→</span><span class="d">Certificate of insurance request automation: requests read, details extracted, missing information chased, replies drafted for your team to issue.</span></a></li></ul>
+<ul class="links"><li><a href="/industries/logistics/customer-portal-development/"><span class="t">A customer portal that answers &quot;where is my shipment?&quot; before they ask</span><span class="arr" aria-hidden="true">→</span><span class="d">Logistics customer portal development: a clean web app where customers see shipments, documents and invoices without emailing your team. Scoped and quoted.</span></a></li><li><a href="/industries/manufacturing/back-office/"><span class="t">AI for the office that keeps the plant running</span><span class="arr" aria-hidden="true">→</span><span class="d">AI for the manufacturing back office: RFQ emails summarized, quote letters and order acknowledgments drafted, supplier follow-ups chased.</span></a></li><li><a href="/teams/operations/shared-inbox-triage/"><span class="t">Shared inbox automation, so nothing sits unowned</span><span class="arr" aria-hidden="true">→</span><span class="d">Shared inbox automation with Claude: every message categorized, assigned and drafted, with a daily summary so nothing sits unowned in info@.</span></a></li><li><a href="/industries/insurance-agencies/certificates-and-service-requests/"><span class="t">Certificate and service requests sorted before the service team opens them</span><span class="arr" aria-hidden="true">→</span><span class="d">Certificate of insurance request automation: requests read, details extracted, missing information chased, replies drafted for your team to issue.</span></a></li></ul>
 </section>
 <section class="block brands" aria-labelledby="brands-h">
 <h2 id="brands-h">Brands we&#x27;ve worked with</h2>
@@ -168,7 +168,7 @@
 
 <footer class="foot"><div class="wrap">
 <nav aria-label="Sections"><a href="/">Home</a><a href="/hire/">Work with us</a><a href="/solutions/">Solutions</a><a href="/platforms/">Platforms</a><a href="/development/">Development</a><a href="/industries/">Industries</a><a href="/teams/">Teams</a><a href="/guides/">Guides</a></nav>
-<span>Last reviewed <time datetime="2026-12-09">9 December 2026</time> · &copy; 2026 Relative Industries LLC · <a href="mailto:adam@relative.dev">adam@relative.dev</a></span>
+<span>Last reviewed <time datetime="2026-12-09">December 9, 2026</time> · &copy; 2026 Relative Industries LLC · <a href="mailto:adam@relative.dev">adam@relative.dev</a></span>
 </div></footer>
 <script src="/assets/pages.js?v=2" defer></script>
 </body>

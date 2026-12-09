@@ -1,87 +1,87 @@
 {
-  "slug": "/industries/nonprofits/",
-  "title": "AI for Nonprofits | Relative",
-  "meta_description": "AI for nonprofits: grant applications from your own record, acknowledgments by donor segment and board reports from the same gift data, signed by a person.",
-  "h1": "AI for nonprofits: where the hours come back",
-  "eyebrow": "Nonprofits · Overview",
-  "lede": "AI for nonprofits earns its keep in the development office: grant applications built from your own record, acknowledgments that go out on time, and board reports that do not take two days. Read on for where Claude (Anthropic's AI assistant) helps a stretched team, what funders and boards will ask, and which guide to read.",
-  "sections": [
-    {
-      "h2": "Where the week goes in nonprofits",
-      "body": "Small organisations run on a few people doing several jobs. The executive director writes grants at night. The development lead acknowledges gifts, plans the appeal and builds the board report in the same week. Programme staff are asked for outcome numbers again, in a slightly different form.\n\nThe pressure is seasonal: spring and autumn grant cycles, reports due alongside new applications, and a year-end surge that can bring a large share of annual giving in six weeks. Most of the writing already exists somewhere, and the time goes on finding and reshaping it."
-    },
-    {
-      "h2": "Donor data, funder rules and board comfort",
-      "body": "Funders differ on AI: some ask for disclosure, some restrict it, many are silent. Check each funder's guidelines, keep a note, and answer honestly when asked.\n\nDonor data should be used sparingly: only the fields a letter needs, with the CRM as the record. Outcome figures come from one agreed sheet and are checked by a person. Boards are usually reassured by a one-page rule covering review, accuracy and disclosure, and we can help you draft it."
-    },
-    {
-      "h2": "Guides for nonprofits",
-      "body": "**[AI grant writing from your own record](/industries/nonprofits/grant-writing/).** For executive directors and development leads at small organisations. It lists what belongs in a grants Project, explains the outcomes sheet that keeps numbers honest, and follows an application due Friday. It also says plainly when a package is too much for a small budget.\n\n**[Donor communications and reporting](/industries/nonprofits/donor-communications-and-reporting/).** For development teams of 3 to 15. A segment grid decides what each kind of donor receives, a trimmed gift export drives the drafts, and the same data opens the board report. Read it before your next year-end."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "Adam and Dom begin with your documents: funded applications, a week of gifts, the last board report. They build from those and sit with your team weekly to review real drafts. We are Claude-first for this work because Projects suit a library of source material and it holds an organisation's voice. If you already pay for another assistant, or your donor CRM drafts letters well enough, we build around that.\n\nNeighbouring sectors: [higher education](/industries/higher-education/), [local government](/industries/local-government/) and [financial advisors](/industries/financial-advisors/). See the [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Grant drafts from a grants Project",
-      "before": "Each application is cut and pasted from the last.",
-      "after": "A draft that answers this funder's questions in your voice, with gaps marked.",
-      "how": "Boilerplate, programme sheets, outcomes and funded applications live in one Project."
-    },
-    {
-      "name": "Acknowledgments by segment",
-      "before": "One template for everyone, three weeks late.",
-      "after": "A letter suited to each donor's history, reviewed and signed within days.",
-      "how": "A trimmed weekly export and a segment grid drive the drafts."
-    },
-    {
-      "name": "Board reports from exports",
-      "before": "Two days of slides before every meeting.",
-      "after": "A draft with totals, comparisons and questions for the committee.",
-      "how": "Claude drafts from summary exports. The director verifies every figure."
-    }
-  ],
-  "fit": {
-    "smb": "A small organisation: the free plan first. Foundations only when grants carry real income and staff time is the constraint; we will quote it to your size first. Not for you if grants are an occasional job.",
-    "mid": "A development team of 3 to 15: a package for that team, then a conversation about other departments.",
-    "large": "Universities, health foundations and national charities: a scoped pilot team, working with advancement services and data governance."
+ "slug": "/industries/nonprofits/",
+ "title": "AI for Nonprofits | Relative",
+ "meta_description": "AI for nonprofits: grant applications from your own record, acknowledgments by donor segment and board reports from the same gift data, signed by a person.",
+ "h1": "AI for nonprofits: where the hours come back",
+ "eyebrow": "Nonprofits · Overview",
+ "lede": "AI for nonprofits earns its keep in the development office: grant applications built from your own record, acknowledgments that go out on time, and board reports that do not take two days. Read on for where Claude (Anthropic's AI assistant) helps a stretched team, what funders and boards will ask, and which guide to read.",
+ "sections": [
+  {
+   "h2": "Where the week goes in nonprofits",
+   "body": "Small organizations run on a few people doing several jobs. The executive director writes grants at night. The development lead acknowledges gifts, plans the appeal and builds the board report in the same week. Program staff are asked for outcome numbers again, in a slightly different form.\n\nThe pressure is seasonal: spring and autumn grant cycles, reports due alongside new applications, and a year-end surge that can bring a large share of annual giving in six weeks. Most of the writing already exists somewhere, and the time goes on finding and reshaping it."
   },
-  "steps": [
-    {
-      "name": "Free plan",
-      "detail": "A homepage concept and 10 ideas for your organisation, top 3 doable next week, within 2 business days."
-    },
-    {
-      "name": "Weeks 1 to 2",
-      "detail": "We gather your documents, agree the outcomes sheet and the data rule, and build the Project."
-    },
-    {
-      "name": "Weeks 3 to 6",
-      "detail": "A live application and a live week of gifts are drafted with your team, then reviewed weekly."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are nonprofits using Claude day to day?",
-      "a": "To draft grant applications and reports from their own past work, write acknowledgment letters by donor segment, adapt impact updates for different giving levels, and assemble board reports from CRM exports. Staff shape the argument, check the numbers and sign the letters."
-    },
-    {
-      "q": "What should an organisation never hand to AI?",
-      "a": "The case for support itself, relationships with funders and major donors, and any number that has not been checked against its source. Keep client stories anonymised, and keep wealth screening and contact reports out. Letters about bequests or bereavement are written by a person."
-    },
-    {
-      "q": "What does it cost for a small organisation, and how are larger ones priced?",
-      "a": "There is no list price. For a development team the quote turns on team size, grant and gift volume, the workflows chosen and the state of your source documents, and it is agreed up front with no surprise invoices. Ask for the free Time-Back Plan or a short call to get a number. If that is out of reach, the free plan and the lists in our guides will take you a long way. Large institutions are scoped."
-    },
-    {
-      "q": "When is the first real application drafted?",
-      "a": "The first real application is usually drafted in week three, once the Project and outcomes sheet exist. Acknowledgments can start in the same week. We do not promise hours. Much depends on how clean your source documents and gift data already are."
-    }
-  ],
-  "cta": {
-    "heading": "See where your writing hours could go",
-    "body": "The free Time-Back Plan is a homepage concept plus 10 ideas, the top 3 doable next week, within 2 business days."
+  {
+   "h2": "Donor data, funder rules and board comfort",
+   "body": "Funders differ on AI: some ask for disclosure, some restrict it, many are silent. Check each funder's guidelines, keep a note, and answer honestly when asked.\n\nDonor data should be used sparingly: only the fields a letter needs, with the CRM as the record. Outcome figures come from one agreed sheet and are checked by a person. Boards are usually reassured by a one-page rule covering review, accuracy and disclosure, and we can help you draft it."
+  },
+  {
+   "h2": "Guides for nonprofits",
+   "body": "**[AI grant writing from your own record](/industries/nonprofits/grant-writing/).** For executive directors and development leads at small organizations. It lists what belongs in a grants Project, explains the outcomes sheet that keeps numbers honest, and follows an application due Friday. It also says plainly when a package is too much for a small budget.\n\n**[Donor communications and reporting](/industries/nonprofits/donor-communications-and-reporting/).** For development teams of 3 to 15. A segment grid decides what each kind of donor receives, a trimmed gift export drives the drafts, and the same data opens the board report. Read it before your next year-end."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "Adam and Dom begin with your documents: funded applications, a week of gifts, the last board report. They build from those and sit with your team weekly to review real drafts. We are Claude-first for this work because Projects suit a library of source material and it holds an organization's voice. If you already pay for another assistant, or your donor CRM drafts letters well enough, we build around that.\n\nNeighboring sectors: [higher education](/industries/higher-education/), [local government](/industries/local-government/) and [financial advisors](/industries/financial-advisors/). See the [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Grant drafts from a grants Project",
+   "before": "Each application is cut and pasted from the last.",
+   "after": "A draft that answers this funder's questions in your voice, with gaps marked.",
+   "how": "Boilerplate, program sheets, outcomes and funded applications live in one Project."
+  },
+  {
+   "name": "Acknowledgments by segment",
+   "before": "One template for everyone, three weeks late.",
+   "after": "A letter suited to each donor's history, reviewed and signed within days.",
+   "how": "A trimmed weekly export and a segment grid drive the drafts."
+  },
+  {
+   "name": "Board reports from exports",
+   "before": "Two days of slides before every meeting.",
+   "after": "A draft with totals, comparisons and questions for the committee.",
+   "how": "Claude drafts from summary exports. The director verifies every figure."
+  }
+ ],
+ "fit": {
+  "smb": "A small organization: the free plan first. Foundations only when grants carry real income and staff time is the constraint; we will quote it to your size first. Not for you if grants are an occasional job.",
+  "mid": "A development team of 3 to 15: a package for that team, then a conversation about other departments.",
+  "large": "Universities, health foundations and national charities: a scoped pilot team, working with advancement services and data governance."
+ },
+ "steps": [
+  {
+   "name": "Free plan",
+   "detail": "A homepage concept and 10 ideas for your organization, top 3 doable next week, within 2 business days."
+  },
+  {
+   "name": "Weeks 1 to 2",
+   "detail": "We gather your documents, agree the outcomes sheet and the data rule, and build the Project."
+  },
+  {
+   "name": "Weeks 3 to 6",
+   "detail": "A live application and a live week of gifts are drafted with your team, then reviewed weekly."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are nonprofits using Claude day to day?",
+   "a": "To draft grant applications and reports from their own past work, write acknowledgment letters by donor segment, adapt impact updates for different giving levels, and assemble board reports from CRM exports. Staff shape the argument, check the numbers and sign the letters."
+  },
+  {
+   "q": "What should an organization never hand to AI?",
+   "a": "The case for support itself, relationships with funders and major donors, and any number that has not been checked against its source. Keep client stories anonymized, and keep wealth screening and contact reports out. Letters about bequests or bereavement are written by a person."
+  },
+  {
+   "q": "What does it cost for a small organization, and how are larger ones priced?",
+   "a": "There is no list price. For a development team the quote turns on team size, grant and gift volume, the workflows chosen and the state of your source documents, and it is agreed up front with no surprise invoices. Ask for the free Time-Back Plan or a short call to get a number. If that is out of reach, the free plan and the lists in our guides will take you a long way. Large institutions are scoped."
+  },
+  {
+   "q": "When is the first real application drafted?",
+   "a": "The first real application is usually drafted in week three, once the Project and outcomes sheet exist. Acknowledgments can start in the same week. We do not promise hours. Much depends on how clean your source documents and gift data already are."
+  }
+ ],
+ "cta": {
+  "heading": "See where your writing hours could go",
+  "body": "The free Time-Back Plan is a homepage concept plus 10 ideas, the top 3 doable next week, within 2 business days."
+ }
 }

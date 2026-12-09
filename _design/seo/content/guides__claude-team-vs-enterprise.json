@@ -1,118 +1,118 @@
 {
-  "slug": "/guides/claude-team-vs-enterprise/",
-  "title": "Claude Team vs Enterprise: How to Choose",
-  "meta_description": "Claude Team vs Enterprise: how to choose by headcount, identity and admin needs, and data requirements, plus what to confirm with Anthropic before you buy.",
-  "h1": "Claude Team vs Enterprise: how to choose for your organisation",
-  "eyebrow": "Guide · Choosing a plan",
-  "lede": "Claude Team vs Enterprise, the choice between the two business plans for Anthropic's Claude, is settled less by headcount than by three things: how your people must sign in, what your security and legal teams need in writing, and how your organisation buys software. This guide gives you six questions to answer internally and a list to put to Anthropic. It contains no feature table, because features and prices change.",
-  "sections": [
-    {
-      "h2": "The short answer",
-      "body": "If you are a company of a few dozen to a hundred or so people, can buy with a card, and have no hard requirement about provisioning, audit or contract terms, start on Claude Team. It is the smaller of the two business plans, and it gives a group shared Projects and central billing.\n\nIf your IT or security team says \"must\" about automated provisioning, role-based access, audit logs, retention controls or negotiated terms, or if procurement needs a contract and an invoice, you are looking at Claude Enterprise, which Anthropic sells self-serve and through its sales team.\n\nWhen we last read Anthropic's pricing page, in December 2026, single sign-on was listed on both plans, while automated provisioning, role-based access, audit logs and custom retention were listed on Enterprise only. That split has moved before. Confirm it before you decide."
-    },
-    {
-      "h2": "Six questions that decide it",
-      "body": "Answer these internally first. Write \"must\", \"nice\" or \"no\" beside each.\n\n1. **Seats in twelve months:** how many people will really use it? Use the number after a phased rollout, not total headcount.\n2. **Identity:** must sign-in go through your identity provider, with accounts created and removed automatically?\n3. **Evidence:** do security or compliance need audit logs, data export or configurable retention?\n4. **Terms:** do your customers or your legal team require specific contractual commitments on data handling?\n5. **Usage:** will some people work with very long documents or use it all day? Usage limits differ by plan.\n6. **Buying:** can you pay monthly by card, or does procurement need a contract, security questionnaire and invoice?\n\nAny \"must\" on questions 2, 3, 4 or 6 points to an Enterprise conversation. All \"nice\" or \"no\" points to Team."
-    },
-    {
-      "h2": "Identity, admin and security needs",
-      "body": "For a 30-person firm, two administrators inviting people by email is fine. At several hundred seats, manual invitations mean leavers keep access and nobody knows who has what. That is when identity integration stops being optional.\n\nAsk your IT lead what they require of any business software: sign-on method, provisioning, role separation, logging. Then check each against the plan. The setup decisions themselves are laid out in our [Claude admin setup checklist](/teams/it-knowledge/claude-admin-setup/)."
-    },
-    {
-      "h2": "Data handling: what to confirm in Anthropic's current terms",
-      "body": "Put these to Anthropic and keep the answers:\n\n- Is our data used to train models on this plan? When we last read them, in December 2026, Anthropic's Commercial Terms said it may not train models on customer content from its commercial services, and its pricing page listed model training as \"none by default\" on Team and Enterprise. Read the current versions yourself, and ask what \"by default\" leaves open.\n- How long are conversations and files retained, and can we change that?\n- Where is data processed?\n- Which staff at the vendor can access our content, and in what circumstances?\n- What compliance documentation is available for our security review?\n\nYour own counsel and compliance lead decide whether the answers are sufficient. We cannot vouch for a vendor's compliance, and a regulated firm should treat this list as a minimum."
-    },
-    {
-      "h2": "Cost: where to find current pricing and what else to budget",
-      "body": "We do not quote Anthropic's prices, because they change. Per-seat prices are on Anthropic's pricing page, and larger Enterprise agreements go through its sales team. Check per-seat cost, any minimum or maximum seat count, how usage is charged, and monthly versus annual billing.\n\nThen budget what the licence does not cover: someone's time to own the rollout, setup of shared Projects with your documents, training, and review. An unused seat is the most expensive kind. Phasing, as in [our 200-person rollout plan](/guides/roll-out-claude-200-person-team/), keeps licence spend in step with use."
-    },
-    {
-      "h2": "Moving from Team to Enterprise later",
-      "body": "Starting on Team and moving up is a common and reasonable path. Before you rely on it, ask Anthropic how migration works at that point: what happens to Projects, conversation history and user accounts, and whether sign-on changes how people log in.\n\nTwo habits make any later move easier. Keep important instructions and source documents outside the tool as well as in it. And keep a register of shared Projects and their owners from day one."
-    },
-    {
-      "h2": "What you need to set up on either plan",
-      "body": "The plan is perhaps a tenth of the outcome. On both, someone must write guardrails, build shared Projects from your own templates and examples, train people on their real tasks and review the results weekly at first. None of that comes in the box.\n\nWe do that work: see [Claude Team rollout](/solutions/claude-team-rollout/) and, for larger organisations, [Claude Enterprise rollout](/solutions/claude-enterprise-rollout/). One team usually takes one of our typical package shapes. Every engagement is scoped, so there is no figure to print here. For one team it comes down to team size, the number of workflows, the systems involved and how much training and support you want. A short call or the free Time-Back Plan gets you a quote, agreed before work starts. Foundations runs about 6 weeks; Full Studio about 10, with a website. Enterprise-scale work is scoped and quoted. We lead with Claude and will say so when another assistant suits your stack better. For that comparison see [Claude vs ChatGPT](/guides/claude-vs-chatgpt-for-business/). More in the [guides index](/guides/). Under 20 people: [small business](/solutions/small-business/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Six questions that decide the plan",
-      "before": "The choice is made from a comparison article and a guess at headcount.",
-      "after": "Six answers marked must, nice or no, agreed by IT, security and finance.",
-      "how": "A 30-minute meeting with this page on screen."
-    },
-    {
-      "name": "What to verify on Anthropic's current pricing page",
-      "before": "Budget is built on last year's blog post.",
-      "after": "Per-seat price, minimums and billing terms taken from the source on the day.",
-      "how": "Whoever holds the budget checks, and notes the date."
-    },
-    {
-      "name": "Starting on one plan and moving later",
-      "before": "Fear of choosing wrong delays the whole project.",
-      "after": "A start on Team, with the migration questions already asked.",
-      "how": "A Project register and outside copies of key documents."
-    },
-    {
-      "name": "Setup work that is the same on either plan",
-      "before": "Seats are assigned and nothing else happens.",
-      "after": "Guardrails, shared Projects, training and reviews are planned before purchase.",
-      "how": "Owned by a named person in the business, supported by IT."
-    }
-  ],
-  "worked_example": {
-    "title": "Three organisations, six questions",
-    "body": "Here is how three organisations might answer, as an example.\n\n**A 25-person accountancy.** Seats: 20. Identity: no. Evidence: nice. Terms: they need confirmation that client data is not used for training by default, which they check in the current terms. Usage: normal. Buying: card. *Result: Team.*\n\n**A 150-person engineering firm.** Seats: 90 after phasing. Identity: nice today, must within a year. Evidence: nice. Terms: two clients ask about AI use, so they collect Anthropic's documentation. Usage: a few heavy users on long specifications. Buying: card, with finance approval. *Result: start on Team with a phased rollout, and ask Anthropic now how a later move works.*\n\n**A 1,200-person insurer.** Seats: 300 in year one. Identity: must. Evidence: must. Terms: must, with a security questionnaire. Buying: procurement. *Result: an Enterprise conversation, alongside a pilot design.*",
-    "note": "Illustrative example, not a client result."
+ "slug": "/guides/claude-team-vs-enterprise/",
+ "title": "Claude Team vs Enterprise: How to Choose",
+ "meta_description": "Claude Team vs Enterprise: how to choose by headcount, identity and admin needs, and data requirements, plus what to confirm with Anthropic before you buy.",
+ "h1": "Claude Team vs Enterprise: how to choose for your organization",
+ "eyebrow": "Guide · Choosing a plan",
+ "lede": "Claude Team vs Enterprise, the choice between the two business plans for Anthropic's Claude, is settled less by headcount than by three things: how your people must sign in, what your security and legal teams need in writing, and how your organization buys software. This guide gives you six questions to answer internally and a list to put to Anthropic. It contains no feature table, because features and prices change.",
+ "sections": [
+  {
+   "h2": "The short answer",
+   "body": "If you are a company of a few dozen to a hundred or so people, can buy with a card, and have no hard requirement about provisioning, audit or contract terms, start on Claude Team. It is the smaller of the two business plans, and it gives a group shared Projects and central billing.\n\nIf your IT or security team says \"must\" about automated provisioning, role-based access, audit logs, retention controls or negotiated terms, or if procurement needs a contract and an invoice, you are looking at Claude Enterprise, which Anthropic sells self-serve and through its sales team.\n\nWhen we last read Anthropic's pricing page, in December 2026, single sign-on was listed on both plans, while automated provisioning, role-based access, audit logs and custom retention were listed on Enterprise only. That split has moved before. Confirm it before you decide."
   },
-  "fit": {
-    "smb": "Under 50 people, Team is nearly always the answer, unless a regulator or client imposes a specific requirement. Spend the effort on setup.",
-    "mid": "The real decision is here. Run the six questions with IT and finance. Many firms start on Team and revisit as they near the plan's seat ceiling, which Anthropic publishes.",
-    "large": "You are almost certainly looking at Enterprise, and the plan is the easy part. The work is the pilot, approvals and adoption, which we scope with you."
+  {
+   "h2": "Six questions that decide it",
+   "body": "Answer these internally first. Write \"must\", \"nice\" or \"no\" beside each.\n\n1. **Seats in twelve months:** how many people will really use it? Use the number after a phased rollout, not total headcount.\n2. **Identity:** must sign-in go through your identity provider, with accounts created and removed automatically?\n3. **Evidence:** do security or compliance need audit logs, data export or configurable retention?\n4. **Terms:** do your customers or your legal team require specific contractual commitments on data handling?\n5. **Usage:** will some people work with very long documents or use it all day? Usage limits differ by plan.\n6. **Buying:** can you pay monthly by card, or does procurement need a contract, security questionnaire and invoice?\n\nAny \"must\" on questions 2, 3, 4 or 6 points to an Enterprise conversation. All \"nice\" or \"no\" points to Team."
   },
-  "steps": [
-    {
-      "name": "Day 1: Answer the six questions",
-      "detail": "IT, security or compliance, finance and the business owner in one meeting."
-    },
-    {
-      "name": "Week 1: Ask Anthropic",
-      "detail": "Send the data questions. Check the pricing page. Note the date of each answer."
-    },
-    {
-      "name": "Week 2: Decide and plan setup",
-      "detail": "Choose the plan and name the rollout owner in the same meeting."
-    },
-    {
-      "name": "Weeks 3 onward: Phase the seats",
-      "detail": "Start with a pilot team and buy as usage grows."
-    }
-  ],
-  "faq": [
-    {
-      "q": "At what size does Enterprise make sense?",
-      "a": "There is no single threshold. Requirements usually force the move, not headcount: a mandate for automated provisioning, a security review that needs audit logs, or procurement that will not buy by card. Those tend to appear somewhere between 100 and 500 people, earlier in regulated sectors."
-    },
-    {
-      "q": "Is our data used for training on business plans?",
-      "a": "Not by default. Anthropic's Commercial Terms state that it may not train models on customer content from its commercial services, and its plan pages describe Team and Enterprise as having no model training on your content by default. We last read both in December 2026. Terms are updated, so read the current version and get confirmation for your plan before relying on it. If you have client or regulatory obligations, have your counsel review the wording."
-    },
-    {
-      "q": "Can we start on Team and move to Enterprise later?",
-      "a": "Generally yes, and it is a sensible way to begin. Ask Anthropic how the move works before you start, particularly what happens to Projects and history, so there are no surprises. Keeping a register of shared Projects and copies of key instructions makes any migration simpler."
-    },
-    {
-      "q": "What does each cost?",
-      "a": "Anthropic publishes per-seat prices on its pricing page, and its sales team handles larger Enterprise agreements. The two plans charge for usage differently, so compare like with like. We do not repeat figures because they change. Whatever the licence costs, plan separately for setup, training and an owner's time, which decide whether the licences are used."
-    },
-    {
-      "q": "Do we need outside help to set either up?",
-      "a": "No. Creating accounts and inviting people is simple. Help is useful for what the plan does not include: deciding which workflows to build, turning your documents into shared Projects, writing guardrails, and training teams on their own work. Plenty of firms do that themselves when someone has the time."
-    }
-  ],
-  "cta": {
-    "heading": "Help choosing and setting up",
-    "body": "Get a free Time-Back Plan within 2 business days: 10 ideas, the top 3 doable next week. If you are planning seats for several teams, say so in the form and we will set up a call."
+  {
+   "h2": "Identity, admin and security needs",
+   "body": "For a 30-person firm, two administrators inviting people by email is fine. At several hundred seats, manual invitations mean leavers keep access and nobody knows who has what. That is when identity integration stops being optional.\n\nAsk your IT lead what they require of any business software: sign-on method, provisioning, role separation, logging. Then check each against the plan. The setup decisions themselves are laid out in our [Claude admin setup checklist](/teams/it-knowledge/claude-admin-setup/)."
+  },
+  {
+   "h2": "Data handling: what to confirm in Anthropic's current terms",
+   "body": "Put these to Anthropic and keep the answers:\n\n- Is our data used to train models on this plan? When we last read them, in December 2026, Anthropic's Commercial Terms said it may not train models on customer content from its commercial services, and its pricing page listed model training as \"none by default\" on Team and Enterprise. Read the current versions yourself, and ask what \"by default\" leaves open.\n- How long are conversations and files retained, and can we change that?\n- Where is data processed?\n- Which staff at the vendor can access our content, and in what circumstances?\n- What compliance documentation is available for our security review?\n\nYour own counsel and compliance lead decide whether the answers are sufficient. We cannot vouch for a vendor's compliance, and a regulated firm should treat this list as a minimum."
+  },
+  {
+   "h2": "Cost: where to find current pricing and what else to budget",
+   "body": "We do not quote Anthropic's prices, because they change. Per-seat prices are on Anthropic's pricing page, and larger Enterprise agreements go through its sales team. Check per-seat cost, any minimum or maximum seat count, how usage is charged, and monthly versus annual billing.\n\nThen budget what the license does not cover: someone's time to own the rollout, setup of shared Projects with your documents, training, and review. An unused seat is the most expensive kind. Phasing, as in [our 200-person rollout plan](/guides/roll-out-claude-200-person-team/), keeps license spend in step with use."
+  },
+  {
+   "h2": "Moving from Team to Enterprise later",
+   "body": "Starting on Team and moving up is a common and reasonable path. Before you rely on it, ask Anthropic how migration works at that point: what happens to Projects, conversation history and user accounts, and whether sign-on changes how people log in.\n\nTwo habits make any later move easier. Keep important instructions and source documents outside the tool as well as in it. And keep a register of shared Projects and their owners from day one."
+  },
+  {
+   "h2": "What you need to set up on either plan",
+   "body": "The plan is perhaps a tenth of the outcome. On both, someone must write guardrails, build shared Projects from your own templates and examples, train people on their real tasks and review the results weekly at first. None of that comes in the box.\n\nWe do that work: see [Claude Team rollout](/solutions/claude-team-rollout/) and, for larger organizations, [Claude Enterprise rollout](/solutions/claude-enterprise-rollout/). One team usually takes one of our typical package shapes. Every engagement is scoped, so there is no figure to print here. For one team it comes down to team size, the number of workflows, the systems involved and how much training and support you want. A short call or the free Time-Back Plan gets you a quote, agreed before work starts. Foundations runs about 6 weeks; Full Studio about 10, with a website. Enterprise-scale work is scoped and quoted. We lead with Claude and will say so when another assistant suits your stack better. For that comparison see [Claude vs ChatGPT](/guides/claude-vs-chatgpt-for-business/). More in the [guides index](/guides/). Under 20 people: [small business](/solutions/small-business/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Six questions that decide the plan",
+   "before": "The choice is made from a comparison article and a guess at headcount.",
+   "after": "Six answers marked must, nice or no, agreed by IT, security and finance.",
+   "how": "A 30-minute meeting with this page on screen."
+  },
+  {
+   "name": "What to verify on Anthropic's current pricing page",
+   "before": "Budget is built on last year's blog post.",
+   "after": "Per-seat price, minimums and billing terms taken from the source on the day.",
+   "how": "Whoever holds the budget checks, and notes the date."
+  },
+  {
+   "name": "Starting on one plan and moving later",
+   "before": "Fear of choosing wrong delays the whole project.",
+   "after": "A start on Team, with the migration questions already asked.",
+   "how": "A Project register and outside copies of key documents."
+  },
+  {
+   "name": "Setup work that is the same on either plan",
+   "before": "Seats are assigned and nothing else happens.",
+   "after": "Guardrails, shared Projects, training and reviews are planned before purchase.",
+   "how": "Owned by a named person in the business, supported by IT."
+  }
+ ],
+ "worked_example": {
+  "title": "Three organizations, six questions",
+  "body": "Here is how three organizations might answer, as an example.\n\n**A 25-person accountancy.** Seats: 20. Identity: no. Evidence: nice. Terms: they need confirmation that client data is not used for training by default, which they check in the current terms. Usage: normal. Buying: card. *Result: Team.*\n\n**A 150-person engineering firm.** Seats: 90 after phasing. Identity: nice today, must within a year. Evidence: nice. Terms: two clients ask about AI use, so they collect Anthropic's documentation. Usage: a few heavy users on long specifications. Buying: card, with finance approval. *Result: start on Team with a phased rollout, and ask Anthropic now how a later move works.*\n\n**A 1,200-person insurer.** Seats: 300 in year one. Identity: must. Evidence: must. Terms: must, with a security questionnaire. Buying: procurement. *Result: an Enterprise conversation, alongside a pilot design.*",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Under 50 people, Team is nearly always the answer, unless a regulator or client imposes a specific requirement. Spend the effort on setup.",
+  "mid": "The real decision is here. Run the six questions with IT and finance. Many firms start on Team and revisit as they near the plan's seat ceiling, which Anthropic publishes.",
+  "large": "You are almost certainly looking at Enterprise, and the plan is the easy part. The work is the pilot, approvals and adoption, which we scope with you."
+ },
+ "steps": [
+  {
+   "name": "Day 1: Answer the six questions",
+   "detail": "IT, security or compliance, finance and the business owner in one meeting."
+  },
+  {
+   "name": "Week 1: Ask Anthropic",
+   "detail": "Send the data questions. Check the pricing page. Note the date of each answer."
+  },
+  {
+   "name": "Week 2: Decide and plan setup",
+   "detail": "Choose the plan and name the rollout owner in the same meeting."
+  },
+  {
+   "name": "Weeks 3 onward: Phase the seats",
+   "detail": "Start with a pilot team and buy as usage grows."
+  }
+ ],
+ "faq": [
+  {
+   "q": "At what size does Enterprise make sense?",
+   "a": "There is no single threshold. Requirements usually force the move, not headcount: a mandate for automated provisioning, a security review that needs audit logs, or procurement that will not buy by card. Those tend to appear somewhere between 100 and 500 people, earlier in regulated sectors."
+  },
+  {
+   "q": "Is our data used for training on business plans?",
+   "a": "Not by default. Anthropic's Commercial Terms state that it may not train models on customer content from its commercial services, and its plan pages describe Team and Enterprise as having no model training on your content by default. We last read both in December 2026. Terms are updated, so read the current version and get confirmation for your plan before relying on it. If you have client or regulatory obligations, have your counsel review the wording."
+  },
+  {
+   "q": "Can we start on Team and move to Enterprise later?",
+   "a": "Generally yes, and it is a sensible way to begin. Ask Anthropic how the move works before you start, particularly what happens to Projects and history, so there are no surprises. Keeping a register of shared Projects and copies of key instructions makes any migration simpler."
+  },
+  {
+   "q": "What does each cost?",
+   "a": "Anthropic publishes per-seat prices on its pricing page, and its sales team handles larger Enterprise agreements. The two plans charge for usage differently, so compare like with like. We do not repeat figures because they change. Whatever the license costs, plan separately for setup, training and an owner's time, which decide whether the licenses are used."
+  },
+  {
+   "q": "Do we need outside help to set either up?",
+   "a": "No. Creating accounts and inviting people is simple. Help is useful for what the plan does not include: deciding which workflows to build, turning your documents into shared Projects, writing guardrails, and training teams on their own work. Plenty of firms do that themselves when someone has the time."
+  }
+ ],
+ "cta": {
+  "heading": "Help choosing and setting up",
+  "body": "Get a free Time-Back Plan within 2 business days: 10 ideas, the top 3 doable next week. If you are planning seats for several teams, say so in the form and we will set up a call."
+ }
 }

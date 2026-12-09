@@ -1,114 +1,114 @@
 {
-  "slug": "/development/shopify-development/",
-  "title": "Shopify Development Agency: Design-Led Builds",
-  "meta_description": "A Shopify development agency of two: store design, theme builds, and the operations around orders and support. Scoped and quoted for your store.",
-  "h1": "Shopify development by a small, design-minded studio",
-  "eyebrow": "Shopify development · All sizes",
-  "lede": "If you are looking for a Shopify development agency, you probably have one of three jobs in mind: a new store, a redesign, or a feature your theme cannot do. We are a studio of two, Adam and Dom, who design and build all three. Here is how we decide what belongs in a first version and how a quote is put together.",
-  "sections": [
-    {
-      "h2": "Do you need Shopify development at all? An honest test",
-      "body": "Plenty of stores do not need a developer yet. Check three things before asking anyone for a quote.\n\n- **Can the theme editor already do it?** Current Shopify themes let you rearrange sections and rebuild a home page without code. If the complaint is \"it looks dated\", an afternoon there may fix most of it.\n- **Is the problem the store or the content?** Thin descriptions and dim photos will sink a beautiful build, and they are cheaper to fix.\n- **Is it an operations problem in a design costume?** If the real pain is the inbox after every promotion, an AI workflow for [ecommerce customer service](/industries/ecommerce/customer-support-and-operations/) will help more than a new theme.\n\nDevelopment earns its cost when the theme is fighting you: product pages that cannot show what makes the product different, or a storefront weighed down by apps. Owner-run shops should also read our page on a [Shopify store redesign](/industries/ecommerce/shopify-store-redesign/)."
-    },
-    {
-      "h2": "What we build, and what we leave out of a first version",
-      "body": "A first version covers the pages that sell: product, collection, home, cart. It includes a design system small enough to keep consistent, and sections you can edit yourself.\n\nWe usually leave out, and say so in the quote: custom checkout logic, loyalty schemes, wholesale portals and multi-language storefronts. Those go better once the core store is trading. Moving from another platform is its own project, covered under [Shopify migration](/development/shopify-migration/)."
-    },
-    {
-      "h2": "Who you work with",
-      "body": "Two senior people. The person who asks the questions on the first call draws the designs and writes the code. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A studio this size takes few builds at a time, so we will say plainly if the timing does not work."
-    },
-    {
-      "h2": "What we need from you",
-      "body": "- Access to the store as a collaborator, and to the theme as it stands.\n- Your products in a state you are happy with: titles, variants, prices.\n- Brand basics: logo files, colours, any fonts you have licensed.\n- One decision-maker who can approve designs within a few days.\n- An honest list of the apps you rely on and what each one is for."
-    },
-    {
-      "h2": "How a project is scoped and quoted",
-      "body": "There is no standard package for a build, because a five-product store and a five-hundred-product store are different jobs. A quote is assembled from four things: the number of distinct page templates, the custom features, the state of your content, and how much of the existing theme can be kept. Inclusions, exclusions and assumptions are written down, so a later change has something to be measured against.\n\nOur other build services are on the [development index](/development/). To begin, [tell us about the store](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "New store design and build",
-      "before": "A brand selling through marketplaces or social messages, with no storefront of its own.",
-      "after": "A store with a clear product page, a home page that says what you sell in one screen, and room for the catalogue to grow.",
-      "how": "Designed on your real products, then built as a theme you can edit section by section."
-    },
-    {
-      "name": "Theme redesign and performance clean-up",
-      "before": "Years of app installs and one-off edits have left stray code and a product page that crawls on a phone.",
-      "after": "A lean theme, every app justified, and pages redesigned around how customers shop.",
-      "how": "We audit the theme and app list, then rebuild on a copy so the live store keeps trading."
-    },
-    {
-      "name": "Custom sections and product page features",
-      "before": "The product needs something the theme cannot show: a size guide, a bundle builder, care notes per material.",
-      "after": "Purpose-built sections staff fill in from the product admin.",
-      "how": "Each feature is a small piece with its own acceptance check."
-    },
-    {
-      "name": "Order, support and inventory messages wired into team workflows",
-      "before": "Order questions, low-stock alerts and supplier emails wait for whoever notices.",
-      "after": "Messages sorted by type, with replies drafted from your policies and order exports for a person to approve.",
-      "how": "Built with an AI assistant, Anthropic's Claude by default, set up with your policies. It drafts; your team sends."
-    }
-  ],
-  "worked_example": {
-    "title": "Scoping a store redesign: what the first call covers",
-    "body": "Take, as an example, a skincare brand with 45 products and a four-year-old theme.\n\n**Questions on the first call.** Which three products make most of the revenue? What do customers ask before buying? Which apps would you hate to lose? Who edits the store week to week? Is there a date that cannot move?\n\n**In the quote.** A redesigned product page with an ingredients section and a routine builder; collection, home and cart templates; an app clean-up from, for example, 19 apps to the 8 still earning their place; training for the person who edits the store; two rounds of design review.\n\n**Not in the quote, and listed as such.** New photography, rewriting every description, a subscription programme, and translation. Each gets a sentence on why, and what it would take later.\n\n**What the owner receives.** A two-page scope readable in ten minutes, with a fixed quote and a start date. If the answers show the theme editor could do the job, the document says that instead.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/development/shopify-development/",
+ "title": "Shopify Development Agency: Design-Led Builds",
+ "meta_description": "A Shopify development agency of two: store design, theme builds, and the operations around orders and support. Scoped and quoted for your store.",
+ "h1": "Shopify development by a small, design-minded studio",
+ "eyebrow": "Shopify development · All sizes",
+ "lede": "If you are looking for a Shopify development agency, you probably have one of three jobs in mind: a new store, a redesign, or a feature your theme cannot do. We are a studio of two, Adam and Dom, who design and build all three. Here is how we decide what belongs in a first version and how a quote is put together.",
+ "sections": [
+  {
+   "h2": "Do you need Shopify development at all? An honest test",
+   "body": "Plenty of stores do not need a developer yet. Check three things before asking anyone for a quote.\n\n- **Can the theme editor already do it?** Current Shopify themes let you rearrange sections and rebuild a home page without code. If the complaint is \"it looks dated\", an afternoon there may fix most of it.\n- **Is the problem the store or the content?** Thin descriptions and dim photos will sink a beautiful build, and they are cheaper to fix.\n- **Is it an operations problem in a design costume?** If the real pain is the inbox after every promotion, an AI workflow for [ecommerce customer service](/industries/ecommerce/customer-support-and-operations/) will help more than a new theme.\n\nDevelopment earns its cost when the theme is fighting you: product pages that cannot show what makes the product different, or a storefront weighed down by apps. Owner-run shops should also read our page on a [Shopify store redesign](/industries/ecommerce/shopify-store-redesign/)."
   },
-  "fit": {
-    "smb": "A fit for an owner-run store that needs a proper product page and a design it can keep up alone. We quote a small first version. Not for you if the catalogue and photos are not ready.",
-    "mid": "A fit for a brand with an ecommerce manager and a theme that slows every campaign. Expect an audit and a phased rebuild. Not for you if you need a retained team on call daily.",
-    "large": "A fit for one brand or regional store inside a larger group, scoped with your central ecommerce and security teams at the table. Not for you if procurement requires a large vendor bench."
+  {
+   "h2": "What we build, and what we leave out of a first version",
+   "body": "A first version covers the pages that sell: product, collection, home, cart. It includes a design system small enough to keep consistent, and sections you can edit yourself.\n\nWe usually leave out, and say so in the quote: custom checkout logic, loyalty schemes, wholesale portals and multi-language storefronts. Those go better once the core store is trading. Moving from another platform is its own project, covered under [Shopify migration](/development/shopify-migration/)."
   },
-  "steps": [
-    {
-      "name": "Discovery",
-      "detail": "A call, store access and a written scope. You confirm what is in and out before design starts."
-    },
-    {
-      "name": "Design",
-      "detail": "Key templates designed with your real products, reviewed in two rounds."
-    },
-    {
-      "name": "Build",
-      "detail": "Templates built on a duplicate theme and shared as each one is ready."
-    },
-    {
-      "name": "Launch",
-      "detail": "A checklist run on the duplicate, then the switch on a quiet trading day."
-    },
-    {
-      "name": "After launch",
-      "detail": "A settling-in period for fixes, a training session and written editing notes."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How is a Shopify project quoted?",
-      "a": "From a written scope. We count the page templates and custom features, look at the state of your content and theme, and agree what is excluded. You receive one figure with the assumptions behind it. If the scope changes mid-project, we say what the change adds before doing it."
-    },
-    {
-      "q": "Do you work on existing themes or only new builds?",
-      "a": "Both. If your current theme is sound, keeping it and rebuilding the templates that matter is often the sensible route. If it carries years of patches, starting from a clean base can be less work than untangling it. The audit at the start of the project tells us which."
-    },
-    {
-      "q": "Can you take over a store another developer built?",
-      "a": "Usually, yes. We begin by reading the theme code and the app list to see what was customised and whether it was documented. Expect us to spend the first stretch understanding what exists before changing anything, and to hear plainly if some part is fragile enough to rebuild."
-    },
-    {
-      "q": "How long does a typical build take?",
-      "a": "It follows from the number of templates and features, so the duration is stated in the quote, not on this page. A redesign of the core selling pages is a matter of weeks. What most often stretches a timeline is content: photography and product copy arriving late."
-    },
-    {
-      "q": "Do you offer support after launch?",
-      "a": "Every build includes a settling-in period for fixes, a training session and written editing notes. Later changes can be scoped as small follow-on pieces. We would rather teach your team to handle routine edits than have you depend on us for them."
-    }
-  ],
-  "cta": {
-    "heading": "Tell us about your store",
-    "body": "Use the short form to describe the store and what is bothering you about it. We reply with questions, then a scoped quote."
+  {
+   "h2": "Who you work with",
+   "body": "Two senior people. The person who asks the questions on the first call draws the designs and writes the code. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A studio this size takes few builds at a time, so we will say plainly if the timing does not work."
+  },
+  {
+   "h2": "What we need from you",
+   "body": "- Access to the store as a collaborator, and to the theme as it stands.\n- Your products in a state you are happy with: titles, variants, prices.\n- Brand basics: logo files, colors, any fonts you have licensed.\n- One decision-maker who can approve designs within a few days.\n- An honest list of the apps you rely on and what each one is for."
+  },
+  {
+   "h2": "How a project is scoped and quoted",
+   "body": "There is no standard package for a build, because a five-product store and a five-hundred-product store are different jobs. A quote is assembled from four things: the number of distinct page templates, the custom features, the state of your content, and how much of the existing theme can be kept. Inclusions, exclusions and assumptions are written down, so a later change has something to be measured against.\n\nOur other build services are on the [development index](/development/). To begin, [tell us about the store](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "New store design and build",
+   "before": "A brand selling through marketplaces or social messages, with no storefront of its own.",
+   "after": "A store with a clear product page, a home page that says what you sell in one screen, and room for the catalog to grow.",
+   "how": "Designed on your real products, then built as a theme you can edit section by section."
+  },
+  {
+   "name": "Theme redesign and performance clean-up",
+   "before": "Years of app installs and one-off edits have left stray code and a product page that crawls on a phone.",
+   "after": "A lean theme, every app justified, and pages redesigned around how customers shop.",
+   "how": "We audit the theme and app list, then rebuild on a copy so the live store keeps trading."
+  },
+  {
+   "name": "Custom sections and product page features",
+   "before": "The product needs something the theme cannot show: a size guide, a bundle builder, care notes per material.",
+   "after": "Purpose-built sections staff fill in from the product admin.",
+   "how": "Each feature is a small piece with its own acceptance check."
+  },
+  {
+   "name": "Order, support and inventory messages wired into team workflows",
+   "before": "Order questions, low-stock alerts and supplier emails wait for whoever notices.",
+   "after": "Messages sorted by type, with replies drafted from your policies and order exports for a person to approve.",
+   "how": "Built with an AI assistant, Anthropic's Claude by default, set up with your policies. It drafts; your team sends."
+  }
+ ],
+ "worked_example": {
+  "title": "Scoping a store redesign: what the first call covers",
+  "body": "Take, as an example, a skincare brand with 45 products and a four-year-old theme.\n\n**Questions on the first call.** Which three products make most of the revenue? What do customers ask before buying? Which apps would you hate to lose? Who edits the store week to week? Is there a date that cannot move?\n\n**In the quote.** A redesigned product page with an ingredients section and a routine builder; collection, home and cart templates; an app clean-up from, for example, 19 apps to the 8 still earning their place; training for the person who edits the store; two rounds of design review.\n\n**Not in the quote, and listed as such.** New photography, rewriting every description, a subscription program, and translation. Each gets a sentence on why, and what it would take later.\n\n**What the owner receives.** A two-page scope readable in ten minutes, with a fixed quote and a start date. If the answers show the theme editor could do the job, the document says that instead.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit for an owner-run store that needs a proper product page and a design it can keep up alone. We quote a small first version. Not for you if the catalog and photos are not ready.",
+  "mid": "A fit for a brand with an ecommerce manager and a theme that slows every campaign. Expect an audit and a phased rebuild. Not for you if you need a retained team on call daily.",
+  "large": "A fit for one brand or regional store inside a larger group, scoped with your central ecommerce and security teams at the table. Not for you if procurement requires a large vendor bench."
+ },
+ "steps": [
+  {
+   "name": "Discovery",
+   "detail": "A call, store access and a written scope. You confirm what is in and out before design starts."
+  },
+  {
+   "name": "Design",
+   "detail": "Key templates designed with your real products, reviewed in two rounds."
+  },
+  {
+   "name": "Build",
+   "detail": "Templates built on a duplicate theme and shared as each one is ready."
+  },
+  {
+   "name": "Launch",
+   "detail": "A checklist run on the duplicate, then the switch on a quiet trading day."
+  },
+  {
+   "name": "After launch",
+   "detail": "A settling-in period for fixes, a training session and written editing notes."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How is a Shopify project quoted?",
+   "a": "From a written scope. We count the page templates and custom features, look at the state of your content and theme, and agree what is excluded. You receive one figure with the assumptions behind it. If the scope changes mid-project, we say what the change adds before doing it."
+  },
+  {
+   "q": "Do you work on existing themes or only new builds?",
+   "a": "Both. If your current theme is sound, keeping it and rebuilding the templates that matter is often the sensible route. If it carries years of patches, starting from a clean base can be less work than untangling it. The audit at the start of the project tells us which."
+  },
+  {
+   "q": "Can you take over a store another developer built?",
+   "a": "Usually, yes. We begin by reading the theme code and the app list to see what was customized and whether it was documented. Expect us to spend the first stretch understanding what exists before changing anything, and to hear plainly if some part is fragile enough to rebuild."
+  },
+  {
+   "q": "How long does a typical build take?",
+   "a": "It follows from the number of templates and features, so the duration is stated in the quote, not on this page. A redesign of the core selling pages is a matter of weeks. What most often stretches a timeline is content: photography and product copy arriving late."
+  },
+  {
+   "q": "Do you offer support after launch?",
+   "a": "Every build includes a settling-in period for fixes, a training session and written editing notes. Later changes can be scoped as small follow-on pieces. We would rather teach your team to handle routine edits than have you depend on us for them."
+  }
+ ],
+ "cta": {
+  "heading": "Tell us about your store",
+  "body": "Use the short form to describe the store and what is bothering you about it. We reply with questions, then a scoped quote."
+ }
 }

@@ -1,118 +1,118 @@
 {
-  "slug": "/platforms/gemini-for-google-workspace-rollout/",
-  "title": "Gemini for Google Workspace Rollout for Teams",
-  "meta_description": "A Gemini for Google Workspace rollout for teams that live in Gmail, Docs and Sheets: setup, guardrails, role-based training and weekly reviews.",
-  "h1": "Rolling out Gemini for Google Workspace to a team that lives in Gmail and Docs",
-  "eyebrow": "Gemini for Google Workspace · Mid-sized teams",
-  "lede": "A Gemini for Google Workspace rollout is often the right first step for a company that runs on Gmail, Docs and Sheets, and we say that as a Claude-first studio. The assistant inside the tools people already have open is the one that gets used. This page covers the sharing check to do first, training by role, and where we would add Claude beside it.",
-  "sections": [
-    {
-      "h2": "If you run on Google Workspace, start here",
-      "body": "Adoption is the hard part of any rollout. An assistant that needs no new window, no new login and no copying between tabs removes most of the friction, so for everyday in-document work the existing stack should usually win.\n\nRelative is an independent studio, and our default elsewhere is Claude (Anthropic's AI assistant). We still recommend starting with what your people already open every morning. How we weigh that against other factors is set out in our [multi-model strategy](/platforms/multi-model-ai-strategy/)."
-    },
-    {
-      "h2": "What staff will use it for, by role",
-      "body": "Give each role three tasks, not a tour of features.\n\n- **Managers:** catch up on a long email thread, draft the reply, turn meeting notes into actions.\n- **Sales and account staff:** a follow-up drafted from call notes, a first pass at a one-page summary for a client.\n- **Finance and operations:** explain an inherited formula, summarise a sheet, draft the commentary that goes with the numbers.\n\nWhich features appear in which app depends on your edition. Check Google's current documentation before you promise a task in training."
-    },
-    {
-      "h2": "Setup, sharing settings and guardrails",
-      "body": "An assistant that works across your Drive is only as tidy as your sharing. Plan on the basis that it can surface anything the signed-in person can already open, and confirm with Google how that works on your edition. Before launch:\n\n- List files and folders shared with everyone in the organisation, or with anyone who has the link.\n- Have the owners of HR, finance and legal shared drives review their membership.\n- Decide which groups get the assistant first, and switch it on by group.\n- Write the data rule in plain words. Our [AI policy template](/guides/ai-policy-template/) is a starting point.\n- Keep the usual review: a person reads every draft before it is sent."
-    },
-    {
-      "h2": "Where we would add Claude alongside, and why",
-      "body": "Two kinds of work, in our experience: long documents, and drafting from a curated playbook.\n\nA proposals team is the clearest case. It works from a library of past bids, pricing rules and tone guidance. A Claude Project holding exactly those documents, with written instructions, gives more consistent drafts than an assistant looking across a whole Drive. The curation is what makes the difference.\n\nTwo assistants only work if staff know which is which. That takes one page: \"In a Google app, use Gemini. Writing a proposal, open the Proposals Project.\" How we set up the Claude side is covered in [Claude Team rollout](/solutions/claude-team-rollout/)."
-    },
-    {
-      "h2": "What to confirm with Google before you roll out",
-      "body": "- Which edition or add-on includes the assistant, and for which users.\n- How your content is used and retained.\n- How the assistant treats file-sharing permissions.\n- What admins can switch on or off by group, and what usage reporting exists.\n- Any data-location settings that matter to you.\n\nProduct terms change. Take the current answer from Google, not from this page."
-    },
-    {
-      "h2": "How a scoped engagement is priced",
-      "body": "There is no standard package for this work. We quote after a call: how many people, how many waves, how many roles to train, and whether a Claude Project is part of it.\n\nOne team that only wants Claude set up can start on a typical package, described on the [mid-sized companies page](/solutions/mid-sized-companies/). Running on Microsoft instead? The equivalent page is [Microsoft 365 Copilot rollout](/platforms/microsoft-365-copilot-rollout/), and the rest are on the [platforms index](/platforms/). [Tell us about your team](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Sharing and permissions check",
-      "before": "The assistant is switched on for everyone on a Monday, over years of loosely shared folders.",
-      "after": "Broad shares are reviewed and sensitive drives checked by their owners before the first wave.",
-      "how": "A short review with your Workspace admin, using whatever sharing reports your admin tools provide."
-    },
-    {
-      "name": "Role-based training in Gmail, Docs and Sheets",
-      "before": "A single demo for the whole company. Most people never open it again.",
-      "after": "Each role practises three tasks on its own files, in the app where the task happens.",
-      "how": "Forty-five minute sessions per role, with a one-page card."
-    },
-    {
-      "name": "Which assistant for which job",
-      "before": "Staff with two tools use whichever they opened last.",
-      "after": "One page that names each assistant's jobs, pinned where people will see it.",
-      "how": "Written with team leads."
-    },
-    {
-      "name": "Weekly review sessions",
-      "before": "Usage peaks in launch week and fades.",
-      "after": "Thirty minutes a week where people show what worked, and task cards are updated.",
-      "how": "Run by a team lead, with us present for the first weeks."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: a 120-person company in three waves",
-    "note": "Illustrative example, not a client result.",
-    "body": "Consider a 120-person company on Google Workspace, with an operations lead running the rollout.\n\n**Before wave 1.** The admin's sharing review finds 40 folders open to the whole company. Owners close 31 of them and confirm the rest are meant to be open.\n\n**Wave 1, weeks 1 to 2.** Twenty-five people in operations and finance. Two role sessions. Three tasks each.\n\n**Wave 2, weeks 3 to 4.** Sales and account management, 45 people. The task cards are rewritten after wave 1 showed which prompts people really used.\n\n**Wave 3, weeks 5 to 6.** Everyone else. The proposals team of six also gets one Claude Project loaded with 20 past proposals, the pricing rules and a tone guide.\n\n**Measurement.** A five-question survey at weeks 2 and 8, whatever usage reporting the admin console provides, and the weekly review notes."
+ "slug": "/platforms/gemini-for-google-workspace-rollout/",
+ "title": "Gemini for Google Workspace Rollout for Teams",
+ "meta_description": "A Gemini for Google Workspace rollout for teams that live in Gmail, Docs and Sheets: setup, guardrails, role-based training and weekly reviews.",
+ "h1": "Rolling out Gemini for Google Workspace to a team that lives in Gmail and Docs",
+ "eyebrow": "Gemini for Google Workspace · Mid-sized teams",
+ "lede": "A Gemini for Google Workspace rollout is often the right first step for a company that runs on Gmail, Docs and Sheets, and we say that as a Claude-first studio. The assistant inside the tools people already have open is the one that gets used. This page covers the sharing check to do first, training by role, and where we would add Claude beside it.",
+ "sections": [
+  {
+   "h2": "If you run on Google Workspace, start here",
+   "body": "Adoption is the hard part of any rollout. An assistant that needs no new window, no new login and no copying between tabs removes most of the friction, so for everyday in-document work the existing stack should usually win.\n\nRelative is an independent studio, and our default elsewhere is Claude (Anthropic's AI assistant). We still recommend starting with what your people already open every morning. How we weigh that against other factors is set out in our [multi-model strategy](/platforms/multi-model-ai-strategy/)."
   },
-  "fit": {
-    "smb": "More than you need. Under 50 people, switch it on for everyone after a sharing check, or see [AI assistant setup for small business](/platforms/ai-assistant-setup-small-business/). Not for you if you have no Workspace admin.",
-    "mid": "Written for you: 50 to 499 people on Google Workspace, with an operations or IT lead who can run waves. Not for you if most of your documents live outside Google.",
-    "large": "The same sequence applies with a formal security review and a pilot team first. It is scoped separately: see [enterprise teams](/solutions/enterprise/)."
+  {
+   "h2": "What staff will use it for, by role",
+   "body": "Give each role three tasks, not a tour of features.\n\n- **Managers:** catch up on a long email thread, draft the reply, turn meeting notes into actions.\n- **Sales and account staff:** a follow-up drafted from call notes, a first pass at a one-page summary for a client.\n- **Finance and operations:** explain an inherited formula, summarize a sheet, draft the commentary that goes with the numbers.\n\nWhich features appear in which app depends on your edition. Check Google's current documentation before you promise a task in training."
   },
-  "steps": [
-    {
-      "name": "Week 0: check sharing",
-      "detail": "Review broad shares and sensitive drives. You supply a Workspace admin and the drive owners."
-    },
-    {
-      "name": "Weeks 1 to 2: wave 1",
-      "detail": "One or two departments, trained by role."
-    },
-    {
-      "name": "Weeks 3 to 4: wave 2",
-      "detail": "The next departments, with revised task cards."
-    },
-    {
-      "name": "Weeks 5 to 6: wave 3",
-      "detail": "Everyone else, plus any Claude Project and the one-page guide."
-    },
-    {
-      "name": "Weeks 7 to 10: review",
-      "detail": "Weekly sessions and a short report on what is used."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Should a Google Workspace company use Gemini or Claude?",
-      "a": "Usually Gemini first, for everyday work inside Gmail, Docs and Sheets, because people will use what is already open. We would add Claude for teams that draft long documents from a curated set of sources."
-    },
-    {
-      "q": "How do sharing permissions affect what the assistant can see?",
-      "a": "Assume it can draw on anything the signed-in person can already open, and confirm the detail with Google for your edition. A salary sheet shared with the whole company was always exposed. An assistant just makes it easier to find. Fix the sharing first."
-    },
-    {
-      "q": "What training do staff need?",
-      "a": "Less than you would expect, if it is specific. Three tasks per role, practised on real files, in a session under an hour. General prompting courses do little."
-    },
-    {
-      "q": "Can we run two assistants without confusing people?",
-      "a": "Yes, with a one-page guide and a limit. Each assistant gets named jobs, and the second goes only to the teams that need it."
-    },
-    {
-      "q": "How do we measure whether it is used?",
-      "a": "Combine three things: the usage reporting your admin console provides, a short survey repeated after two months, and the notes from weekly reviews. Ask which tasks people now do with it every week."
-    }
-  ],
-  "cta": {
-    "heading": "Get a free Time-Back Plan, or talk to us about a rollout",
-    "body": "Use the same short form. Tell us how many people are on Google Workspace and which teams would go first."
+  {
+   "h2": "Setup, sharing settings and guardrails",
+   "body": "An assistant that works across your Drive is only as tidy as your sharing. Plan on the basis that it can surface anything the signed-in person can already open, and confirm with Google how that works on your edition. Before launch:\n\n- List files and folders shared with everyone in the organization, or with anyone who has the link.\n- Have the owners of HR, finance and legal shared drives review their membership.\n- Decide which groups get the assistant first, and switch it on by group.\n- Write the data rule in plain words. Our [AI policy template](/guides/ai-policy-template/) is a starting point.\n- Keep the usual review: a person reads every draft before it is sent."
+  },
+  {
+   "h2": "Where we would add Claude alongside, and why",
+   "body": "Two kinds of work, in our experience: long documents, and drafting from a curated playbook.\n\nA proposals team is the clearest case. It works from a library of past bids, pricing rules and tone guidance. A Claude Project holding exactly those documents, with written instructions, gives more consistent drafts than an assistant looking across a whole Drive. The curation is what makes the difference.\n\nTwo assistants only work if staff know which is which. That takes one page: \"In a Google app, use Gemini. Writing a proposal, open the Proposals Project.\" How we set up the Claude side is covered in [Claude Team rollout](/solutions/claude-team-rollout/)."
+  },
+  {
+   "h2": "What to confirm with Google before you roll out",
+   "body": "- Which edition or add-on includes the assistant, and for which users.\n- How your content is used and retained.\n- How the assistant treats file-sharing permissions.\n- What admins can switch on or off by group, and what usage reporting exists.\n- Any data-location settings that matter to you.\n\nProduct terms change. Take the current answer from Google, not from this page."
+  },
+  {
+   "h2": "How a scoped engagement is priced",
+   "body": "There is no standard package for this work. We quote after a call: how many people, how many waves, how many roles to train, and whether a Claude Project is part of it.\n\nOne team that only wants Claude set up can start on a typical package, described on the [mid-sized companies page](/solutions/mid-sized-companies/). Running on Microsoft instead? The equivalent page is [Microsoft 365 Copilot rollout](/platforms/microsoft-365-copilot-rollout/), and the rest are on the [platforms index](/platforms/). [Tell us about your team](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Sharing and permissions check",
+   "before": "The assistant is switched on for everyone on a Monday, over years of loosely shared folders.",
+   "after": "Broad shares are reviewed and sensitive drives checked by their owners before the first wave.",
+   "how": "A short review with your Workspace admin, using whatever sharing reports your admin tools provide."
+  },
+  {
+   "name": "Role-based training in Gmail, Docs and Sheets",
+   "before": "A single demo for the whole company. Most people never open it again.",
+   "after": "Each role practices three tasks on its own files, in the app where the task happens.",
+   "how": "Forty-five minute sessions per role, with a one-page card."
+  },
+  {
+   "name": "Which assistant for which job",
+   "before": "Staff with two tools use whichever they opened last.",
+   "after": "One page that names each assistant's jobs, pinned where people will see it.",
+   "how": "Written with team leads."
+  },
+  {
+   "name": "Weekly review sessions",
+   "before": "Usage peaks in launch week and fades.",
+   "after": "Thirty minutes a week where people show what worked, and task cards are updated.",
+   "how": "Run by a team lead, with us present for the first weeks."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: a 120-person company in three waves",
+  "note": "Illustrative example, not a client result.",
+  "body": "Consider a 120-person company on Google Workspace, with an operations lead running the rollout.\n\n**Before wave 1.** The admin's sharing review finds 40 folders open to the whole company. Owners close 31 of them and confirm the rest are meant to be open.\n\n**Wave 1, weeks 1 to 2.** Twenty-five people in operations and finance. Two role sessions. Three tasks each.\n\n**Wave 2, weeks 3 to 4.** Sales and account management, 45 people. The task cards are rewritten after wave 1 showed which prompts people really used.\n\n**Wave 3, weeks 5 to 6.** Everyone else. The proposals team of six also gets one Claude Project loaded with 20 past proposals, the pricing rules and a tone guide.\n\n**Measurement.** A five-question survey at weeks 2 and 8, whatever usage reporting the admin console provides, and the weekly review notes."
+ },
+ "fit": {
+  "smb": "More than you need. Under 50 people, switch it on for everyone after a sharing check, or see [AI assistant setup for small business](/platforms/ai-assistant-setup-small-business/). Not for you if you have no Workspace admin.",
+  "mid": "Written for you: 50 to 499 people on Google Workspace, with an operations or IT lead who can run waves. Not for you if most of your documents live outside Google.",
+  "large": "The same sequence applies with a formal security review and a pilot team first. It is scoped separately: see [enterprise teams](/solutions/enterprise/)."
+ },
+ "steps": [
+  {
+   "name": "Week 0: check sharing",
+   "detail": "Review broad shares and sensitive drives. You supply a Workspace admin and the drive owners."
+  },
+  {
+   "name": "Weeks 1 to 2: wave 1",
+   "detail": "One or two departments, trained by role."
+  },
+  {
+   "name": "Weeks 3 to 4: wave 2",
+   "detail": "The next departments, with revised task cards."
+  },
+  {
+   "name": "Weeks 5 to 6: wave 3",
+   "detail": "Everyone else, plus any Claude Project and the one-page guide."
+  },
+  {
+   "name": "Weeks 7 to 10: review",
+   "detail": "Weekly sessions and a short report on what is used."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Should a Google Workspace company use Gemini or Claude?",
+   "a": "Usually Gemini first, for everyday work inside Gmail, Docs and Sheets, because people will use what is already open. We would add Claude for teams that draft long documents from a curated set of sources."
+  },
+  {
+   "q": "How do sharing permissions affect what the assistant can see?",
+   "a": "Assume it can draw on anything the signed-in person can already open, and confirm the detail with Google for your edition. A salary sheet shared with the whole company was always exposed. An assistant just makes it easier to find. Fix the sharing first."
+  },
+  {
+   "q": "What training do staff need?",
+   "a": "Less than you would expect, if it is specific. Three tasks per role, practiced on real files, in a session under an hour. General prompting courses do little."
+  },
+  {
+   "q": "Can we run two assistants without confusing people?",
+   "a": "Yes, with a one-page guide and a limit. Each assistant gets named jobs, and the second goes only to the teams that need it."
+  },
+  {
+   "q": "How do we measure whether it is used?",
+   "a": "Combine three things: the usage reporting your admin console provides, a short survey repeated after two months, and the notes from weekly reviews. Ask which tasks people now do with it every week."
+  }
+ ],
+ "cta": {
+  "heading": "Get a free Time-Back Plan, or talk to us about a rollout",
+  "body": "Use the same short form. Tell us how many people are on Google Workspace and which teams would go first."
+ }
 }

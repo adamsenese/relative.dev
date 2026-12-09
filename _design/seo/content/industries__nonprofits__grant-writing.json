@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/nonprofits/grant-writing/",
-  "title": "AI Grant Writing for Nonprofits, From Your Own Record",
-  "meta_description": "AI grant writing for nonprofits: a Claude Project holding your programmes, outcomes and past applications drafts each new one for your team to shape.",
-  "h1": "AI grant writing that sounds like your organisation, not a template",
-  "eyebrow": "Nonprofits · Grants",
-  "lede": "AI grant writing for nonprofits works when the drafts come from your own record: your programmes, your outcomes, your funded applications. This page is for the executive director or development lead of a small organisation where grants are written between everything else. It shows how to build a grants Project in Claude (Anthropic's AI assistant), and how to handle funders' views on AI honestly.",
-  "sections": [
-    {
-      "h2": "Where the hours go in grant writing",
-      "body": "Most of a grant application has been written before. The mission paragraph, the programme description, the population served, the evaluation approach: each exists in five slightly different versions across old applications. The work is finding the best version, cutting it to this funder's character limit and updating the numbers.\n\nThat is hours per application, and applications arrive in clusters around spring and autumn cycles and fiscal year ends. Reports on last year's grants fall due in the same weeks. In a small organisation one person does it all, usually in the evening."
-    },
-    {
-      "h2": "What goes in a grants Project",
-      "body": "A grants Project is a shared workspace that holds your source material, so every draft starts from it. A list to assemble:\n\n- **Boilerplate:** mission, history, leadership, board list, non-discrimination statement.\n- **Programme sheets:** one page per programme with activities, staffing, who is served.\n- **An outcomes sheet:** every number you report, its definition, its period and where it comes from.\n- **Budgets:** organisational and per programme, with narrative notes.\n- **Three to five funded applications**, marked as examples of your voice.\n- **A funder file:** each funder's priorities, limits, past feedback and stated position on AI use.\n\nThe outcomes sheet matters most. A draft may only use numbers that appear on it."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "The argument: why this funder, why now, what you are really asking for. Relationships with programme officers. Every number, checked against the outcomes sheet by a person. The budget itself. And the final read, by someone who would notice a sentence that sounds right and is not true."
-    },
-    {
-      "h2": "Donor data, funder rules and board comfort",
-      "body": "Some funders ask whether AI was used, some restrict it and many say nothing. Check each funder's guidelines and record the answer in the funder file. Where a funder asks, answer truthfully. Where a funder prohibits it, write that application by hand.\n\nGrant applications rarely need personal data. Keep client stories anonymised as you already do, and keep donor records out of the grants Project. Boards often want to hear the rule before they hear the benefit: a one-page policy covering review, accuracy and disclosure usually settles it."
-    },
-    {
-      "h2": "What it costs, and whether it fits",
-      "body": "What a development team pays depends on team size, grant and gift volume, the workflows chosen and the state of your source documents. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included).\n\nFor a small nonprofit any paid engagement is a real decision, and the FAQ addresses it directly. We set this up on Claude by default, because Projects suit a library of source documents. If you already pay for another assistant, we work with that. Development teams should also read [donor communications and reporting](/industries/nonprofits/donor-communications-and-reporting/). See [Claude Projects setup](/solutions/claude-projects-setup/), [proposal automation](/solutions/proposal-and-quote-automation/), the [nonprofits overview](/industries/nonprofits/) and, for large institutions, the [enterprise route](/solutions/enterprise/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "A grants Project with boilerplate, outcomes and past applications",
-      "before": "Source material is scattered across old applications, a shared drive and one person's memory.",
-      "after": "One workspace holds the approved versions, and anyone drafting starts from the same record.",
-      "how": "We organise and load your documents into a Claude Project with instructions on voice and on using only listed figures."
-    },
-    {
-      "name": "First drafts matched to each funder's questions and limits",
-      "before": "Each application starts from the last one, cut and pasted to fit new questions.",
-      "after": "A draft answers this funder's questions in order, within their limits, in your voice, with gaps marked.",
-      "how": "The funder's questions and guidelines are supplied. Claude drafts from the Project and lists what it could not source."
-    },
-    {
-      "name": "Grant report drafts from programme data",
-      "before": "Reports are written at the deadline from whatever numbers can be found.",
-      "after": "A report draft compares what was promised with what happened, using the programme's own figures.",
-      "how": "The original application and current programme data go in. Programme staff confirm every figure."
-    },
-    {
-      "name": "A deadline and requirements calendar",
-      "before": "Deadlines live in emails and one colleague's head.",
-      "after": "A single calendar of letters of inquiry, applications and reports, with each funder's required attachments.",
-      "how": "Built from award letters and guidelines, then checked by the development lead."
-    }
-  ],
-  "worked_example": {
-    "title": "Example: a foundation application due Friday",
-    "body": "Consider a youth services nonprofit with nine staff, for example. It is Tuesday, and a foundation application is due Friday.\n\n**The input.** The development lead supplies the foundation's five questions with their word limits, and a note: this funder cares about school attendance, and wants to see cost per participant.\n\n**The draft.** From last year's funded proposal to a similar funder, the programme sheet and the outcomes sheet, Claude drafts a needs statement of 400 words and a budget narrative that explains each line of the programme budget. It marks two gaps: no attendance figure for the latest term, and no stated source for one local statistic in the old proposal.\n\n**The check.** The programme manager supplies the latest attendance figure and adds it to the outcomes sheet. The development lead removes the unsourced statistic, rewrites the opening to speak to this funder's priority and checks every number against the sheet.\n\n**The result.** By Wednesday evening the application is in review with the executive director, two days before the deadline.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/nonprofits/grant-writing/",
+ "title": "AI Grant Writing for Nonprofits, From Your Own Record",
+ "meta_description": "AI grant writing for nonprofits: a Claude Project holding your programs, outcomes and past applications drafts each new one for your team to shape.",
+ "h1": "AI grant writing that sounds like your organization, not a template",
+ "eyebrow": "Nonprofits · Grants",
+ "lede": "AI grant writing for nonprofits works when the drafts come from your own record: your programs, your outcomes, your funded applications. This page is for the executive director or development lead of a small organization where grants are written between everything else. It shows how to build a grants Project in Claude (Anthropic's AI assistant), and how to handle funders' views on AI honestly.",
+ "sections": [
+  {
+   "h2": "Where the hours go in grant writing",
+   "body": "Most of a grant application has been written before. The mission paragraph, the program description, the population served, the evaluation approach: each exists in five slightly different versions across old applications. The work is finding the best version, cutting it to this funder's character limit and updating the numbers.\n\nThat is hours per application, and applications arrive in clusters around spring and autumn cycles and fiscal year ends. Reports on last year's grants fall due in the same weeks. In a small organization one person does it all, usually in the evening."
   },
-  "fit": {
-    "smb": "A fit if grants are a meaningful share of income and one or two people write them. Not for you if you submit two or three applications a year: build the Project yourself from the list above.",
-    "mid": "Organisations with a development team gain from shared source material across grants, appeals and reports. Start the team on a package.",
-    "large": "Universities, hospital foundations and large charities have sponsored-programmes offices and policies to respect. We scope that separately, beginning with one pilot team."
+  {
+   "h2": "What goes in a grants Project",
+   "body": "A grants Project is a shared workspace that holds your source material, so every draft starts from it. A list to assemble:\n\n- **Boilerplate:** mission, history, leadership, board list, non-discrimination statement.\n- **Program sheets:** one page per program with activities, staffing, who is served.\n- **An outcomes sheet:** every number you report, its definition, its period and where it comes from.\n- **Budgets:** organizational and per program, with narrative notes.\n- **Three to five funded applications**, marked as examples of your voice.\n- **A funder file:** each funder's priorities, limits, past feedback and stated position on AI use.\n\nThe outcomes sheet matters most. A draft may only use numbers that appear on it."
   },
-  "steps": [
-    {
-      "name": "Week 1: Gather",
-      "detail": "You send funded applications, programme sheets, budgets and reports. We list what is missing or contradictory."
-    },
-    {
-      "name": "Week 2: Build the Project",
-      "detail": "The outcomes sheet is agreed with programme staff. Documents and instructions are loaded."
-    },
-    {
-      "name": "Weeks 3 to 4: Draft a live application",
-      "detail": "We draft one real application together, then one report."
-    },
-    {
-      "name": "Weeks 5 to 6: Train and review",
-      "detail": "Weekly sessions on real drafts. The calendar and funder file are completed."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Do funders accept AI-assisted applications?",
-      "a": "It varies by funder, and positions are changing. Some ask for disclosure, some set limits and many have no stated policy. Read each funder's current guidelines, ask the programme officer if unsure, and record the answer. We build that check into the workflow and never suggest concealing use from a funder who asks."
-    },
-    {
-      "q": "Will every application sound the same?",
-      "a": "They will sound like your organisation, which is the aim. Drafts are built from your own funded applications, so the voice is yours. What should differ between funders is the argument and emphasis, and that is the part your development lead shapes."
-    },
-    {
-      "q": "How do we keep outcome numbers accurate?",
-      "a": "With one outcomes sheet that lists every figure, its definition, its period and its source. Drafts are instructed to use only those figures and to mark a gap where none fits. A person then checks each number in the draft against the sheet. If the sheet is wrong, fix it once."
-    },
-    {
-      "q": "Can a part-time development person run this?",
-      "a": "Yes. Once the Project is built, the routine is: supply the funder's questions, read the draft, fix the argument, check the numbers. The upkeep is updating the outcomes sheet each quarter and adding each new funded application."
-    },
-    {
-      "q": "Is a paid engagement realistic for a small nonprofit?",
-      "a": "For some, no, and we would rather say so. If your budget is small, take the free plan, use the list on this page and build the Project yourself. Foundations makes sense when grants carry real income, the organisation also wants two other workflows and staff time is the binding constraint."
-    }
-  ],
-  "cta": {
-    "heading": "See where your writing hours could go",
-    "body": "Tell us about your organisation and we will send a free Time-Back Plan in 2 business days: a homepage concept and 10 ideas, the top 3 doable next week."
+  {
+   "h2": "What stays with your people",
+   "body": "The argument: why this funder, why now, what you are really asking for. Relationships with program officers. Every number, checked against the outcomes sheet by a person. The budget itself. And the final read, by someone who would notice a sentence that sounds right and is not true."
+  },
+  {
+   "h2": "Donor data, funder rules and board comfort",
+   "body": "Some funders ask whether AI was used, some restrict it and many say nothing. Check each funder's guidelines and record the answer in the funder file. Where a funder asks, answer truthfully. Where a funder prohibits it, write that application by hand.\n\nGrant applications rarely need personal data. Keep client stories anonymized as you already do, and keep donor records out of the grants Project. Boards often want to hear the rule before they hear the benefit: a one-page policy covering review, accuracy and disclosure usually settles it."
+  },
+  {
+   "h2": "What it costs, and whether it fits",
+   "body": "What a development team pays depends on team size, grant and gift volume, the workflows chosen and the state of your source documents. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included).\n\nFor a small nonprofit any paid engagement is a real decision, and the FAQ addresses it directly. We set this up on Claude by default, because Projects suit a library of source documents. If you already pay for another assistant, we work with that. Development teams should also read [donor communications and reporting](/industries/nonprofits/donor-communications-and-reporting/). See [Claude Projects setup](/solutions/claude-projects-setup/), [proposal automation](/solutions/proposal-and-quote-automation/), the [nonprofits overview](/industries/nonprofits/) and, for large institutions, the [enterprise route](/solutions/enterprise/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "A grants Project with boilerplate, outcomes and past applications",
+   "before": "Source material is scattered across old applications, a shared drive and one person's memory.",
+   "after": "One workspace holds the approved versions, and anyone drafting starts from the same record.",
+   "how": "We organize and load your documents into a Claude Project with instructions on voice and on using only listed figures."
+  },
+  {
+   "name": "First drafts matched to each funder's questions and limits",
+   "before": "Each application starts from the last one, cut and pasted to fit new questions.",
+   "after": "A draft answers this funder's questions in order, within their limits, in your voice, with gaps marked.",
+   "how": "The funder's questions and guidelines are supplied. Claude drafts from the Project and lists what it could not source."
+  },
+  {
+   "name": "Grant report drafts from program data",
+   "before": "Reports are written at the deadline from whatever numbers can be found.",
+   "after": "A report draft compares what was promised with what happened, using the program's own figures.",
+   "how": "The original application and current program data go in. Program staff confirm every figure."
+  },
+  {
+   "name": "A deadline and requirements calendar",
+   "before": "Deadlines live in emails and one colleague's head.",
+   "after": "A single calendar of letters of inquiry, applications and reports, with each funder's required attachments.",
+   "how": "Built from award letters and guidelines, then checked by the development lead."
+  }
+ ],
+ "worked_example": {
+  "title": "Example: a foundation application due Friday",
+  "body": "Consider a youth services nonprofit with nine staff, for example. It is Tuesday, and a foundation application is due Friday.\n\n**The input.** The development lead supplies the foundation's five questions with their word limits, and a note: this funder cares about school attendance, and wants to see cost per participant.\n\n**The draft.** From last year's funded proposal to a similar funder, the program sheet and the outcomes sheet, Claude drafts a needs statement of 400 words and a budget narrative that explains each line of the program budget. It marks two gaps: no attendance figure for the latest term, and no stated source for one local statistic in the old proposal.\n\n**The check.** The program manager supplies the latest attendance figure and adds it to the outcomes sheet. The development lead removes the unsourced statistic, rewrites the opening to speak to this funder's priority and checks every number against the sheet.\n\n**The result.** By Wednesday evening the application is in review with the executive director, two days before the deadline.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit if grants are a meaningful share of income and one or two people write them. Not for you if you submit two or three applications a year: build the Project yourself from the list above.",
+  "mid": "Organizations with a development team gain from shared source material across grants, appeals and reports. Start the team on a package.",
+  "large": "Universities, hospital foundations and large charities have sponsored-programs offices and policies to respect. We scope that separately, beginning with one pilot team."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Gather",
+   "detail": "You send funded applications, program sheets, budgets and reports. We list what is missing or contradictory."
+  },
+  {
+   "name": "Week 2: Build the Project",
+   "detail": "The outcomes sheet is agreed with program staff. Documents and instructions are loaded."
+  },
+  {
+   "name": "Weeks 3 to 4: Draft a live application",
+   "detail": "We draft one real application together, then one report."
+  },
+  {
+   "name": "Weeks 5 to 6: Train and review",
+   "detail": "Weekly sessions on real drafts. The calendar and funder file are completed."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do funders accept AI-assisted applications?",
+   "a": "It varies by funder, and positions are changing. Some ask for disclosure, some set limits and many have no stated policy. Read each funder's current guidelines, ask the program officer if unsure, and record the answer. We build that check into the workflow and never suggest concealing use from a funder who asks."
+  },
+  {
+   "q": "Will every application sound the same?",
+   "a": "They will sound like your organization, which is the aim. Drafts are built from your own funded applications, so the voice is yours. What should differ between funders is the argument and emphasis, and that is the part your development lead shapes."
+  },
+  {
+   "q": "How do we keep outcome numbers accurate?",
+   "a": "With one outcomes sheet that lists every figure, its definition, its period and its source. Drafts are instructed to use only those figures and to mark a gap where none fits. A person then checks each number in the draft against the sheet. If the sheet is wrong, fix it once."
+  },
+  {
+   "q": "Can a part-time development person run this?",
+   "a": "Yes. Once the Project is built, the routine is: supply the funder's questions, read the draft, fix the argument, check the numbers. The upkeep is updating the outcomes sheet each quarter and adding each new funded application."
+  },
+  {
+   "q": "Is a paid engagement realistic for a small nonprofit?",
+   "a": "For some, no, and we would rather say so. If your budget is small, take the free plan, use the list on this page and build the Project yourself. Foundations makes sense when grants carry real income, the organization also wants two other workflows and staff time is the binding constraint."
+  }
+ ],
+ "cta": {
+  "heading": "See where your writing hours could go",
+  "body": "Tell us about your organization and we will send a free Time-Back Plan in 2 business days: a homepage concept and 10 ideas, the top 3 doable next week."
+ }
 }

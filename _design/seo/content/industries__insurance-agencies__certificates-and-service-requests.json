@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/insurance-agencies/certificates-and-service-requests/",
-  "title": "Certificate of Insurance Request Automation",
-  "meta_description": "Certificate of insurance request automation: requests read, details extracted, missing information chased, replies drafted for your team to issue.",
-  "h1": "Certificate and service requests sorted before the service team opens them",
-  "eyebrow": "Insurance agencies · Service team",
-  "lede": "Certificate of insurance request automation does not mean software issuing certificates. It means Claude (Anthropic's AI assistant) reads the request, pulls out the details, drafts a chaser for gaps and hands your service team a ready-to-issue list. This page is for the service manager or operations lead of an agency with 20 to 100 people and a shared service inbox.",
-  "sections": [
-    {
-      "h2": "Where the hours go in the service inbox",
-      "body": "The service inbox mixes everything: certificate requests, endorsement changes, driver and vehicle additions, billing questions, loss run requests, claims notices and messages that begin \"quick question\". Somebody has to open each one to learn what it is.\n\nCertificates are the bulk. A contractor client needs one before starting a job tomorrow, and the email says only \"need a cert for the new project, see attached\". The attached contract has the holder's name on page nine and insurance requirements on page fourteen. A representative reads it, re-keys the details, finds something missing and emails back. Mondays and month ends are worst."
-    },
-    {
-      "h2": "A request taxonomy, with the fields each type needs",
-      "body": "Sorting works when each type has a defined list of required fields. A starting set:\n\n- **Certificate request:** insured, holder name and address, project or job description, lines to show, special wording requested, delivery contact, needed-by date.\n- **Endorsement or policy change:** policy, what changes, effective date, supporting document.\n- **Vehicle or driver change:** add or remove, vehicle or driver details, effective date, lienholder if any.\n- **Loss runs:** policies, years, recipient.\n- **Billing question:** policy, invoice, question.\n- **Claim notice:** route to a person at once, no drafting.\n\nA request with every field present is ready. A request missing one gets a drafted question for that field only."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Staff issue every certificate in the agency management system. A licensed person decides whether requested wording, such as additional insured status or a waiver of subrogation, matches what the policy provides, and requests an endorsement where it does not. Claims notices go straight to people. Claude never tells a client they are covered."
-    },
-    {
-      "h2": "Client data, errors and omissions exposure and carrier rules",
-      "body": "A certificate that states coverage the policy does not provide is a classic errors and omissions problem. The workflow is built to reduce that risk, not move it: extracted details are shown beside the source text, special wording is flagged for licensed review and never drafted onto a certificate, and issuance stays manual.\n\nClient emails are processed on a business plan where data is not used for model training by default. Check your E&O carrier's and your carriers' positions on AI-assisted work. If your agency already runs an approved assistant inside its email or management system, we build on that instead of adding Claude beside it."
-    },
-    {
-      "h2": "What it costs, and whether it fits",
-      "body": "Two doors. One service team can start on a package:\n\nThe honest answer on cost: it depends on the number of account managers and service staff, the lines you write, the workflows chosen and your management system. An agency typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built.\n\nSeveral teams or offices are scoped and quoted after a call. The same triage method is described for any department in [shared inbox triage for operations](/teams/operations/shared-inbox-triage/) and [email inbox triage](/solutions/email-inbox-triage/). Account managers will want [renewals and remarketing](/industries/insurance-agencies/renewals-and-remarketing/). See the [insurance agencies overview](/industries/insurance-agencies/), or the [small business route](/solutions/small-business/) for agencies under twenty people."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Classifying service emails by request type",
-      "before": "Every email is opened to find out what it is. Urgent items sit behind routine ones.",
-      "after": "Each message is labelled by type and urgency before a representative sees it, with claims notices at the top.",
-      "how": "Claude classifies against your taxonomy. Uncertain items are labelled uncertain, not guessed."
-    },
-    {
-      "name": "Extracting holder, project and coverage details",
-      "before": "A representative reads the email and a long contract, then re-keys names and addresses.",
-      "after": "A row per request with each field filled, the source sentence quoted beside it and special wording flagged.",
-      "how": "Claude extracts from the email and attachments into the field list. Staff verify against the source before issuing."
-    },
-    {
-      "name": "Chasing missing information",
-      "before": "The back-and-forth for one missing address takes a day and three emails.",
-      "after": "A reply asking only for what is missing is drafted at once for the representative to send.",
-      "how": "Missing fields trigger a short draft from your templates, in the agency's tone."
-    },
-    {
-      "name": "A daily queue summary for the service manager",
-      "before": "The manager learns about a backlog when a client complains.",
-      "after": "A morning note: volume by type, oldest open items, requests waiting on clients, needed-by dates today.",
-      "how": "Built from the classified queue each day. The manager reassigns work from it."
-    }
-  ],
-  "worked_example": {
-    "title": "Example: forty service emails on a Monday",
-    "body": "For example, picture a 45-person agency whose service inbox holds forty new messages at 8:00 on Monday.\n\n**Sorting.** Claude labels them: 14 certificate requests, 9 vehicle or driver changes, 6 billing questions, 5 endorsement requests, 3 loss run requests, 2 claims notices and 1 uncertain. The two claims notices are at the top of the queue for a person.\n\n**Extraction.** For the 14 certificate requests, a list appears with insured, holder, project, lines and needed-by date. Nine are complete. Three are missing a holder address. Two ask for special wording, and those are flagged with the contract clause quoted.\n\n**Chasing.** Three short replies are drafted asking only for the address. A representative reads and sends them in two minutes.\n\n**Checking.** A representative works down the nine complete rows, comparing each field with the quoted source. She corrects one holder name where the contract used a trading name.\n\n**Issuing.** She issues the nine certificates in the management system. The two special wording requests go to a licensed account manager, who checks the policies.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/insurance-agencies/certificates-and-service-requests/",
+ "title": "Certificate of Insurance Request Automation",
+ "meta_description": "Certificate of insurance request automation: requests read, details extracted, missing information chased, replies drafted for your team to issue.",
+ "h1": "Certificate and service requests sorted before the service team opens them",
+ "eyebrow": "Insurance agencies · Service team",
+ "lede": "Certificate of insurance request automation does not mean software issuing certificates. It means Claude (Anthropic's AI assistant) reads the request, pulls out the details, drafts a chaser for gaps and hands your service team a ready-to-issue list. This page is for the service manager or operations lead of an agency with 20 to 100 people and a shared service inbox.",
+ "sections": [
+  {
+   "h2": "Where the hours go in the service inbox",
+   "body": "The service inbox mixes everything: certificate requests, endorsement changes, driver and vehicle additions, billing questions, loss run requests, claims notices and messages that begin \"quick question\". Somebody has to open each one to learn what it is.\n\nCertificates are the bulk. A contractor client needs one before starting a job tomorrow, and the email says only \"need a cert for the new project, see attached\". The attached contract has the holder's name on page nine and insurance requirements on page fourteen. A representative reads it, re-keys the details, finds something missing and emails back. Mondays and month ends are worst."
   },
-  "fit": {
-    "smb": "An agency with two or three service staff and a few certificates a day will gain little. Renewal preparation is the better first workflow.",
-    "mid": "This is written for you: a shared inbox, a service team and steady certificate volume. Not for you if you want certificates issued without a person. We will not build that.",
-    "large": "Large brokerages with regional service centres need security, compliance and system owners involved. That is a scoped engagement that starts with one pilot team."
+  {
+   "h2": "A request taxonomy, with the fields each type needs",
+   "body": "Sorting works when each type has a defined list of required fields. A starting set:\n\n- **Certificate request:** insured, holder name and address, project or job description, lines to show, special wording requested, delivery contact, needed-by date.\n- **Endorsement or policy change:** policy, what changes, effective date, supporting document.\n- **Vehicle or driver change:** add or remove, vehicle or driver details, effective date, lienholder if any.\n- **Loss runs:** policies, years, recipient.\n- **Billing question:** policy, invoice, question.\n- **Claim notice:** route to a person at once, no drafting.\n\nA request with every field present is ready. A request missing one gets a drafted question for that field only."
   },
-  "steps": [
-    {
-      "name": "Week 1: Sample the inbox",
-      "detail": "We review two weeks of service email with your manager and agree the taxonomy and field lists."
-    },
-    {
-      "name": "Week 2: Rules and setup",
-      "detail": "Accounts, access to the shared inbox as your systems allow, and written rules on special wording and claims."
-    },
-    {
-      "name": "Weeks 3 to 4: Run beside the team",
-      "detail": "Classification and extraction run in parallel with normal work. Representatives mark every error."
-    },
-    {
-      "name": "Week 5: Switch over",
-      "detail": "The team works from the ready-to-issue list. Chaser drafts and the daily summary start."
-    },
-    {
-      "name": "Week 6 and after: Review",
-      "detail": "Weekly sessions on misclassified items, then a plan for the next team if wanted."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Does Claude issue certificates?",
-      "a": "No. It reads the request, extracts the details and prepares a list. Your staff issue the certificate in your agency management system, as they do now, after checking the details against the source. Keeping issuance with a person is deliberate."
-    },
-    {
-      "q": "How does it handle special wording requests?",
-      "a": "It flags them and stops. Requests for additional insured status, primary and non-contributory wording or a waiver of subrogation are highlighted with the contract language quoted, and routed to a licensed person. That person checks the policy and decides whether an endorsement is needed before anything is issued."
-    },
-    {
-      "q": "Can it work from a shared service inbox?",
-      "a": "Yes, that is the usual arrangement. How it connects depends on your email system and what your IT provider permits. Otherwise staff forward or export batches. Either way, representatives keep working in the inbox they know, with labels and a list added."
-    },
-    {
-      "q": "How do we avoid errors on holder details?",
-      "a": "Each extracted field is shown next to the exact text it came from, so a representative can verify a holder name and address in seconds. Fields the model was unsure of are marked. Nothing reaches a certificate without that check."
-    },
-    {
-      "q": "What volume makes this worthwhile?",
-      "a": "There is no magic number, but the pattern is clear: a shared inbox, several representatives, and certificate requests arriving every day with contracts attached. If certificates are occasional, a good template and a checklist will serve you better."
-    }
-  ],
-  "cta": {
-    "heading": "Start with two weeks of your service inbox",
-    "body": "Get a free Time-Back Plan in 2 business days, or tell us in the form that several teams are involved and we will set up a call."
+  {
+   "h2": "What stays with your people",
+   "body": "Staff issue every certificate in the agency management system. A licensed person decides whether requested wording, such as additional insured status or a waiver of subrogation, matches what the policy provides, and requests an endorsement where it does not. Claims notices go straight to people. Claude never tells a client they are covered."
+  },
+  {
+   "h2": "Client data, errors and omissions exposure and carrier rules",
+   "body": "A certificate that states coverage the policy does not provide is a classic errors and omissions problem. The workflow is built to reduce that risk, not move it: extracted details are shown beside the source text, special wording is flagged for licensed review and never drafted onto a certificate, and issuance stays manual.\n\nClient emails are processed on a business plan where data is not used for model training by default. Check your E&O carrier's and your carriers' positions on AI-assisted work. If your agency already runs an approved assistant inside its email or management system, we build on that instead of adding Claude beside it."
+  },
+  {
+   "h2": "What it costs, and whether it fits",
+   "body": "Two doors. One service team can start on a package:\n\nThe honest answer on cost: it depends on the number of account managers and service staff, the lines you write, the workflows chosen and your management system. An agency typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built.\n\nSeveral teams or offices are scoped and quoted after a call. The same triage method is described for any department in [shared inbox triage for operations](/teams/operations/shared-inbox-triage/) and [email inbox triage](/solutions/email-inbox-triage/). Account managers will want [renewals and remarketing](/industries/insurance-agencies/renewals-and-remarketing/). See the [insurance agencies overview](/industries/insurance-agencies/), or the [small business route](/solutions/small-business/) for agencies under twenty people."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Classifying service emails by request type",
+   "before": "Every email is opened to find out what it is. Urgent items sit behind routine ones.",
+   "after": "Each message is labeled by type and urgency before a representative sees it, with claims notices at the top.",
+   "how": "Claude classifies against your taxonomy. Uncertain items are labeled uncertain, not guessed."
+  },
+  {
+   "name": "Extracting holder, project and coverage details",
+   "before": "A representative reads the email and a long contract, then re-keys names and addresses.",
+   "after": "A row per request with each field filled, the source sentence quoted beside it and special wording flagged.",
+   "how": "Claude extracts from the email and attachments into the field list. Staff verify against the source before issuing."
+  },
+  {
+   "name": "Chasing missing information",
+   "before": "The back-and-forth for one missing address takes a day and three emails.",
+   "after": "A reply asking only for what is missing is drafted at once for the representative to send.",
+   "how": "Missing fields trigger a short draft from your templates, in the agency's tone."
+  },
+  {
+   "name": "A daily queue summary for the service manager",
+   "before": "The manager learns about a backlog when a client complains.",
+   "after": "A morning note: volume by type, oldest open items, requests waiting on clients, needed-by dates today.",
+   "how": "Built from the classified queue each day. The manager reassigns work from it."
+  }
+ ],
+ "worked_example": {
+  "title": "Example: forty service emails on a Monday",
+  "body": "For example, picture a 45-person agency whose service inbox holds forty new messages at 8:00 on Monday.\n\n**Sorting.** Claude labels them: 14 certificate requests, 9 vehicle or driver changes, 6 billing questions, 5 endorsement requests, 3 loss run requests, 2 claims notices and 1 uncertain. The two claims notices are at the top of the queue for a person.\n\n**Extraction.** For the 14 certificate requests, a list appears with insured, holder, project, lines and needed-by date. Nine are complete. Three are missing a holder address. Two ask for special wording, and those are flagged with the contract clause quoted.\n\n**Chasing.** Three short replies are drafted asking only for the address. A representative reads and sends them in two minutes.\n\n**Checking.** A representative works down the nine complete rows, comparing each field with the quoted source. She corrects one holder name where the contract used a trading name.\n\n**Issuing.** She issues the nine certificates in the management system. The two special wording requests go to a licensed account manager, who checks the policies.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "An agency with two or three service staff and a few certificates a day will gain little. Renewal preparation is the better first workflow.",
+  "mid": "This is written for you: a shared inbox, a service team and steady certificate volume. Not for you if you want certificates issued without a person. We will not build that.",
+  "large": "Large brokerages with regional service centers need security, compliance and system owners involved. That is a scoped engagement that starts with one pilot team."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Sample the inbox",
+   "detail": "We review two weeks of service email with your manager and agree the taxonomy and field lists."
+  },
+  {
+   "name": "Week 2: Rules and setup",
+   "detail": "Accounts, access to the shared inbox as your systems allow, and written rules on special wording and claims."
+  },
+  {
+   "name": "Weeks 3 to 4: Run beside the team",
+   "detail": "Classification and extraction run in parallel with normal work. Representatives mark every error."
+  },
+  {
+   "name": "Week 5: Switch over",
+   "detail": "The team works from the ready-to-issue list. Chaser drafts and the daily summary start."
+  },
+  {
+   "name": "Week 6 and after: Review",
+   "detail": "Weekly sessions on misclassified items, then a plan for the next team if wanted."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does Claude issue certificates?",
+   "a": "No. It reads the request, extracts the details and prepares a list. Your staff issue the certificate in your agency management system, as they do now, after checking the details against the source. Keeping issuance with a person is deliberate."
+  },
+  {
+   "q": "How does it handle special wording requests?",
+   "a": "It flags them and stops. Requests for additional insured status, primary and non-contributory wording or a waiver of subrogation are highlighted with the contract language quoted, and routed to a licensed person. That person checks the policy and decides whether an endorsement is needed before anything is issued."
+  },
+  {
+   "q": "Can it work from a shared service inbox?",
+   "a": "Yes, that is the usual arrangement. How it connects depends on your email system and what your IT provider permits. Otherwise staff forward or export batches. Either way, representatives keep working in the inbox they know, with labels and a list added."
+  },
+  {
+   "q": "How do we avoid errors on holder details?",
+   "a": "Each extracted field is shown next to the exact text it came from, so a representative can verify a holder name and address in seconds. Fields the model was unsure of are marked. Nothing reaches a certificate without that check."
+  },
+  {
+   "q": "What volume makes this worthwhile?",
+   "a": "There is no magic number, but the pattern is clear: a shared inbox, several representatives, and certificate requests arriving every day with contracts attached. If certificates are occasional, a good template and a checklist will serve you better."
+  }
+ ],
+ "cta": {
+  "heading": "Start with two weeks of your service inbox",
+  "body": "Get a free Time-Back Plan in 2 business days, or tell us in the form that several teams are involved and we will set up a call."
+ }
 }

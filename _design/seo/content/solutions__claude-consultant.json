@@ -1,106 +1,106 @@
 {
-  "slug": "/solutions/claude-consultant/",
-  "title": "Claude Consultant for Business Teams | Relative",
-  "meta_description": "Hire a Claude consultant who audits your week, sets up Claude for your team and builds the first workflows with you. Start with a free Time-Back Plan.",
-  "h1": "A Claude consultant for teams that want their week back",
-  "eyebrow": "Claude consulting · All team sizes",
-  "lede": "A Claude consultant looks at how your team's week really goes, sets up Claude (Anthropic's AI assistant) around your own documents, and builds the first few workflows with the people who will run them. This page covers weeks 1 to 6, what you supply, what it costs, and when not to hire one at all.",
-  "sections": [
-    {
-      "h2": "What a Claude consultant does, and what it does not",
-      "body": "Most teams that call us already have Claude. What is missing is the unglamorous part: deciding which tasks to hand over, loading the firm's own templates and rules, and agreeing who checks the output.\n\nThat is the job. A consultant does four things, in order: audits a real week, sets up accounts and Projects, builds a small number of workflows, and comes back weekly to fix what did not stick. The full list is on the [services index](/solutions/).\n\nWhat a consultant does not do: replace your judgement, run your client relationships, or give legal, tax or medical advice. Claude drafts. Your people decide.\n\nWe are Claude-first and have reasons: in our experience it writes the most natural first drafts, and Projects keep a team's documents and instructions in one place. We are not Claude-only. If your company runs on Microsoft 365 Copilot or Gemini for Google Workspace, or policy requires a model on your own infrastructure, we will say so and build with that."
-    },
-    {
-      "h2": "The busywork this takes off your team",
-      "body": "The first hours come from the same places in most trades. The inbox: forty messages sorted before you sit down, routine replies drafted (see [AI email triage](/solutions/email-inbox-triage/)). Quotes and letters: built from your template and price list instead of last month's file. Follow-ups: a dated list, not memory. And the question only one person can answer, now answered from the written procedure with the document named. If none of that sounds like your week, a consultant may not be worth the fee."
-    },
-    {
-      "h2": "What you supply, and when not to hire one",
-      "body": "We need three things from you: a sponsor who can make decisions, about two hours a week from each person whose work is changing, and your real documents. That means templates, price lists, policies and a few examples of work you were proud of.\n\nDo not hire a Claude consultant if:\n\n- You cannot spare those two hours. The workflows will be built around guesses.\n- One curious person and a free weekend would cover it. For a team of two or three, that is sometimes true, and we will say so."
-    },
-    {
-      "h2": "Guardrails: a person reviews before anything goes out",
-      "body": "We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements. In practice each workflow has a named reviewer and a short written rule for what may be pasted into Claude and what may not."
-    },
-    {
-      "h2": "What it costs, and how the quote is built",
-      "body": "What a team of five to forty-nine pays depends on headcount, the number of workflows, the systems they touch and whether the website is part of the work. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included). Claude seats are billed separately by Anthropic. How that compares with hourly consultants is in our guide to [what an AI consultant costs](/guides/ai-consultant-cost/). Organisations of 500 or more are scoped and quoted instead, starting with one pilot team: see [Claude for enterprise teams](/solutions/enterprise/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Workflow audit",
-      "before": "Everyone has a feeling about where the week goes. Nobody has a list.",
-      "after": "One week of real tasks is written down, timed and ranked by hours returned and by risk.",
-      "how": "Interviews by role and a week of real work. See [the audit method](/solutions/ai-workflow-audit/)."
-    },
-    {
-      "name": "Claude setup",
-      "before": "One shared login. Prompts live in personal notes and vary by person.",
-      "after": "Each person has their own seat. Shared Projects hold your templates, price list and tone, so everyone starts from the same place.",
-      "how": "We create accounts and Projects, load your documents and write the instructions."
-    },
-    {
-      "name": "Three first workflows",
-      "before": "People try Claude on whatever is in front of them and stop when a result disappoints.",
-      "after": "Three named workflows, each with a trigger, a draft, a reviewer and a place the output is saved.",
-      "how": "Built with their future owners in working sessions, on live work, not sample data."
-    },
-    {
-      "name": "Weekly review sessions",
-      "before": "Problems are discovered when someone quietly goes back to the old way.",
-      "after": "A standing 45 minutes each week to look at real drafts, fix instructions and retire what is not earning its place.",
-      "how": "We bring the list of what was used and what was not. The team brings examples that went wrong."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: a 12-person firm, six weeks",
-    "body": "Picture a 12-person professional firm. Today it has one shared Claude login and prompts scattered across three people's notes.\n\n**Week 1.** We interview nine people for 30 minutes each and log the recurring tasks. Three rise to the top: answering new inquiries, drafting engagement letters and writing the Monday status email to clients.\n\n**Week 2.** Everyone gets their own seat. Three Projects are created and loaded with the letter template, the fee schedule, the service descriptions and a dozen past replies the partners liked.\n\n**Weeks 3 and 4.** The office manager runs inquiry replies; a senior associate checks every engagement letter against the fee schedule before it is sent.\n\n**Week 5.** Two training sessions by role. The Monday email instruction is rewritten because drafts were too long.\n\n**Week 6.** A review session shows the letter workflow is used daily, the inquiry workflow most days, and the status email by half the team.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/solutions/claude-consultant/",
+ "title": "Claude Consultant for Business Teams | Relative",
+ "meta_description": "Hire a Claude consultant who audits your week, sets up Claude for your team and builds the first workflows with you. Start with a free Time-Back Plan.",
+ "h1": "A Claude consultant for teams that want their week back",
+ "eyebrow": "Claude consulting · All team sizes",
+ "lede": "A Claude consultant looks at how your team's week really goes, sets up Claude (Anthropic's AI assistant) around your own documents, and builds the first few workflows with the people who will run them. This page covers weeks 1 to 6, what you supply, what it costs, and when not to hire one at all.",
+ "sections": [
+  {
+   "h2": "What a Claude consultant does, and what it does not",
+   "body": "Most teams that call us already have Claude. What is missing is the unglamorous part: deciding which tasks to hand over, loading the firm's own templates and rules, and agreeing who checks the output.\n\nThat is the job. A consultant does four things, in order: audits a real week, sets up accounts and Projects, builds a small number of workflows, and comes back weekly to fix what did not stick. The full list is on the [services index](/solutions/).\n\nWhat a consultant does not do: replace your judgment, run your client relationships, or give legal, tax or medical advice. Claude drafts. Your people decide.\n\nWe are Claude-first and have reasons: in our experience it writes the most natural first drafts, and Projects keep a team's documents and instructions in one place. We are not Claude-only. If your company runs on Microsoft 365 Copilot or Gemini for Google Workspace, or policy requires a model on your own infrastructure, we will say so and build with that."
   },
-  "fit": {
-    "smb": "A good fit if you have 5 to 49 people and an owner or office manager who can give two hours a week. Start with Foundations. This is not for you if you are a team of one or two with simple needs: set it up yourself and spend the money elsewhere.",
-    "mid": "A good fit as the start for one department on a typical package, with a call about the wider rollout. Not for you if nobody has been named to own Claude internally; appoint that person first.",
-    "large": "A fit when one business unit wants to move ahead of the central programme. The work is scoped and quoted, and begins with a pilot team. Not for you if you need a firm with hundreds of staff on site; the two people who scope the work are the two who do it."
+  {
+   "h2": "The busywork this takes off your team",
+   "body": "The first hours come from the same places in most trades. The inbox: forty messages sorted before you sit down, routine replies drafted (see [AI email triage](/solutions/email-inbox-triage/)). Quotes and letters: built from your template and price list instead of last month's file. Follow-ups: a dated list, not memory. And the question only one person can answer, now answered from the written procedure with the document named. If none of that sounds like your week, a consultant may not be worth the fee."
   },
-  "steps": [
-    {
-      "name": "Week 1: listen",
-      "detail": "Interviews by role and a review of a real week. You supply calendars, templates and a list of the tools you use."
-    },
-    {
-      "name": "Week 2: set up",
-      "detail": "Accounts, Projects, documents and guardrails. You decide who reviews what."
-    },
-    {
-      "name": "Weeks 3 and 4: build",
-      "detail": "Three workflows built in working sessions with their owners, on live work."
-    },
-    {
-      "name": "Weeks 5 and 6: train and review",
-      "detail": "Training by role, then weekly reviews. You leave with a written guide to each workflow and 30 days of support."
-    }
-  ],
-  "faq": [
-    {
-      "q": "What does a Claude consultant do in the first two weeks?",
-      "a": "In week 1 we talk to each role for about half an hour and list the recurring tasks with rough times beside them. You see that list, ranked, by Friday. Week 2 is accounts, shared Projects and loading your templates."
-    },
-    {
-      "q": "How is this different from buying a prompt course for the team?",
-      "a": "A course teaches people to ask better questions in general. It does not load your fee schedule, decide who checks a letter, or come back in week four when half the team has stopped. Teams need the setup and the follow-up more than the lesson."
-    },
-    {
-      "q": "What does it cost, and is it a one-time fee?",
-      "a": "We quote it once we know headcount, the number of workflows, the systems they touch and whether the website is part of the work. The figure is agreed before any work begins, and the free Time-Back Plan or a short call is the way to get one. Each engagement is one-time, not a retainer. Large organisations receive a scoped quote instead."
-    },
-    {
-      "q": "Will you work with our IT person or managed service provider?",
-      "a": "Yes, and we would like to meet them in week 1. They usually handle sign-in, user management and any device rules; we handle Projects, workflows and training. If they have a security questionnaire or a list of approved software, send it early so nothing is built that they later have to block."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "Tell us a little about your week. Within 2 business days you will have a homepage concept and 10 ideas, with the top 3 you could run next week."
+  {
+   "h2": "What you supply, and when not to hire one",
+   "body": "We need three things from you: a sponsor who can make decisions, about two hours a week from each person whose work is changing, and your real documents. That means templates, price lists, policies and a few examples of work you were proud of.\n\nDo not hire a Claude consultant if:\n\n- You cannot spare those two hours. The workflows will be built around guesses.\n- One curious person and a free weekend would cover it. For a team of two or three, that is sometimes true, and we will say so."
+  },
+  {
+   "h2": "Guardrails: a person reviews before anything goes out",
+   "body": "We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements. In practice each workflow has a named reviewer and a short written rule for what may be pasted into Claude and what may not."
+  },
+  {
+   "h2": "What it costs, and how the quote is built",
+   "body": "What a team of five to forty-nine pays depends on headcount, the number of workflows, the systems they touch and whether the website is part of the work. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included). Claude seats are billed separately by Anthropic. How that compares with hourly consultants is in our guide to [what an AI consultant costs](/guides/ai-consultant-cost/). Organizations of 500 or more are scoped and quoted instead, starting with one pilot team: see [Claude for enterprise teams](/solutions/enterprise/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Workflow audit",
+   "before": "Everyone has a feeling about where the week goes. Nobody has a list.",
+   "after": "One week of real tasks is written down, timed and ranked by hours returned and by risk.",
+   "how": "Interviews by role and a week of real work. See [the audit method](/solutions/ai-workflow-audit/)."
+  },
+  {
+   "name": "Claude setup",
+   "before": "One shared login. Prompts live in personal notes and vary by person.",
+   "after": "Each person has their own seat. Shared Projects hold your templates, price list and tone, so everyone starts from the same place.",
+   "how": "We create accounts and Projects, load your documents and write the instructions."
+  },
+  {
+   "name": "Three first workflows",
+   "before": "People try Claude on whatever is in front of them and stop when a result disappoints.",
+   "after": "Three named workflows, each with a trigger, a draft, a reviewer and a place the output is saved.",
+   "how": "Built with their future owners in working sessions, on live work, not sample data."
+  },
+  {
+   "name": "Weekly review sessions",
+   "before": "Problems are discovered when someone quietly goes back to the old way.",
+   "after": "A standing 45 minutes each week to look at real drafts, fix instructions and retire what is not earning its place.",
+   "how": "We bring the list of what was used and what was not. The team brings examples that went wrong."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: a 12-person firm, six weeks",
+  "body": "Picture a 12-person professional firm. Today it has one shared Claude login and prompts scattered across three people's notes.\n\n**Week 1.** We interview nine people for 30 minutes each and log the recurring tasks. Three rise to the top: answering new inquiries, drafting engagement letters and writing the Monday status email to clients.\n\n**Week 2.** Everyone gets their own seat. Three Projects are created and loaded with the letter template, the fee schedule, the service descriptions and a dozen past replies the partners liked.\n\n**Weeks 3 and 4.** The office manager runs inquiry replies; a senior associate checks every engagement letter against the fee schedule before it is sent.\n\n**Week 5.** Two training sessions by role. The Monday email instruction is rewritten because drafts were too long.\n\n**Week 6.** A review session shows the letter workflow is used daily, the inquiry workflow most days, and the status email by half the team.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A good fit if you have 5 to 49 people and an owner or office manager who can give two hours a week. Start with Foundations. This is not for you if you are a team of one or two with simple needs: set it up yourself and spend the money elsewhere.",
+  "mid": "A good fit as the start for one department on a typical package, with a call about the wider rollout. Not for you if nobody has been named to own Claude internally; appoint that person first.",
+  "large": "A fit when one business unit wants to move ahead of the central program. The work is scoped and quoted, and begins with a pilot team. Not for you if you need a firm with hundreds of staff on site; the two people who scope the work are the two who do it."
+ },
+ "steps": [
+  {
+   "name": "Week 1: listen",
+   "detail": "Interviews by role and a review of a real week. You supply calendars, templates and a list of the tools you use."
+  },
+  {
+   "name": "Week 2: set up",
+   "detail": "Accounts, Projects, documents and guardrails. You decide who reviews what."
+  },
+  {
+   "name": "Weeks 3 and 4: build",
+   "detail": "Three workflows built in working sessions with their owners, on live work."
+  },
+  {
+   "name": "Weeks 5 and 6: train and review",
+   "detail": "Training by role, then weekly reviews. You leave with a written guide to each workflow and 30 days of support."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does a Claude consultant do in the first two weeks?",
+   "a": "In week 1 we talk to each role for about half an hour and list the recurring tasks with rough times beside them. You see that list, ranked, by Friday. Week 2 is accounts, shared Projects and loading your templates."
+  },
+  {
+   "q": "How is this different from buying a prompt course for the team?",
+   "a": "A course teaches people to ask better questions in general. It does not load your fee schedule, decide who checks a letter, or come back in week four when half the team has stopped. Teams need the setup and the follow-up more than the lesson."
+  },
+  {
+   "q": "What does it cost, and is it a one-time fee?",
+   "a": "We quote it once we know headcount, the number of workflows, the systems they touch and whether the website is part of the work. The figure is agreed before any work begins, and the free Time-Back Plan or a short call is the way to get one. Each engagement is one-time, not a retainer. Large organizations receive a scoped quote instead."
+  },
+  {
+   "q": "Will you work with our IT person or managed service provider?",
+   "a": "Yes, and we would like to meet them in week 1. They usually handle sign-in, user management and any device rules; we handle Projects, workflows and training. If they have a security questionnaire or a list of approved software, send it early so nothing is built that they later have to block."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "Tell us a little about your week. Within 2 business days you will have a homepage concept and 10 ideas, with the top 3 you could run next week."
+ }
 }

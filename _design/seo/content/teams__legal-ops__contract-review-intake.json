@@ -1,114 +1,114 @@
 {
-  "slug": "/teams/legal-ops/contract-review-intake/",
-  "title": "AI for In-House Legal Teams: Contract Intake Triage",
-  "meta_description": "AI for in-house legal teams: contract requests triaged, first-pass summaries against your playbook, and routine questions answered. Start with a pilot.",
-  "h1": "Contract intake for an in-house team with more requests than lawyers",
-  "eyebrow": "Legal operations · Large organisations",
-  "lede": "AI for in-house legal teams is most useful at the front of the queue. Requests arrive through one form, are tiered by risk against your own playbook, and reach an attorney with a first-pass issue list already prepared. Attorneys review and decide everything. The business gets faster answers on the routine third of the work.",
-  "sections": [
-    {
-      "h2": "Where legal ops teams lose hours to contract intake",
-      "body": "A legal department of eight supporting a business of several thousand receives contract requests by email, chat, hallway and forwarded thread. Half arrive without the counterparty's name, the value or the deadline. An attorney's first twenty minutes on each go to finding out what it is.\n\nWithout tiering, a low-value vendor renewal on your own paper waits behind a strategic customer agreement. The business concludes that legal is a blocker and starts signing without asking. This page is part of [Claude for legal operations](/teams/legal-ops/)."
-    },
-    {
-      "h2": "Intake form and risk tiers",
-      "body": "The form asks only what decides the route: contract type, counterparty, whose paper, value, term, data involved, deadline, business owner.\n\nThen three tiers, defined by your general counsel:\n\n- **Tier 1, routine:** your template, unchanged or within pre-approved fallbacks, below a value threshold. Target: one business day.\n- **Tier 2, standard:** counterparty paper or negotiated changes on a familiar contract type. Attorney review with a first-pass issue list.\n- **Tier 3, complex:** high value, unusual structure, regulated data, new jurisdiction or anything strategic. Senior attorney from the start, and no reliance on a first pass.\n\nClaude (Anthropic's AI assistant) proposes a tier from the form and the document. Legal operations confirms it."
-    },
-    {
-      "h2": "Controls and systems: who approves, what is logged",
-      "body": "The issue list is a preparation aid. It compares the draft with your playbook, quotes the clause, states the playbook position and marks the gap. It gives no opinion on enforceability or risk appetite. The reviewing attorney's name is recorded against every matter.\n\nYour CLM or matter system remains the system of record. Access to the legal Project is limited to the department. Decisions on privilege, confidentiality and client-data restrictions are made by your general counsel before the pilot, with IT and security. Claude is our default, and we use another model where those decisions call for one. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
-    },
-    {
-      "h2": "What stays with people",
-      "body": "Legal advice, negotiation strategy, risk acceptance and signature authority stay with attorneys and the business owners they advise. Nothing here practises law, and Relative does not give legal advice. Professional conduct obligations on competence, supervision and confidentiality apply to this as to any tool.\n\nThe playbook is your team's work too. If positions are not written down, writing them is the first task. [NDA and template drafting](/teams/legal-ops/nda-and-template-drafting/) shows the format on a small scale."
-    },
-    {
-      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
-      "body": "We quote this individually. The inputs are the contract types in scope, the state of the playbook, the number of attorneys and requesters in the pilot, and the depth of your security and privacy review. Guardrails are designed with you, on the lines set out in [AI governance and guardrails](/solutions/ai-governance-guardrails/). The pilot takes one or two contract types for a fixed period with a stated question.\n\nThe two people scoping it do the work. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A legal team of one to five should read the NDA page and [the mid-sized companies page](/solutions/mid-sized-companies/) instead."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "An intake form and risk tiering",
-      "before": "Requests arrive by every channel with half the facts missing.",
-      "after": "One form, eight fields, and a proposed tier with reasons on every request.",
-      "how": "Claude reads the form and attached draft and applies your tier definitions. Legal operations confirms or changes the tier."
-    },
-    {
-      "name": "First-pass issue lists against the playbook",
-      "before": "The attorney reads 30 pages to find the five clauses that matter.",
-      "after": "A clause-by-clause list of deviations from the playbook, with the text quoted and the fallback noted.",
-      "how": "The playbook lives in a restricted Project. Claude compares and cites. The attorney reviews the contract and decides."
-    },
-    {
-      "name": "Self-service answers to routine business questions",
-      "before": "Attorneys answer 'do we need an NDA for this?' several times a day.",
-      "after": "The business gets the answer from published legal guidance, with the source, or is sent to the intake form.",
-      "how": "Built only on guidance the department has approved for self-service. Anything fact-specific is routed."
-    },
-    {
-      "name": "A monthly report on request volume and turnaround",
-      "before": "The general counsel argues for headcount from anecdotes.",
-      "after": "Volume by tier, type and business unit, with turnaround against target.",
-      "how": "Summarised from the intake log for legal operations to verify."
-    }
-  ],
-  "worked_example": {
-    "title": "Fifty contract requests in a week",
-    "body": "Consider a legal department of eight during a pilot covering NDAs and vendor agreements, for example.\n\n**The input.** Fifty requests come through the form between Monday and Friday.\n\n**The tiering.** Claude proposes tiers and legal operations confirms. Twenty are tier 1: the company's own NDA or vendor template within approved fallbacks. Twenty-three are tier 2 on counterparty paper. Seven are tier 3 and go straight to senior attorneys.\n\n**The first pass.** For the 23, an issue list is prepared. A typical one lists six deviations, among them an uncapped indemnity and a 60-day payment term against a playbook position of 30.\n\n**The check.** A paralegal handles the tier 1 requests under attorney supervision and turns all twenty within a day. Attorneys review the tier 2 contracts with the lists beside them, and add issues the playbook does not address.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/teams/legal-ops/contract-review-intake/",
+ "title": "AI for In-House Legal Teams: Contract Intake Triage",
+ "meta_description": "AI for in-house legal teams: contract requests triaged, first-pass summaries against your playbook, and routine questions answered. Start with a pilot.",
+ "h1": "Contract intake for an in-house team with more requests than lawyers",
+ "eyebrow": "Legal operations · Large organizations",
+ "lede": "AI for in-house legal teams is most useful at the front of the queue. Requests arrive through one form, are tiered by risk against your own playbook, and reach an attorney with a first-pass issue list already prepared. Attorneys review and decide everything. The business gets faster answers on the routine third of the work.",
+ "sections": [
+  {
+   "h2": "Where legal ops teams lose hours to contract intake",
+   "body": "A legal department of eight supporting a business of several thousand receives contract requests by email, chat, hallway and forwarded thread. Half arrive without the counterparty's name, the value or the deadline. An attorney's first twenty minutes on each go to finding out what it is.\n\nWithout tiering, a low-value vendor renewal on your own paper waits behind a strategic customer agreement. The business concludes that legal is a blocker and starts signing without asking. This page is part of [Claude for legal operations](/teams/legal-ops/)."
   },
-  "fit": {
-    "smb": "Not for a company without in-house counsel. Your outside lawyer reviews your contracts, and this page will not change that.",
-    "mid": "A legal team of one to five gets most of the value from the NDA comparison workflow under a package.",
-    "large": "The intended reader: a department with a real queue and a written, or writable, playbook. Scoped, with a pilot. Not for you if the general counsel is not the sponsor."
+  {
+   "h2": "Intake form and risk tiers",
+   "body": "The form asks only what decides the route: contract type, counterparty, whose paper, value, term, data involved, deadline, business owner.\n\nThen three tiers, defined by your general counsel:\n\n- **Tier 1, routine:** your template, unchanged or within pre-approved fallbacks, below a value threshold. Target: one business day.\n- **Tier 2, standard:** counterparty paper or negotiated changes on a familiar contract type. Attorney review with a first-pass issue list.\n- **Tier 3, complex:** high value, unusual structure, regulated data, new jurisdiction or anything strategic. Senior attorney from the start, and no reliance on a first pass.\n\nClaude (Anthropic's AI assistant) proposes a tier from the form and the document. Legal operations confirms it."
   },
-  "steps": [
-    {
-      "name": "Weeks 1 to 3: Approvals",
-      "detail": "General counsel, IT, security and privacy agree scope, data handling and access. This takes as long as it takes."
-    },
-    {
-      "name": "Weeks 4 to 5: Playbook and tiers",
-      "detail": "Positions for the pilot contract types are written or tidied. Tier definitions are signed off."
-    },
-    {
-      "name": "Weeks 6 to 7: Form and parallel run",
-      "detail": "The form goes live for pilot business units. Tiering and issue lists run beside normal review."
-    },
-    {
-      "name": "Weeks 8 to 11: Live",
-      "detail": "Attorneys use the lists and record what was missed or wrong."
-    },
-    {
-      "name": "Week 12: Review",
-      "detail": "Turnaround by tier against baseline. The general counsel decides next steps."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Does Claude replace attorney review?",
-      "a": "No. It prepares a comparison against your written positions so the attorney starts with the deviations in view. The attorney still reads the contract, applies judgement the playbook cannot hold, and owns the advice. Tier 3 matters go to senior attorneys without relying on a first pass at all."
-    },
-    {
-      "q": "How do privilege and confidentiality work?",
-      "a": "These are questions for your general counsel, and they should be answered before a pilot begins. We provide the facts needed: which plan and terms apply, where data is processed, who has access. Your department decides what may be processed, how outputs are marked and stored, and whether any matters are excluded."
-    },
-    {
-      "q": "Does this replace contract lifecycle management software?",
-      "a": "No. A CLM stores contracts, runs approvals and signatures, and tracks obligations. This work prepares requests and first-pass analysis before and beside it. Without a CLM, the intake form and log give you a modest record, though not a substitute for one."
-    },
-    {
-      "q": "Which contract types suit a pilot?",
-      "a": "High volume, familiar and well covered by a playbook: NDAs, standard vendor agreements, order forms, data processing addenda on your own template. Avoid your most negotiated customer agreements and anything novel. Test the method on ordinary cases first, then widen."
-    },
-    {
-      "q": "Who needs to approve a pilot?",
-      "a": "The general counsel as sponsor, then IT, information security and privacy, and usually procurement for the licences. Some organisations add risk or compliance. We prepare a short pack on data flows and controls so each reviewer can answer their own question."
-    }
-  ],
-  "cta": {
-    "heading": "Talk to us about a pilot for your legal team",
-    "body": "Use the short form to tell us the size of the department, the contract types in mind and the question a pilot should answer."
+  {
+   "h2": "Controls and systems: who approves, what is logged",
+   "body": "The issue list is a preparation aid. It compares the draft with your playbook, quotes the clause, states the playbook position and marks the gap. It gives no opinion on enforceability or risk appetite. The reviewing attorney's name is recorded against every matter.\n\nYour CLM or matter system remains the system of record. Access to the legal Project is limited to the department. Decisions on privilege, confidentiality and client-data restrictions are made by your general counsel before the pilot, with IT and security. Claude is our default, and we use another model where those decisions call for one. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+  },
+  {
+   "h2": "What stays with people",
+   "body": "Legal advice, negotiation strategy, risk acceptance and signature authority stay with attorneys and the business owners they advise. Nothing here practices law, and Relative does not give legal advice. Professional conduct obligations on competence, supervision and confidentiality apply to this as to any tool.\n\nThe playbook is your team's work too. If positions are not written down, writing them is the first task. [NDA and template drafting](/teams/legal-ops/nda-and-template-drafting/) shows the format on a small scale."
+  },
+  {
+   "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+   "body": "We quote this individually. The inputs are the contract types in scope, the state of the playbook, the number of attorneys and requesters in the pilot, and the depth of your security and privacy review. Guardrails are designed with you, on the lines set out in [AI governance and guardrails](/solutions/ai-governance-guardrails/). The pilot takes one or two contract types for a fixed period with a stated question.\n\nThe two people scoping it do the work. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A legal team of one to five should read the NDA page and [the mid-sized companies page](/solutions/mid-sized-companies/) instead."
   }
+ ],
+ "workflows": [
+  {
+   "name": "An intake form and risk tiering",
+   "before": "Requests arrive by every channel with half the facts missing.",
+   "after": "One form, eight fields, and a proposed tier with reasons on every request.",
+   "how": "Claude reads the form and attached draft and applies your tier definitions. Legal operations confirms or changes the tier."
+  },
+  {
+   "name": "First-pass issue lists against the playbook",
+   "before": "The attorney reads 30 pages to find the five clauses that matter.",
+   "after": "A clause-by-clause list of deviations from the playbook, with the text quoted and the fallback noted.",
+   "how": "The playbook lives in a restricted Project. Claude compares and cites. The attorney reviews the contract and decides."
+  },
+  {
+   "name": "Self-service answers to routine business questions",
+   "before": "Attorneys answer 'do we need an NDA for this?' several times a day.",
+   "after": "The business gets the answer from published legal guidance, with the source, or is sent to the intake form.",
+   "how": "Built only on guidance the department has approved for self-service. Anything fact-specific is routed."
+  },
+  {
+   "name": "A monthly report on request volume and turnaround",
+   "before": "The general counsel argues for headcount from anecdotes.",
+   "after": "Volume by tier, type and business unit, with turnaround against target.",
+   "how": "Summarized from the intake log for legal operations to verify."
+  }
+ ],
+ "worked_example": {
+  "title": "Fifty contract requests in a week",
+  "body": "Consider a legal department of eight during a pilot covering NDAs and vendor agreements, for example.\n\n**The input.** Fifty requests come through the form between Monday and Friday.\n\n**The tiering.** Claude proposes tiers and legal operations confirms. Twenty are tier 1: the company's own NDA or vendor template within approved fallbacks. Twenty-three are tier 2 on counterparty paper. Seven are tier 3 and go straight to senior attorneys.\n\n**The first pass.** For the 23, an issue list is prepared. A typical one lists six deviations, among them an uncapped indemnity and a 60-day payment term against a playbook position of 30.\n\n**The check.** A paralegal handles the tier 1 requests under attorney supervision and turns all twenty within a day. Attorneys review the tier 2 contracts with the lists beside them, and add issues the playbook does not address.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Not for a company without in-house counsel. Your outside lawyer reviews your contracts, and this page will not change that.",
+  "mid": "A legal team of one to five gets most of the value from the NDA comparison workflow under a package.",
+  "large": "The intended reader: a department with a real queue and a written, or writable, playbook. Scoped, with a pilot. Not for you if the general counsel is not the sponsor."
+ },
+ "steps": [
+  {
+   "name": "Weeks 1 to 3: Approvals",
+   "detail": "General counsel, IT, security and privacy agree scope, data handling and access. This takes as long as it takes."
+  },
+  {
+   "name": "Weeks 4 to 5: Playbook and tiers",
+   "detail": "Positions for the pilot contract types are written or tidied. Tier definitions are signed off."
+  },
+  {
+   "name": "Weeks 6 to 7: Form and parallel run",
+   "detail": "The form goes live for pilot business units. Tiering and issue lists run beside normal review."
+  },
+  {
+   "name": "Weeks 8 to 11: Live",
+   "detail": "Attorneys use the lists and record what was missed or wrong."
+  },
+  {
+   "name": "Week 12: Review",
+   "detail": "Turnaround by tier against baseline. The general counsel decides next steps."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does Claude replace attorney review?",
+   "a": "No. It prepares a comparison against your written positions so the attorney starts with the deviations in view. The attorney still reads the contract, applies judgment the playbook cannot hold, and owns the advice. Tier 3 matters go to senior attorneys without relying on a first pass at all."
+  },
+  {
+   "q": "How do privilege and confidentiality work?",
+   "a": "These are questions for your general counsel, and they should be answered before a pilot begins. We provide the facts needed: which plan and terms apply, where data is processed, who has access. Your department decides what may be processed, how outputs are marked and stored, and whether any matters are excluded."
+  },
+  {
+   "q": "Does this replace contract lifecycle management software?",
+   "a": "No. A CLM stores contracts, runs approvals and signatures, and tracks obligations. This work prepares requests and first-pass analysis before and beside it. Without a CLM, the intake form and log give you a modest record, though not a substitute for one."
+  },
+  {
+   "q": "Which contract types suit a pilot?",
+   "a": "High volume, familiar and well covered by a playbook: NDAs, standard vendor agreements, order forms, data processing addenda on your own template. Avoid your most negotiated customer agreements and anything novel. Test the method on ordinary cases first, then widen."
+  },
+  {
+   "q": "Who needs to approve a pilot?",
+   "a": "The general counsel as sponsor, then IT, information security and privacy, and usually procurement for the licenses. Some organizations add risk or compliance. We prepare a short pack on data flows and controls so each reviewer can answer their own question."
+  }
+ ],
+ "cta": {
+  "heading": "Talk to us about a pilot for your legal team",
+  "body": "Use the short form to tell us the size of the department, the contract types in mind and the question a pilot should answer."
+ }
 }

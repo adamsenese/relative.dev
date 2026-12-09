@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/manufacturing/custom-web-app-development/",
-  "title": "Custom Web Apps for Manufacturing Operations",
-  "meta_description": "Custom web apps for manufacturing operations: one well-designed tool for one process the ERP does not cover, scoped as a pilot at one plant.",
-  "h1": "Custom web apps for the gaps between your ERP and the shop floor",
-  "eyebrow": "Manufacturing · Plant operations",
-  "lede": "Custom web apps for manufacturing operations belong in the gaps: the processes your ERP does not cover and your people run from shared spreadsheets and clipboards. This page names the usual candidates, helps you judge whether one deserves a tool, and shows how a pilot is scoped at one plant, with plant IT involved from the first day.",
-  "sections": [
-    {
-      "h2": "Do you need a custom app at all? An honest test",
-      "body": "First, look at what you already own. Many ERP and quality systems have modules for the processes below that were never switched on. Ask your vendor and your central IT group before commissioning anything.\n\nThe processes that most often live beside the ERP:\n\n- Changeover and set-up logs\n- Nonconformance and scrap tracking\n- Maintenance requests from operators\n- Visitor and contractor sign-in\n- Shift handover notes\n- Tooling and gauge location\n\nA custom tool is justified when a process is recorded on paper or in a shared file, more than one shift depends on it, auditors or customers ask to see the records, and no licensed module fits. If the burden is in the office, in emails and quote letters, an AI workflow for the [manufacturing back office](/industries/manufacturing/back-office/) is the cheaper answer."
-    },
-    {
-      "h2": "What we build, and what we leave out of a pilot",
-      "body": "A pilot covers one process, on one line or cell, at one plant. It records the event, assigns an owner, tracks a status and shows a simple summary. It is designed for the device on the floor: large touch targets, few fields, usable with gloves on a mounted tablet.\n\nA pilot does not write to the ERP, replace your quality system, or cover a second site with its own habits. Reference data such as part numbers arrives as a scheduled file to begin with. Machine connectivity is out of scope."
-    },
-    {
-      "h2": "Who you work with",
-      "body": "Adam and Dom scope the pilot, design the screens on the floor with your operators and build the tool. They have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A studio of two fits a single-plant pilot well and would be the wrong supplier for a multi-site systems programme."
-    },
-    {
-      "h2": "What we need from you",
-      "body": "- A plant sponsor, typically the operations or quality manager.\n- A contact in plant or corporate IT, with your hosting and network standards.\n- Time on the floor with operators and supervisors on at least two shifts.\n- The current spreadsheet or forms, with three months of real entries.\n- A statement of who would own the tool if the pilot succeeds."
-    },
-    {
-      "h2": "How a pilot is scoped and quoted",
-      "body": "This work is quoted, with no figure published. The scope states the process, the line, the users, the devices, the data fields, hosting and sign-on as IT requires, the pilot length and the handover. Time spent on your security review is included as work. A rollout to other lines or sites is quoted separately after the pilot, when everyone knows what was learned.\n\nThe approach matches our [internal tools](/development/internal-tools/) page for large organisations; the [manufacturing hub](/industries/manufacturing/) lists related reading. To begin, [tell us the plant and the process](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Choosing one process and one plant",
-      "before": "A list of six spreadsheets to replace across four sites.",
-      "after": "One process at one plant, chosen for frequency, audit exposure and a willing supervisor.",
-      "how": "We score the candidates with you against those three criteria and pick one."
-    },
-    {
-      "name": "Design with the people on the floor",
-      "before": "Screens designed in a meeting room for people who work standing up.",
-      "after": "A form an operator completes in under a minute at the line, tested on the actual tablet.",
-      "how": "Paper prototypes and clickable mock-ups are tried on shift before anything is built."
-    },
-    {
-      "name": "A pilot build with IT review",
-      "before": "A tool is built, then presented to IT for approval.",
-      "after": "Hosting, network access and sign-on agreed first, with IT seeing each build.",
-      "how": "We complete your security questionnaire early and build to your standards."
-    },
-    {
-      "name": "Handover and rollout to other sites",
-      "before": "A successful pilot stalls because nobody planned the next step.",
-      "after": "Documentation, an owner, and a costed option to extend, each site's differences noted.",
-      "how": "The handover pack is written during the pilot, not after it."
-    }
-  ],
-  "worked_example": {
-    "title": "A nonconformance log moves to a tablet, one line first",
-    "body": "For example, a pilot at one plant of a multi-site manufacturer. All figures are illustrative.\n\n**Today.** Nonconformances on Line 3 are written on a paper tag, then typed into a shared spreadsheet by the quality technician at the end of the shift. About 40 are logged each week. Night-shift entries often arrive a day late, and the disposition column is blank for a fifth of them.\n\n**The pilot scope.** One line, three shifts, about 25 operators and four supervisors. A tablet at the line. Fields: part number from a list, defect type from a list, quantity, a photo, and the operator's badge sign-in. Supervisors assign a disposition: rework, scrap or use as is. Quality sees an open list by age.\n\n**IT's requirements.** The tablet on the plant network, sign-in through the corporate directory, hosting in the environment IT names, a nightly part-number file from the ERP.\n\n**The pilot question.** Are entries complete and same-shift, and do dispositions close faster?\n\n**Run.** Eight weeks alongside the paper tags for the first two, then on its own. Operators' complaints about the form are fixed weekly.\n\n**Decision.** At the review, the plant decides to extend to other lines, keep it on Line 3, or stop. The data exports to a spreadsheet in every case.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/manufacturing/custom-web-app-development/",
+ "title": "Custom Web Apps for Manufacturing Operations",
+ "meta_description": "Custom web apps for manufacturing operations: one well-designed tool for one process the ERP does not cover, scoped as a pilot at one plant.",
+ "h1": "Custom web apps for the gaps between your ERP and the shop floor",
+ "eyebrow": "Manufacturing · Plant operations",
+ "lede": "Custom web apps for manufacturing operations belong in the gaps: the processes your ERP does not cover and your people run from shared spreadsheets and clipboards. This page names the usual candidates, helps you judge whether one deserves a tool, and shows how a pilot is scoped at one plant, with plant IT involved from the first day.",
+ "sections": [
+  {
+   "h2": "Do you need a custom app at all? An honest test",
+   "body": "First, look at what you already own. Many ERP and quality systems have modules for the processes below that were never switched on. Ask your vendor and your central IT group before commissioning anything.\n\nThe processes that most often live beside the ERP:\n\n- Changeover and set-up logs\n- Nonconformance and scrap tracking\n- Maintenance requests from operators\n- Visitor and contractor sign-in\n- Shift handover notes\n- Tooling and gauge location\n\nA custom tool is justified when a process is recorded on paper or in a shared file, more than one shift depends on it, auditors or customers ask to see the records, and no licensed module fits. If the burden is in the office, in emails and quote letters, an AI workflow for the [manufacturing back office](/industries/manufacturing/back-office/) is the cheaper answer."
   },
-  "fit": {
-    "smb": "Rarely the right first step for a small shop. A well-kept spreadsheet or an inexpensive off-the-shelf tool usually does it. Not for you if one person records and reads the data.",
-    "mid": "A fit for a single-site manufacturer with an IT manager and a process auditors keep asking about. Scoped and quoted as a first version. Not for you if your ERP has an unused module that fits.",
-    "large": "The intended reader: a plant or operations leader in a multi-site company. A scoped pilot at one plant with IT involved, no published price. Not for you if the goal is replacing the ERP or quality system."
+  {
+   "h2": "What we build, and what we leave out of a pilot",
+   "body": "A pilot covers one process, on one line or cell, at one plant. It records the event, assigns an owner, tracks a status and shows a simple summary. It is designed for the device on the floor: large touch targets, few fields, usable with gloves on a mounted tablet.\n\nA pilot does not write to the ERP, replace your quality system, or cover a second site with its own habits. Reference data such as part numbers arrives as a scheduled file to begin with. Machine connectivity is out of scope."
   },
-  "steps": [
-    {
-      "name": "Select",
-      "detail": "Candidates scored; one process and line chosen. Sponsor and IT contact named."
-    },
-    {
-      "name": "Scope and approvals",
-      "detail": "Pilot charter, security questionnaire, hosting and sign-on agreed."
-    },
-    {
-      "name": "Design on the floor",
-      "detail": "Prototypes tried on at least two shifts and adjusted."
-    },
-    {
-      "name": "Build and pilot",
-      "detail": "Short build cycles, then the agreed pilot period with weekly fixes."
-    },
-    {
-      "name": "Review",
-      "detail": "Extend, keep or stop, with the handover pack delivered."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How does a custom app sit alongside our ERP?",
-      "a": "Beside it, not inside it. The ERP stays the system of record for parts, orders and inventory. The app captures a process the ERP does not handle and takes reference data, such as part numbers, from a scheduled file. Any write-back is a later decision for your IT and ERP owners, taken after the pilot."
-    },
-    {
-      "q": "How do you work with plant IT and security?",
-      "a": "They are in the first scoping meeting. We ask for network, hosting and sign-on standards before designing anything and fill in your security questionnaire at the start. Plant networks often have rules about devices on the floor, and it is far better to design for those than to argue with them."
-    },
-    {
-      "q": "How is a pilot scoped and quoted?",
-      "a": "From a charter covering one process, one line, the users, devices, data fields, IT requirements, duration and handover. That document is quoted as one engagement. We give no price before the IT requirements are known, because they change the amount of work considerably."
-    },
-    {
-      "q": "Can it work on tablets on the shop floor?",
-      "a": "Yes; it is designed for that from the first sketch: large buttons, short forms, lists instead of typing, and layouts tested on the mounted device under real lighting. If connectivity on the floor is unreliable, we establish that during scoping, because it affects how the tool must be built."
-    },
-    {
-      "q": "Have you worked with large manufacturers?",
-      "a": "Adam and Dom's background includes agency and in-house work with large brands, listed in the brands row on this page. We do not describe that work or present those companies as clients of this studio. A pilot charter for your own line is the better evidence."
-    }
-  ],
-  "cta": {
-    "heading": "Tell us the plant and the process",
-    "body": "Use the short form to name the process and where it is recorded today. We reply with questions, then a scoped quote."
+  {
+   "h2": "Who you work with",
+   "body": "Adam and Dom scope the pilot, design the screens on the floor with your operators and build the tool. They have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A studio of two fits a single-plant pilot well and would be the wrong supplier for a multi-site systems program."
+  },
+  {
+   "h2": "What we need from you",
+   "body": "- A plant sponsor, typically the operations or quality manager.\n- A contact in plant or corporate IT, with your hosting and network standards.\n- Time on the floor with operators and supervisors on at least two shifts.\n- The current spreadsheet or forms, with three months of real entries.\n- A statement of who would own the tool if the pilot succeeds."
+  },
+  {
+   "h2": "How a pilot is scoped and quoted",
+   "body": "This work is quoted, with no figure published. The scope states the process, the line, the users, the devices, the data fields, hosting and sign-on as IT requires, the pilot length and the handover. Time spent on your security review is included as work. A rollout to other lines or sites is quoted separately after the pilot, when everyone knows what was learned.\n\nThe approach matches our [internal tools](/development/internal-tools/) page for large organizations; the [manufacturing hub](/industries/manufacturing/) lists related reading. To begin, [tell us the plant and the process](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Choosing one process and one plant",
+   "before": "A list of six spreadsheets to replace across four sites.",
+   "after": "One process at one plant, chosen for frequency, audit exposure and a willing supervisor.",
+   "how": "We score the candidates with you against those three criteria and pick one."
+  },
+  {
+   "name": "Design with the people on the floor",
+   "before": "Screens designed in a meeting room for people who work standing up.",
+   "after": "A form an operator completes in under a minute at the line, tested on the actual tablet.",
+   "how": "Paper prototypes and clickable mock-ups are tried on shift before anything is built."
+  },
+  {
+   "name": "A pilot build with IT review",
+   "before": "A tool is built, then presented to IT for approval.",
+   "after": "Hosting, network access and sign-on agreed first, with IT seeing each build.",
+   "how": "We complete your security questionnaire early and build to your standards."
+  },
+  {
+   "name": "Handover and rollout to other sites",
+   "before": "A successful pilot stalls because nobody planned the next step.",
+   "after": "Documentation, an owner, and a costed option to extend, each site's differences noted.",
+   "how": "The handover pack is written during the pilot, not after it."
+  }
+ ],
+ "worked_example": {
+  "title": "A nonconformance log moves to a tablet, one line first",
+  "body": "For example, a pilot at one plant of a multi-site manufacturer. All figures are illustrative.\n\n**Today.** Nonconformances on Line 3 are written on a paper tag, then typed into a shared spreadsheet by the quality technician at the end of the shift. About 40 are logged each week. Night-shift entries often arrive a day late, and the disposition column is blank for a fifth of them.\n\n**The pilot scope.** One line, three shifts, about 25 operators and four supervisors. A tablet at the line. Fields: part number from a list, defect type from a list, quantity, a photo, and the operator's badge sign-in. Supervisors assign a disposition: rework, scrap or use as is. Quality sees an open list by age.\n\n**IT's requirements.** The tablet on the plant network, sign-in through the corporate directory, hosting in the environment IT names, a nightly part-number file from the ERP.\n\n**The pilot question.** Are entries complete and same-shift, and do dispositions close faster?\n\n**Run.** Eight weeks alongside the paper tags for the first two, then on its own. Operators' complaints about the form are fixed weekly.\n\n**Decision.** At the review, the plant decides to extend to other lines, keep it on Line 3, or stop. The data exports to a spreadsheet in every case.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Rarely the right first step for a small shop. A well-kept spreadsheet or an inexpensive off-the-shelf tool usually does it. Not for you if one person records and reads the data.",
+  "mid": "A fit for a single-site manufacturer with an IT manager and a process auditors keep asking about. Scoped and quoted as a first version. Not for you if your ERP has an unused module that fits.",
+  "large": "The intended reader: a plant or operations leader in a multi-site company. A scoped pilot at one plant with IT involved, no published price. Not for you if the goal is replacing the ERP or quality system."
+ },
+ "steps": [
+  {
+   "name": "Select",
+   "detail": "Candidates scored; one process and line chosen. Sponsor and IT contact named."
+  },
+  {
+   "name": "Scope and approvals",
+   "detail": "Pilot charter, security questionnaire, hosting and sign-on agreed."
+  },
+  {
+   "name": "Design on the floor",
+   "detail": "Prototypes tried on at least two shifts and adjusted."
+  },
+  {
+   "name": "Build and pilot",
+   "detail": "Short build cycles, then the agreed pilot period with weekly fixes."
+  },
+  {
+   "name": "Review",
+   "detail": "Extend, keep or stop, with the handover pack delivered."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How does a custom app sit alongside our ERP?",
+   "a": "Beside it, not inside it. The ERP stays the system of record for parts, orders and inventory. The app captures a process the ERP does not handle and takes reference data, such as part numbers, from a scheduled file. Any write-back is a later decision for your IT and ERP owners, taken after the pilot."
+  },
+  {
+   "q": "How do you work with plant IT and security?",
+   "a": "They are in the first scoping meeting. We ask for network, hosting and sign-on standards before designing anything and fill in your security questionnaire at the start. Plant networks often have rules about devices on the floor, and it is far better to design for those than to argue with them."
+  },
+  {
+   "q": "How is a pilot scoped and quoted?",
+   "a": "From a charter covering one process, one line, the users, devices, data fields, IT requirements, duration and handover. That document is quoted as one engagement. We give no price before the IT requirements are known, because they change the amount of work considerably."
+  },
+  {
+   "q": "Can it work on tablets on the shop floor?",
+   "a": "Yes; it is designed for that from the first sketch: large buttons, short forms, lists instead of typing, and layouts tested on the mounted device under real lighting. If connectivity on the floor is unreliable, we establish that during scoping, because it affects how the tool must be built."
+  },
+  {
+   "q": "Have you worked with large manufacturers?",
+   "a": "Adam and Dom's background includes agency and in-house work with large brands, listed in the brands row on this page. We do not describe that work or present those companies as clients of this studio. A pilot charter for your own line is the better evidence."
+  }
+ ],
+ "cta": {
+  "heading": "Tell us the plant and the process",
+  "body": "Use the short form to name the process and where it is recorded today. We reply with questions, then a scoped quote."
+ }
 }

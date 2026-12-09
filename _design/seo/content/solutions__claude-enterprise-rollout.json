@@ -1,110 +1,110 @@
 {
-  "slug": "/solutions/claude-enterprise-rollout/",
-  "title": "Claude Enterprise Rollout Plan: Pilot to Department",
-  "meta_description": "A Claude Enterprise rollout plan that starts with one pilot team: scope, security review, workflows, training and the evidence you need to expand.",
-  "h1": "A Claude Enterprise rollout plan that starts with one team",
-  "eyebrow": "Claude Enterprise · Large organisations",
-  "lede": "A Claude Enterprise rollout plan that holds up in a 2,000-person organisation does not begin with 2,000 people. It begins with one team of 20 to 40, using Anthropic's Claude on real work under agreed controls, and producing the evidence security, legal and the budget holder need before a second team starts. This page lays out the four phases and what each must hand over.",
-  "sections": [
-    {
-      "h2": "What a Claude Enterprise rollout looks like in most organisations today",
-      "body": "In the first, a central programme has spent months on vendor selection and policy, and no team is yet using the tool for daily work. In the second, licences were switched on widely, usage is thin and uneven, and security is uneasy about what is being pasted where.\n\nBoth lack the same thing: one team whose results are documented well enough to justify the next step. Our wider approach for organisations your size is on the [enterprise page](/solutions/enterprise/); every service is on the [solutions index](/solutions/)."
-    },
-    {
-      "h2": "The four phases, and what each must produce",
-      "body": "1. **Pilot team.** One team, three to five workflows, a named sponsor. *Produces:* a signed pilot charter and a security and legal review pack.\n2. **Proof.** Six to eight weeks of live use. *Produces:* an evidence pack with baseline and current times, quality checks, adoption by person, and incidents or near misses.\n3. **Second team.** A different function, chosen to test whether the method transfers. *Produces:* a reusable playbook and a revised guardrail set.\n4. **Department.** Rollout across a department, run increasingly by your own people. *Produces:* an internal owner, a champions network and an expansion memo for the budget holder.\n\nThe [enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/) lists every item, and [the pilot programme page](/solutions/ai-pilot-program/) gives the charter in full."
-    },
-    {
-      "h2": "What Claude drafts and what your people decide",
-      "body": "Inside the pilot, Claude drafts, summarises, extracts and answers from documents the team has supplied. A named reviewer checks each output before it is used. Approval authority, exceptions and anything with legal or financial effect remain with the people who hold them now.\n\nLimits. We do not hold security certifications and will not claim any; your security team assesses Anthropic's product on Anthropic's documentation and your own standards. Tenant configuration, sign-in and retention settings belong to your IT team, and [Claude admin setup](/teams/it-knowledge/claude-admin-setup/) covers that side. Regulated data stays out of scope unless your compliance function has explicitly approved it. Where a workflow would be better served by another model your organisation already licenses, we say so in the scope."
-    },
-    {
-      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
-      "body": "There is no published price for organisations of this size, because the work varies too much to quote honestly from a web page. Four things set the figure: pilot team size, workflow count, the approvals work your process requires, and how long we stay alongside the team.\n\nStarting with a pilot keeps the first commitment small and the decision reversible. Why a two-person studio? Because the two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nIf you are closer to 100 people than 1,000, the [mid-sized companies page](/solutions/mid-sized-companies/) describes a lighter route."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Pilot scoping",
-      "before": "A steering group debates use cases in the abstract. Every function wants to be included.",
-      "after": "One team, one sponsor, three to five workflows, written into a two-page charter with a stop rule.",
-      "how": "Interviews with the team and sponsor, then a short task audit with baseline times recorded."
-    },
-    {
-      "name": "Security and legal review pack",
-      "before": "Security receives a vague request to \"approve AI\" and responds with a long questionnaire.",
-      "after": "Reviewers receive a specific pack: data flows per workflow, what is excluded, who reviews output, where drafts are stored and for how long.",
-      "how": "We draft the pack with the pilot lead and your IT contact. See [governance and guardrails](/solutions/ai-governance-guardrails/)."
-    },
-    {
-      "name": "Workflow build and role-based training",
-      "before": "Generic awareness training, then people are left to find their own uses.",
-      "after": "Each pilot member is trained on the workflows for their role and uses them on live work in the same week.",
-      "how": "Built alongside the pilot team, on their own cases."
-    },
-    {
-      "name": "Evidence pack",
-      "before": "Success is reported as anecdotes and a satisfaction survey.",
-      "after": "A short document with measured times, sampled quality checks and adoption by person, including what did not work.",
-      "how": "Collected weekly from the start, not reconstructed at the end."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: a 30-person pilot in a 2,000-person organisation",
-    "body": "Consider a 30-person customer operations team inside a 2,000-person organisation.\n\n**Scope.** Four workflows: drafting replies to routine account queries, summarising long case histories for handover, preparing the weekly service report, and answering staff questions from the procedures manual. Excluded: payment details, complaints under formal review, and anything flagged legal.\n\n**Gate 1, week 3.** Security and legal sign the review pack. Nothing is built on live data before this.\n\n**Gate 2, week 6.** Mid-point check with the sponsor. The service report workflow is working; case summaries need a tighter template.\n\n**Gate 3, week 10.** The evidence pack is delivered: time per task before and after from a sampled week, 40 drafts quality-checked by team leads, and use by person. Twenty-four of the 30 are using at least one workflow weekly.\n\n**The expansion memo.** Two pages for the budget holder: what was shown, what risks appeared, the recommended second team and what it would need.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/solutions/claude-enterprise-rollout/",
+ "title": "Claude Enterprise Rollout Plan: Pilot to Department",
+ "meta_description": "A Claude Enterprise rollout plan that starts with one pilot team: scope, security review, workflows, training and the evidence you need to expand.",
+ "h1": "A Claude Enterprise rollout plan that starts with one team",
+ "eyebrow": "Claude Enterprise · Large organizations",
+ "lede": "A Claude Enterprise rollout plan that holds up in a 2,000-person organization does not begin with 2,000 people. It begins with one team of 20 to 40, using Anthropic's Claude on real work under agreed controls, and producing the evidence security, legal and the budget holder need before a second team starts. This page lays out the four phases and what each must hand over.",
+ "sections": [
+  {
+   "h2": "What a Claude Enterprise rollout looks like in most organizations today",
+   "body": "In the first, a central program has spent months on vendor selection and policy, and no team is yet using the tool for daily work. In the second, licenses were switched on widely, usage is thin and uneven, and security is uneasy about what is being pasted where.\n\nBoth lack the same thing: one team whose results are documented well enough to justify the next step. Our wider approach for organizations your size is on the [enterprise page](/solutions/enterprise/); every service is on the [solutions index](/solutions/)."
   },
-  "fit": {
-    "smb": "Not the right page. A business under 50 people needs a typical package, not phases and gates.",
-    "mid": "Partly. If you have 200 to 499 people and a formal security review, borrow the pilot and evidence pack and skip the rest. Not for you if you can simply start with one department on a package.",
-    "large": "Written for you. It fits when a sponsor in a business unit can name a pilot team and get security and legal to a meeting. Not for you if no one is willing to stop the pilot should the evidence be weak."
+  {
+   "h2": "The four phases, and what each must produce",
+   "body": "1. **Pilot team.** One team, three to five workflows, a named sponsor. *Produces:* a signed pilot charter and a security and legal review pack.\n2. **Proof.** Six to eight weeks of live use. *Produces:* an evidence pack with baseline and current times, quality checks, adoption by person, and incidents or near misses.\n3. **Second team.** A different function, chosen to test whether the method transfers. *Produces:* a reusable playbook and a revised guardrail set.\n4. **Department.** Rollout across a department, run increasingly by your own people. *Produces:* an internal owner, a champions network and an expansion memo for the budget holder.\n\nThe [enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/) lists every item, and [the pilot program page](/solutions/ai-pilot-program/) gives the charter in full."
   },
-  "steps": [
-    {
-      "name": "Weeks 1 and 2: scope",
-      "detail": "Sponsor and team interviews, task audit, baseline times, draft charter. You supply the sponsor, the team and an IT contact."
-    },
-    {
-      "name": "Weeks 2 to 4: approvals",
-      "detail": "Review pack through security, legal and privacy."
-    },
-    {
-      "name": "Weeks 4 to 6: build and train",
-      "detail": "Workflows built with the team, training by role, guardrails live."
-    },
-    {
-      "name": "Weeks 6 to 10: run and measure",
-      "detail": "Weekly checkpoints, sampled quality checks, adjustments."
-    },
-    {
-      "name": "Week 10 to 12: decide",
-      "detail": "Evidence pack and expansion memo. You choose: expand, extend or stop."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Why start with a pilot team instead of a company-wide launch?",
-      "a": "Because a company-wide launch asks security, legal and finance to approve something nobody has seen working in your environment. A pilot gives them a specific thing to assess and gives you real numbers. It also contains mistakes: a poor instruction affects 30 people for a week, not 2,000 for a quarter."
-    },
-    {
-      "q": "What do security and legal usually ask before approving a pilot?",
-      "a": "What data goes in, what is excluded, whether inputs are used for model training, where outputs are stored and for how long, who can access the workspace, and who reviews before anything leaves the team. The review pack answers each per workflow. Questions about the product itself are answered from Anthropic's documentation and confirmed with Anthropic."
-    },
-    {
-      "q": "How long does a pilot take before we can decide on expansion?",
-      "a": "Typically 10 to 12 weeks from kickoff to decision, of which six to eight are live use. The part we cannot control is your internal approvals. If security review usually takes three months, start it first and schedule the build to follow."
-    },
-    {
-      "q": "How is a scoped engagement priced when there is no published rate?",
-      "a": "As a fixed fee against a written scope, sent after a call, never hourly. Each later phase is quoted separately, so you are never committed beyond the phase you have approved."
-    },
-    {
-      "q": "Can you work alongside our internal AI or digital team?",
-      "a": "Yes. Often they set the standards and tenant configuration while we do the close work with the pilot team. We document everything so your team can run phase three and four with less of us."
-    }
-  ],
-  "cta": {
-    "heading": "Talk to us about a pilot team",
-    "body": "Use the same short form. Tell us the team you have in mind and the question the pilot should answer."
+  {
+   "h2": "What Claude drafts and what your people decide",
+   "body": "Inside the pilot, Claude drafts, summarizes, extracts and answers from documents the team has supplied. A named reviewer checks each output before it is used. Approval authority, exceptions and anything with legal or financial effect remain with the people who hold them now.\n\nLimits. We do not hold security certifications and will not claim any; your security team assesses Anthropic's product on Anthropic's documentation and your own standards. Tenant configuration, sign-in and retention settings belong to your IT team, and [Claude admin setup](/teams/it-knowledge/claude-admin-setup/) covers that side. Regulated data stays out of scope unless your compliance function has explicitly approved it. Where a workflow would be better served by another model your organization already licenses, we say so in the scope."
+  },
+  {
+   "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+   "body": "There is no published price for organizations of this size, because the work varies too much to quote honestly from a web page. Four things set the figure: pilot team size, workflow count, the approvals work your process requires, and how long we stay alongside the team.\n\nStarting with a pilot keeps the first commitment small and the decision reversible. Why a two-person studio? Because the two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nIf you are closer to 100 people than 1,000, the [mid-sized companies page](/solutions/mid-sized-companies/) describes a lighter route."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Pilot scoping",
+   "before": "A steering group debates use cases in the abstract. Every function wants to be included.",
+   "after": "One team, one sponsor, three to five workflows, written into a two-page charter with a stop rule.",
+   "how": "Interviews with the team and sponsor, then a short task audit with baseline times recorded."
+  },
+  {
+   "name": "Security and legal review pack",
+   "before": "Security receives a vague request to \"approve AI\" and responds with a long questionnaire.",
+   "after": "Reviewers receive a specific pack: data flows per workflow, what is excluded, who reviews output, where drafts are stored and for how long.",
+   "how": "We draft the pack with the pilot lead and your IT contact. See [governance and guardrails](/solutions/ai-governance-guardrails/)."
+  },
+  {
+   "name": "Workflow build and role-based training",
+   "before": "Generic awareness training, then people are left to find their own uses.",
+   "after": "Each pilot member is trained on the workflows for their role and uses them on live work in the same week.",
+   "how": "Built alongside the pilot team, on their own cases."
+  },
+  {
+   "name": "Evidence pack",
+   "before": "Success is reported as anecdotes and a satisfaction survey.",
+   "after": "A short document with measured times, sampled quality checks and adoption by person, including what did not work.",
+   "how": "Collected weekly from the start, not reconstructed at the end."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: a 30-person pilot in a 2,000-person organization",
+  "body": "Consider a 30-person customer operations team inside a 2,000-person organization.\n\n**Scope.** Four workflows: drafting replies to routine account queries, summarizing long case histories for handover, preparing the weekly service report, and answering staff questions from the procedures manual. Excluded: payment details, complaints under formal review, and anything flagged legal.\n\n**Gate 1, week 3.** Security and legal sign the review pack. Nothing is built on live data before this.\n\n**Gate 2, week 6.** Mid-point check with the sponsor. The service report workflow is working; case summaries need a tighter template.\n\n**Gate 3, week 10.** The evidence pack is delivered: time per task before and after from a sampled week, 40 drafts quality-checked by team leads, and use by person. Twenty-four of the 30 are using at least one workflow weekly.\n\n**The expansion memo.** Two pages for the budget holder: what was shown, what risks appeared, the recommended second team and what it would need.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Not the right page. A business under 50 people needs a typical package, not phases and gates.",
+  "mid": "Partly. If you have 200 to 499 people and a formal security review, borrow the pilot and evidence pack and skip the rest. Not for you if you can simply start with one department on a package.",
+  "large": "Written for you. It fits when a sponsor in a business unit can name a pilot team and get security and legal to a meeting. Not for you if no one is willing to stop the pilot should the evidence be weak."
+ },
+ "steps": [
+  {
+   "name": "Weeks 1 and 2: scope",
+   "detail": "Sponsor and team interviews, task audit, baseline times, draft charter. You supply the sponsor, the team and an IT contact."
+  },
+  {
+   "name": "Weeks 2 to 4: approvals",
+   "detail": "Review pack through security, legal and privacy."
+  },
+  {
+   "name": "Weeks 4 to 6: build and train",
+   "detail": "Workflows built with the team, training by role, guardrails live."
+  },
+  {
+   "name": "Weeks 6 to 10: run and measure",
+   "detail": "Weekly checkpoints, sampled quality checks, adjustments."
+  },
+  {
+   "name": "Week 10 to 12: decide",
+   "detail": "Evidence pack and expansion memo. You choose: expand, extend or stop."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why start with a pilot team instead of a company-wide launch?",
+   "a": "Because a company-wide launch asks security, legal and finance to approve something nobody has seen working in your environment. A pilot gives them a specific thing to assess and gives you real numbers. It also contains mistakes: a poor instruction affects 30 people for a week, not 2,000 for a quarter."
+  },
+  {
+   "q": "What do security and legal usually ask before approving a pilot?",
+   "a": "What data goes in, what is excluded, whether inputs are used for model training, where outputs are stored and for how long, who can access the workspace, and who reviews before anything leaves the team. The review pack answers each per workflow. Questions about the product itself are answered from Anthropic's documentation and confirmed with Anthropic."
+  },
+  {
+   "q": "How long does a pilot take before we can decide on expansion?",
+   "a": "Typically 10 to 12 weeks from kickoff to decision, of which six to eight are live use. The part we cannot control is your internal approvals. If security review usually takes three months, start it first and schedule the build to follow."
+  },
+  {
+   "q": "How is a scoped engagement priced when there is no published rate?",
+   "a": "As a fixed fee against a written scope, sent after a call, never hourly. Each later phase is quoted separately, so you are never committed beyond the phase you have approved."
+  },
+  {
+   "q": "Can you work alongside our internal AI or digital team?",
+   "a": "Yes. Often they set the standards and tenant configuration while we do the close work with the pilot team. We document everything so your team can run phase three and four with less of us."
+  }
+ ],
+ "cta": {
+  "heading": "Talk to us about a pilot team",
+  "body": "Use the same short form. Tell us the team you have in mind and the question the pilot should answer."
+ }
 }

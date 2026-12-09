@@ -57,7 +57,7 @@
  "fit": {
   "smb": "Works well for a team of 10 or more on one package. Under 10, skip the waves and give everyone a seat and three shared Projects on the same day. Not for you if only the owner will use it.",
   "mid": "The intended reader. Fits best when one person owns the workspace and team leads will attend the weekly review. Not for you if seats have been bought for everyone with no time set aside for any of this: pause and plan first.",
-  "large": "The same sequence holds for a pilot team, wrapped in a formal approvals process and scoped individually. Not for you as a company-wide launch plan; the Enterprise plan and a phased programme are the right frame."
+  "large": "The same sequence holds for a pilot team, wrapped in a formal approvals process and scoped individually. Not for you as a company-wide launch plan; the Enterprise plan and a phased program are the right frame."
  },
  "steps": [
   {
@@ -96,7 +96,7 @@
   },
   {
    "q": "How do we stop people pasting in things they should not?",
-   "a": "\"Use good judgement\" fails. \"Never paste bank details, health information or full client files; client names in correspondence are fine\" works. Put the rule on one page inside each Project, cover it in training with real examples, and give people a named person to ask."
+   "a": "\"Use good judgment\" fails. \"Never paste bank details, health information or full client files; client names in correspondence are fine\" works. Put the rule on one page inside each Project, cover it in training with real examples, and give people a named person to ask."
   },
   {
    "q": "How do we know in 30 days whether the rollout is working?",

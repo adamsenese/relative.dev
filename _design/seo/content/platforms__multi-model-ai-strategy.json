@@ -1,114 +1,114 @@
 {
-  "slug": "/platforms/multi-model-ai-strategy/",
-  "title": "Multi-Model AI Strategy: Which Model for Which Job",
-  "meta_description": "A multi-model AI strategy from a Claude-first studio: what we use by default, when we choose differently, and the five questions that decide it.",
-  "h1": "Which model for which job: a multi-model strategy with an opinion",
-  "eyebrow": "Model strategy · Mid-sized companies",
-  "lede": "A multi-model AI strategy should fit on two pages: one default, a few named exceptions and the reason for each. Ours starts with Claude (Anthropic's AI assistant). This page gives the five questions we ask before choosing anything else, and the conditions under which the answer changes.",
-  "sections": [
-    {
-      "h2": "Our default, stated plainly",
-      "body": "We use Claude first: for drafting, long documents, team playbooks and agent work. Three reasons. In our daily use it produces the first drafts we edit least. Its business plans do not use customer content for model training by default, though you should confirm the current terms yourself. And we know how to set it up well, which matters more than small differences between models.\n\nA default is a starting point. Relative is an independent studio, so nothing but the work decides when we depart from it."
-    },
-    {
-      "h2": "Five questions that decide the model",
-      "body": "Ask them in order, and stop at the first one that forces an answer.\n\n1. **Is there a rule about where this data may go?** A policy, a client contract or a regulator.\n2. **Where do the people doing this job already work?** In a document suite, a ticketing tool, a codebase.\n3. **Is a person driving, or is software calling the model at volume?**\n4. **What does a test on your own material show?**\n5. **Who will own the setup in a year?**\n\nMost jobs never get past question 2 or 3. Only a few need the test in question 4."
-    },
-    {
-      "h2": "When the existing stack should win",
-      "body": "If your company runs on Microsoft 365, the base layer for everyday work is usually Microsoft 365 Copilot. On Google Workspace, it is Gemini for Google Workspace. If you have standardised on ChatGPT Enterprise and teams rely on shared setups there, stay.\n\nThe reason is adoption. A slightly better draft in a tool nobody opens is worth nothing. We then add Claude for the teams whose work justifies it. When a senior person asks for a specific model by name, we test it on real tasks before deciding, as on our [Grok page](/platforms/grok-implementation/)."
-    },
-    {
-      "h2": "When data policy or location should win",
-      "body": "Question 1 overrides everything else. If a contract or regulation says certain data may not leave your environment, no hosted assistant will do for that workload, and [open-weight models](/platforms/open-weight-model-deployment/) run on your own infrastructure become the answer for it.\n\nRead the rule first, though. Many requirements are about training, retention or region, and can be met by a business plan or by reaching a model through a cloud provider you already contract with. The questions to put to vendors are in [model selection for regulated industries](/platforms/ai-model-selection-regulated-industries/)."
-    },
-    {
-      "h2": "When cost and latency should win",
-      "body": "When software calls a model thousands of times a day to sort, tag or extract, the most capable model is rarely the right one. Use the smallest, fastest model that passes your test set, from whichever provider.\n\nA person waiting two seconds for a draft does not notice. A queue of 20,000 items does, and so does the invoice."
-    },
-    {
-      "h2": "How to keep a second model from becoming chaos",
-      "body": "- **Write it down.** Default, exceptions, the job each exception does, its owner.\n- **Cap it.** A default plus two exceptions is enough for most companies.\n- **One set of data rules** across every tool.\n- **A review date.** Every six months, because models, prices and terms all move.\n\nIf you already have more tools than this, begin with [consolidating AI tools](/platforms/consolidating-ai-tools/). The individual platforms are on the [platforms index](/platforms/).\n\nThis work is scoped and quoted, usually as a short piece ahead of a rollout. [Tell us what you run today](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "An inventory of jobs, data and tools",
-      "before": "The model debate happens in the abstract, with each person arguing from the tool they like.",
-      "after": "A list of real jobs, the data each touches and the tools already paid for.",
-      "how": "Interviews with team leads and a look at licences and expense claims."
-    },
-    {
-      "name": "A default plus named exceptions",
-      "before": "Every team chooses for itself, and IT finds out afterwards.",
-      "after": "Two pages: one default, up to two exceptions, each with a reason and an owner.",
-      "how": "The five questions applied to each job."
-    },
-    {
-      "name": "A guide for staff",
-      "before": "People with two tools use whichever is open.",
-      "after": "One page that tells each role which tool to use for which task.",
-      "how": "Written from the strategy."
-    },
-    {
-      "name": "A review date",
-      "before": "A decision made once is defended for years.",
-      "after": "A calendar entry every six months to re-run the tests and re-read the terms.",
-      "how": "The test sets are kept, so re-running them takes hours, not weeks."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: one company, four jobs, three vendors",
-    "note": "Illustrative example, not a client result.",
-    "body": "Take a 220-person professional services company on Microsoft 365.\n\n**Job 1: client drafting.** Proposals and reports written from past work and a house style. Question 2 points to documents, and question 4 is tested on 10 past proposals. The team prefers Claude's drafts. Outcome: Claude, with a Project per practice area.\n\n**Job 2: in-document help.** Email threads, meeting recaps, spreadsheet summaries for everyone. Question 2 settles it. Outcome: Microsoft 365 Copilot.\n\n**Job 3: classifying 3,000 inbound requests a week** in the service tool. Question 3: software is calling the model. A test set of 100 requests is run on two models. A smaller, faster model from the Claude API passes. Outcome: that model, behind a switchable layer.\n\n**Job 4: one client's files that may not leave the building.** Question 1 stops the sequence. Outcome: an open-weight model on the company's own server, for that client's document search only.\n\n**The written strategy:** Copilot as the base layer, Claude as the first exception, the private model as the second. Three vendors, four jobs, two pages, reviewed in June."
+ "slug": "/platforms/multi-model-ai-strategy/",
+ "title": "Multi-Model AI Strategy: Which Model for Which Job",
+ "meta_description": "A multi-model AI strategy from a Claude-first studio: what we use by default, when we choose differently, and the five questions that decide it.",
+ "h1": "Which model for which job: a multi-model strategy with an opinion",
+ "eyebrow": "Model strategy · Mid-sized companies",
+ "lede": "A multi-model AI strategy should fit on two pages: one default, a few named exceptions and the reason for each. Ours starts with Claude (Anthropic's AI assistant). This page gives the five questions we ask before choosing anything else, and the conditions under which the answer changes.",
+ "sections": [
+  {
+   "h2": "Our default, stated plainly",
+   "body": "We use Claude first: for drafting, long documents, team playbooks and agent work. Three reasons. In our daily use it produces the first drafts we edit least. Its business plans do not use customer content for model training by default, though you should confirm the current terms yourself. And we know how to set it up well, which matters more than small differences between models.\n\nA default is a starting point. Relative is an independent studio, so nothing but the work decides when we depart from it."
   },
-  "fit": {
-    "smb": "Too much for a small office. Pick one assistant and set it up: see [AI assistant setup for small business](/platforms/ai-assistant-setup-small-business/). Not for you if you have fewer than three distinct kinds of work.",
-    "mid": "Written for you: enough teams that one tool will not fit all, few enough that two pages can cover it. Not for you if nobody has the standing to say no to a fourth tool.",
-    "large": "The same questions apply per business unit, with procurement and security in the room. It is scoped as part of a pilot: see [enterprise teams](/solutions/enterprise/)."
+  {
+   "h2": "Five questions that decide the model",
+   "body": "Ask them in order, and stop at the first one that forces an answer.\n\n1. **Is there a rule about where this data may go?** A policy, a client contract or a regulator.\n2. **Where do the people doing this job already work?** In a document suite, a ticketing tool, a codebase.\n3. **Is a person driving, or is software calling the model at volume?**\n4. **What does a test on your own material show?**\n5. **Who will own the setup in a year?**\n\nMost jobs never get past question 2 or 3. Only a few need the test in question 4."
   },
-  "steps": [
-    {
-      "name": "Week 1: inventory",
-      "detail": "Jobs, data and tools. You supply team leads for short interviews and a list of licences."
-    },
-    {
-      "name": "Week 2: apply the questions",
-      "detail": "Each job run through the five questions."
-    },
-    {
-      "name": "Week 3: test where close",
-      "detail": "Side-by-side tests on your own material, scored by the people who do the job."
-    },
-    {
-      "name": "Week 4: write it down",
-      "detail": "The two-page strategy, the staff guide and a review date."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Is it sensible to use more than one AI model?",
-      "a": "Yes, when each has a stated job. The aim is to choose it on purpose: one default for general work and an exception only where a rule, the existing stack or a test result calls for it."
-    },
-    {
-      "q": "Why is Claude your default?",
-      "a": "Because in our own daily work it gives the drafts we edit least, particularly on long documents and detailed instructions, and because we know how to set it up well for a team. That is experience, not a benchmark."
-    },
-    {
-      "q": "When would you not use Claude?",
-      "a": "When a rule keeps the data inside your environment. When your staff live in a document suite with its own assistant. When you have already standardised elsewhere and it works. When a high-volume task passes its tests on a cheaper model. Or when your team simply prefers another tool's results."
-    },
-    {
-      "q": "How many tools is too many?",
-      "a": "More than three, for most mid-sized companies. Each extra tool needs its own data check, training, owner and budget line. If an exception cannot name the job the default fails at, it is a preference and should be retired."
-    },
-    {
-      "q": "Who should decide which model a team uses?",
-      "a": "One named person or a small group, with operations, IT and whoever holds data responsibility represented. Teams propose exceptions and that group accepts or declines them in writing."
-    }
-  ],
-  "cta": {
-    "heading": "Get a free Time-Back Plan, or talk to us about a strategy",
-    "body": "Use the same short form. Tell us what your teams use today and which decision is stuck."
+  {
+   "h2": "When the existing stack should win",
+   "body": "If your company runs on Microsoft 365, the base layer for everyday work is usually Microsoft 365 Copilot. On Google Workspace, it is Gemini for Google Workspace. If you have standardized on ChatGPT Enterprise and teams rely on shared setups there, stay.\n\nThe reason is adoption. A slightly better draft in a tool nobody opens is worth nothing. We then add Claude for the teams whose work justifies it. When a senior person asks for a specific model by name, we test it on real tasks before deciding, as on our [Grok page](/platforms/grok-implementation/)."
+  },
+  {
+   "h2": "When data policy or location should win",
+   "body": "Question 1 overrides everything else. If a contract or regulation says certain data may not leave your environment, no hosted assistant will do for that workload, and [open-weight models](/platforms/open-weight-model-deployment/) run on your own infrastructure become the answer for it.\n\nRead the rule first, though. Many requirements are about training, retention or region, and can be met by a business plan or by reaching a model through a cloud provider you already contract with. The questions to put to vendors are in [model selection for regulated industries](/platforms/ai-model-selection-regulated-industries/)."
+  },
+  {
+   "h2": "When cost and latency should win",
+   "body": "When software calls a model thousands of times a day to sort, tag or extract, the most capable model is rarely the right one. Use the smallest, fastest model that passes your test set, from whichever provider.\n\nA person waiting two seconds for a draft does not notice. A queue of 20,000 items does, and so does the invoice."
+  },
+  {
+   "h2": "How to keep a second model from becoming chaos",
+   "body": "- **Write it down.** Default, exceptions, the job each exception does, its owner.\n- **Cap it.** A default plus two exceptions is enough for most companies.\n- **One set of data rules** across every tool.\n- **A review date.** Every six months, because models, prices and terms all move.\n\nIf you already have more tools than this, begin with [consolidating AI tools](/platforms/consolidating-ai-tools/). The individual platforms are on the [platforms index](/platforms/).\n\nThis work is scoped and quoted, usually as a short piece ahead of a rollout. [Tell us what you run today](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "An inventory of jobs, data and tools",
+   "before": "The model debate happens in the abstract, with each person arguing from the tool they like.",
+   "after": "A list of real jobs, the data each touches and the tools already paid for.",
+   "how": "Interviews with team leads and a look at licenses and expense claims."
+  },
+  {
+   "name": "A default plus named exceptions",
+   "before": "Every team chooses for itself, and IT finds out afterwards.",
+   "after": "Two pages: one default, up to two exceptions, each with a reason and an owner.",
+   "how": "The five questions applied to each job."
+  },
+  {
+   "name": "A guide for staff",
+   "before": "People with two tools use whichever is open.",
+   "after": "One page that tells each role which tool to use for which task.",
+   "how": "Written from the strategy."
+  },
+  {
+   "name": "A review date",
+   "before": "A decision made once is defended for years.",
+   "after": "A calendar entry every six months to re-run the tests and re-read the terms.",
+   "how": "The test sets are kept, so re-running them takes hours, not weeks."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: one company, four jobs, three vendors",
+  "note": "Illustrative example, not a client result.",
+  "body": "Take a 220-person professional services company on Microsoft 365.\n\n**Job 1: client drafting.** Proposals and reports written from past work and a house style. Question 2 points to documents, and question 4 is tested on 10 past proposals. The team prefers Claude's drafts. Outcome: Claude, with a Project per practice area.\n\n**Job 2: in-document help.** Email threads, meeting recaps, spreadsheet summaries for everyone. Question 2 settles it. Outcome: Microsoft 365 Copilot.\n\n**Job 3: classifying 3,000 inbound requests a week** in the service tool. Question 3: software is calling the model. A test set of 100 requests is run on two models. A smaller, faster model from the Claude API passes. Outcome: that model, behind a switchable layer.\n\n**Job 4: one client's files that may not leave the building.** Question 1 stops the sequence. Outcome: an open-weight model on the company's own server, for that client's document search only.\n\n**The written strategy:** Copilot as the base layer, Claude as the first exception, the private model as the second. Three vendors, four jobs, two pages, reviewed in June."
+ },
+ "fit": {
+  "smb": "Too much for a small office. Pick one assistant and set it up: see [AI assistant setup for small business](/platforms/ai-assistant-setup-small-business/). Not for you if you have fewer than three distinct kinds of work.",
+  "mid": "Written for you: enough teams that one tool will not fit all, few enough that two pages can cover it. Not for you if nobody has the standing to say no to a fourth tool.",
+  "large": "The same questions apply per business unit, with procurement and security in the room. It is scoped as part of a pilot: see [enterprise teams](/solutions/enterprise/)."
+ },
+ "steps": [
+  {
+   "name": "Week 1: inventory",
+   "detail": "Jobs, data and tools. You supply team leads for short interviews and a list of licenses."
+  },
+  {
+   "name": "Week 2: apply the questions",
+   "detail": "Each job run through the five questions."
+  },
+  {
+   "name": "Week 3: test where close",
+   "detail": "Side-by-side tests on your own material, scored by the people who do the job."
+  },
+  {
+   "name": "Week 4: write it down",
+   "detail": "The two-page strategy, the staff guide and a review date."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is it sensible to use more than one AI model?",
+   "a": "Yes, when each has a stated job. The aim is to choose it on purpose: one default for general work and an exception only where a rule, the existing stack or a test result calls for it."
+  },
+  {
+   "q": "Why is Claude your default?",
+   "a": "Because in our own daily work it gives the drafts we edit least, particularly on long documents and detailed instructions, and because we know how to set it up well for a team. That is experience, not a benchmark."
+  },
+  {
+   "q": "When would you not use Claude?",
+   "a": "When a rule keeps the data inside your environment. When your staff live in a document suite with its own assistant. When you have already standardized elsewhere and it works. When a high-volume task passes its tests on a cheaper model. Or when your team simply prefers another tool's results."
+  },
+  {
+   "q": "How many tools is too many?",
+   "a": "More than three, for most mid-sized companies. Each extra tool needs its own data check, training, owner and budget line. If an exception cannot name the job the default fails at, it is a preference and should be retired."
+  },
+  {
+   "q": "Who should decide which model a team uses?",
+   "a": "One named person or a small group, with operations, IT and whoever holds data responsibility represented. Teams propose exceptions and that group accepts or declines them in writing."
+  }
+ ],
+ "cta": {
+  "heading": "Get a free Time-Back Plan, or talk to us about a strategy",
+  "body": "Use the same short form. Tell us what your teams use today and which decision is stuck."
+ }
 }

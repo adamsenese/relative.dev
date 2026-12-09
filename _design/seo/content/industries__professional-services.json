@@ -1,91 +1,91 @@
 {
-  "slug": "/industries/professional-services/",
-  "title": "AI for Professional Services Firms | Relative",
-  "meta_description": "AI for professional services firms: proposals, statements of work and status updates drafted from an owned library, within your engagement terms.",
-  "h1": "AI for professional services firms: where the hours come back",
-  "eyebrow": "Professional services · Mid-sized firms",
-  "lede": "AI for professional services firms works best on the unbilled half of the week: proposals, statements of work, status updates and the hunt for the last good version of anything. This page shows where that time goes in a firm of 50 to 300, what to hand over first, and where client confidentiality sets the limits.",
-  "sections": [
-    {
-      "h2": "Where the week goes in a professional services firm",
-      "body": "Billable work fills the day, so everything else happens at its edges. Proposals are written at night by partners, who rebuild the team page and the fee table from the rate card each time. Statements of work are retyped from proposals, and the assumptions that protect the fee get lost on the way. Engagement managers spend Friday answering \"where are we?\" from clients and \"what are you working on?\" from the firm. New joiners ask where the templates are, and three people know.\n\nIt is skilled people doing assembly, and the firm pays twice: in partner evenings, and in proposals that go out later and thinner than they should."
-    },
-    {
-      "h2": "Client confidentiality and engagement terms",
-      "body": "Engagement letters and NDAs govern what may be reused. Before any past work goes into a shared library, your general counsel or risk partner should confirm the rules. We build libraries from anonymised material by default and tag anything that names a client with its permission status. Regulated practices should confirm the arrangement with their own advisers. We follow the rules you set and give no legal advice.\n\nOur default is Anthropic's Claude, chosen for how it handles long documents and a house style. If the firm has already committed to Microsoft 365 Copilot or ChatGPT Enterprise, we build the library and drafting routine there."
-    },
-    {
-      "h2": "Guides for professional services firms",
-      "body": "**[Consulting proposal automation](/industries/professional-services/proposals-and-rfps/).** For partners and proposal coordinators. It sets out what belongs in a proposal library and who should own it, then follows a discovery call on Monday to a reviewed proposal by Tuesday noon, with fees built from the rate card and decided by the partner.\n\n**[Client portal development](/industries/professional-services/client-portal-development/).** For operations leads whose clients keep asking for status and documents. It starts by testing the client area in software you already license, and only then scopes a three-view custom portal: status, documents, open requests."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "Adam and Dom run the interviews, build the library with your owner and train the partners themselves. One practice starts on a package with a clear quote agreed up front; a firm-wide rollout or a portal build is scoped and quoted after a call. Similar firms have their own pages: [marketing agencies](/industries/marketing-agencies/) and [architecture and engineering](/industries/architecture-engineering/). Everything else is on the [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Consulting proposals built from your past wins, not from scratch",
-      "before": "A partner rebuilds each proposal from the nearest old one.",
-      "after": "A structured draft from discovery notes and an owned library.",
-      "how": "Anonymised cases, tagged bios and the rate card as sources."
-    },
-    {
-      "name": "A client portal your clients will use without being asked twice",
-      "before": "Clients email to ask for status and documents.",
-      "after": "They sign in and see stage, files and open requests.",
-      "how": "A custom web app, only if your licensed tools fall short."
-    },
-    {
-      "name": "Statements of work from the agreed proposal",
-      "before": "Scope and fees retyped into a contract template.",
-      "after": "A draft SOW carrying the agreed terms across.",
-      "how": "Drafted for legal or the engagement partner to review."
-    }
-  ],
-  "fit": {
-    "smb": "A boutique of a few founders can use Foundations to build the library and drafting workflow. Not for you if you write only a few proposals a year.",
-    "mid": "The core reader: a firm of 50 to 300. Start one practice on a package, or book a call about several. Not for you if nobody will own the library.",
-    "large": "A large firm gets a scoped pilot in one practice with risk, legal and knowledge management involved, and no published price. Not for you if engagement terms forbid reuse."
+ "slug": "/industries/professional-services/",
+ "title": "AI for Professional Services Firms | Relative",
+ "meta_description": "AI for professional services firms: proposals, statements of work and status updates drafted from an owned library, within your engagement terms.",
+ "h1": "AI for professional services firms: where the hours come back",
+ "eyebrow": "Professional services · Mid-sized firms",
+ "lede": "AI for professional services firms works best on the unbilled half of the week: proposals, statements of work, status updates and the hunt for the last good version of anything. This page shows where that time goes in a firm of 50 to 300, what to hand over first, and where client confidentiality sets the limits.",
+ "sections": [
+  {
+   "h2": "Where the week goes in a professional services firm",
+   "body": "Billable work fills the day, so everything else happens at its edges. Proposals are written at night by partners, who rebuild the team page and the fee table from the rate card each time. Statements of work are retyped from proposals, and the assumptions that protect the fee get lost on the way. Engagement managers spend Friday answering \"where are we?\" from clients and \"what are you working on?\" from the firm. New joiners ask where the templates are, and three people know.\n\nIt is skilled people doing assembly, and the firm pays twice: in partner evenings, and in proposals that go out later and thinner than they should."
   },
-  "steps": [
-    {
-      "name": "Free plan",
-      "detail": "A short form, then a Time-Back Plan within 2 business days."
-    },
-    {
-      "name": "Confirm the rules",
-      "detail": "Counsel agrees what past material may be reused."
-    },
-    {
-      "name": "Build the library",
-      "detail": "One owner, anonymised cases, current bios."
-    },
-    {
-      "name": "Draft on live work",
-      "detail": "Partners review every proposal; instructions improve."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are professional services firms using Claude day to day?",
-      "a": "For first drafts of proposals and statements of work, tailoring bios and case descriptions to a bid, summarising discovery notes, and answering staff questions from the firm's own methods and templates. Partners still shape the argument and approve every document."
-    },
-    {
-      "q": "What should a firm never hand to AI?",
-      "a": "The diagnosis of a client's problem, fee decisions, professional opinions, and any client material your engagement terms restrict. Confidential details should be removed before content enters a shared library, not afterwards. Your risk partner sets those rules."
-    },
-    {
-      "q": "What does it cost for a small firm, and how are larger ones priced?",
-      "a": "It depends on the number of people, the size and state of the proposal library, the workflows chosen and any website or portal work. You get one quote, agreed before work starts; the free Time-Back Plan or a short call is how to get it. Multi-practice rollouts and portal builds are scoped and quoted."
-    },
-    {
-      "q": "Does it work with the document tools we have?",
-      "a": "It works from documents and exports in the tools you have, and drafts in your existing templates. We do not promise direct connections to particular practice management or document systems before seeing them."
-    }
-  ],
-  "cta": {
-    "heading": "Get a free Time-Back Plan",
-    "body": "Tell us about your firm and its proposal load. Rolling out to several practices? Say so in the form and we will set up a call."
+  {
+   "h2": "Client confidentiality and engagement terms",
+   "body": "Engagement letters and NDAs govern what may be reused. Before any past work goes into a shared library, your general counsel or risk partner should confirm the rules. We build libraries from anonymized material by default and tag anything that names a client with its permission status. Regulated practices should confirm the arrangement with their own advisers. We follow the rules you set and give no legal advice.\n\nOur default is Anthropic's Claude, chosen for how it handles long documents and a house style. If the firm has already committed to Microsoft 365 Copilot or ChatGPT Enterprise, we build the library and drafting routine there."
+  },
+  {
+   "h2": "Guides for professional services firms",
+   "body": "**[Consulting proposal automation](/industries/professional-services/proposals-and-rfps/).** For partners and proposal coordinators. It sets out what belongs in a proposal library and who should own it, then follows a discovery call on Monday to a reviewed proposal by Tuesday noon, with fees built from the rate card and decided by the partner.\n\n**[Client portal development](/industries/professional-services/client-portal-development/).** For operations leads whose clients keep asking for status and documents. It starts by testing the client area in software you already license, and only then scopes a three-view custom portal: status, documents, open requests."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "Adam and Dom run the interviews, build the library with your owner and train the partners themselves. One practice starts on a package with a clear quote agreed up front; a firm-wide rollout or a portal build is scoped and quoted after a call. Similar firms have their own pages: [marketing agencies](/industries/marketing-agencies/) and [architecture and engineering](/industries/architecture-engineering/). Everything else is on the [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Consulting proposals built from your past wins, not from scratch",
+   "before": "A partner rebuilds each proposal from the nearest old one.",
+   "after": "A structured draft from discovery notes and an owned library.",
+   "how": "Anonymized cases, tagged bios and the rate card as sources."
+  },
+  {
+   "name": "A client portal your clients will use without being asked twice",
+   "before": "Clients email to ask for status and documents.",
+   "after": "They sign in and see stage, files and open requests.",
+   "how": "A custom web app, only if your licensed tools fall short."
+  },
+  {
+   "name": "Statements of work from the agreed proposal",
+   "before": "Scope and fees retyped into a contract template.",
+   "after": "A draft SOW carrying the agreed terms across.",
+   "how": "Drafted for legal or the engagement partner to review."
+  }
+ ],
+ "fit": {
+  "smb": "A boutique of a few founders can use Foundations to build the library and drafting workflow. Not for you if you write only a few proposals a year.",
+  "mid": "The core reader: a firm of 50 to 300. Start one practice on a package, or book a call about several. Not for you if nobody will own the library.",
+  "large": "A large firm gets a scoped pilot in one practice with risk, legal and knowledge management involved, and no published price. Not for you if engagement terms forbid reuse."
+ },
+ "steps": [
+  {
+   "name": "Free plan",
+   "detail": "A short form, then a Time-Back Plan within 2 business days."
+  },
+  {
+   "name": "Confirm the rules",
+   "detail": "Counsel agrees what past material may be reused."
+  },
+  {
+   "name": "Build the library",
+   "detail": "One owner, anonymized cases, current bios."
+  },
+  {
+   "name": "Draft on live work",
+   "detail": "Partners review every proposal; instructions improve."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are professional services firms using Claude day to day?",
+   "a": "For first drafts of proposals and statements of work, tailoring bios and case descriptions to a bid, summarizing discovery notes, and answering staff questions from the firm's own methods and templates. Partners still shape the argument and approve every document."
+  },
+  {
+   "q": "What should a firm never hand to AI?",
+   "a": "The diagnosis of a client's problem, fee decisions, professional opinions, and any client material your engagement terms restrict. Confidential details should be removed before content enters a shared library, not afterwards. Your risk partner sets those rules."
+  },
+  {
+   "q": "What does it cost for a small firm, and how are larger ones priced?",
+   "a": "It depends on the number of people, the size and state of the proposal library, the workflows chosen and any website or portal work. You get one quote, agreed before work starts; the free Time-Back Plan or a short call is how to get it. Multi-practice rollouts and portal builds are scoped and quoted."
+  },
+  {
+   "q": "Does it work with the document tools we have?",
+   "a": "It works from documents and exports in the tools you have, and drafts in your existing templates. We do not promise direct connections to particular practice management or document systems before seeing them."
+  }
+ ],
+ "cta": {
+  "heading": "Get a free Time-Back Plan",
+  "body": "Tell us about your firm and its proposal load. Rolling out to several practices? Say so in the form and we will set up a call."
+ }
 }

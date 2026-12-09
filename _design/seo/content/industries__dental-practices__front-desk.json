@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/dental-practices/front-desk/",
-  "title": "AI for the Dental Front Desk | Relative",
-  "meta_description": "AI for the dental front desk: recall messages, new patient replies, treatment plan follow-ups and office answers drafted by Claude for staff to send.",
-  "h1": "AI for a dental front desk that never gets to the bottom of the list",
-  "eyebrow": "Dental practices · Front desk",
-  "lede": "AI for the dental front desk works best on the jobs that sit under the phone: recall messages, new patient replies, treatment plan follow-ups and the same six policy questions. This page is for the office manager or owner dentist of a single-location practice. It maps a front desk day and marks what Claude (Anthropic's AI assistant) can draft without anyone opening a chart.",
-  "sections": [
-    {
-      "h2": "Where the hours go at a dental front desk",
-      "body": "A front desk day is interruptions with a to-do list underneath. Much of that list is writing, and most of the writing needs no chart data.\n\n- **7:30 to 9:00.** Confirmations, the day sheet, voicemail from last night. *Drafting work:* replies to web and voicemail inquiries.\n- **9:00 to 12:00.** Check-ins, phones, insurance questions. *Drafting work:* the answer to \"do you take my plan?\" and other office policy questions.\n- **12:00 to 2:00.** The quiet hour that never is. *Drafting work:* recall and reactivation wording.\n- **2:00 to 4:30.** Checkouts and treatment plan presentations. *Drafting work:* follow-up wording for plans that left unscheduled.\n- **4:30 to close.** Tomorrow's schedule, and whatever slid.\n\nThat bottom list is where production leaks. Recall falls behind in summer and again in the fourth quarter, exactly when patients have benefits left to use."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Anything clinical: what a tooth needs, whether pain is an emergency, what a treatment plan should contain. So do payment arrangements and every difficult call. Claude writes the words. Your team decides who gets them, checks them and presses send."
-    },
-    {
-      "h2": "Patient information: what stays in your practice system",
-      "body": "The starting set of workflows is built so that no patient chart data is needed. Claude drafts *wording*: templates with a blank where the name goes. Your practice software holds the list of who is due and does the merging and sending, as it does today.\n\nInquiry replies are the one place a name and a message arrive from outside. We set those up so staff remove anything health-related before drafting, or use a template reply. Working with patient details is a decision for you and your compliance adviser, including which agreements must be in place. We work within what you decide and hold no compliance certification."
-    },
-    {
-      "h2": "What it costs, and whether it fits",
-      "body": "What a dental office pays depends on the number of locations, how many people work the desk, the workflows you choose and whether the website needs rebuilding. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included).\n\nMost single-location practices fit Foundations. Claude is our default because it holds a practice's tone well. Where your practice software has its own messaging assistant, sending stays there. Groups should read the [mid-sized company route](/solutions/mid-sized-companies/). Related reading: [insurance narratives and appeals](/industries/dental-practices/insurance-narratives-and-appeals/), [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) and our overview of [AI for dental practices](/industries/dental-practices/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "New patient inquiry replies",
-      "before": "A web form or voicemail sits until there is a gap between check-ins, then gets a reply typed from scratch.",
-      "after": "A draft with first-visit length, what to bring and your insurance wording is ready for staff to check and send that morning.",
-      "how": "A Claude Project holds your new patient policies and tone examples. Staff paste the non-clinical part of the inquiry."
-    },
-    {
-      "name": "Recall and reactivation message drafts",
-      "before": "Recall goes out as the software default. Patients a year overdue get the same line as patients due next week.",
-      "after": "Separate wording exists for due soon, overdue and long-lapsed patients, plus a year-end benefits version, all in the practice's own voice.",
-      "how": "Claude drafts from a short brief and examples of how the dentist talks. Templates go into your existing recall tool, which keeps the patient list."
-    },
-    {
-      "name": "Follow-ups on unscheduled treatment",
-      "before": "The report prints, lands in a tray and loses to the phone.",
-      "after": "Each group on the report has an approved message ready, and the coordinator works the list in one sitting.",
-      "how": "The coordinator describes the groups without names or chart details. Claude writes a version for each, and the dentist approves the wording once."
-    },
-    {
-      "name": "Office policy answers for staff and patients",
-      "before": "The answer to a cancellation, deposit or records question depends on who picked up.",
-      "after": "Staff ask in plain words and get the answer from the office manual, with the section it came from.",
-      "how": "The manual, fee policies and scripts sit in a shared Project. Gaps become a list for the office manager."
-    }
-  ],
-  "worked_example": {
-    "title": "Example: 22 unscheduled treatment follow-ups, approved in ten minutes",
-    "body": "Say, for example, this is a single-location general practice.\n\n1. **The list.** The treatment coordinator runs the unscheduled treatment report in the practice system. It shows 22 patients. The report stays where it is.\n2. **The groups.** She sorts them by eye into three: plans presented in the last month, plans older than three months, and patients with benefits likely to lapse at year end.\n3. **The brief.** In the practice's Project she types the three groups and one line on tone: friendly, short, no pressure, a phone number and a reply option. No names, no procedures.\n4. **The drafts.** Claude returns three message versions, each with a blank for the first name.\n5. **The check.** The dentist reads all three between patients and softens one sentence. The office manager approves. About ten minutes in total.\n6. **The send.** The coordinator loads the versions into the practice's messaging tool, which fills in names and sends to each group.\n\nReplies and calls come back to a person, who books them as usual.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/dental-practices/front-desk/",
+ "title": "AI for the Dental Front Desk | Relative",
+ "meta_description": "AI for the dental front desk: recall messages, new patient replies, treatment plan follow-ups and office answers drafted by Claude for staff to send.",
+ "h1": "AI for a dental front desk that never gets to the bottom of the list",
+ "eyebrow": "Dental practices · Front desk",
+ "lede": "AI for the dental front desk works best on the jobs that sit under the phone: recall messages, new patient replies, treatment plan follow-ups and the same six policy questions. This page is for the office manager or owner dentist of a single-location practice. It maps a front desk day and marks what Claude (Anthropic's AI assistant) can draft without anyone opening a chart.",
+ "sections": [
+  {
+   "h2": "Where the hours go at a dental front desk",
+   "body": "A front desk day is interruptions with a to-do list underneath. Much of that list is writing, and most of the writing needs no chart data.\n\n- **7:30 to 9:00.** Confirmations, the day sheet, voicemail from last night. *Drafting work:* replies to web and voicemail inquiries.\n- **9:00 to 12:00.** Check-ins, phones, insurance questions. *Drafting work:* the answer to \"do you take my plan?\" and other office policy questions.\n- **12:00 to 2:00.** The quiet hour that never is. *Drafting work:* recall and reactivation wording.\n- **2:00 to 4:30.** Checkouts and treatment plan presentations. *Drafting work:* follow-up wording for plans that left unscheduled.\n- **4:30 to close.** Tomorrow's schedule, and whatever slid.\n\nThat bottom list is where production leaks. Recall falls behind in summer and again in the fourth quarter, exactly when patients have benefits left to use."
   },
-  "fit": {
-    "smb": "A good fit for a single-location practice with two to six people at the desk, usually on Foundations. Not for you if your real problem is an empty schedule: this clears the list, it does not create demand.",
-    "mid": "Groups with several offices should standardise first, or every location ends up with its own templates. Start with the multi-location playbook work, on a package for one team.",
-    "large": "This page is not written for you. Large groups and DSOs standardising front desks across regions need a scoped engagement that starts with a few pilot offices."
+  {
+   "h2": "What stays with your people",
+   "body": "Anything clinical: what a tooth needs, whether pain is an emergency, what a treatment plan should contain. So do payment arrangements and every difficult call. Claude writes the words. Your team decides who gets them, checks them and presses send."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "A call and a look at a normal day: the inbox, the untouched reports, the office manual. You supply messages you like."
-    },
-    {
-      "name": "Week 2: Set up",
-      "detail": "Accounts for the desk team and a Project loaded with your policies and tone. You set the rules on patient information."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "The first workflows go live one at a time, starting with inquiry replies. The dentist approves wording for anything touching treatment."
-    },
-    {
-      "name": "Weeks 5 to 6: Train and review",
-      "detail": "Short training at the desk and weekly review sessions: what was sent, what was edited, what to change."
-    },
-    {
-      "name": "After: Support",
-      "detail": "Thirty days of support, then the optional Care Plan to keep templates and the Project current."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Can we use Claude without entering patient health information?",
-      "a": "Yes, and that is how we suggest a practice starts. Recall wording, follow-up versions, policy answers and inquiry templates are all written without chart data. The list of who is due, and the sending, never leave your practice system. Going beyond that is your decision to make with your compliance adviser."
-    },
-    {
-      "q": "Does it connect to our practice management software?",
-      "a": "Not directly in the starting setup, and it does not need to. Claude produces wording and answers. Your software keeps doing the scheduling, the reports and the outbound messages, so nothing about how the schedule runs has to change."
-    },
-    {
-      "q": "Will patients get messages that sound like a robot?",
-      "a": "They should sound more like you than the default text does now. We load real examples of how your team writes and how the dentist speaks to patients, and you approve each template before it is used."
-    },
-    {
-      "q": "Who approves messages?",
-      "a": "A named person, usually the office manager, approves every template and reads every individual reply before it goes. The dentist signs off wording that mentions treatment, urgency or outcomes. Claude drafts and people decide. Nothing is sent on its own, including out of hours."
-    },
-    {
-      "q": "What is a sensible first workflow for a single-location practice?",
-      "a": "Unscheduled treatment follow-ups. The list already exists in your software, the wording can be written with no patient data, and the work has been waiting for a free hour that never comes. New patient inquiry replies are a close second if weekend messages sit until Monday."
-    }
-  ],
-  "cta": {
-    "heading": "See what your front desk could hand over",
-    "body": "Tell us about the practice and we will send a free Time-Back Plan: a homepage concept and 10 ideas, the top 3 doable next week, within 2 business days."
+  {
+   "h2": "Patient information: what stays in your practice system",
+   "body": "The starting set of workflows is built so that no patient chart data is needed. Claude drafts *wording*: templates with a blank where the name goes. Your practice software holds the list of who is due and does the merging and sending, as it does today.\n\nInquiry replies are the one place a name and a message arrive from outside. We set those up so staff remove anything health-related before drafting, or use a template reply. Working with patient details is a decision for you and your compliance adviser, including which agreements must be in place. We work within what you decide and hold no compliance certification."
+  },
+  {
+   "h2": "What it costs, and whether it fits",
+   "body": "What a dental office pays depends on the number of locations, how many people work the desk, the workflows you choose and whether the website needs rebuilding. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included).\n\nMost single-location practices fit Foundations. Claude is our default because it holds a practice's tone well. Where your practice software has its own messaging assistant, sending stays there. Groups should read the [mid-sized company route](/solutions/mid-sized-companies/). Related reading: [insurance narratives and appeals](/industries/dental-practices/insurance-narratives-and-appeals/), [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) and our overview of [AI for dental practices](/industries/dental-practices/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "New patient inquiry replies",
+   "before": "A web form or voicemail sits until there is a gap between check-ins, then gets a reply typed from scratch.",
+   "after": "A draft with first-visit length, what to bring and your insurance wording is ready for staff to check and send that morning.",
+   "how": "A Claude Project holds your new patient policies and tone examples. Staff paste the non-clinical part of the inquiry."
+  },
+  {
+   "name": "Recall and reactivation message drafts",
+   "before": "Recall goes out as the software default. Patients a year overdue get the same line as patients due next week.",
+   "after": "Separate wording exists for due soon, overdue and long-lapsed patients, plus a year-end benefits version, all in the practice's own voice.",
+   "how": "Claude drafts from a short brief and examples of how the dentist talks. Templates go into your existing recall tool, which keeps the patient list."
+  },
+  {
+   "name": "Follow-ups on unscheduled treatment",
+   "before": "The report prints, lands in a tray and loses to the phone.",
+   "after": "Each group on the report has an approved message ready, and the coordinator works the list in one sitting.",
+   "how": "The coordinator describes the groups without names or chart details. Claude writes a version for each, and the dentist approves the wording once."
+  },
+  {
+   "name": "Office policy answers for staff and patients",
+   "before": "The answer to a cancellation, deposit or records question depends on who picked up.",
+   "after": "Staff ask in plain words and get the answer from the office manual, with the section it came from.",
+   "how": "The manual, fee policies and scripts sit in a shared Project. Gaps become a list for the office manager."
+  }
+ ],
+ "worked_example": {
+  "title": "Example: 22 unscheduled treatment follow-ups, approved in ten minutes",
+  "body": "Say, for example, this is a single-location general practice.\n\n1. **The list.** The treatment coordinator runs the unscheduled treatment report in the practice system. It shows 22 patients. The report stays where it is.\n2. **The groups.** She sorts them by eye into three: plans presented in the last month, plans older than three months, and patients with benefits likely to lapse at year end.\n3. **The brief.** In the practice's Project she types the three groups and one line on tone: friendly, short, no pressure, a phone number and a reply option. No names, no procedures.\n4. **The drafts.** Claude returns three message versions, each with a blank for the first name.\n5. **The check.** The dentist reads all three between patients and softens one sentence. The office manager approves. About ten minutes in total.\n6. **The send.** The coordinator loads the versions into the practice's messaging tool, which fills in names and sends to each group.\n\nReplies and calls come back to a person, who books them as usual.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A good fit for a single-location practice with two to six people at the desk, usually on Foundations. Not for you if your real problem is an empty schedule: this clears the list, it does not create demand.",
+  "mid": "Groups with several offices should standardize first, or every location ends up with its own templates. Start with the multi-location playbook work, on a package for one team.",
+  "large": "This page is not written for you. Large groups and DSOs standardizing front desks across regions need a scoped engagement that starts with a few pilot offices."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "A call and a look at a normal day: the inbox, the untouched reports, the office manual. You supply messages you like."
+  },
+  {
+   "name": "Week 2: Set up",
+   "detail": "Accounts for the desk team and a Project loaded with your policies and tone. You set the rules on patient information."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "The first workflows go live one at a time, starting with inquiry replies. The dentist approves wording for anything touching treatment."
+  },
+  {
+   "name": "Weeks 5 to 6: Train and review",
+   "detail": "Short training at the desk and weekly review sessions: what was sent, what was edited, what to change."
+  },
+  {
+   "name": "After: Support",
+   "detail": "Thirty days of support, then the optional Care Plan to keep templates and the Project current."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can we use Claude without entering patient health information?",
+   "a": "Yes, and that is how we suggest a practice starts. Recall wording, follow-up versions, policy answers and inquiry templates are all written without chart data. The list of who is due, and the sending, never leave your practice system. Going beyond that is your decision to make with your compliance adviser."
+  },
+  {
+   "q": "Does it connect to our practice management software?",
+   "a": "Not directly in the starting setup, and it does not need to. Claude produces wording and answers. Your software keeps doing the scheduling, the reports and the outbound messages, so nothing about how the schedule runs has to change."
+  },
+  {
+   "q": "Will patients get messages that sound like a robot?",
+   "a": "They should sound more like you than the default text does now. We load real examples of how your team writes and how the dentist speaks to patients, and you approve each template before it is used."
+  },
+  {
+   "q": "Who approves messages?",
+   "a": "A named person, usually the office manager, approves every template and reads every individual reply before it goes. The dentist signs off wording that mentions treatment, urgency or outcomes. Claude drafts and people decide. Nothing is sent on its own, including out of hours."
+  },
+  {
+   "q": "What is a sensible first workflow for a single-location practice?",
+   "a": "Unscheduled treatment follow-ups. The list already exists in your software, the wording can be written with no patient data, and the work has been waiting for a free hour that never comes. New patient inquiry replies are a close second if weekend messages sit until Monday."
+  }
+ ],
+ "cta": {
+  "heading": "See what your front desk could hand over",
+  "body": "Tell us about the practice and we will send a free Time-Back Plan: a homepage concept and 10 ideas, the top 3 doable next week, within 2 business days."
+ }
 }

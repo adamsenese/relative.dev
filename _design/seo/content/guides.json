@@ -1,101 +1,101 @@
 {
-  "slug": "/guides/",
-  "title": "Claude Rollout Guides for Business | Relative",
-  "meta_description": "Claude rollout guides for business: plans compared, policy templates, rollout checklists and honest pricing, written by a studio that sets Claude up.",
-  "h1": "Guides to rolling out Claude at work",
-  "eyebrow": "Guides · Index",
-  "lede": "These Claude rollout guides, written for teams adopting Anthropic's Claude, follow the order in which most organisations meet the questions: which tool and plan, what it will cost, what rules to set, and how to roll it out. Each is written to be used without us. We are Claude-first and say so, and the guides explain when we would choose differently.",
-  "sections": [
-    {
-      "h2": "Choose: tools and plans",
-      "body": "**[Claude vs ChatGPT for small business: run this five-task test](/guides/claude-vs-chatgpt-for-business/).** *About 8 minutes.* We do not declare a winner. You get five office tasks to run on your own documents and a scoring sheet that weights honesty about gaps. It states our preference openly and lists the situations where ChatGPT or your software suite's assistant is the better choice.\n\n**[Claude Team vs Enterprise: how to choose](/guides/claude-team-vs-enterprise/).** *About 8 minutes.* Six questions about identity, evidence, contract terms and buying that settle the plan, and a list of points to confirm with Anthropic. It has no feature table, because those go out of date."
-    },
-    {
-      "h2": "Budget: what it costs",
-      "body": "**[How much does an AI consultant cost?](/guides/ai-consultant-cost/)** *About 8 minutes.* The four pricing models you will be quoted, what moves the number, the costs beyond the fee, and eight questions for comparing quotes. It also explains how our own quotes are built."
-    },
-    {
-      "h2": "Govern: policy and guardrails",
-      "body": "**[An AI policy template for a mid-sized firm](/guides/ai-policy-template/).** *About 8 minutes.* Seven clauses on two pages that you can copy: approved tools, three data tiers, review before anything goes out, and a named owner. Each clause has a note on why it exists and how to adapt it. Have your own counsel review the result."
-    },
-    {
-      "h2": "Roll out: plans and checklists",
-      "body": "**[How to roll out Claude to a 200-person team](/guides/roll-out-claude-200-person-team/).** *About 8 minutes.* A twelve-week plan with named roles, two pilot teams, department waves, a seat phasing schedule and the four meetings that matter, including what tends to go wrong between them.\n\n**[An enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/).** *About 7 minutes.* Forty items grouped by owner, from sponsor to HR, each with the evidence that shows it is done. It is built to serve as a steering-group agenda for a first pilot."
-    },
-    {
-      "h2": "Where to go from a guide",
-      "body": "If you would rather see the ideas applied to your own business, the free Time-Back Plan is a homepage concept plus 10 ideas, the top 3 doable next week, within 2 business days. Small teams can start from [the small-business page](/solutions/small-business/), and larger ones from [mid-sized companies](/solutions/mid-sized-companies/) or [enterprise](/solutions/enterprise/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Choosing a tool and plan",
-      "before": "A decision made from comparison articles.",
-      "after": "A test on your own documents and six answered questions.",
-      "how": "Two guides, an afternoon and one meeting."
-    },
-    {
-      "name": "Budgeting",
-      "before": "A quote you cannot compare with anything.",
-      "after": "Fee, licences and staff hours on one page.",
-      "how": "The cost guide's eight questions."
-    },
-    {
-      "name": "Policy and guardrails",
-      "before": "'Be careful with AI.'",
-      "after": "Two pages people have read.",
-      "how": "The template, one leadership meeting and your counsel's review."
-    },
-    {
-      "name": "Rolling out",
-      "before": "Seats bought, usage patchy.",
-      "after": "Pilots, waves and a decision at week twelve.",
-      "how": "The 200-person plan, or the 40-item checklist."
-    }
-  ],
-  "fit": {
-    "smb": "Start with the Claude vs ChatGPT test and the cost guide. Skip the enterprise checklist.",
-    "mid": "The policy template, the plan comparison and the 200-person rollout plan were written for you.",
-    "large": "Read the enterprise checklist first, then the admin setup page under Teams. Engagements at this size are scoped, not packaged."
+ "slug": "/guides/",
+ "title": "Claude Rollout Guides for Business | Relative",
+ "meta_description": "Claude rollout guides for business: plans compared, policy templates, rollout checklists and honest pricing, written by a studio that sets Claude up.",
+ "h1": "Guides to rolling out Claude at work",
+ "eyebrow": "Guides · Index",
+ "lede": "These Claude rollout guides, written for teams adopting Anthropic's Claude, follow the order in which most organizations meet the questions: which tool and plan, what it will cost, what rules to set, and how to roll it out. Each is written to be used without us. We are Claude-first and say so, and the guides explain when we would choose differently.",
+ "sections": [
+  {
+   "h2": "Choose: tools and plans",
+   "body": "**[Claude vs ChatGPT for small business: run this five-task test](/guides/claude-vs-chatgpt-for-business/).** *About 8 minutes.* We do not declare a winner. You get five office tasks to run on your own documents and a scoring sheet that weights honesty about gaps. It states our preference openly and lists the situations where ChatGPT or your software suite's assistant is the better choice.\n\n**[Claude Team vs Enterprise: how to choose](/guides/claude-team-vs-enterprise/).** *About 8 minutes.* Six questions about identity, evidence, contract terms and buying that settle the plan, and a list of points to confirm with Anthropic. It has no feature table, because those go out of date."
   },
-  "steps": [
-    {
-      "name": "Choose",
-      "detail": "Run the five-task test. Answer the six plan questions."
-    },
-    {
-      "name": "Budget",
-      "detail": "Fee, licences and your team's hours."
-    },
-    {
-      "name": "Govern",
-      "detail": "Adapt the policy and have counsel review it."
-    },
-    {
-      "name": "Roll out",
-      "detail": "One pilot team first, then waves."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Where should I start?",
-      "a": "With the question you have to answer this month. Deciding between tools: the five-task test. Asked for a budget: the cost guide. Told to write a policy: the template. Already holding licences: the rollout plan for your size. If you are unsure, the cost guide gives the quickest overview of what is involved."
-    },
-    {
-      "q": "Are these guides kept current?",
-      "a": "Each shows a last-reviewed date, and it is updated only when the content changes. We deliberately leave out vendor prices and feature lists, because those change faster than a guide can follow. Where a detail depends on the vendor, the guide tells you to confirm it at the source."
-    },
-    {
-      "q": "Can I use the templates as they are?",
-      "a": "As a starting point, yes. The policy template and checklists are written to be copied and adapted. They are not legal advice, and they do not know your contracts, sector or jurisdiction. Have your own counsel or compliance lead review anything you publish to staff."
-    },
-    {
-      "q": "Do you help implement what the guides describe?",
-      "a": "Yes. That is our work: audits, setup, custom workflows, training and reviews, for one team under a typical package or for several under a scoped engagement. The guides are written so that you can also do it yourselves. You are welcome to."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "A homepage concept and 10 ideas for your organisation, the top 3 doable next week, within 2 business days."
+  {
+   "h2": "Budget: what it costs",
+   "body": "**[How much does an AI consultant cost?](/guides/ai-consultant-cost/)** *About 8 minutes.* The four pricing models you will be quoted, what moves the number, the costs beyond the fee, and eight questions for comparing quotes. It also explains how our own quotes are built."
+  },
+  {
+   "h2": "Govern: policy and guardrails",
+   "body": "**[An AI policy template for a mid-sized firm](/guides/ai-policy-template/).** *About 8 minutes.* Seven clauses on two pages that you can copy: approved tools, three data tiers, review before anything goes out, and a named owner. Each clause has a note on why it exists and how to adapt it. Have your own counsel review the result."
+  },
+  {
+   "h2": "Roll out: plans and checklists",
+   "body": "**[How to roll out Claude to a 200-person team](/guides/roll-out-claude-200-person-team/).** *About 8 minutes.* A twelve-week plan with named roles, two pilot teams, department waves, a seat phasing schedule and the four meetings that matter, including what tends to go wrong between them.\n\n**[An enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/).** *About 7 minutes.* Forty items grouped by owner, from sponsor to HR, each with the evidence that shows it is done. It is built to serve as a steering-group agenda for a first pilot."
+  },
+  {
+   "h2": "Where to go from a guide",
+   "body": "If you would rather see the ideas applied to your own business, the free Time-Back Plan is a homepage concept plus 10 ideas, the top 3 doable next week, within 2 business days. Small teams can start from [the small-business page](/solutions/small-business/), and larger ones from [mid-sized companies](/solutions/mid-sized-companies/) or [enterprise](/solutions/enterprise/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Choosing a tool and plan",
+   "before": "A decision made from comparison articles.",
+   "after": "A test on your own documents and six answered questions.",
+   "how": "Two guides, an afternoon and one meeting."
+  },
+  {
+   "name": "Budgeting",
+   "before": "A quote you cannot compare with anything.",
+   "after": "Fee, licenses and staff hours on one page.",
+   "how": "The cost guide's eight questions."
+  },
+  {
+   "name": "Policy and guardrails",
+   "before": "'Be careful with AI.'",
+   "after": "Two pages people have read.",
+   "how": "The template, one leadership meeting and your counsel's review."
+  },
+  {
+   "name": "Rolling out",
+   "before": "Seats bought, usage patchy.",
+   "after": "Pilots, waves and a decision at week twelve.",
+   "how": "The 200-person plan, or the 40-item checklist."
+  }
+ ],
+ "fit": {
+  "smb": "Start with the Claude vs ChatGPT test and the cost guide. Skip the enterprise checklist.",
+  "mid": "The policy template, the plan comparison and the 200-person rollout plan were written for you.",
+  "large": "Read the enterprise checklist first, then the admin setup page under Teams. Engagements at this size are scoped, not packaged."
+ },
+ "steps": [
+  {
+   "name": "Choose",
+   "detail": "Run the five-task test. Answer the six plan questions."
+  },
+  {
+   "name": "Budget",
+   "detail": "Fee, licenses and your team's hours."
+  },
+  {
+   "name": "Govern",
+   "detail": "Adapt the policy and have counsel review it."
+  },
+  {
+   "name": "Roll out",
+   "detail": "One pilot team first, then waves."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where should I start?",
+   "a": "With the question you have to answer this month. Deciding between tools: the five-task test. Asked for a budget: the cost guide. Told to write a policy: the template. Already holding licenses: the rollout plan for your size. If you are unsure, the cost guide gives the quickest overview of what is involved."
+  },
+  {
+   "q": "Are these guides kept current?",
+   "a": "Each shows a last-reviewed date, and it is updated only when the content changes. We deliberately leave out vendor prices and feature lists, because those change faster than a guide can follow. Where a detail depends on the vendor, the guide tells you to confirm it at the source."
+  },
+  {
+   "q": "Can I use the templates as they are?",
+   "a": "As a starting point, yes. The policy template and checklists are written to be copied and adapted. They are not legal advice, and they do not know your contracts, sector or jurisdiction. Have your own counsel or compliance lead review anything you publish to staff."
+  },
+  {
+   "q": "Do you help implement what the guides describe?",
+   "a": "Yes. That is our work: audits, setup, custom workflows, training and reviews, for one team under a typical package or for several under a scoped engagement. The guides are written so that you can also do it yourselves. You are welcome to."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "A homepage concept and 10 ideas for your organization, the top 3 doable next week, within 2 business days."
+ }
 }

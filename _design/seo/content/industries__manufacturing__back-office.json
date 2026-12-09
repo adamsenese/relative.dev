@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/manufacturing/back-office/",
-  "title": "AI for the Manufacturing Back Office | Relative",
-  "meta_description": "AI for the manufacturing back office: RFQ emails summarised, quote letters and order acknowledgments drafted, supplier follow-ups chased.",
-  "h1": "AI for the office that keeps the plant running",
-  "eyebrow": "Manufacturing · Front office teams",
-  "lede": "AI for the manufacturing back office is about the email around the ERP, not the ERP itself. Inside sales, customer service and purchasing spend their days reading RFQs, writing quote letters, acknowledging orders and chasing suppliers. An assistant can draft most of that from your own documents while a person signs off every figure.",
-  "sections": [
-    {
-      "h2": "Where the hours go in a manufacturer's office",
-      "body": "In a plant of 50 to 500 people, the office is small and everything passes through it. An RFQ arrives as an email with a drawing, a spec sheet and a paragraph that may or may not match either. Someone reads all three, works out what is being asked, and writes to engineering and purchasing. When the numbers come back, the same person types a quote letter by editing the last one.\n\nAfter the order come acknowledgments, ship-date questions, certificate requests and change orders, while purchasing chases promise dates that slip. All of it decides whether you are easy to buy from. The [manufacturing overview](/industries/manufacturing/) covers the wider picture."
-    },
-    {
-      "h2": "An RFQ intake sheet you can adopt",
-      "body": "Whether or not you use AI, agree one summary format for every RFQ. Ours has nine lines:\n\n- Customer and contact\n- Part number and revision\n- Quantity breaks requested\n- Material and finish called out\n- Tolerances or notes flagged as unusual\n- Certifications or documents required\n- Requested delivery date\n- Terms mentioned\n- Open questions for the customer\n\nThe last line is the valuable one. Clarifying questions sent on day one, not day four, are often the difference between quoting and missing the deadline."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Price, lead time, manufacturability and every commitment to a customer. The estimator sets the number. Engineering decides whether the part can be made as drawn. The assistant summarises what was asked and drafts the wording around decisions people have made. It is no substitute for an engineer reading dimensions and tolerances, and we set it up so nobody treats it as one."
-    },
-    {
-      "h2": "Customer drawings, controlled documents and the system of record",
-      "body": "Customer drawings are often covered by confidentiality agreements, and some carry export-control or defence restrictions. Decide with your own compliance lead which document classes may be used with an AI assistant at all, and write that rule down first. Restricted work is left out.\n\nThe ERP remains the system of record. Workflows read from exports and reports and write nothing back. Teams work on business-grade plans where data is not used to train models by default. We default to Anthropic's Claude for careful reading of long documents; we build on another model if your IT policy, existing licences or an on-premise requirement point that way."
-    },
-    {
-      "h2": "What it costs, and whether this fits your company",
-      "body": "One office team starts on a typical package. Cost follows scope: team size, the workflows chosen, what your ERP can export and which document classes are in scope. For an office team that usually means Foundations, about 6 weeks, or Full Studio, about 10 weeks including a website. The free Time-Back Plan or a short call gets you a number, and nothing starts until you have agreed it. Several plants or departments are scoped by conversation.\n\nIf your gap is a shop-floor process trapped in a spreadsheet, see [custom web apps for manufacturing](/industries/manufacturing/custom-web-app-development/). The quoting pattern in general is under [proposal and quote automation](/solutions/proposal-and-quote-automation/). To start, [ask for a free Time-Back Plan](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "RFQ summaries and clarifying questions",
-      "before": "A rep reads the email, drawing notes and spec, then forwards the lot to engineering with \"please advise\".",
-      "after": "A nine-line intake sheet and a drafted email of clarifying questions, sent the same day.",
-      "how": "The assistant fills in your intake format from the RFQ and attachments. The rep verifies it against the drawing."
-    },
-    {
-      "name": "Quote cover letters and order acknowledgments",
-      "before": "Each letter is last month's letter with the names changed, and occasionally a line left over from another customer.",
-      "after": "A clean letter from your template with the estimator's figures, validity, terms and stated exceptions.",
-      "how": "Drafted from the approved quote data. Whoever signs quotes today still signs."
-    },
-    {
-      "name": "Supplier follow-ups on late deliveries",
-      "before": "The buyer learns a delivery is late when the line is waiting for it.",
-      "after": "A weekly list of purchase orders near or past their promise date, with a chaser drafted for each.",
-      "how": "Built from your open purchase order report. The buyer edits and sends."
-    },
-    {
-      "name": "A weekly open-quotes and late-orders summary",
-      "before": "The Monday meeting opens with fifteen minutes of people reading out spreadsheets.",
-      "after": "One page beforehand: quotes awaiting the customer, quotes awaiting internal input, orders at risk.",
-      "how": "Compiled from the quote log and ERP exports, reviewed by the customer service lead."
-    }
-  ],
-  "worked_example": {
-    "title": "An RFQ with a drawing and a spec sheet",
-    "body": "Follow one request through the office of a 150-person metal fabricator. The details are illustrative.\n\n**The input.** An email at 09:10: \"Please quote the attached bracket, 500 and 2,000 pieces, need by end of next month.\" Attached: a drawing and a four-page customer specification.\n\n**The summary.** By 09:20 the rep has a draft intake sheet. Part number, revision and material are filled in from the drawing notes. Under unusual items: a material certificate with each shipment and a specific packaging method. Under open questions: the email says 500 and 2,000 but the specification mentions annual volume of 10,000, and the finish note on the drawing conflicts with section 3 of the specification.\n\n**The check.** The rep compares the sheet with the drawing and corrects one field.\n\n**The questions.** A drafted email asking the customer to confirm the finish and whether pricing at 10,000 is wanted goes out at 09:40.\n\n**The quote letter.** Two days later the estimator enters prices and lead time. The cover letter is drafted from the template, stating the certificate and packaging requirements as included. The sales manager reads it and signs.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/manufacturing/back-office/",
+ "title": "AI for the Manufacturing Back Office | Relative",
+ "meta_description": "AI for the manufacturing back office: RFQ emails summarized, quote letters and order acknowledgments drafted, supplier follow-ups chased.",
+ "h1": "AI for the office that keeps the plant running",
+ "eyebrow": "Manufacturing · Front office teams",
+ "lede": "AI for the manufacturing back office is about the email around the ERP, not the ERP itself. Inside sales, customer service and purchasing spend their days reading RFQs, writing quote letters, acknowledging orders and chasing suppliers. An assistant can draft most of that from your own documents while a person signs off every figure.",
+ "sections": [
+  {
+   "h2": "Where the hours go in a manufacturer's office",
+   "body": "In a plant of 50 to 500 people, the office is small and everything passes through it. An RFQ arrives as an email with a drawing, a spec sheet and a paragraph that may or may not match either. Someone reads all three, works out what is being asked, and writes to engineering and purchasing. When the numbers come back, the same person types a quote letter by editing the last one.\n\nAfter the order come acknowledgments, ship-date questions, certificate requests and change orders, while purchasing chases promise dates that slip. All of it decides whether you are easy to buy from. The [manufacturing overview](/industries/manufacturing/) covers the wider picture."
   },
-  "fit": {
-    "smb": "A fit for a small shop where the owner or office manager handles every RFQ. Start with Foundations. Not for you if you quote only a few jobs a month.",
-    "mid": "The reader we wrote this for: inside sales, customer service or purchasing at a 50 to 500 person manufacturer. Not for you if most of your work is under restrictions that rule out AI tools.",
-    "large": "A fit as a pilot in one plant's office, scoped with IT, security and compliance, with no published price. Not for you if you expect workflows to write into the ERP."
+  {
+   "h2": "An RFQ intake sheet you can adopt",
+   "body": "Whether or not you use AI, agree one summary format for every RFQ. Ours has nine lines:\n\n- Customer and contact\n- Part number and revision\n- Quantity breaks requested\n- Material and finish called out\n- Tolerances or notes flagged as unusual\n- Certifications or documents required\n- Requested delivery date\n- Terms mentioned\n- Open questions for the customer\n\nThe last line is the valuable one. Clarifying questions sent on day one, not day four, are often the difference between quoting and missing the deadline."
   },
-  "steps": [
-    {
-      "name": "Week 1: audit",
-      "detail": "We sit with inside sales, customer service and purchasing. You supply twenty past RFQs and your templates."
-    },
-    {
-      "name": "Week 2: setup and rules",
-      "detail": "Accounts, shared documents and the written rule on which document classes are allowed."
-    },
-    {
-      "name": "Weeks 3 to 5: three workflows",
-      "detail": "Usually RFQ summaries, quote letters and supplier chasers, on live work."
-    },
-    {
-      "name": "Week 6: training",
-      "detail": "Sessions by role, and a review of what drafts still get wrong."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Does this connect to our ERP?",
-      "a": "Not directly at the start, and often never. The workflows read from reports and exports your ERP already produces, such as the open purchase order list. Nothing is written back, which keeps your system of record clean and usually avoids a change request to your ERP vendor."
-    },
-    {
-      "q": "Can Claude read drawings and specifications?",
-      "a": "It can read the text of a specification and the notes, title block and callouts on a drawing supplied as a document or image, and summarise them. It should not be relied on to interpret geometry, dimensions or tolerances. We use it to organise what was asked and to surface conflicts for a person to resolve."
-    },
-    {
-      "q": "How do we protect customer drawings?",
-      "a": "Start with a written rule, agreed with whoever handles your confidentiality and export obligations, on which customers and document types may be used. Restricted work stays out entirely. For the rest, the team uses a business-grade plan where data is not used for model training by default."
-    },
-    {
-      "q": "Who reviews quotes before they go out?",
-      "a": "The same people as now. The estimator owns price and lead time, and whoever signs quotes today still reads and signs. The assistant only prepares the summary and the wording. If your process requires a second signature above a certain value, that rule carries straight over."
-    },
-    {
-      "q": "Which office team should start?",
-      "a": "Usually inside sales, because RFQ handling is frequent, deadline-driven and follows a pattern. Purchasing is a good second, since supplier chasers are simple and the benefit shows on the floor. Start where a team lead will review drafts daily for the first few weeks."
-    }
-  ],
-  "cta": {
-    "heading": "Get a free Time-Back Plan",
-    "body": "Tell us which office team is most stretched. More than one plant or department? Say so in the form and we will arrange a call."
+  {
+   "h2": "What stays with your people",
+   "body": "Price, lead time, manufacturability and every commitment to a customer. The estimator sets the number. Engineering decides whether the part can be made as drawn. The assistant summarizes what was asked and drafts the wording around decisions people have made. It is no substitute for an engineer reading dimensions and tolerances, and we set it up so nobody treats it as one."
+  },
+  {
+   "h2": "Customer drawings, controlled documents and the system of record",
+   "body": "Customer drawings are often covered by confidentiality agreements, and some carry export-control or defense restrictions. Decide with your own compliance lead which document classes may be used with an AI assistant at all, and write that rule down first. Restricted work is left out.\n\nThe ERP remains the system of record. Workflows read from exports and reports and write nothing back. Teams work on business-grade plans where data is not used to train models by default. We default to Anthropic's Claude for careful reading of long documents; we build on another model if your IT policy, existing licenses or an on-premise requirement point that way."
+  },
+  {
+   "h2": "What it costs, and whether this fits your company",
+   "body": "One office team starts on a typical package. Cost follows scope: team size, the workflows chosen, what your ERP can export and which document classes are in scope. For an office team that usually means Foundations, about 6 weeks, or Full Studio, about 10 weeks including a website. The free Time-Back Plan or a short call gets you a number, and nothing starts until you have agreed it. Several plants or departments are scoped by conversation.\n\nIf your gap is a shop-floor process trapped in a spreadsheet, see [custom web apps for manufacturing](/industries/manufacturing/custom-web-app-development/). The quoting pattern in general is under [proposal and quote automation](/solutions/proposal-and-quote-automation/). To start, [ask for a free Time-Back Plan](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "RFQ summaries and clarifying questions",
+   "before": "A rep reads the email, drawing notes and spec, then forwards the lot to engineering with \"please advise\".",
+   "after": "A nine-line intake sheet and a drafted email of clarifying questions, sent the same day.",
+   "how": "The assistant fills in your intake format from the RFQ and attachments. The rep verifies it against the drawing."
+  },
+  {
+   "name": "Quote cover letters and order acknowledgments",
+   "before": "Each letter is last month's letter with the names changed, and occasionally a line left over from another customer.",
+   "after": "A clean letter from your template with the estimator's figures, validity, terms and stated exceptions.",
+   "how": "Drafted from the approved quote data. Whoever signs quotes today still signs."
+  },
+  {
+   "name": "Supplier follow-ups on late deliveries",
+   "before": "The buyer learns a delivery is late when the line is waiting for it.",
+   "after": "A weekly list of purchase orders near or past their promise date, with a chaser drafted for each.",
+   "how": "Built from your open purchase order report. The buyer edits and sends."
+  },
+  {
+   "name": "A weekly open-quotes and late-orders summary",
+   "before": "The Monday meeting opens with fifteen minutes of people reading out spreadsheets.",
+   "after": "One page beforehand: quotes awaiting the customer, quotes awaiting internal input, orders at risk.",
+   "how": "Compiled from the quote log and ERP exports, reviewed by the customer service lead."
+  }
+ ],
+ "worked_example": {
+  "title": "An RFQ with a drawing and a spec sheet",
+  "body": "Follow one request through the office of a 150-person metal fabricator. The details are illustrative.\n\n**The input.** An email at 09:10: \"Please quote the attached bracket, 500 and 2,000 pieces, need by end of next month.\" Attached: a drawing and a four-page customer specification.\n\n**The summary.** By 09:20 the rep has a draft intake sheet. Part number, revision and material are filled in from the drawing notes. Under unusual items: a material certificate with each shipment and a specific packaging method. Under open questions: the email says 500 and 2,000 but the specification mentions annual volume of 10,000, and the finish note on the drawing conflicts with section 3 of the specification.\n\n**The check.** The rep compares the sheet with the drawing and corrects one field.\n\n**The questions.** A drafted email asking the customer to confirm the finish and whether pricing at 10,000 is wanted goes out at 09:40.\n\n**The quote letter.** Two days later the estimator enters prices and lead time. The cover letter is drafted from the template, stating the certificate and packaging requirements as included. The sales manager reads it and signs.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit for a small shop where the owner or office manager handles every RFQ. Start with Foundations. Not for you if you quote only a few jobs a month.",
+  "mid": "The reader we wrote this for: inside sales, customer service or purchasing at a 50 to 500 person manufacturer. Not for you if most of your work is under restrictions that rule out AI tools.",
+  "large": "A fit as a pilot in one plant's office, scoped with IT, security and compliance, with no published price. Not for you if you expect workflows to write into the ERP."
+ },
+ "steps": [
+  {
+   "name": "Week 1: audit",
+   "detail": "We sit with inside sales, customer service and purchasing. You supply twenty past RFQs and your templates."
+  },
+  {
+   "name": "Week 2: setup and rules",
+   "detail": "Accounts, shared documents and the written rule on which document classes are allowed."
+  },
+  {
+   "name": "Weeks 3 to 5: three workflows",
+   "detail": "Usually RFQ summaries, quote letters and supplier chasers, on live work."
+  },
+  {
+   "name": "Week 6: training",
+   "detail": "Sessions by role, and a review of what drafts still get wrong."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does this connect to our ERP?",
+   "a": "Not directly at the start, and often never. The workflows read from reports and exports your ERP already produces, such as the open purchase order list. Nothing is written back, which keeps your system of record clean and usually avoids a change request to your ERP vendor."
+  },
+  {
+   "q": "Can Claude read drawings and specifications?",
+   "a": "It can read the text of a specification and the notes, title block and callouts on a drawing supplied as a document or image, and summarize them. It should not be relied on to interpret geometry, dimensions or tolerances. We use it to organize what was asked and to surface conflicts for a person to resolve."
+  },
+  {
+   "q": "How do we protect customer drawings?",
+   "a": "Start with a written rule, agreed with whoever handles your confidentiality and export obligations, on which customers and document types may be used. Restricted work stays out entirely. For the rest, the team uses a business-grade plan where data is not used for model training by default."
+  },
+  {
+   "q": "Who reviews quotes before they go out?",
+   "a": "The same people as now. The estimator owns price and lead time, and whoever signs quotes today still reads and signs. The assistant only prepares the summary and the wording. If your process requires a second signature above a certain value, that rule carries straight over."
+  },
+  {
+   "q": "Which office team should start?",
+   "a": "Usually inside sales, because RFQ handling is frequent, deadline-driven and follows a pattern. Purchasing is a good second, since supplier chasers are simple and the benefit shows on the floor. Start where a team lead will review drafts daily for the first few weeks."
+  }
+ ],
+ "cta": {
+  "heading": "Get a free Time-Back Plan",
+  "body": "Tell us which office team is most stretched. More than one plant or department? Say so in the form and we will arrange a call."
+ }
 }

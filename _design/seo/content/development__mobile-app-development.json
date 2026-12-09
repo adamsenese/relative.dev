@@ -1,114 +1,114 @@
 {
-  "slug": "/development/mobile-app-development/",
-  "title": "Mobile App Development Agency: Small, Senior Team",
-  "meta_description": "A mobile app development agency of two senior people: design, build and launch for customer or staff apps. Scoped and quoted from a first version.",
-  "h1": "Mobile app development by the two people who will actually build it",
-  "eyebrow": "Mobile apps · All sizes",
-  "lede": "Most businesses that ask a mobile app development agency for an app would be better served by a website that works well on a phone. Some would not. This page gives you the test, then shows how Adam and Dom scope a first version: a few core screens and one job done well.",
-  "sections": [
-    {
-      "h2": "Do you need a mobile app at all? An honest test",
-      "body": "A mobile app earns its place when at least one of these is true:\n\n- People will use it **several times a week**, so a home-screen icon matters.\n- It must work **without signal**: in a basement, on a site, in a rural yard.\n- It needs the **device itself**: camera scanning, location in the background, push notifications people have asked for.\n- Your customers expect to find you **in an app store**.\n\nIf none applies, build a [web app](/development/custom-web-app-development/) that fits a phone screen. It reaches every device through a link, updates instantly and costs less to keep alive. If you are a founder testing an idea, the [MVP page](/development/mvp-development/) covers how to choose on evidence."
-    },
-    {
-      "h2": "What we build, and what we leave out of a first version",
-      "body": "The first version of an app is small on purpose: sign-in, the one task people open it for, and whatever that task needs to complete. For a staff app that might be today's jobs, a job screen and a photo upload.\n\nLeft out until real use proves the need: in-app chat, settings pages, dashboards, a tablet layout, and features copied from a competitor. Every extra screen is designed, built, tested on several devices and maintained through each operating system update, so a short list is a kindness to your future budget."
-    },
-    {
-      "h2": "Who you work with",
-      "body": "The two people on your first call are the two who design and build the app. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. Being a studio of two means we take few projects at once and say no to the ones that need a large team."
-    },
-    {
-      "h2": "What we need from you",
-      "body": "- Three to five people who will really use the app, available to test early builds.\n- The data it will show, or access to wherever that data lives.\n- App store accounts in your organisation's name; we help you set them up.\n- One person who decides, and a list of what the app must never get wrong."
-    },
-    {
-      "h2": "How a project is scoped and quoted",
-      "body": "Mobile work has no standard package. The quote reflects the number of screens, whether you need iPhone, Android or both, offline behaviour, the back-end the app talks to, and upkeep after launch. Those go into a written scope with exclusions, and the figure is attached to that scope.\n\nSee the [development index](/development/) for our other build services, or [describe the app](/hire/#start) and who will open it on a Tuesday morning."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Deciding between a mobile app and a web app",
-      "before": "The brief says \"we need an app\" because a competitor has one.",
-      "after": "A decision based on frequency of use, signal, device features and where users expect to find you.",
-      "how": "We apply the four-point test with you and write down the answer, whichever way it falls."
-    },
-    {
-      "name": "Scoping a first version",
-      "before": "A feature list gathered from every stakeholder, with no order of importance.",
-      "after": "Three to six screens around one job, and a parked list for everything else.",
-      "how": "Each feature must name the user who needs it this month, or it waits."
-    },
-    {
-      "name": "Design, build and testing with real users",
-      "before": "The app is tested by its builders, at a desk, on good wifi.",
-      "after": "Early builds in the hands of actual users where they work, with their problems fixed before launch.",
-      "how": "Test builds go to your group every week or two; we watch a few people use it."
-    },
-    {
-      "name": "Store submission, launch and upkeep",
-      "before": "The app is finished, then stalls for weeks on store listings, review questions and missing accounts.",
-      "after": "Listings, screenshots and review handled as part of the project, with an upkeep plan for system updates.",
-      "how": "Accounts are created in your name at the start so nothing depends on ours."
-    }
-  ],
-  "worked_example": {
-    "title": "A field team app: 22 requested features, five built",
-    "body": "Say a 40-person landscaping company wants an app for its crews. This is how a first version would be cut down.\n\n**The request.** A list of 22 features collected from the owner, the office and two crew leads: timesheets, job photos, route maps, chat, equipment checklists, a customer signature pad, fuel logs, a leaderboard, and more.\n\n**The question asked of each.** Who needs this in the first month, and what do they do today instead?\n\n**What survives.** Five features: today's jobs for the signed-in crew; a job screen with address, notes and gate codes; before-and-after photos attached to the job; a \"job complete\" button with a time stamp; and working offline, with sync when signal returns. The last one earns its place because half the sites have no coverage, which is also the reason this is a mobile app and not a web page.\n\n**What waits.** Seventeen items, each with a note. Timesheets are next if crews adopt the app. The leaderboard is marked never.\n\n**How it is checked.** One crew uses a test build for two weeks. Their complaints decide the fixes before the other crews get it.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/development/mobile-app-development/",
+ "title": "Mobile App Development Agency: Small, Senior Team",
+ "meta_description": "A mobile app development agency of two senior people: design, build and launch for customer or staff apps. Scoped and quoted from a first version.",
+ "h1": "Mobile app development by the two people who will actually build it",
+ "eyebrow": "Mobile apps · All sizes",
+ "lede": "Most businesses that ask a mobile app development agency for an app would be better served by a website that works well on a phone. Some would not. This page gives you the test, then shows how Adam and Dom scope a first version: a few core screens and one job done well.",
+ "sections": [
+  {
+   "h2": "Do you need a mobile app at all? An honest test",
+   "body": "A mobile app earns its place when at least one of these is true:\n\n- People will use it **several times a week**, so a home-screen icon matters.\n- It must work **without signal**: in a basement, on a site, in a rural yard.\n- It needs the **device itself**: camera scanning, location in the background, push notifications people have asked for.\n- Your customers expect to find you **in an app store**.\n\nIf none applies, build a [web app](/development/custom-web-app-development/) that fits a phone screen. It reaches every device through a link, updates instantly and costs less to keep alive. If you are a founder testing an idea, the [MVP page](/development/mvp-development/) covers how to choose on evidence."
   },
-  "fit": {
-    "smb": "A fit when a small business has a real daily-use case, such as a field crew, and accepts a narrow first version. Not for you if a mobile-friendly website would do; we will say so.",
-    "mid": "A fit for a staff or customer app tied to one clear job, tested with a pilot group before company-wide release. Not for you if the back-end data it relies on is not yet in order.",
-    "large": "A fit for a department app scoped with your IT, security and device management teams, quoted after discovery. Not for you if you need a consumer app at national scale with a dedicated product team."
+  {
+   "h2": "What we build, and what we leave out of a first version",
+   "body": "The first version of an app is small on purpose: sign-in, the one task people open it for, and whatever that task needs to complete. For a staff app that might be today's jobs, a job screen and a photo upload.\n\nLeft out until real use proves the need: in-app chat, settings pages, dashboards, a tablet layout, and features copied from a competitor. Every extra screen is designed, built, tested on several devices and maintained through each operating system update, so a short list is a kindness to your future budget."
   },
-  "steps": [
-    {
-      "name": "Discovery",
-      "detail": "The app-or-web decision, the user group and a written scope. Store accounts opened in your name."
-    },
-    {
-      "name": "Design",
-      "detail": "Core screens designed and shown as a clickable prototype on a phone."
-    },
-    {
-      "name": "Build and test",
-      "detail": "Test builds to your users every week or two; fixes folded in."
-    },
-    {
-      "name": "Submission and launch",
-      "detail": "Listings prepared, store review handled, release to the first group."
-    },
-    {
-      "name": "Upkeep",
-      "detail": "A plan for operating system updates and small improvements."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Do we need a mobile app or would a web app do?",
-      "a": "A web app will do unless people use it several times a week, need it without signal, need the camera or notifications, or expect to find you in an app store. Many internal tools and most booking or ordering flows work well in a phone browser and cost less to keep running."
-    },
-    {
-      "q": "How is a mobile app quoted?",
-      "a": "By scope: the screens, the platforms, offline behaviour, the system it talks to and the upkeep arrangement. We write that down with the exclusions and attach one figure. Because apps need attention each time phone operating systems change, the quote also shows what ongoing upkeep involves, so it is not a surprise later."
-    },
-    {
-      "q": "How long does a first version take?",
-      "a": "The quote gives the timeline. A first version of a few screens is planned in weeks of build, plus time for store review, which is outside anyone's control and should be allowed for. The biggest variable is usually how ready the data and back-end are."
-    },
-    {
-      "q": "Do you build for both iPhone and Android?",
-      "a": "Yes, and the scope states which you are getting. For a staff app where the company issues the phones, one platform may be enough. For customers you generally need both. We decide the build approach during discovery based on what the app has to do, and explain the trade-off in plain terms."
-    },
-    {
-      "q": "Who maintains the app after launch?",
-      "a": "You choose, and it is settled before the build starts. We can look after updates under an upkeep arrangement, or hand over to your own developers with documentation. Either way the store accounts and the code sit with your organisation, so you are never locked to us."
-    }
-  ],
-  "cta": {
-    "heading": "Tell us about the app",
-    "body": "Say who will use it and what they do today instead. We reply with questions, then a scoped quote, or an honest \"build a web page\"."
+  {
+   "h2": "Who you work with",
+   "body": "The two people on your first call are the two who design and build the app. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. Being a studio of two means we take few projects at once and say no to the ones that need a large team."
+  },
+  {
+   "h2": "What we need from you",
+   "body": "- Three to five people who will really use the app, available to test early builds.\n- The data it will show, or access to wherever that data lives.\n- App store accounts in your organization's name; we help you set them up.\n- One person who decides, and a list of what the app must never get wrong."
+  },
+  {
+   "h2": "How a project is scoped and quoted",
+   "body": "Mobile work has no standard package. The quote reflects the number of screens, whether you need iPhone, Android or both, offline behavior, the back-end the app talks to, and upkeep after launch. Those go into a written scope with exclusions, and the figure is attached to that scope.\n\nSee the [development index](/development/) for our other build services, or [describe the app](/hire/#start) and who will open it on a Tuesday morning."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Deciding between a mobile app and a web app",
+   "before": "The brief says \"we need an app\" because a competitor has one.",
+   "after": "A decision based on frequency of use, signal, device features and where users expect to find you.",
+   "how": "We apply the four-point test with you and write down the answer, whichever way it falls."
+  },
+  {
+   "name": "Scoping a first version",
+   "before": "A feature list gathered from every stakeholder, with no order of importance.",
+   "after": "Three to six screens around one job, and a parked list for everything else.",
+   "how": "Each feature must name the user who needs it this month, or it waits."
+  },
+  {
+   "name": "Design, build and testing with real users",
+   "before": "The app is tested by its builders, at a desk, on good wifi.",
+   "after": "Early builds in the hands of actual users where they work, with their problems fixed before launch.",
+   "how": "Test builds go to your group every week or two; we watch a few people use it."
+  },
+  {
+   "name": "Store submission, launch and upkeep",
+   "before": "The app is finished, then stalls for weeks on store listings, review questions and missing accounts.",
+   "after": "Listings, screenshots and review handled as part of the project, with an upkeep plan for system updates.",
+   "how": "Accounts are created in your name at the start so nothing depends on ours."
+  }
+ ],
+ "worked_example": {
+  "title": "A field team app: 22 requested features, five built",
+  "body": "Say a 40-person landscaping company wants an app for its crews. This is how a first version would be cut down.\n\n**The request.** A list of 22 features collected from the owner, the office and two crew leads: timesheets, job photos, route maps, chat, equipment checklists, a customer signature pad, fuel logs, a leaderboard, and more.\n\n**The question asked of each.** Who needs this in the first month, and what do they do today instead?\n\n**What survives.** Five features: today's jobs for the signed-in crew; a job screen with address, notes and gate codes; before-and-after photos attached to the job; a \"job complete\" button with a time stamp; and working offline, with sync when signal returns. The last one earns its place because half the sites have no coverage, which is also the reason this is a mobile app and not a web page.\n\n**What waits.** Seventeen items, each with a note. Timesheets are next if crews adopt the app. The leaderboard is marked never.\n\n**How it is checked.** One crew uses a test build for two weeks. Their complaints decide the fixes before the other crews get it.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit when a small business has a real daily-use case, such as a field crew, and accepts a narrow first version. Not for you if a mobile-friendly website would do; we will say so.",
+  "mid": "A fit for a staff or customer app tied to one clear job, tested with a pilot group before company-wide release. Not for you if the back-end data it relies on is not yet in order.",
+  "large": "A fit for a department app scoped with your IT, security and device management teams, quoted after discovery. Not for you if you need a consumer app at national scale with a dedicated product team."
+ },
+ "steps": [
+  {
+   "name": "Discovery",
+   "detail": "The app-or-web decision, the user group and a written scope. Store accounts opened in your name."
+  },
+  {
+   "name": "Design",
+   "detail": "Core screens designed and shown as a clickable prototype on a phone."
+  },
+  {
+   "name": "Build and test",
+   "detail": "Test builds to your users every week or two; fixes folded in."
+  },
+  {
+   "name": "Submission and launch",
+   "detail": "Listings prepared, store review handled, release to the first group."
+  },
+  {
+   "name": "Upkeep",
+   "detail": "A plan for operating system updates and small improvements."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do we need a mobile app or would a web app do?",
+   "a": "A web app will do unless people use it several times a week, need it without signal, need the camera or notifications, or expect to find you in an app store. Many internal tools and most booking or ordering flows work well in a phone browser and cost less to keep running."
+  },
+  {
+   "q": "How is a mobile app quoted?",
+   "a": "By scope: the screens, the platforms, offline behavior, the system it talks to and the upkeep arrangement. We write that down with the exclusions and attach one figure. Because apps need attention each time phone operating systems change, the quote also shows what ongoing upkeep involves, so it is not a surprise later."
+  },
+  {
+   "q": "How long does a first version take?",
+   "a": "The quote gives the timeline. A first version of a few screens is planned in weeks of build, plus time for store review, which is outside anyone's control and should be allowed for. The biggest variable is usually how ready the data and back-end are."
+  },
+  {
+   "q": "Do you build for both iPhone and Android?",
+   "a": "Yes, and the scope states which you are getting. For a staff app where the company issues the phones, one platform may be enough. For customers you generally need both. We decide the build approach during discovery based on what the app has to do, and explain the trade-off in plain terms."
+  },
+  {
+   "q": "Who maintains the app after launch?",
+   "a": "You choose, and it is settled before the build starts. We can look after updates under an upkeep arrangement, or hand over to your own developers with documentation. Either way the store accounts and the code sit with your organization, so you are never locked to us."
+  }
+ ],
+ "cta": {
+  "heading": "Tell us about the app",
+  "body": "Say who will use it and what they do today instead. We reply with questions, then a scoped quote, or an honest \"build a web page\"."
+ }
 }

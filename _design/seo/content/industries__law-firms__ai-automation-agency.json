@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/law-firms/ai-automation-agency/",
-  "title": "AI Automation Agency for Law Firms | Relative",
-  "meta_description": "An AI automation agency for law firms: intake, client letters, follow-ups and a firm playbook set up in Claude, with an attorney reviewing every output.",
-  "h1": "An AI automation agency for small law firms",
-  "eyebrow": "Law firms · Small firms",
-  "lede": "An AI automation agency for law firms should start by drawing a line. On one side: intake summaries, engagement letters, status updates and the firm's own playbook, all drafted with Claude (Anthropic's AI assistant) for attorney review. On the other: legal research, advice and anything filed with a court. We are Adam and Dom, and we work on the first side only.",
-  "sections": [
-    {
-      "h2": "Where the hours go in a small firm",
-      "body": "In a five-attorney firm nobody is only a lawyer. The managing attorney screens new inquiries at night. A paralegal retypes the same engagement letter with a different fee clause. Clients ring to ask what is happening on their matter, and the honest answer is \"nothing yet, but nobody told you that\".\n\nNone of it is legal work, and all of it sits between the firm and its billable hours. It is also where clients decide whether they feel looked after. This page is part of our [guidance for law firms](/industries/law-firms/)."
-    },
-    {
-      "h2": "The line: what an agency should and should not build",
-      "body": "A decision rule you can use with any vendor, including us:\n\n- **Build:** work that starts from the firm's own documents and ends on an attorney's or paralegal's screen for review. Summaries, first drafts from templates, checklists, internal answers from the firm's playbook.\n- **Do not build:** anything that produces legal conclusions without a lawyer, cites authority nobody has read, or sends client communications unreviewed.\n- **Ask every time:** who reviews this, what did it draw on, and where is that written down?\n\nWe are Claude-first: in our experience it is careful with long documents and good at holding a firm's tone. We choose otherwise for honest reasons, such as a firm already standardised on ChatGPT Enterprise or Microsoft 365 Copilot, or a data policy that names a provider."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Legal judgement, without exception. Whether to take a matter, what a clause means, what the deadline is, what to tell the client. Conflict decisions are made by a lawyer from the firm's own records. Every outgoing letter is read by the person whose name is on it, and attorneys supervise staff who use these tools."
-    },
-    {
-      "h2": "Confidentiality, privilege and your bar's AI guidance",
-      "body": "Your duties of competence, confidentiality and supervision apply to AI tools as they do to any vendor. Many state bars have published guidance, and the ABA addressed generative AI tools in Formal Opinion 512 (July 2024). Read your own jurisdiction's position; we do not give ethics advice.\n\nWhat we do: set up business-grade plans where data is not used for model training by default, keep matter files in your practice management system, write down what may be entered, and help you draft [a short AI policy](/industries/law-firms/ai-policy/) before staff begin."
-    },
-    {
-      "h2": "What it costs",
-      "body": "Cost follows scope: the number of lawyers and staff, the practice areas involved, the workflows chosen and whether the website is included. For a law firm that usually means Foundations, about 6 weeks, or Full Studio, about 10 weeks including a website. The free Time-Back Plan or a short call gets you a number, and nothing starts until you have agreed it. The AI subscription is billed by its provider.\n\nThe broader version of this offer is on our [small business agency page](/solutions/ai-automation-agency-small-business/). Firms with practice groups should start from [mid-sized companies](/solutions/mid-sized-companies/); the largest from a [practice group pilot](/industries/law-firms/practice-group-pilot/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Intake summaries and conflict-check prep",
-      "before": "The managing attorney reads raw web forms and voicemails, then asks staff to search for names.",
-      "after": "Each inquiry arrives as a standard summary with the parties listed for a conflict search.",
-      "how": "Built on your intake form and case criteria. See [law firm intake](/industries/law-firms/client-intake/) for the detail."
-    },
-    {
-      "name": "Engagement letters and routine correspondence",
-      "before": "A paralegal edits the last similar letter and hopes the old client's name is gone.",
-      "after": "A draft from the firm's current template with scope and fee terms filled from the intake record, flagged where it had to guess.",
-      "how": "Templates live in a shared Project. The responsible attorney reviews every letter."
-    },
-    {
-      "name": "Status updates from matter notes",
-      "before": "Updates go out when the client complains.",
-      "after": "On a set day, a short plain-English update is drafted per active matter from the latest notes, for the attorney to approve or hold.",
-      "how": "Notes are pasted or exported under your data rule. Nothing is sent automatically."
-    },
-    {
-      "name": "A firm playbook for staff questions",
-      "before": "New staff interrupt a senior paralegal to ask how the firm opens a file or bills a courier.",
-      "after": "Staff ask the playbook and get the firm's own procedure with the source page.",
-      "how": "Your procedures manual and checklists are loaded as reference. Answers quote them; gaps are reported, not invented."
-    }
-  ],
-  "worked_example": {
-    "title": "Six weeks at a five-attorney firm",
-    "body": "Here is how the package would map, for example, onto a five-attorney family and estates practice with two paralegals and an office manager.\n\n- **Week 1.** We find that the managing attorney handles about a dozen inquiries a week herself, that there are four versions of the engagement letter in circulation, and that status calls cluster on Mondays.\n- **Week 2.** She approves a one-page rule: intake details and templates may be used; full matter files may not, for now.\n- **Week 3.** Intake summaries go live. Monday's inquiries arrive as half-page summaries with party names listed. The office manager runs conflicts from the list.\n- **Week 4.** One engagement letter template replaces four. Drafts arrive with the fee clause filled and a note where the retainer amount was not stated.\n- **Week 5.** Friday status updates begin for estates matters only. The paralegal pastes the week's notes; each attorney approves her own.\n- **Week 6.** Review session: two update drafts were too cheerful about probate timing. The instruction is changed to state only what the notes say.\n\nThe firm ends with three routines and a rule, and no workflow that reaches a client without a lawyer reading it.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/law-firms/ai-automation-agency/",
+ "title": "AI Automation Agency for Law Firms | Relative",
+ "meta_description": "An AI automation agency for law firms: intake, client letters, follow-ups and a firm playbook set up in Claude, with an attorney reviewing every output.",
+ "h1": "An AI automation agency for small law firms",
+ "eyebrow": "Law firms · Small firms",
+ "lede": "An AI automation agency for law firms should start by drawing a line. On one side: intake summaries, engagement letters, status updates and the firm's own playbook, all drafted with Claude (Anthropic's AI assistant) for attorney review. On the other: legal research, advice and anything filed with a court. We are Adam and Dom, and we work on the first side only.",
+ "sections": [
+  {
+   "h2": "Where the hours go in a small firm",
+   "body": "In a five-attorney firm nobody is only a lawyer. The managing attorney screens new inquiries at night. A paralegal retypes the same engagement letter with a different fee clause. Clients ring to ask what is happening on their matter, and the honest answer is \"nothing yet, but nobody told you that\".\n\nNone of it is legal work, and all of it sits between the firm and its billable hours. It is also where clients decide whether they feel looked after. This page is part of our [guidance for law firms](/industries/law-firms/)."
   },
-  "fit": {
-    "smb": "Built for this: two to twenty attorneys, one administrator, no IT department. Foundations is the usual start. Not for you if you want AI to do legal research unsupervised. We will not build that.",
-    "mid": "A firm of fifty or more needs a policy and a phased plan before workflows. Start one practice group on a package. Not for you if the partnership has not agreed what client data may be used.",
-    "large": "Large firms need a practice group pilot, which is scoped and quoted, never packaged. Not a fit if you need a vendor with a large bench."
+  {
+   "h2": "The line: what an agency should and should not build",
+   "body": "A decision rule you can use with any vendor, including us:\n\n- **Build:** work that starts from the firm's own documents and ends on an attorney's or paralegal's screen for review. Summaries, first drafts from templates, checklists, internal answers from the firm's playbook.\n- **Do not build:** anything that produces legal conclusions without a lawyer, cites authority nobody has read, or sends client communications unreviewed.\n- **Ask every time:** who reviews this, what did it draw on, and where is that written down?\n\nWe are Claude-first: in our experience it is careful with long documents and good at holding a firm's tone. We choose otherwise for honest reasons, such as a firm already standardized on ChatGPT Enterprise or Microsoft 365 Copilot, or a data policy that names a provider."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We shadow intake and one paralegal's day. You supply templates, the procedures manual and twenty anonymised inquiries. About three hours of attorney time."
-    },
-    {
-      "name": "Week 2: Rules and set-up",
-      "detail": "Accounts, the data rule, a first Project. The managing attorney decides what may be entered."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "Three workflows are built and tested on closed matters."
-    },
-    {
-      "name": "Week 5: Train",
-      "detail": "One session for attorneys on reviewing drafts, one for staff on producing them."
-    },
-    {
-      "name": "Week 6 and after: Review",
-      "detail": "Four review sessions, then 30 days of support."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Is it ethical for a law firm to use Claude for client work?",
-      "a": "That is for you to decide under your state's rules. Bar guidance published so far generally treats it as permissible with competence, confidentiality safeguards, supervision and honest billing. Read your own bar's guidance, and treat ours as practical help, not an ethics opinion."
-    },
-    {
-      "q": "Will Claude make up case citations?",
-      "a": "Any language model can produce a citation that looks real and is not. That is why we do not build research or brief-writing workflows. The work here draws on your own templates and notes, and an attorney verifies anything that will be relied on."
-    },
-    {
-      "q": "What client information goes into Claude?",
-      "a": "Only what your written rule allows. Many small firms begin with intake details and templates, then extend to matter notes once the policy is settled. Files stay in your practice management system."
-    },
-    {
-      "q": "How much attorney time does setup take?",
-      "a": "Plan on about three hours in week one, an hour a week for decisions and review, and a 60-minute training session. Staff give more. If the managing attorney cannot spare that, wait for a quieter month."
-    },
-    {
-      "q": "What does it cost for a small firm?",
-      "a": "That depends on scope: the number of lawyers and staff, the practice areas involved, the workflows chosen and whether the website is included. We give a law firm a clear quote, agreed up front, after the free Time-Back Plan or a short call. No hourly billing from us. The free Time-Back Plan comes first, so you can judge the thinking before spending anything."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "A homepage concept and 10 ideas for your firm, the top 3 doable next week, within 2 business days."
+  {
+   "h2": "What stays with your people",
+   "body": "Legal judgment, without exception. Whether to take a matter, what a clause means, what the deadline is, what to tell the client. Conflict decisions are made by a lawyer from the firm's own records. Every outgoing letter is read by the person whose name is on it, and attorneys supervise staff who use these tools."
+  },
+  {
+   "h2": "Confidentiality, privilege and your bar's AI guidance",
+   "body": "Your duties of competence, confidentiality and supervision apply to AI tools as they do to any vendor. Many state bars have published guidance, and the ABA addressed generative AI tools in Formal Opinion 512 (July 2024). Read your own jurisdiction's position; we do not give ethics advice.\n\nWhat we do: set up business-grade plans where data is not used for model training by default, keep matter files in your practice management system, write down what may be entered, and help you draft [a short AI policy](/industries/law-firms/ai-policy/) before staff begin."
+  },
+  {
+   "h2": "What it costs",
+   "body": "Cost follows scope: the number of lawyers and staff, the practice areas involved, the workflows chosen and whether the website is included. For a law firm that usually means Foundations, about 6 weeks, or Full Studio, about 10 weeks including a website. The free Time-Back Plan or a short call gets you a number, and nothing starts until you have agreed it. The AI subscription is billed by its provider.\n\nThe broader version of this offer is on our [small business agency page](/solutions/ai-automation-agency-small-business/). Firms with practice groups should start from [mid-sized companies](/solutions/mid-sized-companies/); the largest from a [practice group pilot](/industries/law-firms/practice-group-pilot/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Intake summaries and conflict-check prep",
+   "before": "The managing attorney reads raw web forms and voicemails, then asks staff to search for names.",
+   "after": "Each inquiry arrives as a standard summary with the parties listed for a conflict search.",
+   "how": "Built on your intake form and case criteria. See [law firm intake](/industries/law-firms/client-intake/) for the detail."
+  },
+  {
+   "name": "Engagement letters and routine correspondence",
+   "before": "A paralegal edits the last similar letter and hopes the old client's name is gone.",
+   "after": "A draft from the firm's current template with scope and fee terms filled from the intake record, flagged where it had to guess.",
+   "how": "Templates live in a shared Project. The responsible attorney reviews every letter."
+  },
+  {
+   "name": "Status updates from matter notes",
+   "before": "Updates go out when the client complains.",
+   "after": "On a set day, a short plain-English update is drafted per active matter from the latest notes, for the attorney to approve or hold.",
+   "how": "Notes are pasted or exported under your data rule. Nothing is sent automatically."
+  },
+  {
+   "name": "A firm playbook for staff questions",
+   "before": "New staff interrupt a senior paralegal to ask how the firm opens a file or bills a courier.",
+   "after": "Staff ask the playbook and get the firm's own procedure with the source page.",
+   "how": "Your procedures manual and checklists are loaded as reference. Answers quote them; gaps are reported, not invented."
+  }
+ ],
+ "worked_example": {
+  "title": "Six weeks at a five-attorney firm",
+  "body": "Here is how the package would map, for example, onto a five-attorney family and estates practice with two paralegals and an office manager.\n\n- **Week 1.** We find that the managing attorney handles about a dozen inquiries a week herself, that there are four versions of the engagement letter in circulation, and that status calls cluster on Mondays.\n- **Week 2.** She approves a one-page rule: intake details and templates may be used; full matter files may not, for now.\n- **Week 3.** Intake summaries go live. Monday's inquiries arrive as half-page summaries with party names listed. The office manager runs conflicts from the list.\n- **Week 4.** One engagement letter template replaces four. Drafts arrive with the fee clause filled and a note where the retainer amount was not stated.\n- **Week 5.** Friday status updates begin for estates matters only. The paralegal pastes the week's notes; each attorney approves her own.\n- **Week 6.** Review session: two update drafts were too cheerful about probate timing. The instruction is changed to state only what the notes say.\n\nThe firm ends with three routines and a rule, and no workflow that reaches a client without a lawyer reading it.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Built for this: two to twenty attorneys, one administrator, no IT department. Foundations is the usual start. Not for you if you want AI to do legal research unsupervised. We will not build that.",
+  "mid": "A firm of fifty or more needs a policy and a phased plan before workflows. Start one practice group on a package. Not for you if the partnership has not agreed what client data may be used.",
+  "large": "Large firms need a practice group pilot, which is scoped and quoted, never packaged. Not a fit if you need a vendor with a large bench."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We shadow intake and one paralegal's day. You supply templates, the procedures manual and twenty anonymized inquiries. About three hours of attorney time."
+  },
+  {
+   "name": "Week 2: Rules and set-up",
+   "detail": "Accounts, the data rule, a first Project. The managing attorney decides what may be entered."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "Three workflows are built and tested on closed matters."
+  },
+  {
+   "name": "Week 5: Train",
+   "detail": "One session for attorneys on reviewing drafts, one for staff on producing them."
+  },
+  {
+   "name": "Week 6 and after: Review",
+   "detail": "Four review sessions, then 30 days of support."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is it ethical for a law firm to use Claude for client work?",
+   "a": "That is for you to decide under your state's rules. Bar guidance published so far generally treats it as permissible with competence, confidentiality safeguards, supervision and honest billing. Read your own bar's guidance, and treat ours as practical help, not an ethics opinion."
+  },
+  {
+   "q": "Will Claude make up case citations?",
+   "a": "Any language model can produce a citation that looks real and is not. That is why we do not build research or brief-writing workflows. The work here draws on your own templates and notes, and an attorney verifies anything that will be relied on."
+  },
+  {
+   "q": "What client information goes into Claude?",
+   "a": "Only what your written rule allows. Many small firms begin with intake details and templates, then extend to matter notes once the policy is settled. Files stay in your practice management system."
+  },
+  {
+   "q": "How much attorney time does setup take?",
+   "a": "Plan on about three hours in week one, an hour a week for decisions and review, and a 60-minute training session. Staff give more. If the managing attorney cannot spare that, wait for a quieter month."
+  },
+  {
+   "q": "What does it cost for a small firm?",
+   "a": "That depends on scope: the number of lawyers and staff, the practice areas involved, the workflows chosen and whether the website is included. We give a law firm a clear quote, agreed up front, after the free Time-Back Plan or a short call. No hourly billing from us. The free Time-Back Plan comes first, so you can judge the thinking before spending anything."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "A homepage concept and 10 ideas for your firm, the top 3 doable next week, within 2 business days."
+ }
 }

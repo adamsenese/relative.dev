@@ -1,113 +1,113 @@
 {
-  "slug": "/solutions/enterprise/",
-  "title": "Claude for Enterprise Teams: Start With A Pilot",
-  "meta_description": "Claude for enterprise teams: a scoped engagement that starts with one pilot team, real work and clear proof before you expand.",
-  "h1": "Claude for enterprise teams: one pilot team, real work, clear proof",
-  "eyebrow": "Large organisations · 500+",
-  "lede": "Claude for enterprise teams, as we do it, starts small on purpose: one pilot team of 15 to 40 people using Anthropic's Claude on real work, with agreed controls and evidence the sponsor can take to security, legal and the budget holder. There is no published price. Every engagement is scoped and quoted in writing.",
-  "sections": [
-    {
-      "h2": "Why start with one team",
-      "body": "A central AI programme has to satisfy everyone at once, which is why it is slow. A business unit that wants to move needs a bounded test its reviewers can approve and its sponsor can defend. One team gives security specific data flows to assess and gives finance measured results. If the evidence is weak, you stop."
-    },
-    {
-      "h2": "What a pilot includes",
-      "body": "A two-page charter with one question, a stop rule and a decision date. A review pack for security, legal and privacy. Three to five workflows built with the team. Training by role. Weekly checkpoints. An evidence pack and an expansion memo.\n\nEach part has a page: the [AI pilot programme](/solutions/ai-pilot-program/) gives the charter; [governance and guardrails](/solutions/ai-governance-guardrails/) the controls; [change management](/solutions/ai-change-management/) the champions programme; the [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/) what follows. The [rollout checklist](/guides/enterprise-ai-rollout-checklist/) lists every artefact.\n\nWe are Claude-first and say so: for careful drafting from long documents it is the assistant we trust most. If central IT has already chosen another assistant, or data must stay on infrastructure you control, we work within that decision and say which model suits each workflow."
-    },
-    {
-      "h2": "Who you work with, and the brands they have worked with",
-      "body": "Relative Industries is two people, Adam and Dom. Why would a large organisation choose a studio that size? The two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles."
-    },
-    {
-      "h2": "Security, legal and procurement: what we provide",
-      "body": "For each workflow: what data goes in, what is excluded, who reviews, where drafts are stored and for how long. We answer your vendor questionnaire plainly. We hold no SOC 2, ISO or similar certification. Assurance about the AI product comes from its vendor's documentation and your own assessment; tenant settings belong to IT, as covered in [Claude admin setup](/teams/it-knowledge/claude-admin-setup/)."
-    },
-    {
-      "h2": "How a scoped engagement is priced",
-      "body": "After a first call we send a written scope: team, workflows, approvals support, duration and deliverables, with a fixed fee. No hourly billing. Later phases are quoted separately, so a yes to the pilot is a yes to nothing else."
-    },
-    {
-      "h2": "Internal tools and custom apps for one department",
-      "body": "When a pilot shows a team needs software, such as an intake portal, we build it as scoped [development work](/development/internal-tools/) alongside central IT. More examples sit under [teams](/teams/), [industries](/industries/) and the [solutions index](/solutions/). Nearer 100 people than 1,000? Take [the mid-sized route](/solutions/mid-sized-companies/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Pilot scoping with a named sponsor",
-      "before": "Use cases debated in a steering group.",
-      "after": "One team, one question, a signed charter.",
-      "how": "Interviews, a task audit, baseline times."
-    },
-    {
-      "name": "Security and legal review pack",
-      "before": "A request to \"approve AI\".",
-      "after": "Data flows, exclusions and review points per workflow.",
-      "how": "Drafted with the pilot lead and IT."
-    },
-    {
-      "name": "Workflows, training and champions",
-      "before": "Access granted; uses left to chance.",
-      "after": "Three to five workflows on live work, taught by role.",
-      "how": "Built with the people who run them."
-    },
-    {
-      "name": "Evidence pack and expansion memo",
-      "before": "Anecdotes and a satisfaction score.",
-      "after": "Measured times, sampled quality, adoption, a recommendation.",
-      "how": "Collected weekly from the start."
-    }
-  ],
-  "fit": {
-    "smb": "The wrong page for a business under 50 people. The small business page has a six-week plan and a quote agreed up front.",
-    "mid": "With 50 to 499 people, borrow the charter and evidence pack but start one team on a package.",
-    "large": "For sponsors in organisations of 500 or more who can name a team and bring reviewers to the table. Not for you if you need a large on-site consulting bench."
+ "slug": "/solutions/enterprise/",
+ "title": "Claude for Enterprise Teams: Start With A Pilot",
+ "meta_description": "Claude for enterprise teams: a scoped engagement that starts with one pilot team, real work and clear proof before you expand.",
+ "h1": "Claude for enterprise teams: one pilot team, real work, clear proof",
+ "eyebrow": "Large organizations · 500+",
+ "lede": "Claude for enterprise teams, as we do it, starts small on purpose: one pilot team of 15 to 40 people using Anthropic's Claude on real work, with agreed controls and evidence the sponsor can take to security, legal and the budget holder. There is no published price. Every engagement is scoped and quoted in writing.",
+ "sections": [
+  {
+   "h2": "Why start with one team",
+   "body": "A central AI program has to satisfy everyone at once, which is why it is slow. A business unit that wants to move needs a bounded test its reviewers can approve and its sponsor can defend. One team gives security specific data flows to assess and gives finance measured results. If the evidence is weak, you stop."
   },
-  "steps": [
-    {
-      "name": "First call",
-      "detail": "The team, and the question the pilot should answer."
-    },
-    {
-      "name": "Written scope",
-      "detail": "Team, workflows, approvals support, duration, fixed fee."
-    },
-    {
-      "name": "Approvals",
-      "detail": "Security, legal and procurement, on your timeline."
-    },
-    {
-      "name": "Pilot",
-      "detail": "About ten weeks: build, train, run, measure."
-    },
-    {
-      "name": "Decision",
-      "detail": "Expand, extend once or stop."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Why would a large organisation work with a two-person studio?",
-      "a": "Because a pilot is close work with one team, and it goes better when the people who scoped it are in the room. For a company-wide programme office you would want a larger firm; for a bounded pilot, small is an advantage."
-    },
-    {
-      "q": "How is an engagement scoped and priced?",
-      "a": "In writing, after a call. The scope names the team, workflows, deliverables and duration, and carries a fixed fee. There is no published rate and nothing is billed hourly."
-    },
-    {
-      "q": "What does a pilot need from security, legal and IT?",
-      "a": "A reviewer from each, early. Security and privacy assess the review pack and the vendor's documentation. Legal confirms exclusions. IT configures sign-in and settings."
-    },
-    {
-      "q": "How long is a pilot?",
-      "a": "About ten to twelve weeks from kickoff to decision, with six to eight of live use. Internal approvals are the variable, so begin them first."
-    },
-    {
-      "q": "What happens after the pilot?",
-      "a": "The sponsor chooses to expand, extend once or stop. If you expand, a second team in a different function tests whether the method transfers, then a department."
-    }
-  ],
-  "cta": {
-    "heading": "Talk to us about a pilot team",
-    "body": "Use the same short form. Tell us the team and the question the pilot should answer."
+  {
+   "h2": "What a pilot includes",
+   "body": "A two-page charter with one question, a stop rule and a decision date. A review pack for security, legal and privacy. Three to five workflows built with the team. Training by role. Weekly checkpoints. An evidence pack and an expansion memo.\n\nEach part has a page: the [AI pilot program](/solutions/ai-pilot-program/) gives the charter; [governance and guardrails](/solutions/ai-governance-guardrails/) the controls; [change management](/solutions/ai-change-management/) the champions program; the [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/) what follows. The [rollout checklist](/guides/enterprise-ai-rollout-checklist/) lists every artefact.\n\nWe are Claude-first and say so: for careful drafting from long documents it is the assistant we trust most. If central IT has already chosen another assistant, or data must stay on infrastructure you control, we work within that decision and say which model suits each workflow."
+  },
+  {
+   "h2": "Who you work with, and the brands they have worked with",
+   "body": "Relative Industries is two people, Adam and Dom. Why would a large organization choose a studio that size? The two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles."
+  },
+  {
+   "h2": "Security, legal and procurement: what we provide",
+   "body": "For each workflow: what data goes in, what is excluded, who reviews, where drafts are stored and for how long. We answer your vendor questionnaire plainly. We hold no SOC 2, ISO or similar certification. Assurance about the AI product comes from its vendor's documentation and your own assessment; tenant settings belong to IT, as covered in [Claude admin setup](/teams/it-knowledge/claude-admin-setup/)."
+  },
+  {
+   "h2": "How a scoped engagement is priced",
+   "body": "After a first call we send a written scope: team, workflows, approvals support, duration and deliverables, with a fixed fee. No hourly billing. Later phases are quoted separately, so a yes to the pilot is a yes to nothing else."
+  },
+  {
+   "h2": "Internal tools and custom apps for one department",
+   "body": "When a pilot shows a team needs software, such as an intake portal, we build it as scoped [development work](/development/internal-tools/) alongside central IT. More examples sit under [teams](/teams/), [industries](/industries/) and the [solutions index](/solutions/). Nearer 100 people than 1,000? Take [the mid-sized route](/solutions/mid-sized-companies/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Pilot scoping with a named sponsor",
+   "before": "Use cases debated in a steering group.",
+   "after": "One team, one question, a signed charter.",
+   "how": "Interviews, a task audit, baseline times."
+  },
+  {
+   "name": "Security and legal review pack",
+   "before": "A request to \"approve AI\".",
+   "after": "Data flows, exclusions and review points per workflow.",
+   "how": "Drafted with the pilot lead and IT."
+  },
+  {
+   "name": "Workflows, training and champions",
+   "before": "Access granted; uses left to chance.",
+   "after": "Three to five workflows on live work, taught by role.",
+   "how": "Built with the people who run them."
+  },
+  {
+   "name": "Evidence pack and expansion memo",
+   "before": "Anecdotes and a satisfaction score.",
+   "after": "Measured times, sampled quality, adoption, a recommendation.",
+   "how": "Collected weekly from the start."
+  }
+ ],
+ "fit": {
+  "smb": "The wrong page for a business under 50 people. The small business page has a six-week plan and a quote agreed up front.",
+  "mid": "With 50 to 499 people, borrow the charter and evidence pack but start one team on a package.",
+  "large": "For sponsors in organizations of 500 or more who can name a team and bring reviewers to the table. Not for you if you need a large on-site consulting bench."
+ },
+ "steps": [
+  {
+   "name": "First call",
+   "detail": "The team, and the question the pilot should answer."
+  },
+  {
+   "name": "Written scope",
+   "detail": "Team, workflows, approvals support, duration, fixed fee."
+  },
+  {
+   "name": "Approvals",
+   "detail": "Security, legal and procurement, on your timeline."
+  },
+  {
+   "name": "Pilot",
+   "detail": "About ten weeks: build, train, run, measure."
+  },
+  {
+   "name": "Decision",
+   "detail": "Expand, extend once or stop."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why would a large organization work with a two-person studio?",
+   "a": "Because a pilot is close work with one team, and it goes better when the people who scoped it are in the room. For a company-wide program office you would want a larger firm; for a bounded pilot, small is an advantage."
+  },
+  {
+   "q": "How is an engagement scoped and priced?",
+   "a": "In writing, after a call. The scope names the team, workflows, deliverables and duration, and carries a fixed fee. There is no published rate and nothing is billed hourly."
+  },
+  {
+   "q": "What does a pilot need from security, legal and IT?",
+   "a": "A reviewer from each, early. Security and privacy assess the review pack and the vendor's documentation. Legal confirms exclusions. IT configures sign-in and settings."
+  },
+  {
+   "q": "How long is a pilot?",
+   "a": "About ten to twelve weeks from kickoff to decision, with six to eight of live use. Internal approvals are the variable, so begin them first."
+  },
+  {
+   "q": "What happens after the pilot?",
+   "a": "The sponsor chooses to expand, extend once or stop. If you expand, a second team in a different function tests whether the method transfers, then a department."
+  }
+ ],
+ "cta": {
+  "heading": "Talk to us about a pilot team",
+  "body": "Use the same short form. Tell us the team and the question the pilot should answer."
+ }
 }

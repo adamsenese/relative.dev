@@ -1,110 +1,110 @@
 {
-  "slug": "/solutions/document-drafting/",
-  "title": "AI Document Drafting From Your Own Templates",
-  "meta_description": "AI document drafting with Claude: letters, engagement documents and notices drafted from your templates and facts, then reviewed before sending.",
-  "h1": "AI document drafting that starts from your templates",
-  "eyebrow": "Letters and documents · Small business",
-  "lede": "AI document drafting is safest and most useful when it starts from two things: your own template and a short fact sheet for the case in hand. Claude (Anthropic's AI assistant) combines them into a finished draft. How closely a person must then review it depends on the document. This page sorts documents into three risk tiers and shows the review step for each.",
-  "sections": [
-    {
-      "h2": "What letters and documents look like in most teams today",
-      "body": "Open the last one, save as, find and replace the name. Miss one. Or start from a blank page because the template is three versions old and nobody trusts it. A two-page letter takes forty minutes, most of it spent on formatting and on remembering what the standard paragraph about fees says.\n\nThe writing is repetitive, and repetition is where mistakes creep in. Drafting from templates is a staple of the work on our [small business page](/solutions/small-business/)."
-    },
-    {
-      "h2": "Three risk tiers, and the review each needs",
-      "body": "Sort every document type you produce into one tier.\n\n**Tier 1: routine.** Appointment letters, cover notes, document requests, internal memos, standard notices. *Review:* the sender reads it once for names, dates and sense. Two minutes.\n\n**Tier 2: reviewed.** Engagement letters, scopes of work, fee letters, client explanations, anything stating a price or a commitment. *Review:* a second person, or the accountable person, checks it against the fact sheet and the template, line by line.\n\n**Tier 3: professional sign-off.** Anything that is advice or has legal effect: contracts beyond your standard form, letters to regulators, clinical or financial advice letters, formal notices. *Review:* the qualified professional reads every word and takes responsibility as if they had written it. Claude may help structure a draft. It does not decide content.\n\nIf you are unsure which tier, it is the higher one.\n\n**The fact sheet.** A short form filled in per case: client name and address, service, fee and basis, start date, named contact, any special terms. Everything variable goes here, so the template never needs editing by hand."
-    },
-    {
-      "h2": "What Claude drafts and what your people decide",
-      "body": "Claude merges the template and the fact sheet, adjusts wording so the result reads naturally, and can rewrite dense material into plain language for clients.\n\nThe signer decides, and the signer is responsible. A draft from Claude has the same status as a draft from a junior: useful, and unchecked until someone checks it.\n\nLimits. Claude can state something plausible that is not in your fact sheet, so reviewers check facts against the sheet, not against their memory. Template wording that a lawyer or regulator approved should be marked as fixed so it is reproduced, not paraphrased. And in regulated professions your own body's rules on supervision and client communication apply; ask them, not us.\n\nSpecialist versions: [NDA and template drafting for legal teams](/teams/legal-ops/nda-and-template-drafting/) and [prior authorization letters for medical practices](/industries/medical-practices/prior-authorization-letters/)."
-    },
-    {
-      "h2": "How we quote, and what the engagement looks like",
-      "body": "Cost follows scope: the number of document types and templates, how many people draft, the review each tier needs and the other workflows you want. For a small firm that usually means Foundations, about 6 weeks, or Full Studio, about 10 weeks including a website. The free Time-Back Plan or a short call gets you a number, and nothing starts until you have agreed it. Claude seats are billed separately by Anthropic.\n\nDocument drafting is usually built together with [proposals and quotes](/solutions/proposal-and-quote-automation/), since they share templates. Our other services are on the [solutions page](/solutions/). A legal or compliance department in a large organisation should start at [the enterprise page](/solutions/enterprise/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Routine letters from a fact sheet",
-      "before": "Each letter is typed or adapted from an old one. Leftover details from the last client are a regular hazard.",
-      "after": "Six fields are filled in and a correct letter comes back. The sender reads it and sends.",
-      "how": "A Client Letters Project holding each template and a matching fact-sheet form."
-    },
-    {
-      "name": "Engagement letters and scopes",
-      "before": "The standard template is edited by hand. Clauses are deleted by accident.",
-      "after": "The standard text is reproduced exactly; only the variable parts change. A second person checks fee, scope and dates.",
-      "how": "Fixed clauses are marked in the template so the instructions treat them as untouchable."
-    },
-    {
-      "name": "Plain-language rewrites",
-      "before": "Clients receive the technical version and ring to ask what it means.",
-      "after": "A one-page plain summary accompanies the formal document, checked by the professional for accuracy.",
-      "how": "Claude rewrites from the final document only, with an instruction not to add or soften anything."
-    },
-    {
-      "name": "A review tier per document type",
-      "before": "Review depends on who happens to be in the office.",
-      "after": "A one-page list assigns every document type to a tier and names who reviews it.",
-      "how": "Agreed with the owner or partners in one session, then pinned inside the Project."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: one fact sheet, one template",
-    "body": "Imagine a six-person accounting practice taking on a new bookkeeping client.\n\n**The fact sheet**, filled in by the practice manager after the onboarding call: client name and trading name; address; service: monthly bookkeeping and quarterly sales tax filing; fee: fixed monthly amount from the fee schedule; start date: 1 July; contact: the client's office manager; special term: catch-up work for April to June billed separately at the hourly rate.\n\n**The template.** The firm's standard engagement letter, with the liability, termination and data paragraphs marked as fixed.\n\n**The draft.** About four minutes later there is a complete letter. The services section lists the two services. The fee section states the monthly figure and the separate catch-up arrangement. Fixed paragraphs are word for word.\n\n**The review.** This is tier 2, so the partner checks it against the fact sheet. It takes her six minutes. She finds one thing: the draft says catch-up work covers \"the prior quarter\" where the sheet says April to June. She changes it to the dates. Everything else stands.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/solutions/document-drafting/",
+ "title": "AI Document Drafting From Your Own Templates",
+ "meta_description": "AI document drafting with Claude: letters, engagement documents and notices drafted from your templates and facts, then reviewed before sending.",
+ "h1": "AI document drafting that starts from your templates",
+ "eyebrow": "Letters and documents · Small business",
+ "lede": "AI document drafting is safest and most useful when it starts from two things: your own template and a short fact sheet for the case in hand. Claude (Anthropic's AI assistant) combines them into a finished draft. How closely a person must then review it depends on the document. This page sorts documents into three risk tiers and shows the review step for each.",
+ "sections": [
+  {
+   "h2": "What letters and documents look like in most teams today",
+   "body": "Open the last one, save as, find and replace the name. Miss one. Or start from a blank page because the template is three versions old and nobody trusts it. A two-page letter takes forty minutes, most of it spent on formatting and on remembering what the standard paragraph about fees says.\n\nThe writing is repetitive, and repetition is where mistakes creep in. Drafting from templates is a staple of the work on our [small business page](/solutions/small-business/)."
   },
-  "fit": {
-    "smb": "Written for you. Best where the same dozen document types recur and templates exist or can be agreed. Not for you if every document is bespoke advice; that is tier 3 from start to finish and the saving is small.",
-    "mid": "A fit for a department with a template library, adding version control and named reviewers by tier. Not for you until one team owns the templates.",
-    "large": "Fits a legal, HR or operations team as a pilot workflow, scoped and quoted, inside your document management and approval rules. Not for you where documents must be generated by a mandated system of record."
+  {
+   "h2": "Three risk tiers, and the review each needs",
+   "body": "Sort every document type you produce into one tier.\n\n**Tier 1: routine.** Appointment letters, cover notes, document requests, internal memos, standard notices. *Review:* the sender reads it once for names, dates and sense. Two minutes.\n\n**Tier 2: reviewed.** Engagement letters, scopes of work, fee letters, client explanations, anything stating a price or a commitment. *Review:* a second person, or the accountable person, checks it against the fact sheet and the template, line by line.\n\n**Tier 3: professional sign-off.** Anything that is advice or has legal effect: contracts beyond your standard form, letters to regulators, clinical or financial advice letters, formal notices. *Review:* the qualified professional reads every word and takes responsibility as if they had written it. Claude may help structure a draft. It does not decide content.\n\nIf you are unsure which tier, it is the higher one.\n\n**The fact sheet.** A short form filled in per case: client name and address, service, fee and basis, start date, named contact, any special terms. Everything variable goes here, so the template never needs editing by hand."
   },
-  "steps": [
-    {
-      "name": "Week 1: list and tier",
-      "detail": "Every document type you send, sorted into three tiers. You decide the reviewers."
-    },
-    {
-      "name": "Week 2: templates",
-      "detail": "You supply current templates. Fixed wording is marked. Out-of-date ones are retired."
-    },
-    {
-      "name": "Week 3: fact sheets",
-      "detail": "A short form per document type, built from what varies."
-    },
-    {
-      "name": "Week 4: test",
-      "detail": "Ten past documents regenerated and compared with what was sent."
-    },
-    {
-      "name": "Week 5: live",
-      "detail": "Tier 1 first, then tier 2. Tier 3 only as structured first drafts, if at all."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Which documents are safe to draft with Claude?",
-      "a": "Routine, template-based documents are the safest: letters, notices, requests, standard engagement terms. Documents that carry a price or commitment are fine with a proper second check. Anything that is professional advice or has legal effect needs the qualified person to read every word, and some firms sensibly keep those entirely manual."
-    },
-    {
-      "q": "How does it use our existing templates and letterhead?",
-      "a": "The template text goes into the Project and is followed closely, with any approved wording marked as fixed so it is copied exactly. Letterhead and final layout are usually applied in Word or Google Docs afterwards, as now. Your documents end up looking the way they always have."
-    },
-    {
-      "q": "Can it fill in client details from a spreadsheet?",
-      "a": "Yes. A row of client details can serve as the fact sheet. This suits batches of similar letters. Check a sample of each batch against the spreadsheet before sending, and remember that a wrong cell produces a confidently wrong letter."
-    },
-    {
-      "q": "Who is responsible if a draft contains an error?",
-      "a": "The person who signs or sends it, exactly as before. Using Claude does not move responsibility to the tool or to us. That is why each tier has a defined review, and why the reviewer checks against the fact sheet. If your profession has supervision rules, they apply to AI-assisted drafts too."
-    },
-    {
-      "q": "Does it work with Word and Google Docs?",
-      "a": "Yes, in the plain sense that drafts move easily into either for formatting, and existing documents can be given to Claude as source material. File handling details are set by Anthropic and your own software, so we confirm what works in your setup during week 1."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "Tell us which documents eat your week. You will get 10 ideas and a homepage concept within 2 business days."
+  {
+   "h2": "What Claude drafts and what your people decide",
+   "body": "Claude merges the template and the fact sheet, adjusts wording so the result reads naturally, and can rewrite dense material into plain language for clients.\n\nThe signer decides, and the signer is responsible. A draft from Claude has the same status as a draft from a junior: useful, and unchecked until someone checks it.\n\nLimits. Claude can state something plausible that is not in your fact sheet, so reviewers check facts against the sheet, not against their memory. Template wording that a lawyer or regulator approved should be marked as fixed so it is reproduced, not paraphrased. And in regulated professions your own body's rules on supervision and client communication apply; ask them, not us.\n\nSpecialist versions: [NDA and template drafting for legal teams](/teams/legal-ops/nda-and-template-drafting/) and [prior authorization letters for medical practices](/industries/medical-practices/prior-authorization-letters/)."
+  },
+  {
+   "h2": "How we quote, and what the engagement looks like",
+   "body": "Cost follows scope: the number of document types and templates, how many people draft, the review each tier needs and the other workflows you want. For a small firm that usually means Foundations, about 6 weeks, or Full Studio, about 10 weeks including a website. The free Time-Back Plan or a short call gets you a number, and nothing starts until you have agreed it. Claude seats are billed separately by Anthropic.\n\nDocument drafting is usually built together with [proposals and quotes](/solutions/proposal-and-quote-automation/), since they share templates. Our other services are on the [solutions page](/solutions/). A legal or compliance department in a large organization should start at [the enterprise page](/solutions/enterprise/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Routine letters from a fact sheet",
+   "before": "Each letter is typed or adapted from an old one. Leftover details from the last client are a regular hazard.",
+   "after": "Six fields are filled in and a correct letter comes back. The sender reads it and sends.",
+   "how": "A Client Letters Project holding each template and a matching fact-sheet form."
+  },
+  {
+   "name": "Engagement letters and scopes",
+   "before": "The standard template is edited by hand. Clauses are deleted by accident.",
+   "after": "The standard text is reproduced exactly; only the variable parts change. A second person checks fee, scope and dates.",
+   "how": "Fixed clauses are marked in the template so the instructions treat them as untouchable."
+  },
+  {
+   "name": "Plain-language rewrites",
+   "before": "Clients receive the technical version and ring to ask what it means.",
+   "after": "A one-page plain summary accompanies the formal document, checked by the professional for accuracy.",
+   "how": "Claude rewrites from the final document only, with an instruction not to add or soften anything."
+  },
+  {
+   "name": "A review tier per document type",
+   "before": "Review depends on who happens to be in the office.",
+   "after": "A one-page list assigns every document type to a tier and names who reviews it.",
+   "how": "Agreed with the owner or partners in one session, then pinned inside the Project."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: one fact sheet, one template",
+  "body": "Imagine a six-person accounting practice taking on a new bookkeeping client.\n\n**The fact sheet**, filled in by the practice manager after the onboarding call: client name and trading name; address; service: monthly bookkeeping and quarterly sales tax filing; fee: fixed monthly amount from the fee schedule; start date: 1 July; contact: the client's office manager; special term: catch-up work for April to June billed separately at the hourly rate.\n\n**The template.** The firm's standard engagement letter, with the liability, termination and data paragraphs marked as fixed.\n\n**The draft.** About four minutes later there is a complete letter. The services section lists the two services. The fee section states the monthly figure and the separate catch-up arrangement. Fixed paragraphs are word for word.\n\n**The review.** This is tier 2, so the partner checks it against the fact sheet. It takes her six minutes. She finds one thing: the draft says catch-up work covers \"the prior quarter\" where the sheet says April to June. She changes it to the dates. Everything else stands.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Written for you. Best where the same dozen document types recur and templates exist or can be agreed. Not for you if every document is bespoke advice; that is tier 3 from start to finish and the saving is small.",
+  "mid": "A fit for a department with a template library, adding version control and named reviewers by tier. Not for you until one team owns the templates.",
+  "large": "Fits a legal, HR or operations team as a pilot workflow, scoped and quoted, inside your document management and approval rules. Not for you where documents must be generated by a mandated system of record."
+ },
+ "steps": [
+  {
+   "name": "Week 1: list and tier",
+   "detail": "Every document type you send, sorted into three tiers. You decide the reviewers."
+  },
+  {
+   "name": "Week 2: templates",
+   "detail": "You supply current templates. Fixed wording is marked. Out-of-date ones are retired."
+  },
+  {
+   "name": "Week 3: fact sheets",
+   "detail": "A short form per document type, built from what varies."
+  },
+  {
+   "name": "Week 4: test",
+   "detail": "Ten past documents regenerated and compared with what was sent."
+  },
+  {
+   "name": "Week 5: live",
+   "detail": "Tier 1 first, then tier 2. Tier 3 only as structured first drafts, if at all."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which documents are safe to draft with Claude?",
+   "a": "Routine, template-based documents are the safest: letters, notices, requests, standard engagement terms. Documents that carry a price or commitment are fine with a proper second check. Anything that is professional advice or has legal effect needs the qualified person to read every word, and some firms sensibly keep those entirely manual."
+  },
+  {
+   "q": "How does it use our existing templates and letterhead?",
+   "a": "The template text goes into the Project and is followed closely, with any approved wording marked as fixed so it is copied exactly. Letterhead and final layout are usually applied in Word or Google Docs afterwards, as now. Your documents end up looking the way they always have."
+  },
+  {
+   "q": "Can it fill in client details from a spreadsheet?",
+   "a": "Yes. A row of client details can serve as the fact sheet. This suits batches of similar letters. Check a sample of each batch against the spreadsheet before sending, and remember that a wrong cell produces a confidently wrong letter."
+  },
+  {
+   "q": "Who is responsible if a draft contains an error?",
+   "a": "The person who signs or sends it, exactly as before. Using Claude does not move responsibility to the tool or to us. That is why each tier has a defined review, and why the reviewer checks against the fact sheet. If your profession has supervision rules, they apply to AI-assisted drafts too."
+  },
+  {
+   "q": "Does it work with Word and Google Docs?",
+   "a": "Yes, in the plain sense that drafts move easily into either for formatting, and existing documents can be given to Claude as source material. File handling details are set by Anthropic and your own software, so we confirm what works in your setup during week 1."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "Tell us which documents eat your week. You will get 10 ideas and a homepage concept within 2 business days."
+ }
 }

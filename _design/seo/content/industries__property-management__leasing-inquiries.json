@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/property-management/leasing-inquiries/",
-  "title": "Automate Leasing Inquiry Responses | Relative",
-  "meta_description": "Automate leasing inquiry responses: Claude drafts answers from the listing and your criteria, offers showing times and follows up, with staff approval.",
-  "h1": "Answer every leasing inquiry while the prospect is still looking",
-  "eyebrow": "Property management · Leasing",
-  "lede": "To automate leasing inquiry responses safely, every reply has to come from the listing sheet and your written criteria, not from whoever is on shift. Claude (Anthropic's AI assistant) drafts an answer within minutes of an inquiry, offers showing times and follows up afterwards. A leasing agent reads and sends. Every prospect gets the same facts and the same questions.",
-  "sections": [
-    {
-      "h2": "Where the hours go on leasing inquiries",
-      "body": "A listing draws a burst of messages in its first few days, mostly evenings and weekends, mostly the same five questions: is it available, how much, pets, parking, when can I see it. People looking for a home write to several listings at once and view whichever answers.\n\nSo the vacancy is partly a response-time problem. But speed without consistency is a risk: an agent who tells one caller \"we're flexible on income\" and another the written rule has created a fair housing issue in two sentences."
-    },
-    {
-      "h2": "Consistent wording: the rules for every reply",
-      "body": "Adopt these whether or not you use any AI.\n\n- **One listing sheet per unit.** Rent, deposit, available date, lease terms, utilities, pet policy and fees, parking, appliances, application fee, screening criteria. If it is not on the sheet, the reply says \"I will confirm\" and a person does.\n- **Same criteria, quoted, never paraphrased.** Income, credit, rental history and occupancy standards are sent as written to everyone who asks.\n- **Same questions to everyone.** Move-in date, lease length, pets, how to reach you. Nothing about family, origin, religion, disability or any protected characteristic.\n- **Describe the property, not the people.** \"Two bedrooms, second floor, near the park.\" Never \"perfect for a young couple\" or \"quiet adult building\".\n- **No steering.** If someone asks about the neighbourhood's residents, the reply gives public facts or none.\n- **Keep the record.** Every inquiry and reply is logged with its time.\n\nAccommodation and assistance animal requests always go to a person who knows the rules."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Showings, by a human. Screening decisions and approvals. Any exception to criteria, which should be rare and documented. Rent negotiation. Reasonable accommodation requests. Claude does not approve, deny or rank applicants, and should not be asked to."
-    },
-    {
-      "h2": "Tenant data, fair housing wording and owner approvals",
-      "body": "Fair housing law is federal, state and often local, and your obligations are yours to confirm with counsel. We build the workflow to support consistency: fixed sources, fixed questions, a log. Prospect details sit on a business-grade plan where data is not used for model training by default. Rent and concession changes come only from the owner-approved listing sheet. We default to Claude and pick another model when your current systems suit it better."
-    },
-    {
-      "h2": "What it costs",
-      "body": "There is no price list. For a management company, the quote depends on door count, the number of offices, the workflows chosen and what your management software can export. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign.\n\nOnce the lease is signed, the same approach carries into [maintenance request triage](/industries/property-management/maintenance-request-triage/). For sales-side teams, see [listing and lead follow-up for real estate](/industries/real-estate/listing-and-lead-follow-up/). More on the [property management hub](/industries/property-management/). Institutional operators: see [enterprise](/solutions/enterprise/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Replies from the listing sheet and criteria",
-      "before": "Agents answer from memory, hours later, each in their own words.",
-      "after": "A draft reply is ready within minutes, answering what was asked from the sheet and attaching the written criteria.",
-      "how": "Each active listing's sheet sits in a Project. Instructions forbid any fact not on the sheet."
-    },
-    {
-      "name": "Showing scheduling and confirmations",
-      "before": "Three messages to agree a time; some prospects are lost in between.",
-      "after": "The first reply offers three slots from the agent's showing blocks. A confirmation and a day-before reminder are drafted.",
-      "how": "Slots come from blocks the agent sets each week. The agent confirms the booking in the calendar."
-    },
-    {
-      "name": "Follow-ups after a showing",
-      "before": "Follow-up depends on the agent's energy that evening.",
-      "after": "Next morning, each attendee gets the same message: thanks, the application link, the criteria again, the date applications are reviewed.",
-      "how": "One approved template. Identical for everyone, by design."
-    },
-    {
-      "name": "A weekly vacancy and lead summary",
-      "before": "The owner asks why the unit is still empty and gets an impression, not a count.",
-      "after": "Per vacant unit: days listed, inquiries, showings, applications, and the questions prospects asked most.",
-      "how": "Summarised from the inquiry log. Useful evidence when recommending a price change."
-    }
-  ],
-  "worked_example": {
-    "title": "A Saturday inquiry about a two-bedroom",
-    "body": "An example: a 180-door company with one leasing agent.\n\n**7:42pm Saturday.** A message arrives from a listing site: \"Is the 2 bed on Alder St still available? We have a dog. Is there parking and could we see it this week?\"\n\n**7:44pm.** A draft is ready, built from the Alder Street listing sheet. Yes, available from the 1st. Rent and deposit as listed. Dogs are accepted with the stated pet deposit and monthly pet rent; the sheet's size limit is quoted. One assigned space, street parking by permit. Three showing slots: Monday 5:30, Tuesday 12:15, Wednesday 5:30. The written screening criteria are attached. It asks two things: desired move-in date and preferred slot.\n\n**7:50pm.** The agent gets a notification, reads the draft on her phone, and sends it unchanged.\n\n**8:05pm.** The prospect picks Tuesday. A confirmation is drafted with the address and where to meet.\n\n**Wednesday morning.** The standard post-showing message goes out with the application link.\n\nNothing in the exchange mentioned who \"we\" were, and nobody asked. A second prospect that evening received the same facts in the same words.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/property-management/leasing-inquiries/",
+ "title": "Automate Leasing Inquiry Responses | Relative",
+ "meta_description": "Automate leasing inquiry responses: Claude drafts answers from the listing and your criteria, offers showing times and follows up, with staff approval.",
+ "h1": "Answer every leasing inquiry while the prospect is still looking",
+ "eyebrow": "Property management · Leasing",
+ "lede": "To automate leasing inquiry responses safely, every reply has to come from the listing sheet and your written criteria, not from whoever is on shift. Claude (Anthropic's AI assistant) drafts an answer within minutes of an inquiry, offers showing times and follows up afterwards. A leasing agent reads and sends. Every prospect gets the same facts and the same questions.",
+ "sections": [
+  {
+   "h2": "Where the hours go on leasing inquiries",
+   "body": "A listing draws a burst of messages in its first few days, mostly evenings and weekends, mostly the same five questions: is it available, how much, pets, parking, when can I see it. People looking for a home write to several listings at once and view whichever answers.\n\nSo the vacancy is partly a response-time problem. But speed without consistency is a risk: an agent who tells one caller \"we're flexible on income\" and another the written rule has created a fair housing issue in two sentences."
   },
-  "fit": {
-    "smb": "A fit if you turn over twenty or more units a year and answer inquiries yourself. Foundations covers it. Not for you if units let within days from a waiting list.",
-    "mid": "At 500 doors or more with several agents, the consistency matters most. Start one leasing team on a package. Not for you if your leasing software's own responder already uses your listing data well.",
-    "large": "Large operators run leasing through a CRM and a contact centre. We would scope a pilot on reply content and fair housing wording for one community and quote it. Not a fit for replacing that CRM."
+  {
+   "h2": "Consistent wording: the rules for every reply",
+   "body": "Adopt these whether or not you use any AI.\n\n- **One listing sheet per unit.** Rent, deposit, available date, lease terms, utilities, pet policy and fees, parking, appliances, application fee, screening criteria. If it is not on the sheet, the reply says \"I will confirm\" and a person does.\n- **Same criteria, quoted, never paraphrased.** Income, credit, rental history and occupancy standards are sent as written to everyone who asks.\n- **Same questions to everyone.** Move-in date, lease length, pets, how to reach you. Nothing about family, origin, religion, disability or any protected characteristic.\n- **Describe the property, not the people.** \"Two bedrooms, second floor, near the park.\" Never \"perfect for a young couple\" or \"quiet adult building\".\n- **No steering.** If someone asks about the neighborhood's residents, the reply gives public facts or none.\n- **Keep the record.** Every inquiry and reply is logged with its time.\n\nAccommodation and assistance animal requests always go to a person who knows the rules."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We review a month of inquiries and replies. You supply listing sheets, written criteria and your application process."
-    },
-    {
-      "name": "Week 2: Wording",
-      "detail": "Templates are drafted. Your broker, or counsel if you wish, approves the standard wording and question list."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "Replies, scheduling and follow-ups are tested on past inquiries for two listings, then run live on those two."
-    },
-    {
-      "name": "Week 5 on: Extend and review",
-      "detail": "All listings added. Review sessions check the log for anything off-sheet."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How do we keep responses consistent with fair housing rules?",
-      "a": "By removing improvisation. Replies draw only on the listing sheet and written criteria, ask the same questions of everyone and describe the unit, not a preferred resident. A person reads each one, and the log shows what was sent. Confirm your specific obligations with counsel."
-    },
-    {
-      "q": "Can it answer questions about pets, parking and deposits?",
-      "a": "Yes, if the answer is on the listing sheet, which is the reason to keep it complete. Breed or weight limits, pet rent, assigned or street parking and the deposit amount are all sheet fields. Assistance animal questions are routed to a person, not answered from the pet policy."
-    },
-    {
-      "q": "Does it book showings directly?",
-      "a": "It proposes times from the blocks your agent sets and drafts the confirmation. The agent accepts the booking. Fully automatic booking is possible with some calendars, but most small teams prefer to see each one."
-    },
-    {
-      "q": "Will prospects know they are reading a drafted reply?",
-      "a": "They are reading a message from your agent, who reviewed and sent it. Whether to mention drafting tools is your choice. What we avoid is pretending a person is typing live when nobody is there."
-    },
-    {
-      "q": "Does it work with listing sites' message inboxes?",
-      "a": "Where a site forwards inquiries to email, yes: those are read and answered by email. Where messages stay inside a site's own inbox, the agent pastes the reply in. We check your listing sources in week one."
-    }
-  ],
-  "cta": {
-    "heading": "Stop losing prospects to slow replies",
-    "body": "The free Time-Back Plan arrives within 2 business days: a homepage concept plus 10 ideas, the top 3 doable next week."
+  {
+   "h2": "What stays with your people",
+   "body": "Showings, by a human. Screening decisions and approvals. Any exception to criteria, which should be rare and documented. Rent negotiation. Reasonable accommodation requests. Claude does not approve, deny or rank applicants, and should not be asked to."
+  },
+  {
+   "h2": "Tenant data, fair housing wording and owner approvals",
+   "body": "Fair housing law is federal, state and often local, and your obligations are yours to confirm with counsel. We build the workflow to support consistency: fixed sources, fixed questions, a log. Prospect details sit on a business-grade plan where data is not used for model training by default. Rent and concession changes come only from the owner-approved listing sheet. We default to Claude and pick another model when your current systems suit it better."
+  },
+  {
+   "h2": "What it costs",
+   "body": "There is no price list. For a management company, the quote depends on door count, the number of offices, the workflows chosen and what your management software can export. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign.\n\nOnce the lease is signed, the same approach carries into [maintenance request triage](/industries/property-management/maintenance-request-triage/). For sales-side teams, see [listing and lead follow-up for real estate](/industries/real-estate/listing-and-lead-follow-up/). More on the [property management hub](/industries/property-management/). Institutional operators: see [enterprise](/solutions/enterprise/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Replies from the listing sheet and criteria",
+   "before": "Agents answer from memory, hours later, each in their own words.",
+   "after": "A draft reply is ready within minutes, answering what was asked from the sheet and attaching the written criteria.",
+   "how": "Each active listing's sheet sits in a Project. Instructions forbid any fact not on the sheet."
+  },
+  {
+   "name": "Showing scheduling and confirmations",
+   "before": "Three messages to agree a time; some prospects are lost in between.",
+   "after": "The first reply offers three slots from the agent's showing blocks. A confirmation and a day-before reminder are drafted.",
+   "how": "Slots come from blocks the agent sets each week. The agent confirms the booking in the calendar."
+  },
+  {
+   "name": "Follow-ups after a showing",
+   "before": "Follow-up depends on the agent's energy that evening.",
+   "after": "Next morning, each attendee gets the same message: thanks, the application link, the criteria again, the date applications are reviewed.",
+   "how": "One approved template. Identical for everyone, by design."
+  },
+  {
+   "name": "A weekly vacancy and lead summary",
+   "before": "The owner asks why the unit is still empty and gets an impression, not a count.",
+   "after": "Per vacant unit: days listed, inquiries, showings, applications, and the questions prospects asked most.",
+   "how": "Summarized from the inquiry log. Useful evidence when recommending a price change."
+  }
+ ],
+ "worked_example": {
+  "title": "A Saturday inquiry about a two-bedroom",
+  "body": "An example: a 180-door company with one leasing agent.\n\n**7:42pm Saturday.** A message arrives from a listing site: \"Is the 2 bed on Alder St still available? We have a dog. Is there parking and could we see it this week?\"\n\n**7:44pm.** A draft is ready, built from the Alder Street listing sheet. Yes, available from the 1st. Rent and deposit as listed. Dogs are accepted with the stated pet deposit and monthly pet rent; the sheet's size limit is quoted. One assigned space, street parking by permit. Three showing slots: Monday 5:30, Tuesday 12:15, Wednesday 5:30. The written screening criteria are attached. It asks two things: desired move-in date and preferred slot.\n\n**7:50pm.** The agent gets a notification, reads the draft on her phone, and sends it unchanged.\n\n**8:05pm.** The prospect picks Tuesday. A confirmation is drafted with the address and where to meet.\n\n**Wednesday morning.** The standard post-showing message goes out with the application link.\n\nNothing in the exchange mentioned who \"we\" were, and nobody asked. A second prospect that evening received the same facts in the same words.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit if you turn over twenty or more units a year and answer inquiries yourself. Foundations covers it. Not for you if units let within days from a waiting list.",
+  "mid": "At 500 doors or more with several agents, the consistency matters most. Start one leasing team on a package. Not for you if your leasing software's own responder already uses your listing data well.",
+  "large": "Large operators run leasing through a CRM and a contact center. We would scope a pilot on reply content and fair housing wording for one community and quote it. Not a fit for replacing that CRM."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We review a month of inquiries and replies. You supply listing sheets, written criteria and your application process."
+  },
+  {
+   "name": "Week 2: Wording",
+   "detail": "Templates are drafted. Your broker, or counsel if you wish, approves the standard wording and question list."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "Replies, scheduling and follow-ups are tested on past inquiries for two listings, then run live on those two."
+  },
+  {
+   "name": "Week 5 on: Extend and review",
+   "detail": "All listings added. Review sessions check the log for anything off-sheet."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do we keep responses consistent with fair housing rules?",
+   "a": "By removing improvisation. Replies draw only on the listing sheet and written criteria, ask the same questions of everyone and describe the unit, not a preferred resident. A person reads each one, and the log shows what was sent. Confirm your specific obligations with counsel."
+  },
+  {
+   "q": "Can it answer questions about pets, parking and deposits?",
+   "a": "Yes, if the answer is on the listing sheet, which is the reason to keep it complete. Breed or weight limits, pet rent, assigned or street parking and the deposit amount are all sheet fields. Assistance animal questions are routed to a person, not answered from the pet policy."
+  },
+  {
+   "q": "Does it book showings directly?",
+   "a": "It proposes times from the blocks your agent sets and drafts the confirmation. The agent accepts the booking. Fully automatic booking is possible with some calendars, but most small teams prefer to see each one."
+  },
+  {
+   "q": "Will prospects know they are reading a drafted reply?",
+   "a": "They are reading a message from your agent, who reviewed and sent it. Whether to mention drafting tools is your choice. What we avoid is pretending a person is typing live when nobody is there."
+  },
+  {
+   "q": "Does it work with listing sites' message inboxes?",
+   "a": "Where a site forwards inquiries to email, yes: those are read and answered by email. Where messages stay inside a site's own inbox, the agent pastes the reply in. We check your listing sources in week one."
+  }
+ ],
+ "cta": {
+  "heading": "Stop losing prospects to slow replies",
+  "body": "The free Time-Back Plan arrives within 2 business days: a homepage concept plus 10 ideas, the top 3 doable next week."
+ }
 }

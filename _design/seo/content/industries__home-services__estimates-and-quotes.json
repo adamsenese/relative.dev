@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/home-services/estimates-and-quotes/",
-  "title": "AI Estimates for Contractors: Notes to Quote Fast",
-  "meta_description": "AI estimates for contractors: site notes and photos become a clear written quote from your price book, checked by you before it goes to the customer.",
-  "h1": "Estimates out the same day, from the notes you already take",
-  "eyebrow": "Home services · Owner-operators",
-  "lede": "AI estimates for contractors work when the prices are yours and the typing is not. You talk through the job from the truck. Claude (Anthropic's AI assistant) turns the note into line items from your price book, writes a scope the customer can follow and checks for the items that get forgotten. You read it, fix it and send it before you leave the street.",
-  "sections": [
-    {
-      "h2": "Where the hours go on estimates",
-      "body": "You can size up most jobs in ten minutes on site. Writing them up is what waits. By the time dinner is over there are four estimates to type, and the customer who met you at 3pm has already had a quote from someone slower at the work and faster at the paperwork.\n\nThe other leak is the forgotten line. The permit. The haul-away. The extra fitting the old unit did not need and the code now requires. You pay for those yourself or have an awkward conversation halfway through the job."
-    },
-    {
-      "h2": "How to dictate a site note that prices itself",
-      "body": "A voice note with these six parts gives a clean draft nearly every time. Keep the list on your dash.\n\n1. **Customer and address.** \"Dana Ruiz, 14 Birch Lane.\"\n2. **What is there now.** Make, size, age, fuel, where it sits.\n3. **What you are proposing.** Use your price book names where you remember them.\n4. **Anything non-standard.** Tight access, a long run, corroded fittings, no shut-off.\n5. **Options.** \"Also quote the better model.\"\n6. **Timing and terms.** Earliest date, deposit, how long the price holds.\n\nThen a missed-items list per job type, checked on every draft. For a tank water heater: permit, expansion tank, pan and drain line, venting changes, gas flex and sediment trap, earthquake strapping where required, haul-away. Build one list for each of your ten most common jobs. Your local code decides what belongs on it."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "The price. Claude pulls line items from your book and adds them up for you to check; it never sets a rate or decides a discount. You confirm the scope matches what you saw. Anything structural, anything involving code interpretation and anything you would want to look at twice stays a site judgement. You press send."
-    },
-    {
-      "h2": "Customer details, pricing rules and who approves what",
-      "body": "Your price book is commercially sensitive, and it stays in an account on a business-grade plan where data is not used for model training by default. Customer names and addresses are used to prepare the quote and nothing else. We write down two rules: who may send a quote without the owner's review, and up to what amount. Most small shops start with \"nobody\" and relax it later. Claude is what we set up by default; another model may suit better if it is built into software you already run."
-    },
-    {
-      "h2": "What it costs",
-      "body": "There is no price list. For a trades business, the quote depends on crew and office size, the state of your price book, the workflows you want and whether a new website is included. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign. Estimates, quote follow-up and one more of your choice fit. Full Studio adds [a contractor website with a quote request form](/industries/home-services/website-redesign/).\n\nThe same approach for other industries is on our [proposal and quote automation](/solutions/proposal-and-quote-automation/) page, and everything for trades is on the [home services hub](/industries/home-services/). Multi-branch companies should look at [mid-sized companies](/solutions/mid-sized-companies/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Site notes turned into line items",
-      "before": "Notes on a pad or in your head until evening, then typed into the estimate template.",
-      "after": "A two-minute voice note becomes a draft with line items, quantities and prices from your book, ready on your phone.",
-      "how": "Your price book is loaded as reference. Anything said that matches no item is listed separately as 'needs a price'."
-    },
-    {
-      "name": "Scope descriptions in plain language",
-      "before": "The quote says '50G NG WH R&R' and the customer rings to ask what that means.",
-      "after": "Three or four sentences on what will be done, what is included and what is not.",
-      "how": "Written from your notes in the style of a few past quotes you liked."
-    },
-    {
-      "name": "A missed-items check",
-      "before": "You find out on the day that the permit was not in the price.",
-      "after": "Each draft ends with the checklist for that job type and a note on anything not mentioned.",
-      "how": "Your own list per job type. It asks; you decide whether the item applies."
-    },
-    {
-      "name": "Follow-up on quotes not yet accepted",
-      "before": "Quotes go out and are never mentioned again.",
-      "after": "At three and seven days a short, friendly follow-up is drafted for each open quote.",
-      "how": "Driven by a simple quote log. For leads that never got a first reply, see [lead follow-up](/industries/home-services/missed-calls-and-lead-follow-up/)."
-    }
-  ],
-  "worked_example": {
-    "title": "A water heater quote in thirty minutes",
-    "body": "Picture a plumber with three trucks, as an example.\n\n**3:10pm, in the driveway.** He dictates: \"Dana Ruiz, 14 Birch Lane. Existing 40-gallon gas tank in the garage, about fourteen years old, leaking at the base. Replace with a 50-gallon, standard vent. No expansion tank at present, no pan. Shut-off is seized. Also give her the price on the higher-efficiency model. Could do Thursday. Half deposit.\"\n\n**3:13pm, the draft.** Line items from his book: 50-gallon gas water heater installed, expansion tank, pan with drain line, replacement shut-off valve, permit, haul-away. Each with his price. A second option with the alternative model. A four-sentence scope: what is being replaced, what is being added and why, what is not included.\n\n**The check line.** \"Not mentioned: sediment trap, strapping. Venting: you said standard; confirm the larger tank fits the existing vent.\"\n\n**3:25pm.** He adds strapping, confirms the vent, and rounds one figure. The total is his to stand behind.\n\n**3:40pm.** The quote goes to the customer with Thursday offered. A follow-up is set for Monday in the quote log.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/home-services/estimates-and-quotes/",
+ "title": "AI Estimates for Contractors: Notes to Quote Fast",
+ "meta_description": "AI estimates for contractors: site notes and photos become a clear written quote from your price book, checked by you before it goes to the customer.",
+ "h1": "Estimates out the same day, from the notes you already take",
+ "eyebrow": "Home services · Owner-operators",
+ "lede": "AI estimates for contractors work when the prices are yours and the typing is not. You talk through the job from the truck. Claude (Anthropic's AI assistant) turns the note into line items from your price book, writes a scope the customer can follow and checks for the items that get forgotten. You read it, fix it and send it before you leave the street.",
+ "sections": [
+  {
+   "h2": "Where the hours go on estimates",
+   "body": "You can size up most jobs in ten minutes on site. Writing them up is what waits. By the time dinner is over there are four estimates to type, and the customer who met you at 3pm has already had a quote from someone slower at the work and faster at the paperwork.\n\nThe other leak is the forgotten line. The permit. The haul-away. The extra fitting the old unit did not need and the code now requires. You pay for those yourself or have an awkward conversation halfway through the job."
   },
-  "fit": {
-    "smb": "Written for you: one to fifteen trucks, owner still doing estimates. Foundations is the usual route. Not for you if you write two quotes a week, or if you have no price book. Build that first; we can help you start one.",
-    "mid": "With several estimators, the gain is consistency: same items, same wording, same checks. Start one branch on a package. Not for you if your field service software's estimate builder already works well on a phone.",
-    "large": "A large or franchise operation has pricing governance and a sales platform. We would scope a pilot for one region and quote it. Not a fit where franchisor rules fix the estimate format."
+  {
+   "h2": "How to dictate a site note that prices itself",
+   "body": "A voice note with these six parts gives a clean draft nearly every time. Keep the list on your dash.\n\n1. **Customer and address.** \"Dana Ruiz, 14 Birch Lane.\"\n2. **What is there now.** Make, size, age, fuel, where it sits.\n3. **What you are proposing.** Use your price book names where you remember them.\n4. **Anything non-standard.** Tight access, a long run, corroded fittings, no shut-off.\n5. **Options.** \"Also quote the better model.\"\n6. **Timing and terms.** Earliest date, deposit, how long the price holds.\n\nThen a missed-items list per job type, checked on every draft. For a tank water heater: permit, expansion tank, pan and drain line, venting changes, gas flex and sediment trap, earthquake strapping where required, haul-away. Build one list for each of your ten most common jobs. Your local code decides what belongs on it."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We ride along for a day or go through ten recent quotes with you. You supply the price book, in whatever state it is in."
-    },
-    {
-      "name": "Week 2: Set up",
-      "detail": "Accounts on your phone and the office computer. Price book cleaned into a consistent list. You decide the approval rule."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "Your three most common job types first, tested by re-quoting jobs you have already done."
-    },
-    {
-      "name": "Week 5 on: Train and review",
-      "detail": "A one-hour session, then review sessions looking at quotes you had to correct."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Can Claude price a job from my price book?",
-      "a": "It can find the items you describe and total them. It does not know what your time is worth or what the market will bear. If your book says a 50-gallon gas swap is one price, that is the price it uses. Check the total every time."
-    },
-    {
-      "q": "Does it work with my field service software?",
-      "a": "Often beside it at first: the draft is copied into your estimate screen or sent as a document. Some systems allow a closer link and some do not. We look at yours in week one and tell you plainly which you have."
-    },
-    {
-      "q": "Can I do this from my phone?",
-      "a": "Yes, and it should be designed for that. Dictate in the driveway, read the draft, change a line and send. The office computer is for the price book and the quote log, not for writing estimates."
-    },
-    {
-      "q": "What if the job has something unusual?",
-      "a": "Say so in the note. Anything outside the price book lands in a 'needs a price' section with your description, and you fill in the number. The draft does not guess at custom work."
-    },
-    {
-      "q": "How do I keep my prices up to date in it?",
-      "a": "The price book is one file with one owner, usually you or the office manager. Change it there and replace the copy in the Project. We set a recurring reminder to review it."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "A homepage concept and 10 ideas for your business, the top 3 doable next week, in 2 business days."
+  {
+   "h2": "What stays with your people",
+   "body": "The price. Claude pulls line items from your book and adds them up for you to check; it never sets a rate or decides a discount. You confirm the scope matches what you saw. Anything structural, anything involving code interpretation and anything you would want to look at twice stays a site judgment. You press send."
+  },
+  {
+   "h2": "Customer details, pricing rules and who approves what",
+   "body": "Your price book is commercially sensitive, and it stays in an account on a business-grade plan where data is not used for model training by default. Customer names and addresses are used to prepare the quote and nothing else. We write down two rules: who may send a quote without the owner's review, and up to what amount. Most small shops start with \"nobody\" and relax it later. Claude is what we set up by default; another model may suit better if it is built into software you already run."
+  },
+  {
+   "h2": "What it costs",
+   "body": "There is no price list. For a trades business, the quote depends on crew and office size, the state of your price book, the workflows you want and whether a new website is included. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign. Estimates, quote follow-up and one more of your choice fit. Full Studio adds [a contractor website with a quote request form](/industries/home-services/website-redesign/).\n\nThe same approach for other industries is on our [proposal and quote automation](/solutions/proposal-and-quote-automation/) page, and everything for trades is on the [home services hub](/industries/home-services/). Multi-branch companies should look at [mid-sized companies](/solutions/mid-sized-companies/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Site notes turned into line items",
+   "before": "Notes on a pad or in your head until evening, then typed into the estimate template.",
+   "after": "A two-minute voice note becomes a draft with line items, quantities and prices from your book, ready on your phone.",
+   "how": "Your price book is loaded as reference. Anything said that matches no item is listed separately as 'needs a price'."
+  },
+  {
+   "name": "Scope descriptions in plain language",
+   "before": "The quote says '50G NG WH R&R' and the customer rings to ask what that means.",
+   "after": "Three or four sentences on what will be done, what is included and what is not.",
+   "how": "Written from your notes in the style of a few past quotes you liked."
+  },
+  {
+   "name": "A missed-items check",
+   "before": "You find out on the day that the permit was not in the price.",
+   "after": "Each draft ends with the checklist for that job type and a note on anything not mentioned.",
+   "how": "Your own list per job type. It asks; you decide whether the item applies."
+  },
+  {
+   "name": "Follow-up on quotes not yet accepted",
+   "before": "Quotes go out and are never mentioned again.",
+   "after": "At three and seven days a short, friendly follow-up is drafted for each open quote.",
+   "how": "Driven by a simple quote log. For leads that never got a first reply, see [lead follow-up](/industries/home-services/missed-calls-and-lead-follow-up/)."
+  }
+ ],
+ "worked_example": {
+  "title": "A water heater quote in thirty minutes",
+  "body": "Picture a plumber with three trucks, as an example.\n\n**3:10pm, in the driveway.** He dictates: \"Dana Ruiz, 14 Birch Lane. Existing 40-gallon gas tank in the garage, about fourteen years old, leaking at the base. Replace with a 50-gallon, standard vent. No expansion tank at present, no pan. Shut-off is seized. Also give her the price on the higher-efficiency model. Could do Thursday. Half deposit.\"\n\n**3:13pm, the draft.** Line items from his book: 50-gallon gas water heater installed, expansion tank, pan with drain line, replacement shut-off valve, permit, haul-away. Each with his price. A second option with the alternative model. A four-sentence scope: what is being replaced, what is being added and why, what is not included.\n\n**The check line.** \"Not mentioned: sediment trap, strapping. Venting: you said standard; confirm the larger tank fits the existing vent.\"\n\n**3:25pm.** He adds strapping, confirms the vent, and rounds one figure. The total is his to stand behind.\n\n**3:40pm.** The quote goes to the customer with Thursday offered. A follow-up is set for Monday in the quote log.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Written for you: one to fifteen trucks, owner still doing estimates. Foundations is the usual route. Not for you if you write two quotes a week, or if you have no price book. Build that first; we can help you start one.",
+  "mid": "With several estimators, the gain is consistency: same items, same wording, same checks. Start one branch on a package. Not for you if your field service software's estimate builder already works well on a phone.",
+  "large": "A large or franchise operation has pricing governance and a sales platform. We would scope a pilot for one region and quote it. Not a fit where franchisor rules fix the estimate format."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We ride along for a day or go through ten recent quotes with you. You supply the price book, in whatever state it is in."
+  },
+  {
+   "name": "Week 2: Set up",
+   "detail": "Accounts on your phone and the office computer. Price book cleaned into a consistent list. You decide the approval rule."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "Your three most common job types first, tested by re-quoting jobs you have already done."
+  },
+  {
+   "name": "Week 5 on: Train and review",
+   "detail": "A one-hour session, then review sessions looking at quotes you had to correct."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can Claude price a job from my price book?",
+   "a": "It can find the items you describe and total them. It does not know what your time is worth or what the market will bear. If your book says a 50-gallon gas swap is one price, that is the price it uses. Check the total every time."
+  },
+  {
+   "q": "Does it work with my field service software?",
+   "a": "Often beside it at first: the draft is copied into your estimate screen or sent as a document. Some systems allow a closer link and some do not. We look at yours in week one and tell you plainly which you have."
+  },
+  {
+   "q": "Can I do this from my phone?",
+   "a": "Yes, and it should be designed for that. Dictate in the driveway, read the draft, change a line and send. The office computer is for the price book and the quote log, not for writing estimates."
+  },
+  {
+   "q": "What if the job has something unusual?",
+   "a": "Say so in the note. Anything outside the price book lands in a 'needs a price' section with your description, and you fill in the number. The draft does not guess at custom work."
+  },
+  {
+   "q": "How do I keep my prices up to date in it?",
+   "a": "The price book is one file with one owner, usually you or the office manager. Change it there and replace the copy in the Project. We set a recurring reminder to review it."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "A homepage concept and 10 ideas for your business, the top 3 doable next week, in 2 business days."
+ }
 }

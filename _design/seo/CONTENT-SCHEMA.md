@@ -1,5 +1,8 @@
 # Content files for the SEO pages
 
+Write in American English (see STRATEGY.md, "Language").
+
+
 Writers produce one JSON file per page or hub in `_design/seo/content/`.
 The builder renders them into `/<slug>/index.html`. Writers never write HTML;
 the builder never writes copy.

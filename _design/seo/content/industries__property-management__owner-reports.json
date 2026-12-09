@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/property-management/owner-reports/",
-  "title": "Property Management Owner Reports, Drafted by Claude",
-  "meta_description": "Property management owner reports drafted from your exports: income, expenses, vacancies and maintenance in plain language, reviewed by a manager.",
-  "h1": "Owner reports that explain the month, not just list it",
-  "eyebrow": "Property management · Portfolio teams",
-  "lede": "Property management owner reports usually tell an owner what happened in numbers and leave them to work out why. The statement from your software stays as it is. On top goes a short narrative per owner: what changed, why, what is coming, and what they need to decide. Claude (Anthropic's AI assistant) drafts it from your exports and a manager approves it.",
-  "sections": [
-    {
-      "h2": "Where the hours go on owner reports",
-      "body": "The statement run takes an afternoon. The week after takes longer, because the emails start: why is my payout lower, what is this plumbing charge, is unit 3 still empty? Each answer means a manager opening the ledger and the work order history to explain something the statement already contained, in a form the owner could not read.\n\nAn owner who feels uninformed starts to wonder what the fee is for. A paragraph that anticipates the question is cheaper than the reply, and it is the part of reporting most companies skip because nobody has time to write 150 of them."
-    },
-    {
-      "h2": "The narrative layer: a template outline",
-      "body": "One page, four headings. Lift it.\n\n1. **What changed this month.** Net to owner against last month, and the two or three items that explain the difference.\n2. **Why.** Each unusual line in a sentence: the repair, what was found, the cost, whether it was within your approval limit.\n3. **What is coming.** Lease expiries within 90 days, planned work, known rate or tax changes, a vacancy's leasing status.\n4. **What we need from you.** Decisions, each with options, cost and a reply-by date. If there are none, say \"nothing needed\".\n\nSet the detail level per owner: *brief* (four sentences), *standard* (the page) or *detailed* (the page plus a unit-by-unit table from the export)."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "The figures come from your accounting system and are never recalculated in the narrative. A manager confirms that every number in the text matches the statement. Recommendations on rent, renewals and capital work are the manager's, in their own judgement. Bad news is delivered by a person who can take the call afterwards."
-    },
-    {
-      "h2": "Tenant data, fair housing wording and owner approvals",
-      "body": "Owner reports mention units and sometimes residents. Keep tenant personal details out of narratives: \"the resident in unit 2 gave notice\" is enough. Exports are loaded per owner so one owner's figures never appear in another's report. We use business-grade plans where data is not used for model training by default. Decisions that need owner approval under your management agreement are flagged, never assumed. Claude is our default model; we select others where your stack calls for it."
-    },
-    {
-      "h2": "What it costs",
-      "body": "Cost follows scope: door count, the number of offices, the workflows chosen and what your management software can export. For a management company that usually means Foundations, about 6 weeks, or Full Studio, about 10 weeks including a website. The free Time-Back Plan or a short call gets you a number, and nothing starts until you have agreed it. A rollout across offices is planned on a call and quoted.\n\nThe underlying method is described in [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/). Many teams follow this with [portfolio-wide resident communications](/industries/property-management/resident-communications/). See the [property management hub](/industries/property-management/) for the rest. Under about a hundred doors, start from [small business](/solutions/small-business/); institutional portfolios, from [enterprise](/solutions/enterprise/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Monthly narrative from statement and work order exports",
-      "before": "Owners receive a statement and a one-line email.",
-      "after": "Each owner receives the statement with a narrative page explaining the month in the four headings.",
-      "how": "Two exports per owner, the statement and the work order history, plus your style notes. Figures are quoted from the export, not computed."
-    },
-    {
-      "name": "Flagging decisions the owner must make",
-      "before": "Quotes awaiting approval sit in a manager's inbox until someone remembers.",
-      "after": "Every open approval appears under 'What we need from you' with options and a date.",
-      "how": "Pulled from work orders marked as awaiting approval and from each owner's limit."
-    },
-    {
-      "name": "Answering owner questions from the same data",
-      "before": "A manager reopens the ledger to answer each follow-up.",
-      "after": "A reply is drafted from that owner's exports, citing the line it relies on, for the manager to check and send.",
-      "how": "Same Project, same data. If the export does not contain the answer, the draft says so."
-    },
-    {
-      "name": "Batching reports for manager review",
-      "before": "Reports are written one at a time, or not at all.",
-      "after": "A manager reviews drafts in one sitting, sorted so reports with decisions or large variances come first.",
-      "how": "Drafts are produced per owner and queued. Nothing is sent until each is approved."
-    }
-  ],
-  "worked_example": {
-    "title": "One owner, four doors: the March report",
-    "body": "Take, for example, an owner with a fourplex, managed by a company with 600 doors.\n\n**The inputs.** March's owner statement export and the work order export for the building.\n\n**The draft.**\n\n*What changed.* \"Net to you was lower than February. Two things explain it: unit 3 was vacant for the full month, and a roof repair.\"\n\n*Why.* \"The resident in unit 3 moved out on 28 February as notified. The roofer replaced lifted flashing after a leak report from unit 4; this was within your approval limit.\"\n\n*What is coming.* \"Unit 3 has been listed for twelve days with nine inquiries and four showings. Unit 1's lease ends 30 June; we will send a renewal offer in April.\"\n\n*What we need from you.* \"The roofer advises the north slope is near the end of its life and has quoted replacement. Options: replace this summer, patch and review in the autumn, or get a second quote. Please reply by 15 April.\"\n\n**The check.** The manager confirms both figures against the statement, softens \"near the end of its life\" to the roofer's actual words, and approves.\n\nThe owner gets one page that answers the three emails he would otherwise have sent.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/property-management/owner-reports/",
+ "title": "Property Management Owner Reports, Drafted by Claude",
+ "meta_description": "Property management owner reports drafted from your exports: income, expenses, vacancies and maintenance in plain language, reviewed by a manager.",
+ "h1": "Owner reports that explain the month, not just list it",
+ "eyebrow": "Property management · Portfolio teams",
+ "lede": "Property management owner reports usually tell an owner what happened in numbers and leave them to work out why. The statement from your software stays as it is. On top goes a short narrative per owner: what changed, why, what is coming, and what they need to decide. Claude (Anthropic's AI assistant) drafts it from your exports and a manager approves it.",
+ "sections": [
+  {
+   "h2": "Where the hours go on owner reports",
+   "body": "The statement run takes an afternoon. The week after takes longer, because the emails start: why is my payout lower, what is this plumbing charge, is unit 3 still empty? Each answer means a manager opening the ledger and the work order history to explain something the statement already contained, in a form the owner could not read.\n\nAn owner who feels uninformed starts to wonder what the fee is for. A paragraph that anticipates the question is cheaper than the reply, and it is the part of reporting most companies skip because nobody has time to write 150 of them."
   },
-  "fit": {
-    "smb": "With under about fifty owners you can write these by hand using the outline above. Foundations makes sense once reporting week reliably costs you two or three days. Not for you if owners have never asked a follow-up question.",
-    "mid": "The core case: 100 to 1,000 owners, several managers, a fixed statement date. Start with one manager's portfolio. Not for you if the ledger is behind; narratives on wrong figures make things worse.",
-    "large": "Institutional reporting follows investor formats and asset management review. We would scope a pilot for one fund or region and quote it. Not a fit where reports are contractually templated to the line."
+  {
+   "h2": "The narrative layer: a template outline",
+   "body": "One page, four headings. Lift it.\n\n1. **What changed this month.** Net to owner against last month, and the two or three items that explain the difference.\n2. **Why.** Each unusual line in a sentence: the repair, what was found, the cost, whether it was within your approval limit.\n3. **What is coming.** Lease expiries within 90 days, planned work, known rate or tax changes, a vacancy's leasing status.\n4. **What we need from you.** Decisions, each with options, cost and a reply-by date. If there are none, say \"nothing needed\".\n\nSet the detail level per owner: *brief* (four sentences), *standard* (the page) or *detailed* (the page plus a unit-by-unit table from the export)."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We read last month's statements and the owner emails that followed. You supply both, plus the exports your software can produce."
-    },
-    {
-      "name": "Week 2: Template and levels",
-      "detail": "You approve the four-heading template and set a detail level per owner."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "Narratives are generated for last month for twenty owners and compared with what really happened."
-    },
-    {
-      "name": "Next statement run: Live",
-      "detail": "One manager's portfolio goes live with full review, then the rest."
-    },
-    {
-      "name": "Following month: Review",
-      "detail": "Review sessions check follow-up emails: did they fall, and what did the narratives miss?"
-    }
-  ],
-  "faq": [
-    {
-      "q": "Does this replace the statements our software produces?",
-      "a": "No. The statement remains the financial record and goes out unchanged. The narrative is a cover page that explains it. If the two ever disagree, the statement is right and the narrative is corrected."
-    },
-    {
-      "q": "How do we make sure the figures match the ledger?",
-      "a": "The narrative quotes figures from the same export that produced the statement, and the manager checks each number during review. We also set a rule that the draft may not add, subtract or estimate. Totals come from your system only."
-    },
-    {
-      "q": "Can each owner get a different level of detail?",
-      "a": "Yes. Each owner has a setting: brief, standard or detailed. An investor with forty doors may want unit-level tables; someone renting out a former home usually wants four sentences and the payout."
-    },
-    {
-      "q": "How long does a report run take for 150 owners?",
-      "a": "Drafting is quick; review is the real time. Allow a couple of minutes per ordinary report and longer for those with decisions. Split between two managers, that is typically a working morning. Time your first run and plan from that."
-    },
-    {
-      "q": "Who reviews before reports go out?",
-      "a": "The manager responsible for that owner's properties. They know what the export cannot show: that the roofer has not called back, or that the owner is selling. No narrative is sent on the strength of the draft alone."
-    }
-  ],
-  "cta": {
-    "heading": "One portfolio first, or every office?",
-    "body": "Get a free Time-Back Plan in 2 business days. Rolling out across teams? Say so in the form and we will set up a call."
+  {
+   "h2": "What stays with your people",
+   "body": "The figures come from your accounting system and are never recalculated in the narrative. A manager confirms that every number in the text matches the statement. Recommendations on rent, renewals and capital work are the manager's, in their own judgment. Bad news is delivered by a person who can take the call afterwards."
+  },
+  {
+   "h2": "Tenant data, fair housing wording and owner approvals",
+   "body": "Owner reports mention units and sometimes residents. Keep tenant personal details out of narratives: \"the resident in unit 2 gave notice\" is enough. Exports are loaded per owner so one owner's figures never appear in another's report. We use business-grade plans where data is not used for model training by default. Decisions that need owner approval under your management agreement are flagged, never assumed. Claude is our default model; we select others where your stack calls for it."
+  },
+  {
+   "h2": "What it costs",
+   "body": "Cost follows scope: door count, the number of offices, the workflows chosen and what your management software can export. For a management company that usually means Foundations, about 6 weeks, or Full Studio, about 10 weeks including a website. The free Time-Back Plan or a short call gets you a number, and nothing starts until you have agreed it. A rollout across offices is planned on a call and quoted.\n\nThe underlying method is described in [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/). Many teams follow this with [portfolio-wide resident communications](/industries/property-management/resident-communications/). See the [property management hub](/industries/property-management/) for the rest. Under about a hundred doors, start from [small business](/solutions/small-business/); institutional portfolios, from [enterprise](/solutions/enterprise/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Monthly narrative from statement and work order exports",
+   "before": "Owners receive a statement and a one-line email.",
+   "after": "Each owner receives the statement with a narrative page explaining the month in the four headings.",
+   "how": "Two exports per owner, the statement and the work order history, plus your style notes. Figures are quoted from the export, not computed."
+  },
+  {
+   "name": "Flagging decisions the owner must make",
+   "before": "Quotes awaiting approval sit in a manager's inbox until someone remembers.",
+   "after": "Every open approval appears under 'What we need from you' with options and a date.",
+   "how": "Pulled from work orders marked as awaiting approval and from each owner's limit."
+  },
+  {
+   "name": "Answering owner questions from the same data",
+   "before": "A manager reopens the ledger to answer each follow-up.",
+   "after": "A reply is drafted from that owner's exports, citing the line it relies on, for the manager to check and send.",
+   "how": "Same Project, same data. If the export does not contain the answer, the draft says so."
+  },
+  {
+   "name": "Batching reports for manager review",
+   "before": "Reports are written one at a time, or not at all.",
+   "after": "A manager reviews drafts in one sitting, sorted so reports with decisions or large variances come first.",
+   "how": "Drafts are produced per owner and queued. Nothing is sent until each is approved."
+  }
+ ],
+ "worked_example": {
+  "title": "One owner, four doors: the March report",
+  "body": "Take, for example, an owner with a fourplex, managed by a company with 600 doors.\n\n**The inputs.** March's owner statement export and the work order export for the building.\n\n**The draft.**\n\n*What changed.* \"Net to you was lower than February. Two things explain it: unit 3 was vacant for the full month, and a roof repair.\"\n\n*Why.* \"The resident in unit 3 moved out on 28 February as notified. The roofer replaced lifted flashing after a leak report from unit 4; this was within your approval limit.\"\n\n*What is coming.* \"Unit 3 has been listed for twelve days with nine inquiries and four showings. Unit 1's lease ends 30 June; we will send a renewal offer in April.\"\n\n*What we need from you.* \"The roofer advises the north slope is near the end of its life and has quoted replacement. Options: replace this summer, patch and review in the autumn, or get a second quote. Please reply by 15 April.\"\n\n**The check.** The manager confirms both figures against the statement, softens \"near the end of its life\" to the roofer's actual words, and approves.\n\nThe owner gets one page that answers the three emails he would otherwise have sent.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "With under about fifty owners you can write these by hand using the outline above. Foundations makes sense once reporting week reliably costs you two or three days. Not for you if owners have never asked a follow-up question.",
+  "mid": "The core case: 100 to 1,000 owners, several managers, a fixed statement date. Start with one manager's portfolio. Not for you if the ledger is behind; narratives on wrong figures make things worse.",
+  "large": "Institutional reporting follows investor formats and asset management review. We would scope a pilot for one fund or region and quote it. Not a fit where reports are contractually templated to the line."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We read last month's statements and the owner emails that followed. You supply both, plus the exports your software can produce."
+  },
+  {
+   "name": "Week 2: Template and levels",
+   "detail": "You approve the four-heading template and set a detail level per owner."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "Narratives are generated for last month for twenty owners and compared with what really happened."
+  },
+  {
+   "name": "Next statement run: Live",
+   "detail": "One manager's portfolio goes live with full review, then the rest."
+  },
+  {
+   "name": "Following month: Review",
+   "detail": "Review sessions check follow-up emails: did they fall, and what did the narratives miss?"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does this replace the statements our software produces?",
+   "a": "No. The statement remains the financial record and goes out unchanged. The narrative is a cover page that explains it. If the two ever disagree, the statement is right and the narrative is corrected."
+  },
+  {
+   "q": "How do we make sure the figures match the ledger?",
+   "a": "The narrative quotes figures from the same export that produced the statement, and the manager checks each number during review. We also set a rule that the draft may not add, subtract or estimate. Totals come from your system only."
+  },
+  {
+   "q": "Can each owner get a different level of detail?",
+   "a": "Yes. Each owner has a setting: brief, standard or detailed. An investor with forty doors may want unit-level tables; someone renting out a former home usually wants four sentences and the payout."
+  },
+  {
+   "q": "How long does a report run take for 150 owners?",
+   "a": "Drafting is quick; review is the real time. Allow a couple of minutes per ordinary report and longer for those with decisions. Split between two managers, that is typically a working morning. Time your first run and plan from that."
+  },
+  {
+   "q": "Who reviews before reports go out?",
+   "a": "The manager responsible for that owner's properties. They know what the export cannot show: that the roofer has not called back, or that the owner is selling. No narrative is sent on the strength of the draft alone."
+  }
+ ],
+ "cta": {
+  "heading": "One portfolio first, or every office?",
+  "body": "Get a free Time-Back Plan in 2 business days. Rolling out across teams? Say so in the form and we will set up a call."
+ }
 }

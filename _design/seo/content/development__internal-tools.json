@@ -1,114 +1,114 @@
 {
-  "slug": "/development/internal-tools/",
-  "title": "Internal Tool Development for Enterprise Teams",
-  "meta_description": "Internal tool development for teams inside large organisations: a small, well-designed tool for one process, scoped as a pilot with your IT group.",
-  "h1": "Internal tools for the team that central IT cannot get to this year",
-  "eyebrow": "Internal tools · Large organisations",
-  "lede": "Internal tool development inside a large organisation is rarely blocked by the build. It is blocked by the queue: central IT has a roadmap, and a tracker for one department is not on it. This page is for the department lead holding that request. It describes how to scope a small tool IT can approve quickly and later own or retire.",
-  "sections": [
-    {
-      "h2": "Do you need an internal tool at all? An honest test",
-      "body": "Ask four questions before raising anything with IT or with us.\n\n1. **Is there an approved platform that already does this?** Many organisations license low-code or workflow tools the department has never been shown. Ask.\n2. **Is the pain in the data or in the correspondence?** If the team's hours go on reading, summarising and replying, an AI assistant your organisation has sanctioned, drafting from your documents, may solve it with no new system. An [AI pilot](/solutions/ai-pilot-program/) tests that cheaply.\n3. **Will the process exist in two years?** If a platform migration will absorb it, build nothing, or build something disposable.\n4. **Does the spreadsheet create a risk someone senior would recognise?** Lost records, no audit trail, personal data in an uncontrolled file. That is your business case.\n\nA tool is justified when the answers are no, data, yes and yes."
-    },
-    {
-      "h2": "What we build, and what we leave out of a first version",
-      "body": "A pilot tool covers one process for one team: records, statuses, assignment, a history of changes and an export. It signs users in through your organisation's single sign-on and holds only the data fields security has agreed.\n\nDeliberately excluded from a pilot: write-back to systems of record, automated decisions, anything customer-facing, and a second team's variant of the process. Read-only feeds or scheduled files come first; deeper integration is a later, separately approved step. Where staff mostly need to find answers in existing documents, [internal knowledge search](/teams/it-knowledge/internal-knowledge-search/) may be the better project."
-    },
-    {
-      "h2": "Who you work with",
-      "body": "Adam and Dom scope the pilot and do the work. They have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A two-person studio suits a bounded departmental tool. It is the wrong choice for a programme that needs a standing team."
-    },
-    {
-      "h2": "What we need from you",
-      "body": "- A named sponsor in the department and a named contact in IT.\n- Your organisation's security questionnaire and hosting standards at the start, not the end.\n- A pilot group of five to fifteen users with time set aside.\n- A data classification for every field the tool will hold.\n- A decision in principle on who owns the tool after the pilot."
-    },
-    {
-      "h2": "How a pilot is scoped and quoted",
-      "body": "We publish no price for this work. A pilot is quoted from a short charter: the process, the user group, the data, the hosting and sign-on requirements, the review steps your organisation requires, the duration and the handover. Security review effort is part of the scope, because it is real work.\n\nThe charter also carries a stop rule: what result would lead you to retire the tool. Related services sit on the [development index](/development/), and mid-sized teams may find the general page on [custom web apps](/development/custom-web-app-development/) closer to their situation. To begin, [tell us the team and the process](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Scoping one process with the team and IT together",
-      "before": "The department writes requirements alone, and IT sees them for the first time as a finished request.",
-      "after": "One scoping session with both in the room, producing a charter each side has shaped.",
-      "how": "We run the session and draft the charter; your sponsor and IT contact sign it."
-    },
-    {
-      "name": "Security review and sign-on requirements up front",
-      "before": "A working tool reaches security review at the end and waits a quarter.",
-      "after": "Hosting, sign-on, data classification and logging agreed before a screen is designed.",
-      "how": "We complete your questionnaire early and design to your standards, not ours."
-    },
-    {
-      "name": "Build in short reviewed steps with a pilot group",
-      "before": "Users meet the tool on launch day.",
-      "after": "A pilot group using real builds on test data, then on agreed live data, with feedback logged.",
-      "how": "Short cycles with a demo each time; IT is invited."
-    },
-    {
-      "name": "Handover: documentation, ownership, retirement plan",
-      "before": "The pilot ends and the tool lingers with no owner.",
-      "after": "A handover pack: architecture notes, runbook, data dictionary, and a plan for adoption by IT, continued support or retirement.",
-      "how": "Written during the build, so it exists whichever way the decision goes."
-    }
-  ],
-  "worked_example": {
-    "title": "A claims team's tracker, scoped as a pilot",
-    "body": "As an example, take a 30-person claims team in an insurer of 4,000 staff.\n\n**Today.** Complex claims are tracked in a shared workbook with 2,600 rows. Handovers between adjusters happen by email, and nothing records who changed a status.\n\n**The charter.** One process: complex-claim tracking. Pilot group: twelve adjusters and two team leads. Data: claim reference, status, owner, next action and dates. No medical detail and no payment data; those stay in the claims system. Sign-in through the company's single sign-on, hosted where IT specifies.\n\n**IT's conditions, agreed in week one.** A completed security questionnaire, an access log, a named IT owner for the environment, and a data export on demand.\n\n**The pilot question.** Does a shared tracker with an audit trail reduce missed handovers enough to justify adopting it?\n\n**The handover plan.** Three written outcomes: IT adopts the tool; the department keeps it under a support agreement; or it is retired, with data exported to an approved location. The decision is made at a review meeting fixed in the charter.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/development/internal-tools/",
+ "title": "Internal Tool Development for Enterprise Teams",
+ "meta_description": "Internal tool development for teams inside large organizations: a small, well-designed tool for one process, scoped as a pilot with your IT group.",
+ "h1": "Internal tools for the team that central IT cannot get to this year",
+ "eyebrow": "Internal tools · Large organizations",
+ "lede": "Internal tool development inside a large organization is rarely blocked by the build. It is blocked by the queue: central IT has a roadmap, and a tracker for one department is not on it. This page is for the department lead holding that request. It describes how to scope a small tool IT can approve quickly and later own or retire.",
+ "sections": [
+  {
+   "h2": "Do you need an internal tool at all? An honest test",
+   "body": "Ask four questions before raising anything with IT or with us.\n\n1. **Is there an approved platform that already does this?** Many organizations license low-code or workflow tools the department has never been shown. Ask.\n2. **Is the pain in the data or in the correspondence?** If the team's hours go on reading, summarizing and replying, an AI assistant your organization has sanctioned, drafting from your documents, may solve it with no new system. An [AI pilot](/solutions/ai-pilot-program/) tests that cheaply.\n3. **Will the process exist in two years?** If a platform migration will absorb it, build nothing, or build something disposable.\n4. **Does the spreadsheet create a risk someone senior would recognize?** Lost records, no audit trail, personal data in an uncontrolled file. That is your business case.\n\nA tool is justified when the answers are no, data, yes and yes."
   },
-  "fit": {
-    "smb": "Not written for you. A small business has no IT queue to work around; a tidy spreadsheet or bought software is the better route.",
-    "mid": "A partial fit. If an IT manager or outside provider must approve new systems, the up-front review approach helps. Not for you if nobody will own the tool after launch.",
-    "large": "The intended reader: a department lead with a real process risk and an IT backlog. Always a scoped pilot with IT at the table and no published price. Not for you if IT has said no and you are hoping to go around them."
+  {
+   "h2": "What we build, and what we leave out of a first version",
+   "body": "A pilot tool covers one process for one team: records, statuses, assignment, a history of changes and an export. It signs users in through your organization's single sign-on and holds only the data fields security has agreed.\n\nDeliberately excluded from a pilot: write-back to systems of record, automated decisions, anything customer-facing, and a second team's variant of the process. Read-only feeds or scheduled files come first; deeper integration is a later, separately approved step. Where staff mostly need to find answers in existing documents, [internal knowledge search](/teams/it-knowledge/internal-knowledge-search/) may be the better project."
   },
-  "steps": [
-    {
-      "name": "Charter",
-      "detail": "A scoping session with the team and IT. Process, users, data, hosting and stop rule written down."
-    },
-    {
-      "name": "Approvals",
-      "detail": "Security questionnaire, data classification and sign-on agreed before design."
-    },
-    {
-      "name": "Design and pilot build",
-      "detail": "Short cycles with demos; the pilot group tests on agreed data."
-    },
-    {
-      "name": "Pilot run",
-      "detail": "The team uses the tool for the agreed period. Feedback and the pilot measure are recorded."
-    },
-    {
-      "name": "Review and handover",
-      "detail": "The adopt, support or retire decision, plus the handover pack."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How do you work with our central IT team?",
-      "a": "From the first meeting. IT helps write the charter, sets the hosting and sign-on requirements, is invited to every demo and has a vote at the final review. We would rather hear a constraint in week one than discover it in week ten. If IT prefers a platform they already run, we look at that first."
-    },
-    {
-      "q": "Who owns and hosts the tool?",
-      "a": "Your organisation. The tool runs in an environment IT specifies or approves, under accounts in your name, and the code and documentation are yours. Hosting is one of the first decisions in the charter, because it determines the security review and the build approach."
-    },
-    {
-      "q": "How is a pilot scoped and quoted?",
-      "a": "From the charter: one process, one user group, the agreed data, your hosting and review requirements, a fixed duration and the handover. We quote that document as a single scoped engagement. There is no price list for this work, and we do not estimate before the IT requirements are known."
-    },
-    {
-      "q": "What if IT wants to take it over, or retire it?",
-      "a": "Both outcomes are planned for. The handover pack is written during the build so IT can adopt the tool without relying on us, and the charter includes a retirement route with data exported to an approved location. A pilot that ends in a clear no is still a useful result."
-    },
-    {
-      "q": "Have you worked with large organisations?",
-      "a": "Adam and Dom have worked with large, well-known brands in agency and in-house roles; the names are in the brands row on this page. We do not publish client lists or project write-ups. What we can show you before you commit is a draft charter for your own process."
-    }
-  ],
-  "cta": {
-    "heading": "Tell us the team and the process",
-    "body": "Use the short form. Name the team, the spreadsheet it relies on, and your contact in IT if you have one. We reply with questions, then a scoped quote."
+  {
+   "h2": "Who you work with",
+   "body": "Adam and Dom scope the pilot and do the work. They have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A two-person studio suits a bounded departmental tool. It is the wrong choice for a program that needs a standing team."
+  },
+  {
+   "h2": "What we need from you",
+   "body": "- A named sponsor in the department and a named contact in IT.\n- Your organization's security questionnaire and hosting standards at the start, not the end.\n- A pilot group of five to fifteen users with time set aside.\n- A data classification for every field the tool will hold.\n- A decision in principle on who owns the tool after the pilot."
+  },
+  {
+   "h2": "How a pilot is scoped and quoted",
+   "body": "We publish no price for this work. A pilot is quoted from a short charter: the process, the user group, the data, the hosting and sign-on requirements, the review steps your organization requires, the duration and the handover. Security review effort is part of the scope, because it is real work.\n\nThe charter also carries a stop rule: what result would lead you to retire the tool. Related services sit on the [development index](/development/), and mid-sized teams may find the general page on [custom web apps](/development/custom-web-app-development/) closer to their situation. To begin, [tell us the team and the process](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Scoping one process with the team and IT together",
+   "before": "The department writes requirements alone, and IT sees them for the first time as a finished request.",
+   "after": "One scoping session with both in the room, producing a charter each side has shaped.",
+   "how": "We run the session and draft the charter; your sponsor and IT contact sign it."
+  },
+  {
+   "name": "Security review and sign-on requirements up front",
+   "before": "A working tool reaches security review at the end and waits a quarter.",
+   "after": "Hosting, sign-on, data classification and logging agreed before a screen is designed.",
+   "how": "We complete your questionnaire early and design to your standards, not ours."
+  },
+  {
+   "name": "Build in short reviewed steps with a pilot group",
+   "before": "Users meet the tool on launch day.",
+   "after": "A pilot group using real builds on test data, then on agreed live data, with feedback logged.",
+   "how": "Short cycles with a demo each time; IT is invited."
+  },
+  {
+   "name": "Handover: documentation, ownership, retirement plan",
+   "before": "The pilot ends and the tool lingers with no owner.",
+   "after": "A handover pack: architecture notes, runbook, data dictionary, and a plan for adoption by IT, continued support or retirement.",
+   "how": "Written during the build, so it exists whichever way the decision goes."
+  }
+ ],
+ "worked_example": {
+  "title": "A claims team's tracker, scoped as a pilot",
+  "body": "As an example, take a 30-person claims team in an insurer of 4,000 staff.\n\n**Today.** Complex claims are tracked in a shared workbook with 2,600 rows. Handovers between adjusters happen by email, and nothing records who changed a status.\n\n**The charter.** One process: complex-claim tracking. Pilot group: twelve adjusters and two team leads. Data: claim reference, status, owner, next action and dates. No medical detail and no payment data; those stay in the claims system. Sign-in through the company's single sign-on, hosted where IT specifies.\n\n**IT's conditions, agreed in week one.** A completed security questionnaire, an access log, a named IT owner for the environment, and a data export on demand.\n\n**The pilot question.** Does a shared tracker with an audit trail reduce missed handovers enough to justify adopting it?\n\n**The handover plan.** Three written outcomes: IT adopts the tool; the department keeps it under a support agreement; or it is retired, with data exported to an approved location. The decision is made at a review meeting fixed in the charter.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Not written for you. A small business has no IT queue to work around; a tidy spreadsheet or bought software is the better route.",
+  "mid": "A partial fit. If an IT manager or outside provider must approve new systems, the up-front review approach helps. Not for you if nobody will own the tool after launch.",
+  "large": "The intended reader: a department lead with a real process risk and an IT backlog. Always a scoped pilot with IT at the table and no published price. Not for you if IT has said no and you are hoping to go around them."
+ },
+ "steps": [
+  {
+   "name": "Charter",
+   "detail": "A scoping session with the team and IT. Process, users, data, hosting and stop rule written down."
+  },
+  {
+   "name": "Approvals",
+   "detail": "Security questionnaire, data classification and sign-on agreed before design."
+  },
+  {
+   "name": "Design and pilot build",
+   "detail": "Short cycles with demos; the pilot group tests on agreed data."
+  },
+  {
+   "name": "Pilot run",
+   "detail": "The team uses the tool for the agreed period. Feedback and the pilot measure are recorded."
+  },
+  {
+   "name": "Review and handover",
+   "detail": "The adopt, support or retire decision, plus the handover pack."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do you work with our central IT team?",
+   "a": "From the first meeting. IT helps write the charter, sets the hosting and sign-on requirements, is invited to every demo and has a vote at the final review. We would rather hear a constraint in week one than discover it in week ten. If IT prefers a platform they already run, we look at that first."
+  },
+  {
+   "q": "Who owns and hosts the tool?",
+   "a": "Your organization. The tool runs in an environment IT specifies or approves, under accounts in your name, and the code and documentation are yours. Hosting is one of the first decisions in the charter, because it determines the security review and the build approach."
+  },
+  {
+   "q": "How is a pilot scoped and quoted?",
+   "a": "From the charter: one process, one user group, the agreed data, your hosting and review requirements, a fixed duration and the handover. We quote that document as a single scoped engagement. There is no price list for this work, and we do not estimate before the IT requirements are known."
+  },
+  {
+   "q": "What if IT wants to take it over, or retire it?",
+   "a": "Both outcomes are planned for. The handover pack is written during the build so IT can adopt the tool without relying on us, and the charter includes a retirement route with data exported to an approved location. A pilot that ends in a clear no is still a useful result."
+  },
+  {
+   "q": "Have you worked with large organizations?",
+   "a": "Adam and Dom have worked with large, well-known brands in agency and in-house roles; the names are in the brands row on this page. We do not publish client lists or project write-ups. What we can show you before you commit is a draft charter for your own process."
+  }
+ ],
+ "cta": {
+  "heading": "Tell us the team and the process",
+  "body": "Use the short form. Name the team, the spreadsheet it relies on, and your contact in IT if you have one. We reply with questions, then a scoped quote."
+ }
 }

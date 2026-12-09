@@ -1,114 +1,114 @@
 {
-  "slug": "/platforms/grok-implementation/",
-  "title": "Grok Implementation for Business Teams | Relative",
-  "meta_description": "Grok implementation for business teams that want it: where Grok (from xAI) fits, where we would pair it with another model, and how a pilot runs.",
-  "h1": "Implementing Grok for a business team, with a second opinion included",
-  "eyebrow": "Grok · Business teams",
-  "lede": "Grok implementation requests tend to arrive the same way: someone senior has asked for Grok (from xAI) by name, and a team lead has to find out whether it earns a place. We run that as a four-week pilot beside the assistant you already use, and finish with a plain recommendation: adopt, pair or pass.",
-  "sections": [
-    {
-      "h2": "If your organisation has asked for Grok",
-      "body": "A named request from leadership is a good reason to test. It is not yet a reason to buy, and it is not a reason to dismiss. We implement Grok for teams that want it, and we do it the way we would introduce any new tool: on a few real jobs, with rules, for a fixed period.\n\nYou should know our bias. Relative is an independent studio and Claude-first: Claude (Anthropic's AI assistant) is our default. That is exactly why the pilot is run side by side and scored by your staff, not by us."
-    },
-    {
-      "h2": "How we decide what belongs on which model",
-      "body": "For each job, in this order:\n\n1. **Data.** Is this information allowed on the tool, under the vendor's written terms and your own policy?\n2. **Results.** Which tool does your team prefer on its own test tasks?\n3. **Place.** Where do the people doing this job already work?\n4. **Cost** at your real volume.\n5. **Upkeep.** Who will own the setup in a year?\n\nThe answer is usually one default plus a named exception or two. The full reasoning is in our [multi-model strategy](/platforms/multi-model-ai-strategy/)."
-    },
-    {
-      "h2": "A four-week pilot: use cases, test tasks, review",
-      "body": "- **Week 1.** Shortlist three use cases. For each, write five test tasks from real work with sensitive detail removed. Agree the scoring.\n- **Weeks 2 and 3.** Run every task on both tools with identical instructions. The person who does the job scores each output from 0 to 2 on four lines: accurate, usable, followed instructions, honest about gaps. Hide which tool produced which where practical.\n- **Week 4.** Tally, discuss and write the memo.\n\nFifteen tasks is a small sample. It is enough to settle whether a larger commitment is worth considering, which is the only question a first pilot should answer."
-    },
-    {
-      "h2": "Guardrails and data questions to put to xAI",
-      "body": "Put these to xAI and get the answers in writing:\n\n- Is business content used to train models? Can that be switched off, and on which plans?\n- How long is content retained, and how is it deleted?\n- Where is it processed?\n- What admin controls exist for sign-in, seats and removing leavers?\n- Do answers draw on public or social sources, and can that be controlled?\n- Which terms cover business use, and what notice is given of an incident?\n\nUntil those answers arrive, the pilot uses non-sensitive material only. Your usual review points still apply, as set out in [AI governance and guardrails](/solutions/ai-governance-guardrails/)."
-    },
-    {
-      "h2": "What we do not claim to know",
-      "body": "This page makes no claims about Grok's plans, features, limits or prices. The product changes quickly, and we could not verify details to the standard a published page needs. Anything you read elsewhere should be checked with xAI on the day.\n\nOur deepest day-to-day experience is with Claude. What we bring to a Grok pilot is method: a fair test, guardrails and a written recommendation. That is a narrow promise, and a true one."
-    },
-    {
-      "h2": "How a scoped engagement is priced",
-      "body": "A pilot like this has no standard package. We quote after a short conversation about the team, the three use cases and who will score.\n\nIf the memo says \"adopt\" or \"pair\", the rollout that follows is quoted separately. If you are testing because tools have multiplied, read [consolidating AI tools](/platforms/consolidating-ai-tools/). Everything else we implement is on the [platforms index](/platforms/). To begin, [use the short form](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Shortlisting use cases",
-      "before": "\"Try Grok\" is the whole brief, so everyone tries something different.",
-      "after": "Three use cases and fifteen written test tasks, agreed by the team lead.",
-      "how": "One working session with the team, using tasks from the last month."
-    },
-    {
-      "name": "A side-by-side pilot",
-      "before": "Opinions form from a handful of casual prompts.",
-      "after": "Every task is run on both tools and scored on the same four lines by the person who does the job.",
-      "how": "A shared scoring sheet, identical instructions and blind scoring where it is practical."
-    },
-    {
-      "name": "Data rules and review points",
-      "before": "Staff are unsure what they may paste into a new tool.",
-      "after": "A half-page rule for the pilot: non-sensitive material only until the vendor's written answers are in.",
-      "how": "Written with your IT or compliance contact before week 1."
-    },
-    {
-      "name": "A recommendation memo",
-      "before": "The pilot ends and the decision drifts.",
-      "after": "Two pages: adopt, pair or pass, with the scores, the open questions and the next step.",
-      "how": "Drafted by us, corrected by the team lead and delivered to whoever asked for the pilot."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: a communications team asked to pilot Grok",
-    "note": "Illustrative example, not a client result.",
-    "body": "Say a 14-person communications team is told by a director to try Grok. The team already uses another assistant daily.\n\n**Week 1.** Three use cases are chosen: first drafts of press statements, summaries of long reports for internal briefings, and rewriting technical notes in plain language. Five tasks each, drawn from last month's published work.\n\n**Weeks 2 and 3.** Four team members run the tasks on both tools. Outputs go into a sheet with the tool name hidden, then are scored.\n\n**Week 4.** Suppose the scores are close on summaries, the existing assistant leads on statements, and Grok is preferred for plain-language rewrites. Two of xAI's written answers on data are still outstanding.\n\n**The memo.** \"Pair, conditionally\": keep the current assistant as the default, add Grok for plain-language rewriting by three named people, non-sensitive material only, and review in three months once the data answers are in. The director gets a decision with evidence behind it."
+ "slug": "/platforms/grok-implementation/",
+ "title": "Grok Implementation for Business Teams | Relative",
+ "meta_description": "Grok implementation for business teams that want it: where Grok (from xAI) fits, where we would pair it with another model, and how a pilot runs.",
+ "h1": "Implementing Grok for a business team, with a second opinion included",
+ "eyebrow": "Grok · Business teams",
+ "lede": "Grok implementation requests tend to arrive the same way: someone senior has asked for Grok (from xAI) by name, and a team lead has to find out whether it earns a place. We run that as a four-week pilot beside the assistant you already use, and finish with a plain recommendation: adopt, pair or pass.",
+ "sections": [
+  {
+   "h2": "If your organization has asked for Grok",
+   "body": "A named request from leadership is a good reason to test. It is not yet a reason to buy, and it is not a reason to dismiss. We implement Grok for teams that want it, and we do it the way we would introduce any new tool: on a few real jobs, with rules, for a fixed period.\n\nYou should know our bias. Relative is an independent studio and Claude-first: Claude (Anthropic's AI assistant) is our default. That is exactly why the pilot is run side by side and scored by your staff, not by us."
   },
-  "fit": {
-    "smb": "Probably not. A small office should pick one assistant and set it up well. Not for you unless Grok is the one you have already chosen.",
-    "mid": "Written for you: a team that has been asked to evaluate and wants a fair answer in a month. Not for you if the decision is already made and only a signature is wanted.",
-    "large": "The same pilot works inside one department, with a formal data review ahead of it. It is scoped separately: see [enterprise teams](/solutions/enterprise/)."
+  {
+   "h2": "How we decide what belongs on which model",
+   "body": "For each job, in this order:\n\n1. **Data.** Is this information allowed on the tool, under the vendor's written terms and your own policy?\n2. **Results.** Which tool does your team prefer on its own test tasks?\n3. **Place.** Where do the people doing this job already work?\n4. **Cost** at your real volume.\n5. **Upkeep.** Who will own the setup in a year?\n\nThe answer is usually one default plus a named exception or two. The full reasoning is in our [multi-model strategy](/platforms/multi-model-ai-strategy/)."
   },
-  "steps": [
-    {
-      "name": "Before week 1: questions out",
-      "detail": "The data questions go to xAI. You supply a team lead and an IT or compliance contact."
-    },
-    {
-      "name": "Week 1: shortlist",
-      "detail": "Three use cases, fifteen tasks, the scoring sheet."
-    },
-    {
-      "name": "Weeks 2 to 3: run",
-      "detail": "Both tools, the same tasks, scored by your staff."
-    },
-    {
-      "name": "Week 4: memo",
-      "detail": "Adopt, pair or pass, in two pages."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Do you implement Grok, or only Claude?",
-      "a": "We implement Grok for teams that want it, starting with a pilot. Our default is Claude, and it is the tool we have the most hours in. If the pilot shows Grok suits a job, we set it up for that job."
-    },
-    {
-      "q": "What is Grok best used for in a business?",
-      "a": "We will not answer that in general on a web page, because we cannot verify it for your work and the product keeps changing. The pilot answers it for three of your own jobs in four weeks."
-    },
-    {
-      "q": "What should we ask xAI before a pilot?",
-      "a": "The six questions on this page: training use, retention and deletion, processing location, admin controls, public sources and business terms. Ask for written answers, and keep sensitive material out until you have them."
-    },
-    {
-      "q": "Can Grok run alongside the assistant we already have?",
-      "a": "Yes, if each has a stated job and staff are told which is which. The memo's \"pair\" outcome means exactly that: one default, one named exception, a short list of people, and a date to review."
-    },
-    {
-      "q": "How long does a pilot take?",
-      "a": "Four weeks from the first session to the memo, assuming the team can give about two hours a week each. Written answers from a vendor can take longer. The pilot proceeds on non-sensitive material meanwhile."
-    }
-  ],
-  "cta": {
-    "heading": "Get a free Time-Back Plan, or talk to us about a Grok pilot",
-    "body": "Use the same short form. Tell us who asked for Grok, which team would test it and what they use today."
+  {
+   "h2": "A four-week pilot: use cases, test tasks, review",
+   "body": "- **Week 1.** Shortlist three use cases. For each, write five test tasks from real work with sensitive detail removed. Agree the scoring.\n- **Weeks 2 and 3.** Run every task on both tools with identical instructions. The person who does the job scores each output from 0 to 2 on four lines: accurate, usable, followed instructions, honest about gaps. Hide which tool produced which where practical.\n- **Week 4.** Tally, discuss and write the memo.\n\nFifteen tasks is a small sample. It is enough to settle whether a larger commitment is worth considering, which is the only question a first pilot should answer."
+  },
+  {
+   "h2": "Guardrails and data questions to put to xAI",
+   "body": "Put these to xAI and get the answers in writing:\n\n- Is business content used to train models? Can that be switched off, and on which plans?\n- How long is content retained, and how is it deleted?\n- Where is it processed?\n- What admin controls exist for sign-in, seats and removing leavers?\n- Do answers draw on public or social sources, and can that be controlled?\n- Which terms cover business use, and what notice is given of an incident?\n\nUntil those answers arrive, the pilot uses non-sensitive material only. Your usual review points still apply, as set out in [AI governance and guardrails](/solutions/ai-governance-guardrails/)."
+  },
+  {
+   "h2": "What we do not claim to know",
+   "body": "This page makes no claims about Grok's plans, features, limits or prices. The product changes quickly, and we could not verify details to the standard a published page needs. Anything you read elsewhere should be checked with xAI on the day.\n\nOur deepest day-to-day experience is with Claude. What we bring to a Grok pilot is method: a fair test, guardrails and a written recommendation. That is a narrow promise, and a true one."
+  },
+  {
+   "h2": "How a scoped engagement is priced",
+   "body": "A pilot like this has no standard package. We quote after a short conversation about the team, the three use cases and who will score.\n\nIf the memo says \"adopt\" or \"pair\", the rollout that follows is quoted separately. If you are testing because tools have multiplied, read [consolidating AI tools](/platforms/consolidating-ai-tools/). Everything else we implement is on the [platforms index](/platforms/). To begin, [use the short form](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Shortlisting use cases",
+   "before": "\"Try Grok\" is the whole brief, so everyone tries something different.",
+   "after": "Three use cases and fifteen written test tasks, agreed by the team lead.",
+   "how": "One working session with the team, using tasks from the last month."
+  },
+  {
+   "name": "A side-by-side pilot",
+   "before": "Opinions form from a handful of casual prompts.",
+   "after": "Every task is run on both tools and scored on the same four lines by the person who does the job.",
+   "how": "A shared scoring sheet, identical instructions and blind scoring where it is practical."
+  },
+  {
+   "name": "Data rules and review points",
+   "before": "Staff are unsure what they may paste into a new tool.",
+   "after": "A half-page rule for the pilot: non-sensitive material only until the vendor's written answers are in.",
+   "how": "Written with your IT or compliance contact before week 1."
+  },
+  {
+   "name": "A recommendation memo",
+   "before": "The pilot ends and the decision drifts.",
+   "after": "Two pages: adopt, pair or pass, with the scores, the open questions and the next step.",
+   "how": "Drafted by us, corrected by the team lead and delivered to whoever asked for the pilot."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: a communications team asked to pilot Grok",
+  "note": "Illustrative example, not a client result.",
+  "body": "Say a 14-person communications team is told by a director to try Grok. The team already uses another assistant daily.\n\n**Week 1.** Three use cases are chosen: first drafts of press statements, summaries of long reports for internal briefings, and rewriting technical notes in plain language. Five tasks each, drawn from last month's published work.\n\n**Weeks 2 and 3.** Four team members run the tasks on both tools. Outputs go into a sheet with the tool name hidden, then are scored.\n\n**Week 4.** Suppose the scores are close on summaries, the existing assistant leads on statements, and Grok is preferred for plain-language rewrites. Two of xAI's written answers on data are still outstanding.\n\n**The memo.** \"Pair, conditionally\": keep the current assistant as the default, add Grok for plain-language rewriting by three named people, non-sensitive material only, and review in three months once the data answers are in. The director gets a decision with evidence behind it."
+ },
+ "fit": {
+  "smb": "Probably not. A small office should pick one assistant and set it up well. Not for you unless Grok is the one you have already chosen.",
+  "mid": "Written for you: a team that has been asked to evaluate and wants a fair answer in a month. Not for you if the decision is already made and only a signature is wanted.",
+  "large": "The same pilot works inside one department, with a formal data review ahead of it. It is scoped separately: see [enterprise teams](/solutions/enterprise/)."
+ },
+ "steps": [
+  {
+   "name": "Before week 1: questions out",
+   "detail": "The data questions go to xAI. You supply a team lead and an IT or compliance contact."
+  },
+  {
+   "name": "Week 1: shortlist",
+   "detail": "Three use cases, fifteen tasks, the scoring sheet."
+  },
+  {
+   "name": "Weeks 2 to 3: run",
+   "detail": "Both tools, the same tasks, scored by your staff."
+  },
+  {
+   "name": "Week 4: memo",
+   "detail": "Adopt, pair or pass, in two pages."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do you implement Grok, or only Claude?",
+   "a": "We implement Grok for teams that want it, starting with a pilot. Our default is Claude, and it is the tool we have the most hours in. If the pilot shows Grok suits a job, we set it up for that job."
+  },
+  {
+   "q": "What is Grok best used for in a business?",
+   "a": "We will not answer that in general on a web page, because we cannot verify it for your work and the product keeps changing. The pilot answers it for three of your own jobs in four weeks."
+  },
+  {
+   "q": "What should we ask xAI before a pilot?",
+   "a": "The six questions on this page: training use, retention and deletion, processing location, admin controls, public sources and business terms. Ask for written answers, and keep sensitive material out until you have them."
+  },
+  {
+   "q": "Can Grok run alongside the assistant we already have?",
+   "a": "Yes, if each has a stated job and staff are told which is which. The memo's \"pair\" outcome means exactly that: one default, one named exception, a short list of people, and a date to review."
+  },
+  {
+   "q": "How long does a pilot take?",
+   "a": "Four weeks from the first session to the memo, assuming the team can give about two hours a week each. Written answers from a vendor can take longer. The pilot proceeds on non-sensitive material meanwhile."
+  }
+ ],
+ "cta": {
+  "heading": "Get a free Time-Back Plan, or talk to us about a Grok pilot",
+  "body": "Use the same short form. Tell us who asked for Grok, which team would test it and what they use today."
+ }
 }

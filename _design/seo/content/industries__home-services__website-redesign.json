@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/home-services/website-redesign/",
-  "title": "Website Redesign for Contractors | Relative",
-  "meta_description": "Website redesign for contractors: clear service pages, a quote request form that asks the right questions, and leads summarised in your inbox.",
-  "h1": "A contractor website that hands you a job-ready lead",
-  "eyebrow": "Home services · Website",
-  "lede": "A website redesign for contractors should be built around the quote request, because that is why a homeowner is on the page. Ask for job type, photos, address and timing up front, and your first reply can be an estimate window, not a list of questions. Claude (Anthropic's AI assistant) summarises each request and drafts that reply for you to send.",
-  "sections": [
-    {
-      "h2": "Where the hours go on a contractor's website",
-      "body": "A typical trades site has a phone number, a gallery and a form that asks for name, email and \"message\". The lead you get reads \"Need electrician, call me\". You ring back between jobs, miss them, they ring back, miss you. Two days later you learn it is a panel upgrade you could have ranged from three photos.\n\nThe site is not short of visitors. It is short of questions. Every field you leave off the form becomes a phone call later."
-    },
-    {
-      "h2": "The quote request form, field by field",
-      "body": "Copy this. It takes a homeowner about two minutes.\n\n- **What do you need?** A short pick list of your real job types, plus \"something else\".\n- **Tell us what is happening.** One box, with a prompt: what, where in the house, since when.\n- **Photos.** Up to five, with a hint per job type. For electrical: the panel with the door open, the label, the meter. For a water heater: the whole unit, the data plate, the pipework on top.\n- **Address.** So you can check area and travel.\n- **How soon?** Emergency, this week, this month, planning ahead.\n- **Own or rent?** Renters need the owner's permission for most work.\n- **Best way to reach you, and when.**\n\nBeside the form, show a plain line: your service area, your hours, and what to do in an emergency. That line turns away more wrong-fit leads than any filter."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "The estimate itself, and the decision to visit before quoting. Photos help you range a job; they do not replace looking. You approve every reply. You also approve every claim the site makes about licences, insurance and warranties, since those are yours to stand behind."
-    },
-    {
-      "h2": "Customer details, pricing rules and who approves what",
-      "body": "The form collects contact details, an address and photos of someone's home. They go to you, and to a business-grade AI plan where data is not used for model training by default, for the summary and draft. The site publishes prices only where you choose to: a diagnostic fee, a starting-from figure, or none. Past-job photos go up only with the customer's permission. We default to Claude for summaries and drafts and will use another model if it suits your set-up better."
-    },
-    {
-      "h2": "What it costs",
-      "body": "We quote each engagement. What moves the number for a trades business is crew and office size, the state of your price book, the workflows you want and whether a new website is included. Typical shapes are Foundations (about 6 weeks) and Full Studio (about 10 weeks, with a website redesign), and the quote is settled before we begin. The site is part of Full Studio, which includes the redesign, 5 workflows including the form and lead summary, training, 8 review sessions and 60 days of support.\n\nThe approach is explained more fully in [website redesign with AI workflows](/solutions/website-redesign-with-ai-workflows/). After the lead arrives, [estimates and quotes](/industries/home-services/estimates-and-quotes/) picks up. The [home services hub](/industries/home-services/) has the rest of our pages for trades. Multi-location companies: [mid-sized companies](/solutions/mid-sized-companies/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Service pages by job type and area",
-      "before": "One 'Services' page lists twenty things in a paragraph.",
-      "after": "A page per main job type: what it involves, what affects the price, how long it takes, what you need from the homeowner.",
-      "how": "Drafted from your answers to the questions customers ask on the phone. You correct anything that is not how you work."
-    },
-    {
-      "name": "A quote request form with photo upload",
-      "before": "A message box and a hope.",
-      "after": "Structured requests with photos, arriving complete.",
-      "how": "Fields match your job types; photo hints change with the job selected."
-    },
-    {
-      "name": "Lead summaries and drafted replies",
-      "before": "You read the raw form on site and mean to reply later.",
-      "after": "A one-paragraph summary and a reply offering an estimate window or a visit, ready on your phone.",
-      "how": "The form feeds the same list as your other [lead sources](/industries/home-services/missed-calls-and-lead-follow-up/)."
-    },
-    {
-      "name": "Review and past-job content kept current",
-      "before": "The gallery was last updated three years ago.",
-      "after": "Each month, two or three finished jobs become short write-ups with photos, drafted for your approval.",
-      "how": "From job notes and photos you choose. Nothing is published without your yes and the customer's."
-    }
-  ],
-  "worked_example": {
-    "title": "A panel upgrade request with photos",
-    "body": "Suppose, for example, a homeowner finds a two-electrician business on a Sunday evening.\n\n**The request.** Job type: panel or service upgrade. Description: \"Adding a heat pump and a car charger, electrician friend says the panel is full.\" Four photos: the open panel, its label, the meter outside, the wall beside the panel. Address given. Timing: this month. Owner.\n\n**The summary, on the owner's phone.** \"Panel upgrade request, inside service area. Existing panel appears to be 100 amp per the label photo, no spare spaces visible. Meter is outdoors on the same wall. Wants capacity for a heat pump and vehicle charger. Timing: this month. Photos are clear. Not shown: the service entrance from the street.\"\n\n**The drafted reply.** Thanks, and yes, this is work we do. Based on the photos, a job like this usually needs a short site visit before a firm price, because the utility connection and permit affect it. Two visit times offered this week. One request: a photo of where the power line reaches the house.\n\n**The check.** The owner reads it over coffee on Monday. He knows that street has overhead service, adds a sentence saying so, and sends.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/home-services/website-redesign/",
+ "title": "Website Redesign for Contractors | Relative",
+ "meta_description": "Website redesign for contractors: clear service pages, a quote request form that asks the right questions, and leads summarized in your inbox.",
+ "h1": "A contractor website that hands you a job-ready lead",
+ "eyebrow": "Home services · Website",
+ "lede": "A website redesign for contractors should be built around the quote request, because that is why a homeowner is on the page. Ask for job type, photos, address and timing up front, and your first reply can be an estimate window, not a list of questions. Claude (Anthropic's AI assistant) summarizes each request and drafts that reply for you to send.",
+ "sections": [
+  {
+   "h2": "Where the hours go on a contractor's website",
+   "body": "A typical trades site has a phone number, a gallery and a form that asks for name, email and \"message\". The lead you get reads \"Need electrician, call me\". You ring back between jobs, miss them, they ring back, miss you. Two days later you learn it is a panel upgrade you could have ranged from three photos.\n\nThe site is not short of visitors. It is short of questions. Every field you leave off the form becomes a phone call later."
   },
-  "fit": {
-    "smb": "The intended reader: an owner-led trades business whose site is five years old or was built by a directory. Full Studio covers it. Not for you if you are booked solid from referrals and do not want more inquiries.",
-    "mid": "With several branches, the form needs routing by postcode and trade, and service pages per location you really serve. Start with one brand on Full Studio. Not for you if a franchisor controls the site.",
-    "large": "A national brand's website belongs to a marketing team and agency. The quote-request form and its routing would be a scoped pilot with its own quote. Not a fit for a full brand platform rebuild under a package."
+  {
+   "h2": "The quote request form, field by field",
+   "body": "Copy this. It takes a homeowner about two minutes.\n\n- **What do you need?** A short pick list of your real job types, plus \"something else\".\n- **Tell us what is happening.** One box, with a prompt: what, where in the house, since when.\n- **Photos.** Up to five, with a hint per job type. For electrical: the panel with the door open, the label, the meter. For a water heater: the whole unit, the data plate, the pipework on top.\n- **Address.** So you can check area and travel.\n- **How soon?** Emergency, this week, this month, planning ahead.\n- **Own or rent?** Renters need the owner's permission for most work.\n- **Best way to reach you, and when.**\n\nBeside the form, show a plain line: your service area, your hours, and what to do in an emergency. That line turns away more wrong-fit leads than any filter."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We go through your last fifty leads and the questions you had to ask each one. You supply photos of real jobs and your service area."
-    },
-    {
-      "name": "Weeks 2 to 3: Plan",
-      "detail": "Page list, form fields and photo hints. You decide what prices, if any, to publish."
-    },
-    {
-      "name": "Weeks 4 to 7: Design and build",
-      "detail": "Design, copy and build. Two review rounds, sized to fit an evening each."
-    },
-    {
-      "name": "Week 8: Connect",
-      "detail": "The form is wired to the lead summary and reply drafts, and tested with dummy requests."
-    },
-    {
-      "name": "Weeks 9 to 10: Launch and review",
-      "detail": "Go live, then review sessions on the first real leads."
-    }
-  ],
-  "faq": [
-    {
-      "q": "What should a contractor website include?",
-      "a": "A page for each main job type, a clear service area, proof you are licensed and insured where that applies, real photos of your work, and a quote request form that asks enough to act on. Fast on a phone."
-    },
-    {
-      "q": "Can customers send photos with a quote request?",
-      "a": "Yes, straight from a phone camera, with a hint about what to photograph for the job they chose. Photos are what let you offer a price range without a first visit, for the jobs where that is sensible."
-    },
-    {
-      "q": "Will it show up for searches in my service area?",
-      "a": "We build it properly: clear pages per job type, your real service area stated, fast loading. We do not promise rankings. Your business listing and reviews matter as much as the site."
-    },
-    {
-      "q": "Can I update it myself?",
-      "a": "Yes for the things that change: hours, service area, notices, new job write-ups. We set it up so those are simple and show you in a session. Structural changes are what the Care Plan or a quick request covers."
-    },
-    {
-      "q": "What does the redesign cost and how long does it take?",
-      "a": "There is no list price. For a trades business the quote turns on crew and office size, the state of your price book, the workflows you want and whether a new website is included, and it is agreed up front with no surprise invoices. Ask for the free Time-Back Plan or a short call to get a number. That covers the site and five workflows, not the site alone. Your own time is about an hour a week plus two review evenings."
-    }
-  ],
-  "cta": {
-    "heading": "See your homepage, reimagined",
-    "body": "The free Time-Back Plan includes a homepage concept for your business and 10 ideas, the top 3 doable next week. Within 2 business days."
+  {
+   "h2": "What stays with your people",
+   "body": "The estimate itself, and the decision to visit before quoting. Photos help you range a job; they do not replace looking. You approve every reply. You also approve every claim the site makes about licenses, insurance and warranties, since those are yours to stand behind."
+  },
+  {
+   "h2": "Customer details, pricing rules and who approves what",
+   "body": "The form collects contact details, an address and photos of someone's home. They go to you, and to a business-grade AI plan where data is not used for model training by default, for the summary and draft. The site publishes prices only where you choose to: a diagnostic fee, a starting-from figure, or none. Past-job photos go up only with the customer's permission. We default to Claude for summaries and drafts and will use another model if it suits your set-up better."
+  },
+  {
+   "h2": "What it costs",
+   "body": "We quote each engagement. What moves the number for a trades business is crew and office size, the state of your price book, the workflows you want and whether a new website is included. Typical shapes are Foundations (about 6 weeks) and Full Studio (about 10 weeks, with a website redesign), and the quote is settled before we begin. The site is part of Full Studio, which includes the redesign, 5 workflows including the form and lead summary, training, 8 review sessions and 60 days of support.\n\nThe approach is explained more fully in [website redesign with AI workflows](/solutions/website-redesign-with-ai-workflows/). After the lead arrives, [estimates and quotes](/industries/home-services/estimates-and-quotes/) picks up. The [home services hub](/industries/home-services/) has the rest of our pages for trades. Multi-location companies: [mid-sized companies](/solutions/mid-sized-companies/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Service pages by job type and area",
+   "before": "One 'Services' page lists twenty things in a paragraph.",
+   "after": "A page per main job type: what it involves, what affects the price, how long it takes, what you need from the homeowner.",
+   "how": "Drafted from your answers to the questions customers ask on the phone. You correct anything that is not how you work."
+  },
+  {
+   "name": "A quote request form with photo upload",
+   "before": "A message box and a hope.",
+   "after": "Structured requests with photos, arriving complete.",
+   "how": "Fields match your job types; photo hints change with the job selected."
+  },
+  {
+   "name": "Lead summaries and drafted replies",
+   "before": "You read the raw form on site and mean to reply later.",
+   "after": "A one-paragraph summary and a reply offering an estimate window or a visit, ready on your phone.",
+   "how": "The form feeds the same list as your other [lead sources](/industries/home-services/missed-calls-and-lead-follow-up/)."
+  },
+  {
+   "name": "Review and past-job content kept current",
+   "before": "The gallery was last updated three years ago.",
+   "after": "Each month, two or three finished jobs become short write-ups with photos, drafted for your approval.",
+   "how": "From job notes and photos you choose. Nothing is published without your yes and the customer's."
+  }
+ ],
+ "worked_example": {
+  "title": "A panel upgrade request with photos",
+  "body": "Suppose, for example, a homeowner finds a two-electrician business on a Sunday evening.\n\n**The request.** Job type: panel or service upgrade. Description: \"Adding a heat pump and a car charger, electrician friend says the panel is full.\" Four photos: the open panel, its label, the meter outside, the wall beside the panel. Address given. Timing: this month. Owner.\n\n**The summary, on the owner's phone.** \"Panel upgrade request, inside service area. Existing panel appears to be 100 amp per the label photo, no spare spaces visible. Meter is outdoors on the same wall. Wants capacity for a heat pump and vehicle charger. Timing: this month. Photos are clear. Not shown: the service entrance from the street.\"\n\n**The drafted reply.** Thanks, and yes, this is work we do. Based on the photos, a job like this usually needs a short site visit before a firm price, because the utility connection and permit affect it. Two visit times offered this week. One request: a photo of where the power line reaches the house.\n\n**The check.** The owner reads it over coffee on Monday. He knows that street has overhead service, adds a sentence saying so, and sends.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "The intended reader: an owner-led trades business whose site is five years old or was built by a directory. Full Studio covers it. Not for you if you are booked solid from referrals and do not want more inquiries.",
+  "mid": "With several branches, the form needs routing by ZIP code and trade, and service pages per location you really serve. Start with one brand on Full Studio. Not for you if a franchisor controls the site.",
+  "large": "A national brand's website belongs to a marketing team and agency. The quote-request form and its routing would be a scoped pilot with its own quote. Not a fit for a full brand platform rebuild under a package."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We go through your last fifty leads and the questions you had to ask each one. You supply photos of real jobs and your service area."
+  },
+  {
+   "name": "Weeks 2 to 3: Plan",
+   "detail": "Page list, form fields and photo hints. You decide what prices, if any, to publish."
+  },
+  {
+   "name": "Weeks 4 to 7: Design and build",
+   "detail": "Design, copy and build. Two review rounds, sized to fit an evening each."
+  },
+  {
+   "name": "Week 8: Connect",
+   "detail": "The form is wired to the lead summary and reply drafts, and tested with dummy requests."
+  },
+  {
+   "name": "Weeks 9 to 10: Launch and review",
+   "detail": "Go live, then review sessions on the first real leads."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What should a contractor website include?",
+   "a": "A page for each main job type, a clear service area, proof you are licensed and insured where that applies, real photos of your work, and a quote request form that asks enough to act on. Fast on a phone."
+  },
+  {
+   "q": "Can customers send photos with a quote request?",
+   "a": "Yes, straight from a phone camera, with a hint about what to photograph for the job they chose. Photos are what let you offer a price range without a first visit, for the jobs where that is sensible."
+  },
+  {
+   "q": "Will it show up for searches in my service area?",
+   "a": "We build it properly: clear pages per job type, your real service area stated, fast loading. We do not promise rankings. Your business listing and reviews matter as much as the site."
+  },
+  {
+   "q": "Can I update it myself?",
+   "a": "Yes for the things that change: hours, service area, notices, new job write-ups. We set it up so those are simple and show you in a session. Structural changes are what the Care Plan or a quick request covers."
+  },
+  {
+   "q": "What does the redesign cost and how long does it take?",
+   "a": "There is no list price. For a trades business the quote turns on crew and office size, the state of your price book, the workflows you want and whether a new website is included, and it is agreed up front with no surprise invoices. Ask for the free Time-Back Plan or a short call to get a number. That covers the site and five workflows, not the site alone. Your own time is about an hour a week plus two review evenings."
+  }
+ ],
+ "cta": {
+  "heading": "See your homepage, reimagined",
+  "body": "The free Time-Back Plan includes a homepage concept for your business and 10 ideas, the top 3 doable next week. Within 2 business days."
+ }
 }

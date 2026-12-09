@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/property-management/resident-communications/",
-  "title": "Tenant Communication Automation for Property Teams",
-  "meta_description": "Tenant communication automation: notices, renewal offers, policy answers and delinquency letters drafted from your lease terms, then reviewed.",
-  "h1": "Tenant communications across a portfolio, in one consistent voice",
-  "eyebrow": "Property management · Portfolio teams",
-  "lede": "Tenant communication automation should be organised by legal weight, not by convenience. Routine notices are drafted and approved by staff. Renewal offers go through a manager. Delinquency and lease-violation letters come only from templates your counsel has approved, unaltered. Claude (Anthropic's AI assistant) drafts within those lanes, in one consistent voice across every property.",
-  "sections": [
-    {
-      "h2": "Where the hours go on resident communications",
-      "body": "A portfolio sends more writing than most managers realise: water shut-offs, inspection notices, parking reminders, renewal offers, late notices, policy answers, move-out instructions. Each property manager writes them slightly differently, usually from an old file.\n\nThe effort is one problem. Inconsistency is the bigger one. Two residents receiving different wording for the same situation is a complaint waiting to happen, and in housing a complaint can become a claim."
-    },
-    {
-      "h2": "Three tiers, by legal weight",
-      "body": "Sort every message type your company sends into one of these. The sorting itself is worth an afternoon.\n\n- **Tier 1: routine. Staff approve.** Maintenance scheduling, amenity closures, seasonal reminders, community updates. Drafted from a template library.\n- **Tier 2: commercial. A manager approves.** Renewal offers, rent increases, fee changes, lease-term answers. Drafted from the rent roll and the owner's instructions; the manager confirms figures and notice periods.\n- **Tier 3: legal. Counsel-approved templates only.** Late rent and pay-or-quit notices, lease violations, non-renewals, entry notices with statutory timing, anything about deposits. Claude fills names, dates and amounts into the approved form and changes no other word. A manager verifies every field and the service method.\n\nIf you are unsure which tier a message belongs in, it goes in the higher one."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Any decision to raise rent, decline to renew, start a legal process or waive a fee. Conversations about hardship and payment plans. Accommodation requests. Serving notices by the method your jurisdiction requires. The tiers decide who approves; they never remove the approval."
-    },
-    {
-      "h2": "Tenant data, fair housing wording and owner approvals",
-      "body": "Notice periods, required content and delivery rules vary by state and city, and getting them wrong can void a notice. Your counsel sets the templates; we do not give legal advice. The same template library applies to every resident, which supports fair housing consistency. Resident data sits on a business-grade plan where it is not used for model training by default; ledgers stay in your management software. Renewal terms follow each owner's written instruction. Claude is the default, with other models used where your systems make them a better fit."
-    },
-    {
-      "h2": "What it costs",
-      "body": "We quote each engagement. What moves the number for a management company is door count, the number of offices, the workflows chosen and what your management software can export. Typical shapes are Foundations (about 6 weeks) and Full Studio (about 10 weeks, with a website redesign), and the quote is settled before we begin. Several regions are planned on a call and quoted.\n\nThe drafting method is covered in [document drafting](/solutions/document-drafting/). Owners will ask about the renewals you send, which is where [owner reports](/industries/property-management/owner-reports/) come in. All related pages are on the [property management hub](/industries/property-management/). Smaller companies: see [small business](/solutions/small-business/). Institutional operators: see [enterprise](/solutions/enterprise/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Routine notices from a template library",
-      "before": "Each manager edits last year's notice and the tone varies by building.",
-      "after": "One library, one voice. A notice is drafted from the event details and approved by staff in a minute.",
-      "how": "Your best existing notices become the templates, with a short style guide."
-    },
-    {
-      "name": "Renewal offers from the rent roll",
-      "before": "Offers are typed one by one, close to the deadline.",
-      "after": "All offers for the period are drafted from the rent roll and owner instructions, then reviewed in a single sitting.",
-      "how": "A rent roll export plus a sheet of owner-approved terms. The manager checks each figure and date."
-    },
-    {
-      "name": "Policy answers from the lease and house rules",
-      "before": "Staff answer 'can I have a grill on the balcony' from memory.",
-      "after": "A drafted answer quotes the lease clause or house rule and gives its section.",
-      "how": "The lease form and rules for each community are reference documents. No clause, no answer: it goes to a manager."
-    },
-    {
-      "name": "Delinquency letters from approved templates only",
-      "before": "A manager adapts wording under pressure, and the notice may not hold up.",
-      "after": "The counsel-approved form is filled with name, unit, amount and dates. Nothing else changes.",
-      "how": "Templates are locked reference text. Instructions prohibit rewording, and the manager verifies every field."
-    }
-  ],
-  "worked_example": {
-    "title": "Renewal season: 60 leases in one sitting",
-    "body": "Suppose, for example, a regional manager at a 2,000-door company has sixty leases expiring in August.\n\n1. **The inputs, late April.** A rent roll export for the sixty units: resident, current rent, lease end. A sheet of owner instructions: proposed increase or hold, terms offered, any units not to renew.\n2. **The drafts.** Fifty-six renewal offers are drafted from the tier 2 template, each with current rent, new rent, the 12-month and month-to-month options and a reply-by date. Four units marked \"do not renew\" are held out. They are tier 3 and go to the counsel-approved form.\n3. **The exceptions list.** The draft run flags five offers for attention: three where the increase exceeds the percentage the manager set as a check, and two where the notice date falls close to the required period.\n4. **The review.** The manager works through all fifty-six in one sitting. She confirms figures against the rent roll, corrects one lease end date that was wrong in the export, and calls an owner about one large increase.\n5. **The send.** Offers go out by the company's usual method, each logged.\n\nRoutine maintenance messages for the same buildings are handled through [request triage](/industries/property-management/maintenance-request-triage/).",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/property-management/resident-communications/",
+ "title": "Tenant Communication Automation for Property Teams",
+ "meta_description": "Tenant communication automation: notices, renewal offers, policy answers and delinquency letters drafted from your lease terms, then reviewed.",
+ "h1": "Tenant communications across a portfolio, in one consistent voice",
+ "eyebrow": "Property management · Portfolio teams",
+ "lede": "Tenant communication automation should be organized by legal weight, not by convenience. Routine notices are drafted and approved by staff. Renewal offers go through a manager. Delinquency and lease-violation letters come only from templates your counsel has approved, unaltered. Claude (Anthropic's AI assistant) drafts within those lanes, in one consistent voice across every property.",
+ "sections": [
+  {
+   "h2": "Where the hours go on resident communications",
+   "body": "A portfolio sends more writing than most managers realize: water shut-offs, inspection notices, parking reminders, renewal offers, late notices, policy answers, move-out instructions. Each property manager writes them slightly differently, usually from an old file.\n\nThe effort is one problem. Inconsistency is the bigger one. Two residents receiving different wording for the same situation is a complaint waiting to happen, and in housing a complaint can become a claim."
   },
-  "fit": {
-    "smb": "Below about 150 doors, do the tier sort and build a template folder yourself; add drafting through Foundations when volume justifies it. Not for you if you send fewer than a dozen notices a month.",
-    "mid": "Built for 500 to 10,000 doors with several managers and a renewal calendar. Start one region. Not for you if counsel has not approved your legal notice templates; do that first.",
-    "large": "National operators have legal and compliance teams maintaining notices by jurisdiction. We would scope a pilot on tiers 1 and 2 for one region and quote it. Not a fit for replacing a compliance-managed notice system."
+  {
+   "h2": "Three tiers, by legal weight",
+   "body": "Sort every message type your company sends into one of these. The sorting itself is worth an afternoon.\n\n- **Tier 1: routine. Staff approve.** Maintenance scheduling, amenity closures, seasonal reminders, community updates. Drafted from a template library.\n- **Tier 2: commercial. A manager approves.** Renewal offers, rent increases, fee changes, lease-term answers. Drafted from the rent roll and the owner's instructions; the manager confirms figures and notice periods.\n- **Tier 3: legal. Counsel-approved templates only.** Late rent and pay-or-quit notices, lease violations, non-renewals, entry notices with statutory timing, anything about deposits. Claude fills names, dates and amounts into the approved form and changes no other word. A manager verifies every field and the service method.\n\nIf you are unsure which tier a message belongs in, it goes in the higher one."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen and sort",
-      "detail": "We collect every message type sent last quarter and sort them into tiers with your operations lead."
-    },
-    {
-      "name": "Week 2: Templates",
-      "detail": "Tier 1 and 2 templates are drafted. You send tier 3 forms to counsel for confirmation."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "The library, renewal drafting and policy answers are set up and tested on last quarter's cases."
-    },
-    {
-      "name": "Week 5: Train",
-      "detail": "Staff and managers learn their tier and its approval step."
-    },
-    {
-      "name": "Next renewal cycle: Review",
-      "detail": "Review sessions run through the first live batch."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Which notices are safe to draft with Claude?",
-      "a": "Tier 1 and tier 2: routine notices and renewal offers, with a person approving each. Tier 3 legal notices are filled, not drafted, from the form your counsel approved. 'Safe' always includes the review step. None go out unread."
-    },
-    {
-      "q": "How do we handle notices with legal requirements?",
-      "a": "Through counsel-approved templates and a manager's verification of amount, dates, notice period and service method. The tool does not know your local ordinance and must not be treated as if it does. Your attorney owns that wording."
-    },
-    {
-      "q": "Can it answer tenants directly?",
-      "a": "We do not set it up to. It drafts an answer quoting the lease or rules, and staff send it. Direct automated replies to residents are where tone, accommodation requests and legal exposure go wrong fastest."
-    },
-    {
-      "q": "How do we keep tone consistent across managers?",
-      "a": "One style guide and one template library, shared in a single Project that everyone drafts from. Managers can add a personal line. They cannot each keep a private set of notices. New templates go through one owner."
-    },
-    {
-      "q": "Does it handle more than one language?",
-      "a": "Claude can draft in many languages, and translated tier 1 notices are a practical use. Have a fluent person review them. For tier 3 notices, ask counsel which language version is legally operative before sending a translation."
-    }
-  ],
-  "cta": {
-    "heading": "Plan your tiers with us",
-    "body": "Request a free Time-Back Plan. If several regions are involved, say so in the form and we will set up a call."
+  {
+   "h2": "What stays with your people",
+   "body": "Any decision to raise rent, decline to renew, start a legal process or waive a fee. Conversations about hardship and payment plans. Accommodation requests. Serving notices by the method your jurisdiction requires. The tiers decide who approves; they never remove the approval."
+  },
+  {
+   "h2": "Tenant data, fair housing wording and owner approvals",
+   "body": "Notice periods, required content and delivery rules vary by state and city, and getting them wrong can void a notice. Your counsel sets the templates; we do not give legal advice. The same template library applies to every resident, which supports fair housing consistency. Resident data sits on a business-grade plan where it is not used for model training by default; ledgers stay in your management software. Renewal terms follow each owner's written instruction. Claude is the default, with other models used where your systems make them a better fit."
+  },
+  {
+   "h2": "What it costs",
+   "body": "We quote each engagement. What moves the number for a management company is door count, the number of offices, the workflows chosen and what your management software can export. Typical shapes are Foundations (about 6 weeks) and Full Studio (about 10 weeks, with a website redesign), and the quote is settled before we begin. Several regions are planned on a call and quoted.\n\nThe drafting method is covered in [document drafting](/solutions/document-drafting/). Owners will ask about the renewals you send, which is where [owner reports](/industries/property-management/owner-reports/) come in. All related pages are on the [property management hub](/industries/property-management/). Smaller companies: see [small business](/solutions/small-business/). Institutional operators: see [enterprise](/solutions/enterprise/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Routine notices from a template library",
+   "before": "Each manager edits last year's notice and the tone varies by building.",
+   "after": "One library, one voice. A notice is drafted from the event details and approved by staff in a minute.",
+   "how": "Your best existing notices become the templates, with a short style guide."
+  },
+  {
+   "name": "Renewal offers from the rent roll",
+   "before": "Offers are typed one by one, close to the deadline.",
+   "after": "All offers for the period are drafted from the rent roll and owner instructions, then reviewed in a single sitting.",
+   "how": "A rent roll export plus a sheet of owner-approved terms. The manager checks each figure and date."
+  },
+  {
+   "name": "Policy answers from the lease and house rules",
+   "before": "Staff answer 'can I have a grill on the balcony' from memory.",
+   "after": "A drafted answer quotes the lease clause or house rule and gives its section.",
+   "how": "The lease form and rules for each community are reference documents. No clause, no answer: it goes to a manager."
+  },
+  {
+   "name": "Delinquency letters from approved templates only",
+   "before": "A manager adapts wording under pressure, and the notice may not hold up.",
+   "after": "The counsel-approved form is filled with name, unit, amount and dates. Nothing else changes.",
+   "how": "Templates are locked reference text. Instructions prohibit rewording, and the manager verifies every field."
+  }
+ ],
+ "worked_example": {
+  "title": "Renewal season: 60 leases in one sitting",
+  "body": "Suppose, for example, a regional manager at a 2,000-door company has sixty leases expiring in August.\n\n1. **The inputs, late April.** A rent roll export for the sixty units: resident, current rent, lease end. A sheet of owner instructions: proposed increase or hold, terms offered, any units not to renew.\n2. **The drafts.** Fifty-six renewal offers are drafted from the tier 2 template, each with current rent, new rent, the 12-month and month-to-month options and a reply-by date. Four units marked \"do not renew\" are held out. They are tier 3 and go to the counsel-approved form.\n3. **The exceptions list.** The draft run flags five offers for attention: three where the increase exceeds the percentage the manager set as a check, and two where the notice date falls close to the required period.\n4. **The review.** The manager works through all fifty-six in one sitting. She confirms figures against the rent roll, corrects one lease end date that was wrong in the export, and calls an owner about one large increase.\n5. **The send.** Offers go out by the company's usual method, each logged.\n\nRoutine maintenance messages for the same buildings are handled through [request triage](/industries/property-management/maintenance-request-triage/).",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Below about 150 doors, do the tier sort and build a template folder yourself; add drafting through Foundations when volume justifies it. Not for you if you send fewer than a dozen notices a month.",
+  "mid": "Built for 500 to 10,000 doors with several managers and a renewal calendar. Start one region. Not for you if counsel has not approved your legal notice templates; do that first.",
+  "large": "National operators have legal and compliance teams maintaining notices by jurisdiction. We would scope a pilot on tiers 1 and 2 for one region and quote it. Not a fit for replacing a compliance-managed notice system."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen and sort",
+   "detail": "We collect every message type sent last quarter and sort them into tiers with your operations lead."
+  },
+  {
+   "name": "Week 2: Templates",
+   "detail": "Tier 1 and 2 templates are drafted. You send tier 3 forms to counsel for confirmation."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "The library, renewal drafting and policy answers are set up and tested on last quarter's cases."
+  },
+  {
+   "name": "Week 5: Train",
+   "detail": "Staff and managers learn their tier and its approval step."
+  },
+  {
+   "name": "Next renewal cycle: Review",
+   "detail": "Review sessions run through the first live batch."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which notices are safe to draft with Claude?",
+   "a": "Tier 1 and tier 2: routine notices and renewal offers, with a person approving each. Tier 3 legal notices are filled, not drafted, from the form your counsel approved. 'Safe' always includes the review step. None go out unread."
+  },
+  {
+   "q": "How do we handle notices with legal requirements?",
+   "a": "Through counsel-approved templates and a manager's verification of amount, dates, notice period and service method. The tool does not know your local ordinance and must not be treated as if it does. Your attorney owns that wording."
+  },
+  {
+   "q": "Can it answer tenants directly?",
+   "a": "We do not set it up to. It drafts an answer quoting the lease or rules, and staff send it. Direct automated replies to residents are where tone, accommodation requests and legal exposure go wrong fastest."
+  },
+  {
+   "q": "How do we keep tone consistent across managers?",
+   "a": "One style guide and one template library, shared in a single Project that everyone drafts from. Managers can add a personal line. They cannot each keep a private set of notices. New templates go through one owner."
+  },
+  {
+   "q": "Does it handle more than one language?",
+   "a": "Claude can draft in many languages, and translated tier 1 notices are a practical use. Have a fluent person review them. For tier 3 notices, ask counsel which language version is legally operative before sending a translation."
+  }
+ ],
+ "cta": {
+  "heading": "Plan your tiers with us",
+  "body": "Request a free Time-Back Plan. If several regions are involved, say so in the form and we will set up a call."
+ }
 }

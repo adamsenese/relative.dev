@@ -1,106 +1,106 @@
 {
-  "slug": "/solutions/ai-automation-agency/",
-  "title": "AI Automation Agency: Workflows People Actually Use",
-  "meta_description": "An AI automation agency that starts with your week: audit, Claude setup, workflows, training and reviews. Quotes agreed up front; pilots for large teams.",
-  "h1": "An AI automation agency that starts with your week, not with a tool",
-  "eyebrow": "AI automation agency · All sizes",
-  "lede": "An AI automation agency should leave you with fewer things on your plate, not a new tool to babysit. We start with where your week goes, then set up an AI assistant, by default Anthropic's Claude, to draft the repetitive parts while your people keep the decisions.",
-  "sections": [
-    {
-      "h2": "What an AI automation agency does, and what it does not",
-      "body": "Someone sits with your team, lists the tasks that repeat, and picks the few where a drafted first version saves real effort: sorting an inbox, turning notes into a quote, chasing a missing document, writing the Monday report. Then they set those up, train the people who use them, and come back to fix what does not hold.\n\nIt does not replace judgement or mend a process nobody has agreed on. A good [workflow audit](/solutions/ai-workflow-audit/) surfaces that first."
-    },
-    {
-      "h2": "Five questions to ask any AI automation agency",
-      "body": "Use these on us and on anyone else you speak to.\n\n1. **Who does the work?** Are the people on the sales call the people who build? With us it is Adam and Dom, both times.\n2. **What will my team do differently in week six?** A real answer names tasks and people. A vague one names platforms.\n3. **Where does a person review?** Every workflow needs a named checker before anything is sent or filed.\n4. **What do we own at the end?** You should keep the accounts, instructions, templates and documentation.\n5. **How do you choose the model?** The answer should mention the task, cost, your data policy and the tools you already pay for.\n\nOur guide to [what an AI consultant costs](/guides/ai-consultant-cost/) compares freelancers, studios and large consultancies."
-    },
-    {
-      "h2": "Guardrails: a person reviews before anything goes out",
-      "body": "The assistant drafts; people decide. Drafts land in a review queue or a draft email, never straight in a customer's inbox. Teams work on business-grade plans where your data is not used to train models by default. Sensitive records stay where they live.\n\nWe are Claude-first, not Claude-only. Claude is our default and the core of most builds, because in our experience it follows a team's written instructions dependably across long documents. Where another model suits the task, your data policy or the tools you already run, such as a company standardised on Microsoft 365 Copilot or ChatGPT Enterprise, we build with that instead."
-    },
-    {
-      "h2": "What it costs",
-      "body": "For small teams, two typical shapes. What any organisation pays depends on company size, the number of teams and workflows, the systems involved and whether a website is in scope. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included).\n\nMid-sized companies often start one team on a package. Large organisations are always scoped and quoted, usually beginning with [a bounded pilot](/solutions/ai-pilot-program/). Everything we offer is on the [solutions index](/solutions/), and very small firms may prefer the page for [small-business buyers](/solutions/ai-automation-agency-small-business/). The first step at any size is the free plan through [the short form](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Workflow audit and shortlist",
-      "before": "Everyone has a hunch about what wastes time, and the hunches disagree.",
-      "after": "A ranked shortlist: each task with its trigger, volume, checker and a verdict of automate, tidy first, or leave alone.",
-      "how": "We interview the people doing the work and read real examples."
-    },
-    {
-      "name": "Claude setup with your documents and guardrails",
-      "before": "A few people paste things into personal accounts from memory. Answers vary with whoever asked.",
-      "after": "Team accounts and shared Projects holding your price list, policies and templates, plus written rules on what may be pasted in.",
-      "how": "Claude Projects let a team share documents and standing instructions."
-    },
-    {
-      "name": "Custom workflows: intake, proposals, follow-ups, reporting, playbooks",
-      "before": "Enquiries wait for a free hour. Quotes get rebuilt from the last one. The weekly report is assembled by hand.",
-      "after": "The input goes in, a draft comes out in your format, and a named person approves it.",
-      "how": "Instructions written against your own past work, drawing on your spreadsheets and documents where your systems allow it."
-    },
-    {
-      "name": "Training and weekly review sessions",
-      "before": "A tool is announced, two keen people use it, and everyone else drifts back.",
-      "after": "Short role-based training, then a standing session where the team brings drafts that went wrong.",
-      "how": "Every fix is written back into the shared instructions so it sticks."
-    }
-  ],
-  "worked_example": {
-    "title": "One request, scoped three ways",
-    "body": "Here is how the same sentence, *fix our intake*, would be scoped for three organisations. The figures are for illustration.\n\n**8 people.** For example, a firm where the owner answers every web enquiry herself. Scope: one shared inbox, with new messages sorted into four types and a first reply drafted from the firm's FAQ and price list. The owner approves every reply for a fortnight, then only the unusual ones. This is one of the three Foundations workflows.\n\n**80 people.** For example, three departments each running a different intake sheet. Scope: agree one set of fields, pilot with the busiest department, write a one-page rule on client data, and train two team leads to own the instructions. A package covers the first team.\n\n**800 people.** For example, a business unit whose intake touches a system owned by central IT. Scope: a pilot charter with one question to answer, a security and privacy review before real data is used, a pilot group of perhaps a dozen, and an explicit stop rule. Quoted once the charter is agreed.\n\nThe request is identical. The work is not.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/solutions/ai-automation-agency/",
+ "title": "AI Automation Agency: Workflows People Actually Use",
+ "meta_description": "An AI automation agency that starts with your week: audit, Claude setup, workflows, training and reviews. Quotes agreed up front; pilots for large teams.",
+ "h1": "An AI automation agency that starts with your week, not with a tool",
+ "eyebrow": "AI automation agency · All sizes",
+ "lede": "An AI automation agency should leave you with fewer things on your plate, not a new tool to babysit. We start with where your week goes, then set up an AI assistant, by default Anthropic's Claude, to draft the repetitive parts while your people keep the decisions.",
+ "sections": [
+  {
+   "h2": "What an AI automation agency does, and what it does not",
+   "body": "Someone sits with your team, lists the tasks that repeat, and picks the few where a drafted first version saves real effort: sorting an inbox, turning notes into a quote, chasing a missing document, writing the Monday report. Then they set those up, train the people who use them, and come back to fix what does not hold.\n\nIt does not replace judgment or mend a process nobody has agreed on. A good [workflow audit](/solutions/ai-workflow-audit/) surfaces that first."
   },
-  "fit": {
-    "smb": "A fit if the owner or office manager is the bottleneck and you can spare a few hours a week for six weeks. Start with Foundations or Full Studio. Not for you if nobody can be named as reviewer.",
-    "mid": "A fit when seats exist but use is patchy. Start one team on a package, then plan the rollout and the policy together. Not for you if you want a tool deployed with no change to how teams work.",
-    "large": "A fit for a department that wants to move with cover from IT, security and legal. Always a scoped engagement starting with one pilot team. Not for you if you need a multi-year programme office staffed."
+  {
+   "h2": "Five questions to ask any AI automation agency",
+   "body": "Use these on us and on anyone else you speak to.\n\n1. **Who does the work?** Are the people on the sales call the people who build? With us it is Adam and Dom, both times.\n2. **What will my team do differently in week six?** A real answer names tasks and people. A vague one names platforms.\n3. **Where does a person review?** Every workflow needs a named checker before anything is sent or filed.\n4. **What do we own at the end?** You should keep the accounts, instructions, templates and documentation.\n5. **How do you choose the model?** The answer should mention the task, cost, your data policy and the tools you already pay for.\n\nOur guide to [what an AI consultant costs](/guides/ai-consultant-cost/) compares freelancers, studios and large consultancies."
   },
-  "steps": [
-    {
-      "name": "Week 1: audit",
-      "detail": "We talk to the people doing the work and collect real examples. You pick three workflows."
-    },
-    {
-      "name": "Week 2: setup",
-      "detail": "Accounts, Projects, your documents and written guardrails. You supply templates, price lists and policies."
-    },
-    {
-      "name": "Weeks 3 to 5: build and review",
-      "detail": "One workflow at a time, tested on live work, reviewed weekly."
-    },
-    {
-      "name": "Week 6: training and handover",
-      "detail": "Role-based training, written instructions for every workflow, and the start of support."
-    }
-  ],
-  "faq": [
-    {
-      "q": "What does an AI automation agency deliver?",
-      "a": "An assistant configured with your documents, a few working routines, and a team that uses them. With us that means the audit, the setup, three or five workflows depending on the package, training and review sessions. At the end you should be able to say who uses each one, and on which day."
-    },
-    {
-      "q": "How do I compare agencies?",
-      "a": "Put the five questions above to each one and set the answers side by side. Weigh most heavily who does the work, where a person reviews, and what you keep afterwards. Be wary of anyone who quotes before asking how you work today."
-    },
-    {
-      "q": "Do you build with Claude only?",
-      "a": "No. We are Claude-first: it is the default and the centre of most of what we build. We also build with OpenAI's models, Grok (from xAI) and other AI systems when one suits a task, a data policy or your existing tools better. You get a reasoned recommendation per job."
-    },
-    {
-      "q": "What does it cost for a small team, and how are large engagements priced?",
-      "a": "That depends on scope: company size, the number of teams and workflows, the systems involved and whether a website is in scope. We give any organisation a clear quote, agreed up front, after the free Time-Back Plan or a short call. Large organisations are not sold packages. We agree a pilot team, a question and a duration, then quote that scope."
-    },
-    {
-      "q": "How do we know the automations will still work in six months?",
-      "a": "They keep working when someone owns them. Each workflow is handed over with written instructions and a named owner on your side. Prices, policies and staff change, so the source documents need updating. The Care Plan is for teams who would rather we kept an eye on that."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "Tell us about your team in a short form. Within 2 business days you get a homepage concept and 10 ideas, with the top 3 doable next week."
+  {
+   "h2": "Guardrails: a person reviews before anything goes out",
+   "body": "The assistant drafts; people decide. Drafts land in a review queue or a draft email, never straight in a customer's inbox. Teams work on business-grade plans where your data is not used to train models by default. Sensitive records stay where they live.\n\nWe are Claude-first, not Claude-only. Claude is our default and the core of most builds, because in our experience it follows a team's written instructions dependably across long documents. Where another model suits the task, your data policy or the tools you already run, such as a company standardized on Microsoft 365 Copilot or ChatGPT Enterprise, we build with that instead."
+  },
+  {
+   "h2": "What it costs",
+   "body": "For small teams, two typical shapes. What any organization pays depends on company size, the number of teams and workflows, the systems involved and whether a website is in scope. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included).\n\nMid-sized companies often start one team on a package. Large organizations are always scoped and quoted, usually beginning with [a bounded pilot](/solutions/ai-pilot-program/). Everything we offer is on the [solutions index](/solutions/), and very small firms may prefer the page for [small-business buyers](/solutions/ai-automation-agency-small-business/). The first step at any size is the free plan through [the short form](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Workflow audit and shortlist",
+   "before": "Everyone has a hunch about what wastes time, and the hunches disagree.",
+   "after": "A ranked shortlist: each task with its trigger, volume, checker and a verdict of automate, tidy first, or leave alone.",
+   "how": "We interview the people doing the work and read real examples."
+  },
+  {
+   "name": "Claude setup with your documents and guardrails",
+   "before": "A few people paste things into personal accounts from memory. Answers vary with whoever asked.",
+   "after": "Team accounts and shared Projects holding your price list, policies and templates, plus written rules on what may be pasted in.",
+   "how": "Claude Projects let a team share documents and standing instructions."
+  },
+  {
+   "name": "Custom workflows: intake, proposals, follow-ups, reporting, playbooks",
+   "before": "Inquiries wait for a free hour. Quotes get rebuilt from the last one. The weekly report is assembled by hand.",
+   "after": "The input goes in, a draft comes out in your format, and a named person approves it.",
+   "how": "Instructions written against your own past work, drawing on your spreadsheets and documents where your systems allow it."
+  },
+  {
+   "name": "Training and weekly review sessions",
+   "before": "A tool is announced, two keen people use it, and everyone else drifts back.",
+   "after": "Short role-based training, then a standing session where the team brings drafts that went wrong.",
+   "how": "Every fix is written back into the shared instructions so it sticks."
+  }
+ ],
+ "worked_example": {
+  "title": "One request, scoped three ways",
+  "body": "Here is how the same sentence, *fix our intake*, would be scoped for three organizations. The figures are for illustration.\n\n**8 people.** For example, a firm where the owner answers every web inquiry herself. Scope: one shared inbox, with new messages sorted into four types and a first reply drafted from the firm's FAQ and price list. The owner approves every reply for two weeks, then only the unusual ones. This is one of the three Foundations workflows.\n\n**80 people.** For example, three departments each running a different intake sheet. Scope: agree one set of fields, pilot with the busiest department, write a one-page rule on client data, and train two team leads to own the instructions. A package covers the first team.\n\n**800 people.** For example, a business unit whose intake touches a system owned by central IT. Scope: a pilot charter with one question to answer, a security and privacy review before real data is used, a pilot group of perhaps a dozen, and an explicit stop rule. Quoted once the charter is agreed.\n\nThe request is identical. The work is not.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit if the owner or office manager is the bottleneck and you can spare a few hours a week for six weeks. Start with Foundations or Full Studio. Not for you if nobody can be named as reviewer.",
+  "mid": "A fit when seats exist but use is patchy. Start one team on a package, then plan the rollout and the policy together. Not for you if you want a tool deployed with no change to how teams work.",
+  "large": "A fit for a department that wants to move with cover from IT, security and legal. Always a scoped engagement starting with one pilot team. Not for you if you need a multi-year program office staffed."
+ },
+ "steps": [
+  {
+   "name": "Week 1: audit",
+   "detail": "We talk to the people doing the work and collect real examples. You pick three workflows."
+  },
+  {
+   "name": "Week 2: setup",
+   "detail": "Accounts, Projects, your documents and written guardrails. You supply templates, price lists and policies."
+  },
+  {
+   "name": "Weeks 3 to 5: build and review",
+   "detail": "One workflow at a time, tested on live work, reviewed weekly."
+  },
+  {
+   "name": "Week 6: training and handover",
+   "detail": "Role-based training, written instructions for every workflow, and the start of support."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does an AI automation agency deliver?",
+   "a": "An assistant configured with your documents, a few working routines, and a team that uses them. With us that means the audit, the setup, three or five workflows depending on the package, training and review sessions. At the end you should be able to say who uses each one, and on which day."
+  },
+  {
+   "q": "How do I compare agencies?",
+   "a": "Put the five questions above to each one and set the answers side by side. Weigh most heavily who does the work, where a person reviews, and what you keep afterwards. Be wary of anyone who quotes before asking how you work today."
+  },
+  {
+   "q": "Do you build with Claude only?",
+   "a": "No. We are Claude-first: it is the default and the center of most of what we build. We also build with OpenAI's models, Grok (from xAI) and other AI systems when one suits a task, a data policy or your existing tools better. You get a reasoned recommendation per job."
+  },
+  {
+   "q": "What does it cost for a small team, and how are large engagements priced?",
+   "a": "That depends on scope: company size, the number of teams and workflows, the systems involved and whether a website is in scope. We give any organization a clear quote, agreed up front, after the free Time-Back Plan or a short call. Large organizations are not sold packages. We agree a pilot team, a question and a duration, then quote that scope."
+  },
+  {
+   "q": "How do we know the automations will still work in six months?",
+   "a": "They keep working when someone owns them. Each workflow is handed over with written instructions and a named owner on your side. Prices, policies and staff change, so the source documents need updating. The Care Plan is for teams who would rather we kept an eye on that."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "Tell us about your team in a short form. Within 2 business days you get a homepage concept and 10 ideas, with the top 3 doable next week."
+ }
 }

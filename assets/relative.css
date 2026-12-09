@@ -293,3 +293,6 @@ p, li { text-wrap: pretty; }
 /* form send failure */
 .form-error { margin: 0; padding: 12px 14px; border-radius: 12px; background: var(--clay-wash); color: var(--ink); font-size: 15px; }
 .form-error a { color: var(--clay-deep); font-weight: 700; }
+
+/* Tap targets: 24px+ tall for small text links (WCAG 2.2) */
+.textlink { display: inline-block; padding-block: 3px; }

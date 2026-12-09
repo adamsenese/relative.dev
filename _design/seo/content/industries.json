@@ -1,101 +1,101 @@
 {
-  "slug": "/industries/",
-  "title": "AI Automation by Industry: 20 Sectors | Relative",
-  "meta_description": "AI automation by industry: how accounting, legal, property, trades, clinics and 15 more sectors hand busywork to Claude, with the limits for each.",
-  "h1": "AI automation by industry: find your kind of week",
-  "eyebrow": "Industries · 20 sectors",
-  "lede": "AI automation by industry looks different in each sector because the week is different: tax season in an accounting firm, packet week in a city clerk's office, the Monday phone queue at a dental practice. This index groups 20 sectors and says, in a sentence each, where the hours tend to go. Each links to a page with the workflows, the limits and the rules that apply.",
-  "sections": [
-    {
-      "h2": "Client-service firms",
-      "body": "- [Accounting](/industries/accounting/): chasing client documents, tax-season intake, month-end commentary.\n- [Law firms](/industries/law-firms/): intake, conflict-safe summaries, first drafts under professional rules.\n- [Financial advisors](/industries/financial-advisors/): meeting preparation and follow-up notes, within compliance review.\n- [Professional services](/industries/professional-services/): proposals, RFP responses and client portals.\n- [Marketing agencies](/industries/marketing-agencies/): client reports, proposals and statements of work.\n- [Architecture and engineering](/industries/architecture-engineering/): project administration and qualification-heavy RFPs.\n- [Real estate](/industries/real-estate/): listing copy, lead follow-up and transaction paperwork.\n- [Insurance agencies](/industries/insurance-agencies/): certificates, service requests and renewal season."
-    },
-    {
-      "h2": "Local businesses and clinics",
-      "body": "- [Home services](/industries/home-services/): estimates, missed calls and dispatch follow-ups.\n- [Property management](/industries/property-management/): maintenance requests, leasing inquiries and owner reports.\n- [Dental practices](/industries/dental-practices/): the front desk, insurance narratives and appeals.\n- [Medical practices](/industries/medical-practices/): front-office administration and prior authorization letters.\n- [Veterinary clinics](/industries/veterinary-clinics/): client messages, discharge instructions and estimates."
-    },
-    {
-      "h2": "Regulated and public-sector organisations",
-      "body": "- [Healthcare administration](/industries/healthcare-administration/): policy search and non-clinical pilots.\n- [Higher education](/industries/higher-education/): admissions and student-services inboxes.\n- [Local government](/industries/local-government/): public inquiries, records requests and staff reports.\n- [Nonprofits](/industries/nonprofits/): grant applications, donor letters and reporting to funders.\n\nIn these sectors we say plainly what must be decided with your counsel, compliance officer or regulator, and we build within that answer."
-    },
-    {
-      "h2": "Product and operations companies",
-      "body": "- [Ecommerce](/industries/ecommerce/): support replies, product content and Shopify builds.\n- [Manufacturing](/industries/manufacturing/): back-office paperwork and custom internal apps.\n- [Logistics](/industries/logistics/): quote and tender emails, and customer portals."
-    },
-    {
-      "h2": "If your industry is not here",
-      "body": "Most of what we build is not industry-specific. An inbox is an inbox; a quote is a quote. Start from the workflow on the [solutions index](/solutions/) or from your department under [teams](/teams/), or from your size: [small business](/solutions/small-business/), [mid-sized](/solutions/mid-sized-companies/) or [enterprise](/solutions/enterprise/). Then ask for the free plan and tell us your trade. We will say honestly whether we can help.\n\nClaude (Anthropic's AI assistant) is our default in every sector, because most of this work is careful drafting from documents. We choose another model when there is a reason: your firm runs on Microsoft 365 or Google Workspace and licenses the assistant there, your data policy requires a model on your own infrastructure, or a high-volume task is cheaper elsewhere."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Client-service firms",
-      "before": "Partners and fee-earners write their own admin at night.",
-      "after": "Intake, letters and proposals arrive as drafts to review.",
-      "how": "Built on each firm's templates, fee schedules and professional rules."
-    },
-    {
-      "name": "Local businesses and clinics",
-      "before": "The front desk juggles the phone, the inbox and the person at the counter.",
-      "after": "Routine messages are drafted; callbacks and follow-ups stop slipping.",
-      "how": "Short workflows a busy front desk can run between patients or jobs."
-    },
-    {
-      "name": "Regulated and public-sector organisations",
-      "before": "Caution means nothing starts.",
-      "after": "One non-sensitive pilot, with controls approved first.",
-      "how": "Scoped engagements with named review points."
-    },
-    {
-      "name": "Product and operations companies",
-      "before": "Support, quoting and paperwork grow faster than headcount.",
-      "after": "Drafted replies and documents, plus software where a workflow is not enough.",
-      "how": "Workflows first; scoped development when needed."
-    }
-  ],
-  "fit": {
-    "smb": "Small firms and practices: your industry page shows the three workflows to start with and the typical packages apply. Not for you if your trade has no regular written work.",
-    "mid": "Mid-sized organisations: read your industry page, then the function pages for each department. Not for you if you need sector-specific software, which we do not sell.",
-    "large": "Large organisations: industry pages for healthcare, education and government describe scoped pilots with no published price. Not for you if you require a vendor with sector certifications."
+ "slug": "/industries/",
+ "title": "AI Automation by Industry: 20 Sectors | Relative",
+ "meta_description": "AI automation by industry: how accounting, legal, property, trades, clinics and 15 more sectors hand busywork to Claude, with the limits for each.",
+ "h1": "AI automation by industry: find your kind of week",
+ "eyebrow": "Industries · 20 sectors",
+ "lede": "AI automation by industry looks different in each sector because the week is different: tax season in an accounting firm, packet week in a city clerk's office, the Monday phone queue at a dental practice. This index groups 20 sectors and says, in a sentence each, where the hours tend to go. Each links to a page with the workflows, the limits and the rules that apply.",
+ "sections": [
+  {
+   "h2": "Client-service firms",
+   "body": "- [Accounting](/industries/accounting/): chasing client documents, tax-season intake, month-end commentary.\n- [Law firms](/industries/law-firms/): intake, conflict-safe summaries, first drafts under professional rules.\n- [Financial advisors](/industries/financial-advisors/): meeting preparation and follow-up notes, within compliance review.\n- [Professional services](/industries/professional-services/): proposals, RFP responses and client portals.\n- [Marketing agencies](/industries/marketing-agencies/): client reports, proposals and statements of work.\n- [Architecture and engineering](/industries/architecture-engineering/): project administration and qualification-heavy RFPs.\n- [Real estate](/industries/real-estate/): listing copy, lead follow-up and transaction paperwork.\n- [Insurance agencies](/industries/insurance-agencies/): certificates, service requests and renewal season."
   },
-  "steps": [
-    {
-      "name": "Find your sector",
-      "detail": "Or the nearest one. Read where the hours go."
-    },
-    {
-      "name": "Check the limits",
-      "detail": "Each page names what stays with people and with your regulator."
-    },
-    {
-      "name": "Pick one workflow",
-      "detail": "The child pages give steps you can try without us."
-    },
-    {
-      "name": "Ask for the free plan",
-      "detail": "Tell us your trade. Ten ideas arrive within 2 business days."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Which industries do you work with most?",
-      "a": "Our pages go deepest on accounting, law, property management, home services and clinics, because owner-led firms in those sectors share a similar week. Adam and Dom have also worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles."
-    },
-    {
-      "q": "What if my industry is not listed?",
-      "a": "Send the form anyway and name your trade. The workflows that return the most time, such as inbox triage, quoting, follow-ups and reporting, are common to nearly every office. If we think we are not the right fit, we will tell you in the reply."
-    },
-    {
-      "q": "How do you handle regulated industries?",
-      "a": "We work within your requirements and do not give legal, medical, tax or regulatory advice. Each regulated page says what to decide with your own counsel or compliance officer. A person reviews before anything goes out, and sensitive records stay where they already live."
-    },
-    {
-      "q": "Do you hold industry certifications?",
-      "a": "No. Relative Industries does not hold HIPAA, SOC 2, ISO or other certifications and does not claim to. Where your sector requires specific assurances, those come from your own compliance function and from the documentation of the software vendors involved."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "Tell us your industry and where the week goes. A homepage concept and 10 ideas arrive within 2 business days."
+  {
+   "h2": "Local businesses and clinics",
+   "body": "- [Home services](/industries/home-services/): estimates, missed calls and dispatch follow-ups.\n- [Property management](/industries/property-management/): maintenance requests, leasing inquiries and owner reports.\n- [Dental practices](/industries/dental-practices/): the front desk, insurance narratives and appeals.\n- [Medical practices](/industries/medical-practices/): front-office administration and prior authorization letters.\n- [Veterinary clinics](/industries/veterinary-clinics/): client messages, discharge instructions and estimates."
+  },
+  {
+   "h2": "Regulated and public-sector organizations",
+   "body": "- [Healthcare administration](/industries/healthcare-administration/): policy search and non-clinical pilots.\n- [Higher education](/industries/higher-education/): admissions and student-services inboxes.\n- [Local government](/industries/local-government/): public inquiries, records requests and staff reports.\n- [Nonprofits](/industries/nonprofits/): grant applications, donor letters and reporting to funders.\n\nIn these sectors we say plainly what must be decided with your counsel, compliance officer or regulator, and we build within that answer."
+  },
+  {
+   "h2": "Product and operations companies",
+   "body": "- [Ecommerce](/industries/ecommerce/): support replies, product content and Shopify builds.\n- [Manufacturing](/industries/manufacturing/): back-office paperwork and custom internal apps.\n- [Logistics](/industries/logistics/): quote and tender emails, and customer portals."
+  },
+  {
+   "h2": "If your industry is not here",
+   "body": "Most of what we build is not industry-specific. An inbox is an inbox; a quote is a quote. Start from the workflow on the [solutions index](/solutions/) or from your department under [teams](/teams/), or from your size: [small business](/solutions/small-business/), [mid-sized](/solutions/mid-sized-companies/) or [enterprise](/solutions/enterprise/). Then ask for the free plan and tell us your trade. We will say honestly whether we can help.\n\nClaude (Anthropic's AI assistant) is our default in every sector, because most of this work is careful drafting from documents. We choose another model when there is a reason: your firm runs on Microsoft 365 or Google Workspace and licenses the assistant there, your data policy requires a model on your own infrastructure, or a high-volume task is cheaper elsewhere."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Client-service firms",
+   "before": "Partners and fee-earners write their own admin at night.",
+   "after": "Intake, letters and proposals arrive as drafts to review.",
+   "how": "Built on each firm's templates, fee schedules and professional rules."
+  },
+  {
+   "name": "Local businesses and clinics",
+   "before": "The front desk juggles the phone, the inbox and the person at the counter.",
+   "after": "Routine messages are drafted; callbacks and follow-ups stop slipping.",
+   "how": "Short workflows a busy front desk can run between patients or jobs."
+  },
+  {
+   "name": "Regulated and public-sector organizations",
+   "before": "Caution means nothing starts.",
+   "after": "One non-sensitive pilot, with controls approved first.",
+   "how": "Scoped engagements with named review points."
+  },
+  {
+   "name": "Product and operations companies",
+   "before": "Support, quoting and paperwork grow faster than headcount.",
+   "after": "Drafted replies and documents, plus software where a workflow is not enough.",
+   "how": "Workflows first; scoped development when needed."
+  }
+ ],
+ "fit": {
+  "smb": "Small firms and practices: your industry page shows the three workflows to start with and the typical packages apply. Not for you if your trade has no regular written work.",
+  "mid": "Mid-sized organizations: read your industry page, then the function pages for each department. Not for you if you need sector-specific software, which we do not sell.",
+  "large": "Large organizations: industry pages for healthcare, education and government describe scoped pilots with no published price. Not for you if you require a vendor with sector certifications."
+ },
+ "steps": [
+  {
+   "name": "Find your sector",
+   "detail": "Or the nearest one. Read where the hours go."
+  },
+  {
+   "name": "Check the limits",
+   "detail": "Each page names what stays with people and with your regulator."
+  },
+  {
+   "name": "Pick one workflow",
+   "detail": "The child pages give steps you can try without us."
+  },
+  {
+   "name": "Ask for the free plan",
+   "detail": "Tell us your trade. Ten ideas arrive within 2 business days."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which industries do you work with most?",
+   "a": "Our pages go deepest on accounting, law, property management, home services and clinics, because owner-led firms in those sectors share a similar week. Adam and Dom have also worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles."
+  },
+  {
+   "q": "What if my industry is not listed?",
+   "a": "Send the form anyway and name your trade. The workflows that return the most time, such as inbox triage, quoting, follow-ups and reporting, are common to nearly every office. If we think we are not the right fit, we will tell you in the reply."
+  },
+  {
+   "q": "How do you handle regulated industries?",
+   "a": "We work within your requirements and do not give legal, medical, tax or regulatory advice. Each regulated page says what to decide with your own counsel or compliance officer. A person reviews before anything goes out, and sensitive records stay where they already live."
+  },
+  {
+   "q": "Do you hold industry certifications?",
+   "a": "No. Relative Industries does not hold HIPAA, SOC 2, ISO or other certifications and does not claim to. Where your sector requires specific assurances, those come from your own compliance function and from the documentation of the software vendors involved."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "Tell us your industry and where the week goes. A homepage concept and 10 ideas arrive within 2 business days."
+ }
 }

@@ -1,91 +1,91 @@
 {
-  "slug": "/industries/healthcare-administration/",
-  "title": "Generative AI for Health Systems: Start Non-Clinical",
-  "meta_description": "Generative AI for health systems, starting on the administrative side: one non-clinical pilot team, no patient data, a charter and a stop rule.",
-  "h1": "Generative AI for health systems: where the hours come back",
-  "eyebrow": "Health systems · Overview",
-  "lede": "Generative AI for health systems does not have to begin with clinical risk. Administrative teams write, search and summarise all day without touching a patient record. This overview explains where a bounded pilot with Claude (Anthropic's AI assistant) fits, what stays out, and which of two guides to read.",
-  "sections": [
-    {
-      "h2": "Where the week goes in healthcare organisations",
-      "body": "Behind every clinical service is an administrative one. Supply chain corresponds with hundreds of vendors. HR answers the same leave and benefits questions each enrolment period. Facilities documents capital projects. Every committee needs an agenda, minutes and an action log, and every member of staff, at some point in the week, needs to find a policy quickly and cannot.\n\nA central AI programme tends to concentrate on clinical use, and rightly moves slowly. Administrative teams wait, or improvise with tools nobody reviewed."
-    },
-    {
-      "h2": "Protected health information stays out: scoping non-clinical work",
-      "body": "The pilots we run are designed so that protected health information is not needed: the team is chosen because its daily work does not contain it, the document set is administrative, and a written rule with examples is trained before access.\n\nYour compliance, privacy and security functions approve that boundary. We work within it and claim no healthcare certification. Platform assurances are for the vendor to give and for you to confirm in its current documentation."
-    },
-    {
-      "h2": "Guides for healthcare organisations",
-      "body": "**[Policy and procedure search](/industries/healthcare-administration/policy-and-procedure-search/).** For operations, quality and knowledge leaders. A pilot on one department's administrative policies, where every answer quotes the clause with its policy number and revision date, tested against fifty real staff questions. Read it if staff ask colleagues because the policy library defeats them.\n\n**[A non-clinical first pilot](/industries/healthcare-administration/non-clinical-pilot/).** For the administrative leader choosing where to begin. It ranks ten teams on data sensitivity, writing volume and review capacity, describes the approvals pack, and follows a supply chain team through eight weeks. Read it if you have support for a pilot and need to pick the team."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "The obvious question is why a small studio. The two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nEvery engagement here is scoped and quoted. It starts with one pilot team, a written question, a fixed duration and a stop rule. We are Claude-first for document-heavy work. If the system has already contracted for Microsoft 365 Copilot, ChatGPT Enterprise or another platform, the pilot should usually run there, because a second security review costs more than any difference between tools.\n\nSee also [medical practices](/industries/medical-practices/), [insurance agencies](/industries/insurance-agencies/), the [AI pilot programme](/solutions/ai-pilot-program/) and the [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Sourced policy answers",
-      "before": "Keyword search, forty results, no revision date.",
-      "after": "The clause, the policy number and the date, or a clear statement that no policy covers it.",
-      "how": "One department's approved administrative policies, loaded with metadata and tested against real questions."
-    },
-    {
-      "name": "Vendor and internal correspondence",
-      "before": "Buyers and coordinators write near-identical emails all day.",
-      "after": "Drafts in the team's tone, edited and sent by the person responsible.",
-      "how": "A shared Project holds the team's templates and standards."
-    },
-    {
-      "name": "Committee and project documentation",
-      "before": "Minutes arrive a week late.",
-      "after": "Minutes and action logs the same day, approved by the chair.",
-      "how": "Notes go in and the committee's standard format comes out."
-    }
-  ],
-  "fit": {
-    "smb": "Independent practices should not use this page. Our medical and dental pages describe typical packages that fit a small office.",
-    "mid": "One hospital or a clinic group: the same pilot, usually with fewer sign-offs. Not for you without a senior sponsor.",
-    "large": "This is where large organisations start: one non-clinical team, a charter, an approvals pack and a stop rule, scoped and quoted."
+ "slug": "/industries/healthcare-administration/",
+ "title": "Generative AI for Health Systems: Start Non-Clinical",
+ "meta_description": "Generative AI for health systems, starting on the administrative side: one non-clinical pilot team, no patient data, a charter and a stop rule.",
+ "h1": "Generative AI for health systems: where the hours come back",
+ "eyebrow": "Health systems · Overview",
+ "lede": "Generative AI for health systems does not have to begin with clinical risk. Administrative teams write, search and summarize all day without touching a patient record. This overview explains where a bounded pilot with Claude (Anthropic's AI assistant) fits, what stays out, and which of two guides to read.",
+ "sections": [
+  {
+   "h2": "Where the week goes in healthcare organizations",
+   "body": "Behind every clinical service is an administrative one. Supply chain corresponds with hundreds of vendors. HR answers the same leave and benefits questions each enrolment period. Facilities documents capital projects. Every committee needs an agenda, minutes and an action log, and every member of staff, at some point in the week, needs to find a policy quickly and cannot.\n\nA central AI program tends to concentrate on clinical use, and rightly moves slowly. Administrative teams wait, or improvise with tools nobody reviewed."
   },
-  "steps": [
-    {
-      "name": "Scoping call",
-      "detail": "Tell us the team and the question. We reply with questions of our own, then a written scope and a fixed quote."
-    },
-    {
-      "name": "Approvals",
-      "detail": "One pack for compliance, privacy, IT and security. Your review calendar sets the pace."
-    },
-    {
-      "name": "Pilot",
-      "detail": "The team uses two or three workflows every day; we review real outputs with them each week."
-    },
-    {
-      "name": "Decision",
-      "detail": "A short report against the charter: stop, extend or add a second team."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are healthcare organisations using Claude day to day?",
-      "a": "In administrative teams, for drafting vendor and internal correspondence, preparing committee minutes and briefing notes, summarising contracts for a manager to check, and answering staff questions from approved policies with the source shown. People review everything. Clinical documentation and patient communication are outside what we do."
-    },
-    {
-      "q": "What should an organisation never hand to AI?",
-      "a": "Clinical decisions, anything containing protected health information unless your compliance function has approved it, contract commitments, and personnel decisions. A summary of a contract or a policy is a reading aid. The document itself, and the accountable person, remain the authority."
-    },
-    {
-      "q": "What does it cost for a small organisation, and how are larger ones priced?",
-      "a": "Small independent practices use the typical packages described on our medical practices pages. Health systems and hospitals are always scoped: the quote reflects the pilot team's size, the workflows, the approvals required and the duration, and it is fixed for the pilot."
-    },
-    {
-      "q": "How long from approval to a working pilot?",
-      "a": "Approvals usually take longer than the build. Once a pilot team has access, the first workflows are in use within a couple of weeks. We do not forecast hours. The pilot charter names what will be measured, and the report states what was found."
-    }
-  ],
-  "cta": {
-    "heading": "Talk to us about a pilot team",
-    "body": "Use the short form to name the administrative team and the question the pilot should answer. We reply with questions, then a scoped proposal."
+  {
+   "h2": "Protected health information stays out: scoping non-clinical work",
+   "body": "The pilots we run are designed so that protected health information is not needed: the team is chosen because its daily work does not contain it, the document set is administrative, and a written rule with examples is trained before access.\n\nYour compliance, privacy and security functions approve that boundary. We work within it and claim no healthcare certification. Platform assurances are for the vendor to give and for you to confirm in its current documentation."
+  },
+  {
+   "h2": "Guides for healthcare organizations",
+   "body": "**[Policy and procedure search](/industries/healthcare-administration/policy-and-procedure-search/).** For operations, quality and knowledge leaders. A pilot on one department's administrative policies, where every answer quotes the clause with its policy number and revision date, tested against fifty real staff questions. Read it if staff ask colleagues because the policy library defeats them.\n\n**[A non-clinical first pilot](/industries/healthcare-administration/non-clinical-pilot/).** For the administrative leader choosing where to begin. It ranks ten teams on data sensitivity, writing volume and review capacity, describes the approvals pack, and follows a supply chain team through eight weeks. Read it if you have support for a pilot and need to pick the team."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "The obvious question is why a small studio. The two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nEvery engagement here is scoped and quoted. It starts with one pilot team, a written question, a fixed duration and a stop rule. We are Claude-first for document-heavy work. If the system has already contracted for Microsoft 365 Copilot, ChatGPT Enterprise or another platform, the pilot should usually run there, because a second security review costs more than any difference between tools.\n\nSee also [medical practices](/industries/medical-practices/), [insurance agencies](/industries/insurance-agencies/), the [AI pilot program](/solutions/ai-pilot-program/) and the [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Sourced policy answers",
+   "before": "Keyword search, forty results, no revision date.",
+   "after": "The clause, the policy number and the date, or a clear statement that no policy covers it.",
+   "how": "One department's approved administrative policies, loaded with metadata and tested against real questions."
+  },
+  {
+   "name": "Vendor and internal correspondence",
+   "before": "Buyers and coordinators write near-identical emails all day.",
+   "after": "Drafts in the team's tone, edited and sent by the person responsible.",
+   "how": "A shared Project holds the team's templates and standards."
+  },
+  {
+   "name": "Committee and project documentation",
+   "before": "Minutes arrive a week late.",
+   "after": "Minutes and action logs the same day, approved by the chair.",
+   "how": "Notes go in and the committee's standard format comes out."
+  }
+ ],
+ "fit": {
+  "smb": "Independent practices should not use this page. Our medical and dental pages describe typical packages that fit a small office.",
+  "mid": "One hospital or a clinic group: the same pilot, usually with fewer sign-offs. Not for you without a senior sponsor.",
+  "large": "This is where large organizations start: one non-clinical team, a charter, an approvals pack and a stop rule, scoped and quoted."
+ },
+ "steps": [
+  {
+   "name": "Scoping call",
+   "detail": "Tell us the team and the question. We reply with questions of our own, then a written scope and a fixed quote."
+  },
+  {
+   "name": "Approvals",
+   "detail": "One pack for compliance, privacy, IT and security. Your review calendar sets the pace."
+  },
+  {
+   "name": "Pilot",
+   "detail": "The team uses two or three workflows every day; we review real outputs with them each week."
+  },
+  {
+   "name": "Decision",
+   "detail": "A short report against the charter: stop, extend or add a second team."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are healthcare organizations using Claude day to day?",
+   "a": "In administrative teams, for drafting vendor and internal correspondence, preparing committee minutes and briefing notes, summarizing contracts for a manager to check, and answering staff questions from approved policies with the source shown. People review everything. Clinical documentation and patient communication are outside what we do."
+  },
+  {
+   "q": "What should an organization never hand to AI?",
+   "a": "Clinical decisions, anything containing protected health information unless your compliance function has approved it, contract commitments, and personnel decisions. A summary of a contract or a policy is a reading aid. The document itself, and the accountable person, remain the authority."
+  },
+  {
+   "q": "What does it cost for a small organization, and how are larger ones priced?",
+   "a": "Small independent practices use the typical packages described on our medical practices pages. Health systems and hospitals are always scoped: the quote reflects the pilot team's size, the workflows, the approvals required and the duration, and it is fixed for the pilot."
+  },
+  {
+   "q": "How long from approval to a working pilot?",
+   "a": "Approvals usually take longer than the build. Once a pilot team has access, the first workflows are in use within a couple of weeks. We do not forecast hours. The pilot charter names what will be measured, and the report states what was found."
+  }
+ ],
+ "cta": {
+  "heading": "Talk to us about a pilot team",
+  "body": "Use the short form to name the administrative team and the question the pilot should answer. We reply with questions, then a scoped proposal."
+ }
 }

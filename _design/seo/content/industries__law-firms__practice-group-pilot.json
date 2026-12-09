@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/law-firms/practice-group-pilot/",
-  "title": "AI Pilot for Large Law Firms: One Practice Group",
-  "meta_description": "Run an AI pilot in one practice group: scope, matter selection, client consent questions, review rules and the evidence the firm needs to expand.",
-  "h1": "An AI pilot for one practice group, built to be judged",
-  "eyebrow": "Law firms · Large firms",
-  "lede": "An AI pilot for large law firms, usually built on Claude (Anthropic's AI assistant), should be small enough to approve and strict enough to judge. One practice group, a fixed number of weeks, matters chosen after outside counsel guidelines are checked, and a written question the pilot must answer. Adam and Dom scope it and do the work themselves.",
-  "sections": [
-    {
-      "h2": "Where the hours go in a practice group pilot",
-      "body": "A large-firm pilot rarely fails on the technology. It stalls in the weeks before anything is switched on: the general counsel's review, information security's questionnaire, the discovery that a third of the group's clients restrict AI in their guidelines. Then associates use the tool unevenly because nobody said whether it counts against their hours.\n\nA pilot built to be judged plans for all of that at the start, and names the person who will say yes or no at the end. See the firm-agnostic version on our [AI pilot programme](/solutions/ai-pilot-program/) page."
-    },
-    {
-      "h2": "The pilot charter: one page",
-      "body": "Lift this outline:\n\n- **Question.** One sentence. \"Does first-pass lease abstraction with attorney verification reduce review time without raising the error rate?\"\n- **Group and sponsor.** Named practice group leader; named partner sponsor.\n- **Matters in scope.** Only those cleared against client guidelines. List the exclusions.\n- **Tools and data.** The approved plan, what may be loaded, where it is stored, who has access.\n- **Measures.** Chosen before the start: time per task, errors found at verification, lawyer confidence, write-offs.\n- **Associates.** How pilot time is recorded and credited.\n- **Stop rule.** The conditions under which the pilot ends early.\n- **Decision date.** And who decides: extend, widen or stop."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "All legal work product remains the lawyers'. Attorneys verify every abstract line against the document. The general counsel decides what the firm's obligations permit. Knowledge management owns the precedent collection and what goes into it. We do not select matters, interpret client guidelines or advise on professional responsibility."
-    },
-    {
-      "h2": "Confidentiality, privilege and your bar's AI guidance",
-      "body": "The firm's general counsel sets the terms, drawing on bar guidance in each jurisdiction, insurer requirements and client instructions. We work inside the firm's security review and its chosen enterprise plan. Claude Enterprise is where we would start for document-heavy work; if the firm has already cleared a different platform through security review, the pilot runs on that. We are a two-person studio without formal security attestations, and we say so in the questionnaire. The firm's [AI policy](/industries/law-firms/ai-policy/) should exist, at least in draft, before kickoff."
-    },
-    {
-      "h2": "How a scoped engagement is priced",
-      "body": "There is no standard package for this work. We scope the pilot with the sponsor: the group, the workflows, the number of weeks, the approvals needed and the handover. Then we quote a fixed fee for that scope. If the pilot succeeds, the next stage is scoped the same way.\n\nWhy a two-person studio? Because the two people who scope the pilot do the work. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles.\n\nRelated reading: [Claude Enterprise rollout](/solutions/claude-enterprise-rollout/), and the wider set of [law firm pages](/industries/law-firms/). Firms under fifty lawyers are better served by our [small business](/solutions/small-business/) route."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Checking outside counsel guidelines first",
-      "before": "Matters are chosen for convenience, and a client restriction surfaces in week three.",
-      "after": "Every candidate matter is cleared against the client's guidelines before selection, with exclusions listed in the charter.",
-      "how": "The firm's own team reviews the guidelines. We provide the tracking sheet and build the matter list from what is cleared."
-    },
-    {
-      "name": "First-pass abstracts and summaries",
-      "before": "Associates abstract each lease from a blank form.",
-      "after": "A first-pass abstract with section citations arrives for the associate to verify line by line, with 'not found' where the document is silent.",
-      "how": "A controlled Project holds the group's abstraction form and instructions. Documents are added per cleared matter."
-    },
-    {
-      "name": "Precedent and know-how search",
-      "before": "Lawyers email the group asking who has seen a clause like this.",
-      "after": "Questions are answered from the group's curated precedents, with the source document named.",
-      "how": "KM selects and cleans the collection. Answers quote sources; where nothing fits, the reply says so."
-    },
-    {
-      "name": "Weekly checkpoints",
-      "before": "The sponsor hears about the pilot at the end.",
-      "after": "Thirty minutes a week with the practice group leader and KM: measures, problems, changes, and any stop-rule trigger.",
-      "how": "We run the session and keep the log that becomes the final report."
-    }
-  ],
-  "worked_example": {
-    "title": "A 20-lawyer real estate group, eight weeks",
-    "body": "Here is how a pilot might run, for example, in a real estate group of twenty lawyers at a 400-lawyer firm.\n\n**Before.** The group leader sponsors it. The charter's question: does first-pass abstraction with verification cut review time without more errors? The firm's team reviews guidelines for the group's forty active clients and clears matters for twenty-six. A baseline is taken from thirty closed abstracts.\n\n**Weeks 1 to 2.** Eight associates and two partners are trained. Abstracts are produced in a Project holding the group's form. Early finding: the tool handles standard leases well and struggles with heavily amended ones, so amendments are now loaded in order with an instruction to reconcile them.\n\n**Weeks 3 to 6.** KM adds 150 cleaned precedents for search. Associates log time and every error found at verification. One checkpoint triggers a change: answers must quote the clause, not paraphrase it.\n\n**Weeks 7 to 8.** A partner spot-checks twenty verified abstracts against the documents.\n\n**After.** The report sets time per abstract and error counts beside the baseline, lists the excluded clients, and recommends one of three paths. The group leader decides. We have not put figures here because they would be made up.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/law-firms/practice-group-pilot/",
+ "title": "AI Pilot for Large Law Firms: One Practice Group",
+ "meta_description": "Run an AI pilot in one practice group: scope, matter selection, client consent questions, review rules and the evidence the firm needs to expand.",
+ "h1": "An AI pilot for one practice group, built to be judged",
+ "eyebrow": "Law firms · Large firms",
+ "lede": "An AI pilot for large law firms, usually built on Claude (Anthropic's AI assistant), should be small enough to approve and strict enough to judge. One practice group, a fixed number of weeks, matters chosen after outside counsel guidelines are checked, and a written question the pilot must answer. Adam and Dom scope it and do the work themselves.",
+ "sections": [
+  {
+   "h2": "Where the hours go in a practice group pilot",
+   "body": "A large-firm pilot rarely fails on the technology. It stalls in the weeks before anything is switched on: the general counsel's review, information security's questionnaire, the discovery that a third of the group's clients restrict AI in their guidelines. Then associates use the tool unevenly because nobody said whether it counts against their hours.\n\nA pilot built to be judged plans for all of that at the start, and names the person who will say yes or no at the end. See the firm-agnostic version on our [AI pilot program](/solutions/ai-pilot-program/) page."
   },
-  "fit": {
-    "smb": "This page is not for a small firm. A five-attorney practice needs a package, not a pilot charter. Start from our small-firm agency page.",
-    "mid": "A firm of 50 to 200 lawyers can use the charter with one group, often started on a typical package. Not for you if there is no partner willing to sponsor it.",
-    "large": "Written for you: 200 lawyers and up, with a general counsel's office, KM and security review. A scoped, quoted engagement beginning with one group. Not a fit if the firm requires vendors of a minimum size or with specific security attestations."
+  {
+   "h2": "The pilot charter: one page",
+   "body": "Lift this outline:\n\n- **Question.** One sentence. \"Does first-pass lease abstraction with attorney verification reduce review time without raising the error rate?\"\n- **Group and sponsor.** Named practice group leader; named partner sponsor.\n- **Matters in scope.** Only those cleared against client guidelines. List the exclusions.\n- **Tools and data.** The approved plan, what may be loaded, where it is stored, who has access.\n- **Measures.** Chosen before the start: time per task, errors found at verification, lawyer confidence, write-offs.\n- **Associates.** How pilot time is recorded and credited.\n- **Stop rule.** The conditions under which the pilot ends early.\n- **Decision date.** And who decides: extend, widen or stop."
   },
-  "steps": [
-    {
-      "name": "Weeks 1 to 3: Approvals",
-      "detail": "Charter drafted with the sponsor. General counsel, security and KM review. The firm supplies its policy, security questionnaire and client guideline summaries."
-    },
-    {
-      "name": "Week 4: Baseline",
-      "detail": "Measure the current process on a sample of closed matters. Clear the pilot matter list."
-    },
-    {
-      "name": "Weeks 5 to 12: Run",
-      "detail": "Eight weeks of live use with weekly checkpoints. Training in the first week, in two short sessions."
-    },
-    {
-      "name": "Week 13: Report",
-      "detail": "Measures against baseline, lawyer feedback, incidents, and a recommendation."
-    },
-    {
-      "name": "Week 14: Decide and hand over",
-      "detail": "The sponsor decides. Everything built is documented and stays with the firm."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Which practice groups suit a first pilot?",
-      "a": "Groups with high volumes of similar documents and a leader who wants it: real estate, finance, corporate due diligence, some employment work. Avoid groups where most clients restrict AI, and avoid starting with litigation filings, where verification stakes and court rules add risk."
-    },
-    {
-      "q": "How do outside counsel guidelines affect what we can do?",
-      "a": "They can prohibit AI use on a client's matters, require consent, or limit which tools are used. The firm must review them before matter selection. Expect a meaningful share of matters to be excluded, and write the pilot so that it still answers its question without them."
-    },
-    {
-      "q": "Who needs to approve a pilot at a large firm?",
-      "a": "Typically the general counsel or risk partner, information security, the practice group leader, knowledge management, and whoever holds the budget. Some firms add the professional development lead, because associates' hours and training are affected. Name all of them in the charter."
-    },
-    {
-      "q": "How do we measure value when billing is hourly?",
-      "a": "Not by billable hours lost. Measure turnaround, write-offs on routine work, errors caught at verification, capacity on fixed-fee matters and lawyer experience. Decide with finance, before the start, how pilot time is recorded so associates are not penalised."
-    },
-    {
-      "q": "How is a pilot scoped and priced?",
-      "a": "By conversation, then a written scope: group, workflows, duration, approvals and handover. We quote a fixed fee for that scope. We do not publish a price for large-firm work, because the approvals and integration effort vary too much to state one honestly."
-    }
-  ],
-  "cta": {
-    "heading": "Talk to us about a pilot team",
-    "body": "Use the short form. Tell us the practice group and the question the pilot should answer."
+  {
+   "h2": "What stays with your people",
+   "body": "All legal work product remains the lawyers'. Attorneys verify every abstract line against the document. The general counsel decides what the firm's obligations permit. Knowledge management owns the precedent collection and what goes into it. We do not select matters, interpret client guidelines or advise on professional responsibility."
+  },
+  {
+   "h2": "Confidentiality, privilege and your bar's AI guidance",
+   "body": "The firm's general counsel sets the terms, drawing on bar guidance in each jurisdiction, insurer requirements and client instructions. We work inside the firm's security review and its chosen enterprise plan. Claude Enterprise is where we would start for document-heavy work; if the firm has already cleared a different platform through security review, the pilot runs on that. We are a two-person studio without formal security attestations, and we say so in the questionnaire. The firm's [AI policy](/industries/law-firms/ai-policy/) should exist, at least in draft, before kickoff."
+  },
+  {
+   "h2": "How a scoped engagement is priced",
+   "body": "There is no standard package for this work. We scope the pilot with the sponsor: the group, the workflows, the number of weeks, the approvals needed and the handover. Then we quote a fixed fee for that scope. If the pilot succeeds, the next stage is scoped the same way.\n\nWhy a two-person studio? Because the two people who scope the pilot do the work. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles.\n\nRelated reading: [Claude Enterprise rollout](/solutions/claude-enterprise-rollout/), and the wider set of [law firm pages](/industries/law-firms/). Firms under fifty lawyers are better served by our [small business](/solutions/small-business/) route."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Checking outside counsel guidelines first",
+   "before": "Matters are chosen for convenience, and a client restriction surfaces in week three.",
+   "after": "Every candidate matter is cleared against the client's guidelines before selection, with exclusions listed in the charter.",
+   "how": "The firm's own team reviews the guidelines. We provide the tracking sheet and build the matter list from what is cleared."
+  },
+  {
+   "name": "First-pass abstracts and summaries",
+   "before": "Associates abstract each lease from a blank form.",
+   "after": "A first-pass abstract with section citations arrives for the associate to verify line by line, with 'not found' where the document is silent.",
+   "how": "A controlled Project holds the group's abstraction form and instructions. Documents are added per cleared matter."
+  },
+  {
+   "name": "Precedent and know-how search",
+   "before": "Lawyers email the group asking who has seen a clause like this.",
+   "after": "Questions are answered from the group's curated precedents, with the source document named.",
+   "how": "KM selects and cleans the collection. Answers quote sources; where nothing fits, the reply says so."
+  },
+  {
+   "name": "Weekly checkpoints",
+   "before": "The sponsor hears about the pilot at the end.",
+   "after": "Thirty minutes a week with the practice group leader and KM: measures, problems, changes, and any stop-rule trigger.",
+   "how": "We run the session and keep the log that becomes the final report."
+  }
+ ],
+ "worked_example": {
+  "title": "A 20-lawyer real estate group, eight weeks",
+  "body": "Here is how a pilot might run, for example, in a real estate group of twenty lawyers at a 400-lawyer firm.\n\n**Before.** The group leader sponsors it. The charter's question: does first-pass abstraction with verification cut review time without more errors? The firm's team reviews guidelines for the group's forty active clients and clears matters for twenty-six. A baseline is taken from thirty closed abstracts.\n\n**Weeks 1 to 2.** Eight associates and two partners are trained. Abstracts are produced in a Project holding the group's form. Early finding: the tool handles standard leases well and struggles with heavily amended ones, so amendments are now loaded in order with an instruction to reconcile them.\n\n**Weeks 3 to 6.** KM adds 150 cleaned precedents for search. Associates log time and every error found at verification. One checkpoint triggers a change: answers must quote the clause, not paraphrase it.\n\n**Weeks 7 to 8.** A partner spot-checks twenty verified abstracts against the documents.\n\n**After.** The report sets time per abstract and error counts beside the baseline, lists the excluded clients, and recommends one of three paths. The group leader decides. We have not put figures here because they would be made up.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "This page is not for a small firm. A five-attorney practice needs a package, not a pilot charter. Start from our small-firm agency page.",
+  "mid": "A firm of 50 to 200 lawyers can use the charter with one group, often started on a typical package. Not for you if there is no partner willing to sponsor it.",
+  "large": "Written for you: 200 lawyers and up, with a general counsel's office, KM and security review. A scoped, quoted engagement beginning with one group. Not a fit if the firm requires vendors of a minimum size or with specific security attestations."
+ },
+ "steps": [
+  {
+   "name": "Weeks 1 to 3: Approvals",
+   "detail": "Charter drafted with the sponsor. General counsel, security and KM review. The firm supplies its policy, security questionnaire and client guideline summaries."
+  },
+  {
+   "name": "Week 4: Baseline",
+   "detail": "Measure the current process on a sample of closed matters. Clear the pilot matter list."
+  },
+  {
+   "name": "Weeks 5 to 12: Run",
+   "detail": "Eight weeks of live use with weekly checkpoints. Training in the first week, in two short sessions."
+  },
+  {
+   "name": "Week 13: Report",
+   "detail": "Measures against baseline, lawyer feedback, incidents, and a recommendation."
+  },
+  {
+   "name": "Week 14: Decide and hand over",
+   "detail": "The sponsor decides. Everything built is documented and stays with the firm."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which practice groups suit a first pilot?",
+   "a": "Groups with high volumes of similar documents and a leader who wants it: real estate, finance, corporate due diligence, some employment work. Avoid groups where most clients restrict AI, and avoid starting with litigation filings, where verification stakes and court rules add risk."
+  },
+  {
+   "q": "How do outside counsel guidelines affect what we can do?",
+   "a": "They can prohibit AI use on a client's matters, require consent, or limit which tools are used. The firm must review them before matter selection. Expect a meaningful share of matters to be excluded, and write the pilot so that it still answers its question without them."
+  },
+  {
+   "q": "Who needs to approve a pilot at a large firm?",
+   "a": "Typically the general counsel or risk partner, information security, the practice group leader, knowledge management, and whoever holds the budget. Some firms add the professional development lead, because associates' hours and training are affected. Name all of them in the charter."
+  },
+  {
+   "q": "How do we measure value when billing is hourly?",
+   "a": "Not by billable hours lost. Measure turnaround, write-offs on routine work, errors caught at verification, capacity on fixed-fee matters and lawyer experience. Decide with finance, before the start, how pilot time is recorded so associates are not penalized."
+  },
+  {
+   "q": "How is a pilot scoped and priced?",
+   "a": "By conversation, then a written scope: group, workflows, duration, approvals and handover. We quote a fixed fee for that scope. We do not publish a price for large-firm work, because the approvals and integration effort vary too much to state one honestly."
+  }
+ ],
+ "cta": {
+  "heading": "Talk to us about a pilot team",
+  "body": "Use the short form. Tell us the practice group and the question the pilot should answer."
+ }
 }

@@ -1,87 +1,87 @@
 {
-  "slug": "/industries/dental-practices/",
-  "title": "AI for Dental Practices | Relative",
-  "meta_description": "AI for dental practices: recall, unscheduled treatment follow-ups, insurance narratives and office answers drafted by Claude. Chart data stays put.",
-  "h1": "AI for dental practices: where the hours come back",
-  "eyebrow": "Dental practices · Overview",
-  "lede": "AI for dental practices is not about the chair. It is about the desk: recall, unscheduled treatment, insurance letters and the policy questions every office answers ten times a day. This overview shows where Claude (Anthropic's AI assistant) helps, what it should never touch, and which guide fits your practice.",
-  "sections": [
-    {
-      "h2": "Where the week goes in dental practices",
-      "body": "Clinical time is scheduled to the minute. Administrative time is whatever is left. The front desk confirms, checks in, checks out and answers phones, and underneath sits a list that never clears: overdue recall, treatment plans presented and not booked, weekend inquiries, claims needing a narrative, denials needing an appeal.\n\nIt is seasonal too. Summer fills with families. The fourth quarter fills with patients using benefits before they lapse, and January resets every plan."
-    },
-    {
-      "h2": "Patient information: what stays in your practice system",
-      "body": "Start with work that needs no chart data. Message wording, templates, policy answers and narrative structure can all be drafted without a name or a record. Your practice system keeps the patient list and does the sending.\n\nGoing further, and under which agreements, is for the practice and its compliance adviser to decide. We work within that decision and hold no healthcare compliance certification."
-    },
-    {
-      "h2": "Guides for dental practices",
-      "body": "**[AI for the dental front desk](/industries/dental-practices/front-desk/).** For single-location practices. It maps a desk day hour by hour and marks the drafting work that needs no patient data, then walks through a set of unscheduled treatment follow-ups approved in ten minutes.\n\n**[Insurance narratives and appeals](/industries/dental-practices/insurance-narratives-and-appeals/).** For whoever does your billing. A five-fact method turns a denial into a structured appeal in the practice's template, with the dentist confirming every clinical statement. Read it if appeals are slipping past their deadlines.\n\n**[One playbook across every location](/industries/dental-practices/multi-location-playbooks/).** For groups of 3 to 30 offices. It shows how to reconcile conflicting SOPs into core, local and open items, and how to standardise the weekly report. Read it if every office answers the same question differently."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "Adam and Dom do the work themselves: a call, a look at a real week, then workflows built from your own documents and reviewed with you weekly. We are Claude-first because it keeps to a practice's voice and its Projects suit an office manual. Where your practice software already includes a messaging tool that does a step well, we leave that step there.\n\nNeighbouring sectors: [medical practices](/industries/medical-practices/) and [veterinary clinics](/industries/veterinary-clinics/). All sectors are on the [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Unscheduled treatment follow-ups",
-      "before": "The report is run when someone remembers.",
-      "after": "Approved wording for each group, sent from your own system in one sitting.",
-      "how": "Claude drafts versions from a brief with no patient details. The dentist approves once."
-    },
-    {
-      "name": "Recall and reactivation wording",
-      "before": "Everyone gets the software's default text.",
-      "after": "Different messages for due, overdue and long-lapsed patients, in your voice.",
-      "how": "Drafted from examples of how your team writes, then loaded into your recall tool."
-    },
-    {
-      "name": "Narratives and appeals",
-      "before": "A blank page for every claim.",
-      "after": "Five facts in, a structured letter out, confirmed by the dentist.",
-      "how": "Templates for your common procedures live in a shared Project."
-    }
-  ],
-  "fit": {
-    "smb": "One location with a small desk team: Foundations, about 6 weeks, or Full Studio if the website needs rebuilding too. The quote is set by desk size and workflows, and agreed first. Not for you if the schedule is empty: this clears a backlog, it does not create demand.",
-    "mid": "A group of several offices: one package for the operations team, then a rollout scoped after a call. Begin with the playbook.",
-    "large": "A large DSO: a scoped engagement that starts with a few pilot offices, with your compliance and IT teams involved."
+ "slug": "/industries/dental-practices/",
+ "title": "AI for Dental Practices | Relative",
+ "meta_description": "AI for dental practices: recall, unscheduled treatment follow-ups, insurance narratives and office answers drafted by Claude. Chart data stays put.",
+ "h1": "AI for dental practices: where the hours come back",
+ "eyebrow": "Dental practices · Overview",
+ "lede": "AI for dental practices is not about the chair. It is about the desk: recall, unscheduled treatment, insurance letters and the policy questions every office answers ten times a day. This overview shows where Claude (Anthropic's AI assistant) helps, what it should never touch, and which guide fits your practice.",
+ "sections": [
+  {
+   "h2": "Where the week goes in dental practices",
+   "body": "Clinical time is scheduled to the minute. Administrative time is whatever is left. The front desk confirms, checks in, checks out and answers phones, and underneath sits a list that never clears: overdue recall, treatment plans presented and not booked, weekend inquiries, claims needing a narrative, denials needing an appeal.\n\nIt is seasonal too. Summer fills with families. The fourth quarter fills with patients using benefits before they lapse, and January resets every plan."
   },
-  "steps": [
-    {
-      "name": "Free plan",
-      "detail": "Tell us about the practice. Within 2 business days you get a homepage concept and 10 ideas, the top 3 doable next week."
-    },
-    {
-      "name": "Weeks 1 to 2",
-      "detail": "We listen, set up accounts and a Project, and agree the rule on patient information."
-    },
-    {
-      "name": "Weeks 3 to 6",
-      "detail": "Workflows go live one at a time, with training at the desk and weekly reviews."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are dental practices using Claude day to day?",
-      "a": "Mostly for words and answers: recall and follow-up wording, replies to new patient inquiries, insurance narratives built from supplied facts, and questions answered from the office manual. In each case staff read the draft and the practice system does the sending. The clinical record is not part of it."
-    },
-    {
-      "q": "What should a practice never hand to AI?",
-      "a": "Diagnosis, treatment decisions, triage of pain or swelling, and any clinical statement that a dentist has not confirmed. Payment arrangements and upset patients also belong with people. On data, keep chart details out unless your compliance adviser has approved how they are handled."
-    },
-    {
-      "q": "What does it cost for a small practice, and how are larger ones priced?",
-      "a": "That depends on scope: the number of locations, how many people work the desk, the workflows you choose and whether the website needs rebuilding. We give a dental office a clear quote, agreed up front, after the free Time-Back Plan or a short call. Groups start one team on a package and scope the rest. Large organisations are quoted after a scoping call."
-    },
-    {
-      "q": "Does it work with our practice management system?",
-      "a": "It works beside it. Your practice management system remains the record and keeps scheduling, reports and outbound messages. Claude supplies wording, letters and answers from documents. We do not connect to clinical records for the starting workflows, and they do not need it."
-    }
-  ],
-  "cta": {
-    "heading": "Find the first three hours",
-    "body": "The free Time-Back Plan is a homepage concept plus 10 ideas for your practice, the top 3 doable next week, within 2 business days."
+  {
+   "h2": "Patient information: what stays in your practice system",
+   "body": "Start with work that needs no chart data. Message wording, templates, policy answers and narrative structure can all be drafted without a name or a record. Your practice system keeps the patient list and does the sending.\n\nGoing further, and under which agreements, is for the practice and its compliance adviser to decide. We work within that decision and hold no healthcare compliance certification."
+  },
+  {
+   "h2": "Guides for dental practices",
+   "body": "**[AI for the dental front desk](/industries/dental-practices/front-desk/).** For single-location practices. It maps a desk day hour by hour and marks the drafting work that needs no patient data, then walks through a set of unscheduled treatment follow-ups approved in ten minutes.\n\n**[Insurance narratives and appeals](/industries/dental-practices/insurance-narratives-and-appeals/).** For whoever does your billing. A five-fact method turns a denial into a structured appeal in the practice's template, with the dentist confirming every clinical statement. Read it if appeals are slipping past their deadlines.\n\n**[One playbook across every location](/industries/dental-practices/multi-location-playbooks/).** For groups of 3 to 30 offices. It shows how to reconcile conflicting SOPs into core, local and open items, and how to standardize the weekly report. Read it if every office answers the same question differently."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "Adam and Dom do the work themselves: a call, a look at a real week, then workflows built from your own documents and reviewed with you weekly. We are Claude-first because it keeps to a practice's voice and its Projects suit an office manual. Where your practice software already includes a messaging tool that does a step well, we leave that step there.\n\nNeighboring sectors: [medical practices](/industries/medical-practices/) and [veterinary clinics](/industries/veterinary-clinics/). All sectors are on the [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Unscheduled treatment follow-ups",
+   "before": "The report is run when someone remembers.",
+   "after": "Approved wording for each group, sent from your own system in one sitting.",
+   "how": "Claude drafts versions from a brief with no patient details. The dentist approves once."
+  },
+  {
+   "name": "Recall and reactivation wording",
+   "before": "Everyone gets the software's default text.",
+   "after": "Different messages for due, overdue and long-lapsed patients, in your voice.",
+   "how": "Drafted from examples of how your team writes, then loaded into your recall tool."
+  },
+  {
+   "name": "Narratives and appeals",
+   "before": "A blank page for every claim.",
+   "after": "Five facts in, a structured letter out, confirmed by the dentist.",
+   "how": "Templates for your common procedures live in a shared Project."
+  }
+ ],
+ "fit": {
+  "smb": "One location with a small desk team: Foundations, about 6 weeks, or Full Studio if the website needs rebuilding too. The quote is set by desk size and workflows, and agreed first. Not for you if the schedule is empty: this clears a backlog, it does not create demand.",
+  "mid": "A group of several offices: one package for the operations team, then a rollout scoped after a call. Begin with the playbook.",
+  "large": "A large DSO: a scoped engagement that starts with a few pilot offices, with your compliance and IT teams involved."
+ },
+ "steps": [
+  {
+   "name": "Free plan",
+   "detail": "Tell us about the practice. Within 2 business days you get a homepage concept and 10 ideas, the top 3 doable next week."
+  },
+  {
+   "name": "Weeks 1 to 2",
+   "detail": "We listen, set up accounts and a Project, and agree the rule on patient information."
+  },
+  {
+   "name": "Weeks 3 to 6",
+   "detail": "Workflows go live one at a time, with training at the desk and weekly reviews."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are dental practices using Claude day to day?",
+   "a": "Mostly for words and answers: recall and follow-up wording, replies to new patient inquiries, insurance narratives built from supplied facts, and questions answered from the office manual. In each case staff read the draft and the practice system does the sending. The clinical record is not part of it."
+  },
+  {
+   "q": "What should a practice never hand to AI?",
+   "a": "Diagnosis, treatment decisions, triage of pain or swelling, and any clinical statement that a dentist has not confirmed. Payment arrangements and upset patients also belong with people. On data, keep chart details out unless your compliance adviser has approved how they are handled."
+  },
+  {
+   "q": "What does it cost for a small practice, and how are larger ones priced?",
+   "a": "That depends on scope: the number of locations, how many people work the desk, the workflows you choose and whether the website needs rebuilding. We give a dental office a clear quote, agreed up front, after the free Time-Back Plan or a short call. Groups start one team on a package and scope the rest. Large organizations are quoted after a scoping call."
+  },
+  {
+   "q": "Does it work with our practice management system?",
+   "a": "It works beside it. Your practice management system remains the record and keeps scheduling, reports and outbound messages. Claude supplies wording, letters and answers from documents. We do not connect to clinical records for the starting workflows, and they do not need it."
+  }
+ ],
+ "cta": {
+  "heading": "Find the first three hours",
+  "body": "The free Time-Back Plan is a homepage concept plus 10 ideas for your practice, the top 3 doable next week, within 2 business days."
+ }
 }

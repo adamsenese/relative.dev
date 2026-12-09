@@ -1,110 +1,110 @@
 {
-  "slug": "/solutions/website-redesign-with-ai-workflows/",
-  "title": "Small Business Website Redesign, Wired to Workflows",
-  "meta_description": "A small business website redesign that feeds your intake: forms that sort inquiries, drafted replies and follow-ups. About 10 weeks, quoted up front.",
-  "h1": "A website redesign that does some of the office work",
-  "eyebrow": "Website redesign · Small business",
-  "lede": "A small business website redesign usually stops at how the site looks. Ours treats the site as the front end of your intake: the form asks what your office would ask anyway, the inquiry arrives already summarised, and a reply is drafted for someone to check. It is the Full Studio shape: about 10 weeks, on a clear quote agreed up front.",
-  "sections": [
-    {
-      "h2": "What a website redesign wired into your workflows does, and what it does not",
-      "body": "Most small business sites end in a form with three boxes: name, email, message. What arrives is \"Hi, can you call me about a quote?\" Someone then spends two emails and a phone call finding out what the person wants, where they are and when they need it.\n\nA wired-in redesign moves that questioning to the form and hands the answers to the inbox workflow, where Claude (Anthropic's AI assistant) drafts a reply for a person to check.\n\nWhat it does not do: answer visitors with a chatbot, promise search rankings, or replace the person who rings the customer back. It is one of the services listed on our [solutions page](/solutions/), and part of our [small business offer](/solutions/small-business/)."
-    },
-    {
-      "h2": "The busywork this takes off your team",
-      "body": "Four things, mostly:\n\n- The back-and-forth to find out what an inquiry is about.\n- Retyping form answers into a job sheet, client record or spreadsheet.\n- Writing the same first reply for the same three kinds of request.\n- Answering questions the website should have answered. If people keep asking whether you cover their area or take their insurance, the page is the problem.\n\nA test you can run today: read your last 20 inquiries and list every follow-up question you had to ask. Those are your new form fields. Then list every question the client asked you. Those are your new page headings."
-    },
-    {
-      "h2": "Guardrails: a person reviews before anything goes out",
-      "body": "No reply drafted from a web inquiry is sent without someone reading it.\n\nForms should ask only for what you need at this stage. Do not collect health details, card numbers or identity documents through a contact form. If you are in a regulated field, what the site may say and collect is a question for your own compliance adviser, and we build within the answer. A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements."
-    },
-    {
-      "h2": "How we quote, and what the engagement looks like",
-      "body": "The honest answer on cost: it depends on the number of page types, the state of your content and photos, the workflows behind the form and the size of the team using them. A small business typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built. Claude seats are billed separately by Anthropic.\n\nThe redesign is in Full Studio only. If you need an online shop or a custom application instead of a brochure site, that is [separate development work](/development/), scoped and quoted. We also have trade-specific versions of this page for [accounting firms](/industries/accounting/website-redesign/) and [home services contractors](/industries/home-services/website-redesign/). Larger companies with a marketing team and a content system should read the [mid-sized companies page](/solutions/mid-sized-companies/) first."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Intake forms that ask the office's questions",
-      "before": "Three boxes. Every inquiry needs a follow-up before anyone can act.",
-      "after": "Five to eight questions taken from your real follow-ups: service, location, timing, size of job, how they heard of you.",
-      "how": "We write the fields from your last 20 inquiries and keep the form short enough to finish on a phone."
-    },
-    {
-      "name": "Inquiries sorted and summarised",
-      "before": "Form submissions land in the general inbox between a supplier invoice and a newsletter.",
-      "after": "Each arrives as a four-line summary with a label: new client, existing client, out of area, not a fit.",
-      "how": "The form feeds the inbox workflow. See [client intake automation](/solutions/client-intake-automation/) for the full path."
-    },
-    {
-      "name": "Drafted first replies",
-      "before": "The first reply waits until someone has a quiet half hour.",
-      "after": "A reply in your voice is waiting, answering what was asked and proposing a next step. A person checks and sends.",
-      "how": "Drafted from your standard answers and service details, using the form fields as facts."
-    },
-    {
-      "name": "Service pages from real questions",
-      "before": "Pages describe the firm in its own vocabulary.",
-      "after": "Each service page answers the questions clients send, in the order they ask them.",
-      "how": "We sort a year of inquiries by topic. Claude drafts from that; you correct anything that is not how you work."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: from contact form to booked call",
-    "body": "Follow one inquiry through a redesigned site for a six-person landscaping firm.\n\n**Tuesday, 7:42pm.** A homeowner fills in the form on her phone. Fields: service (patio), zip code, rough size (about 300 square feet), timing (before summer), budget band, and a photo upload. It takes her two minutes. She sees a confirmation saying a person will reply by the next working day.\n\n**7:43pm.** The inquiry lands in the inbox with a summary: \"New client. Patio, approx. 300 sq ft, in service area, wants completion before June, mid budget band. Photo attached. Suggested next step: site visit.\" It is labelled as a new client and a good fit.\n\n**Wednesday, 8:15am.** The office manager opens it. A reply is drafted: thanks, a line on how patio projects run, two site-visit slots, and a request for a second photo of the access path. She changes one slot and sends.\n\n**8:50am.** The homeowner picks Thursday. The visit goes in the calendar, and the summary becomes the top of the job sheet. Nobody retyped anything.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/solutions/website-redesign-with-ai-workflows/",
+ "title": "Small Business Website Redesign, Wired to Workflows",
+ "meta_description": "A small business website redesign that feeds your intake: forms that sort inquiries, drafted replies and follow-ups. About 10 weeks, quoted up front.",
+ "h1": "A website redesign that does some of the office work",
+ "eyebrow": "Website redesign · Small business",
+ "lede": "A small business website redesign usually stops at how the site looks. Ours treats the site as the front end of your intake: the form asks what your office would ask anyway, the inquiry arrives already summarized, and a reply is drafted for someone to check. It is the Full Studio shape: about 10 weeks, on a clear quote agreed up front.",
+ "sections": [
+  {
+   "h2": "What a website redesign wired into your workflows does, and what it does not",
+   "body": "Most small business sites end in a form with three boxes: name, email, message. What arrives is \"Hi, can you call me about a quote?\" Someone then spends two emails and a phone call finding out what the person wants, where they are and when they need it.\n\nA wired-in redesign moves that questioning to the form and hands the answers to the inbox workflow, where Claude (Anthropic's AI assistant) drafts a reply for a person to check.\n\nWhat it does not do: answer visitors with a chatbot, promise search rankings, or replace the person who rings the customer back. It is one of the services listed on our [solutions page](/solutions/), and part of our [small business offer](/solutions/small-business/)."
   },
-  "fit": {
-    "smb": "Written for you. Best for firms whose inquiries arrive by form and email and whose site is more than three years old. Not for you if your current site already converts and the form asks good questions: take Foundations and keep the site.",
-    "mid": "A fit for a single business line or location with its own site. Not for you if the website is run by a marketing department on an enterprise content system; that is a different project.",
-    "large": "Not this package. For a department that needs a portal or internal tool, we scope and quote development work separately. Not for you if you need a corporate site redesign."
+  {
+   "h2": "The busywork this takes off your team",
+   "body": "Four things, mostly:\n\n- The back-and-forth to find out what an inquiry is about.\n- Retyping form answers into a job sheet, client record or spreadsheet.\n- Writing the same first reply for the same three kinds of request.\n- Answering questions the website should have answered. If people keep asking whether you cover their area or take their insurance, the page is the problem.\n\nA test you can run today: read your last 20 inquiries and list every follow-up question you had to ask. Those are your new form fields. Then list every question the client asked you. Those are your new page headings."
   },
-  "steps": [
-    {
-      "name": "Weeks 1 and 2: audit and content",
-      "detail": "Workflow audit, plus a review of a year of inquiries. You supply logins, brand files and photos."
-    },
-    {
-      "name": "Weeks 3 and 4: structure and copy",
-      "detail": "Page plan, form fields and draft copy. You correct facts and approve the tone."
-    },
-    {
-      "name": "Weeks 5 to 7: design and build",
-      "detail": "Design, build and the intake workflow, tested with real past inquiries."
-    },
-    {
-      "name": "Week 8: launch",
-      "detail": "The site goes live on your existing domain. Forms are tested end to end."
-    },
-    {
-      "name": "Weeks 9 and 10: review",
-      "detail": "Two weeks of real inquiries reviewed; form and replies adjusted. 60 days of support follow."
-    }
-  ],
-  "faq": [
-    {
-      "q": "What is included in the redesign and what is not?",
-      "a": "Included: structure, design, copy, build, intake forms connected to your inbox workflow, and launch on your domain. Not included: online shops, booking systems built from scratch, custom applications, paid advertising or ongoing search work. Those can be discussed, and build work is quoted separately."
-    },
-    {
-      "q": "Can we keep our current domain, hosting and email?",
-      "a": "Your domain and email stay exactly as they are; nothing about your addresses changes. Hosting depends on what your current site runs on. We will look in week 1 and tell you whether staying put or moving is simpler. Either way, the move is ours to handle."
-    },
-    {
-      "q": "How long does a redesign take alongside the Claude work?",
-      "a": "Ten weeks in total. The two run together on purpose: the inquiries we read for the audit become the form fields and page headings, and the inbox workflow is tested against the new form before launch. Doing them separately would take longer and connect less well."
-    },
-    {
-      "q": "Do you write the copy, or do we?",
-      "a": "We write it, from your inquiries, your existing site and a conversation with you. You correct what is wrong and approve everything. Owners who try to write their own site usually stall at the About page for a month, so we draft and you edit."
-    },
-    {
-      "q": "Can we get the redesign without the workflow setup?",
-      "a": "Not from us as a package. A new site with the old three-box form is most of the cost for half the benefit. If you only want a visual refresh, a web designer near you will do that well. If the site is fine, Foundations leaves it alone."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "It includes a first concept for your homepage, plus 10 ideas for your week. Free, within 2 business days."
+  {
+   "h2": "Guardrails: a person reviews before anything goes out",
+   "body": "No reply drafted from a web inquiry is sent without someone reading it.\n\nForms should ask only for what you need at this stage. Do not collect health details, card numbers or identity documents through a contact form. If you are in a regulated field, what the site may say and collect is a question for your own compliance adviser, and we build within the answer. A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements."
+  },
+  {
+   "h2": "How we quote, and what the engagement looks like",
+   "body": "The honest answer on cost: it depends on the number of page types, the state of your content and photos, the workflows behind the form and the size of the team using them. A small business typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built. Claude seats are billed separately by Anthropic.\n\nThe redesign is in Full Studio only. If you need an online shop or a custom application instead of a brochure site, that is [separate development work](/development/), scoped and quoted. We also have trade-specific versions of this page for [accounting firms](/industries/accounting/website-redesign/) and [home services contractors](/industries/home-services/website-redesign/). Larger companies with a marketing team and a content system should read the [mid-sized companies page](/solutions/mid-sized-companies/) first."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Intake forms that ask the office's questions",
+   "before": "Three boxes. Every inquiry needs a follow-up before anyone can act.",
+   "after": "Five to eight questions taken from your real follow-ups: service, location, timing, size of job, how they heard of you.",
+   "how": "We write the fields from your last 20 inquiries and keep the form short enough to finish on a phone."
+  },
+  {
+   "name": "Inquiries sorted and summarized",
+   "before": "Form submissions land in the general inbox between a supplier invoice and a newsletter.",
+   "after": "Each arrives as a four-line summary with a label: new client, existing client, out of area, not a fit.",
+   "how": "The form feeds the inbox workflow. See [client intake automation](/solutions/client-intake-automation/) for the full path."
+  },
+  {
+   "name": "Drafted first replies",
+   "before": "The first reply waits until someone has a quiet half hour.",
+   "after": "A reply in your voice is waiting, answering what was asked and proposing a next step. A person checks and sends.",
+   "how": "Drafted from your standard answers and service details, using the form fields as facts."
+  },
+  {
+   "name": "Service pages from real questions",
+   "before": "Pages describe the firm in its own vocabulary.",
+   "after": "Each service page answers the questions clients send, in the order they ask them.",
+   "how": "We sort a year of inquiries by topic. Claude drafts from that; you correct anything that is not how you work."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: from contact form to booked call",
+  "body": "Follow one inquiry through a redesigned site for a six-person landscaping firm.\n\n**Tuesday, 7:42pm.** A homeowner fills in the form on her phone. Fields: service (patio), zip code, rough size (about 300 square feet), timing (before summer), budget band, and a photo upload. It takes her two minutes. She sees a confirmation saying a person will reply by the next working day.\n\n**7:43pm.** The inquiry lands in the inbox with a summary: \"New client. Patio, approx. 300 sq ft, in service area, wants completion before June, mid budget band. Photo attached. Suggested next step: site visit.\" It is labeled as a new client and a good fit.\n\n**Wednesday, 8:15am.** The office manager opens it. A reply is drafted: thanks, a line on how patio projects run, two site-visit slots, and a request for a second photo of the access path. She changes one slot and sends.\n\n**8:50am.** The homeowner picks Thursday. The visit goes in the calendar, and the summary becomes the top of the job sheet. Nobody retyped anything.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Written for you. Best for firms whose inquiries arrive by form and email and whose site is more than three years old. Not for you if your current site already converts and the form asks good questions: take Foundations and keep the site.",
+  "mid": "A fit for a single business line or location with its own site. Not for you if the website is run by a marketing department on an enterprise content system; that is a different project.",
+  "large": "Not this package. For a department that needs a portal or internal tool, we scope and quote development work separately. Not for you if you need a corporate site redesign."
+ },
+ "steps": [
+  {
+   "name": "Weeks 1 and 2: audit and content",
+   "detail": "Workflow audit, plus a review of a year of inquiries. You supply logins, brand files and photos."
+  },
+  {
+   "name": "Weeks 3 and 4: structure and copy",
+   "detail": "Page plan, form fields and draft copy. You correct facts and approve the tone."
+  },
+  {
+   "name": "Weeks 5 to 7: design and build",
+   "detail": "Design, build and the intake workflow, tested with real past inquiries."
+  },
+  {
+   "name": "Week 8: launch",
+   "detail": "The site goes live on your existing domain. Forms are tested end to end."
+  },
+  {
+   "name": "Weeks 9 and 10: review",
+   "detail": "Two weeks of real inquiries reviewed; form and replies adjusted. 60 days of support follow."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is included in the redesign and what is not?",
+   "a": "Included: structure, design, copy, build, intake forms connected to your inbox workflow, and launch on your domain. Not included: online shops, booking systems built from scratch, custom applications, paid advertising or ongoing search work. Those can be discussed, and build work is quoted separately."
+  },
+  {
+   "q": "Can we keep our current domain, hosting and email?",
+   "a": "Your domain and email stay exactly as they are; nothing about your addresses changes. Hosting depends on what your current site runs on. We will look in week 1 and tell you whether staying put or moving is simpler. Either way, the move is ours to handle."
+  },
+  {
+   "q": "How long does a redesign take alongside the Claude work?",
+   "a": "Ten weeks in total. The two run together on purpose: the inquiries we read for the audit become the form fields and page headings, and the inbox workflow is tested against the new form before launch. Doing them separately would take longer and connect less well."
+  },
+  {
+   "q": "Do you write the copy, or do we?",
+   "a": "We write it, from your inquiries, your existing site and a conversation with you. You correct what is wrong and approve everything. Owners who try to write their own site usually stall at the About page for a month, so we draft and you edit."
+  },
+  {
+   "q": "Can we get the redesign without the workflow setup?",
+   "a": "Not from us as a package. A new site with the old three-box form is most of the cost for half the benefit. If you only want a visual refresh, a web designer near you will do that well. If the site is fine, Foundations leaves it alone."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "It includes a first concept for your homepage, plus 10 ideas for your week. Free, within 2 business days."
+ }
 }

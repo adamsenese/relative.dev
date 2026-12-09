@@ -8,7 +8,7 @@
  "sections": [
   {
    "h2": "What Claude implementation services cover, and what they do not",
-   "body": "At 80 or 200 people, the problem is rarely the licence. It is that operations, finance and client service each need different documents loaded, different review rules and different training, and nobody's job description includes working that out.\n\nAn implementation team like ours does that work alongside your leads. It does not take over identity management, device policy or procurement. Those stay with IT or your managed service provider. It also does not decide your risk appetite. You do, and we build to it.\n\nClaude is our default, not a rule. If part of the company is already committed to another assistant, through Microsoft 365 Copilot or ChatGPT Enterprise for example, we plan around that and recommend it where it is the better fit for the task."
+   "body": "At 80 or 200 people, the problem is rarely the license. It is that operations, finance and client service each need different documents loaded, different review rules and different training, and nobody's job description includes working that out.\n\nAn implementation team like ours does that work alongside your leads. It does not take over identity management, device policy or procurement. Those stay with IT or your managed service provider. It also does not decide your risk appetite. You do, and we build to it.\n\nClaude is our default, not a rule. If part of the company is already committed to another assistant, through Microsoft 365 Copilot or ChatGPT Enterprise for example, we plan around that and recommend it where it is the better fit for the task."
   },
   {
    "h2": "Who does what",
@@ -16,7 +16,7 @@
   },
   {
    "h2": "Five decisions to make before kickoff",
-   "body": "Projects stall when these are left open. Settle them in the first fortnight:\n\n1. Which plan. Claude Team or Claude Enterprise depends on your sign-in and admin needs; our [comparison of the two](/guides/claude-team-vs-enterprise/) lists what to confirm with Anthropic.\n2. Which department goes first, and which waits.\n3. What must never be pasted into Claude.\n4. Who reviews output in each workflow, by name.\n5. Where finished drafts are saved, so they do not live only in a chat history."
+   "body": "Projects stall when these are left open. Settle them in the first two weeks:\n\n1. Which plan. Claude Team or Claude Enterprise depends on your sign-in and admin needs; our [comparison of the two](/guides/claude-team-vs-enterprise/) lists what to confirm with Anthropic.\n2. Which department goes first, and which waits.\n3. What must never be pasted into Claude.\n4. Who reviews output in each workflow, by name.\n5. Where finished drafts are saved, so they do not live only in a chat history."
   },
   {
    "h2": "Guardrails: a person reviews before anything goes out",
@@ -37,7 +37,7 @@
   {
    "name": "Shared Projects per team",
    "before": "The finance analyst and the client service coordinator use the same blank chat window and get generic answers.",
-   "after": "Finance opens a Project that already knows the chart of accounts and report format. Client service opens one with the service catalogue and tone guide.",
+   "after": "Finance opens a Project that already knows the chart of accounts and report format. Client service opens one with the service catalog and tone guide.",
    "how": "We design the Project structure, load each team's documents and write the instructions with a named owner for upkeep."
   },
   {
@@ -61,7 +61,7 @@
  "fit": {
   "smb": "Probably more structure than you need. Under 50 people, one package covers the whole company. Not for you if you have no IT function at all; start simpler.",
   "mid": "This page is written for you. It fits best when one person has the authority to pick the first department and IT is willing to join in week 1. Not for you if leadership has not yet agreed that staff may use AI on client work.",
-  "large": "The same division of labour applies, but the engagement is scoped and begins with a single pilot team and a formal approvals pack. Not for you if you need a firm to run a company-wide programme office."
+  "large": "The same division of labor applies, but the engagement is scoped and begins with a single pilot team and a formal approvals pack. Not for you if you need a firm to run a company-wide program office."
  },
  "steps": [
   {
@@ -88,7 +88,7 @@
   },
   {
    "q": "How many of our people need to be involved, and for how many hours a week?",
-   "a": "Plan for a sponsor at 30 minutes a week, an IT contact at about an hour a week in the first fortnight, and two or three people per department at roughly two hours a week while their team is being built."
+   "a": "Plan for a sponsor at 30 minutes a week, an IT contact at about an hour a week in the first two weeks, and two or three people per department at roughly two hours a week while their team is being built."
   },
   {
    "q": "Can you start with one department and expand?",

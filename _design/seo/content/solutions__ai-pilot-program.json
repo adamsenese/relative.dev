@@ -1,110 +1,110 @@
 {
-  "slug": "/solutions/ai-pilot-program/",
-  "title": "AI Pilot Program: One Team, Real Work, Clear Proof",
-  "meta_description": "Run an AI pilot program with one team and real work: scope, guardrails, workflows and the measures that decide whether to expand. Talk to us about a pilot.",
-  "h1": "An AI pilot program built to answer one question: should we expand?",
-  "eyebrow": "AI pilots · Large organisations",
-  "lede": "An AI pilot program has one job: to give the sponsor enough evidence to answer \"should we expand?\" with a yes, a no, or a not yet. Most pilots never answer it because nobody wrote down what would count. This page gives the pilot charter we use, section by section, including the stop rule.",
-  "sections": [
-    {
-      "h2": "What an AI pilot program looks like in most organisations today",
-      "body": "A team is given access and told to explore. There is no baseline, so nobody can say what changed. There is no end date, so it becomes \"the pilot\" for a year. Enthusiasts report great things; everyone else has quietly stopped. When the budget holder asks whether to fund a wider rollout, the answer is a slide of quotes.\n\nA pilot without a charter is a trial subscription. Our other services are on the [solutions page](/solutions/)."
-    },
-    {
-      "h2": "The pilot charter",
-      "body": "Two pages, signed by the sponsor before any build.\n\n- **The question.** One sentence. \"Should claims operations expand AI-assisted drafting to the other three regional teams?\"\n- **Team selection.** 15 to 40 people; high volume of repeatable written work; a lead who wants it; no major system change or reorganisation in the period.\n- **Workflows.** Three to five, each with a baseline time measured over a sampled week before the pilot starts.\n- **Out of scope.** Data types and tasks excluded, stated plainly.\n- **Success measures.** Time per task, quality on a sampled check, and adoption by person. Targets set by the sponsor in advance.\n- **Checkpoints.** Weekly with the team, fortnightly with the sponsor.\n- **Stop rule.** For example: \"If by week 6 fewer than half the team use any workflow weekly, or sampled quality falls below the current standard, the pilot stops and we write up why.\"\n- **Decision date.** A fixed day on which the sponsor chooses: expand, extend once, or stop.\n\nThe stop rule is what makes the rest credible."
-    },
-    {
-      "h2": "What the model drafts and what your people decide",
-      "body": "We are Claude-first, so most pilots run on Anthropic's Claude; we find it the strongest for the long-document drafting pilots tend to test. The charter is model-agnostic. If your organisation has standardised on Microsoft 365 Copilot or ChatGPT Enterprise, or requires open-weight models on its own infrastructure, the same structure applies.\n\nWhatever the model, it drafts and summarises; people approve. In a pilot, reviewers also record what they corrected, because that record is evidence.\n\nLimits. A pilot shows what happened in one team, not that the result will transfer, which is why a second team follows before a department. Nor can it stand in for your security review: controls are agreed first, as described under [governance and guardrails](/solutions/ai-governance-guardrails/)."
-    },
-    {
-      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
-      "body": "We do not publish a price for pilots. Each is quoted as a fixed fee against a written scope: team size, number of workflows, how much approvals support you need, and duration.\n\nWhy a two-person studio? The people who write the charter are the people who sit with the team, and Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nWhat follows a successful pilot is set out in our [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/). The broader offer is on the [enterprise page](/solutions/enterprise/); a company of under 500 may be better served by the [mid-sized route](/solutions/mid-sized-companies/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Choosing the team and sponsor",
-      "before": "The most enthusiastic team volunteers, or the most senior executive nominates their own.",
-      "after": "A team picked against written criteria, with a sponsor who has authority to expand or stop.",
-      "how": "We interview two or three candidate teams and recommend one, with reasons."
-    },
-    {
-      "name": "Shortlisting workflows with a baseline",
-      "before": "Workflows are picked in a workshop. Nobody timed the old way.",
-      "after": "Three to five workflows, each with minutes per task recorded from a sampled week before anything changes.",
-      "how": "A short task audit; team members log real cases for five working days."
-    },
-    {
-      "name": "Weekly checkpoints",
-      "before": "Status is a monthly email saying things are going well.",
-      "after": "Thirty minutes a week with the team on what failed; a fortnightly page to the sponsor against the charter's measures.",
-      "how": "We chair and keep the log. Changes to instructions are made in the session."
-    },
-    {
-      "name": "The closing memo",
-      "before": "The pilot fades out or silently becomes permanent.",
-      "after": "Two pages on the decision date: results against targets, risks found, and a recommendation.",
-      "how": "Drafted from the weekly log and sampled checks, then reviewed with the team lead before it goes to the sponsor."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: a charter for a 25-person claims operations team",
-    "body": "Suppose the head of claims operations at an insurer sponsors a pilot in one regional team of 25.\n\n**The question.** Should AI-assisted drafting be extended to the other three regional teams next year?\n\n**Workflows.** Acknowledgement letters; file summaries for handover between adjusters; requests for missing documents; answers to procedural questions from the claims manual.\n\n**Out of scope.** Coverage decisions, reserve figures, anything in litigation, medical records.\n\n**Baseline.** Over one week, twelve adjusters log time on the four tasks. Say a file summary takes about 25 minutes and a missing-documents request about 10.\n\n**Measures.** Time per task from a second sampled week in week 8; 50 drafts checked by two team leaders against the current quality standard; weekly use by person.\n\n**Stop rule.** Under half the team active by week 6, or any letter sent with a wrong policy detail that review should have caught.\n\n**Decision date.** The Friday of week 10. The sponsor reads the memo and chooses.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/solutions/ai-pilot-program/",
+ "title": "AI Pilot Program: One Team, Real Work, Clear Proof",
+ "meta_description": "Run an AI pilot program with one team and real work: scope, guardrails, workflows and the measures that decide whether to expand. Talk to us about a pilot.",
+ "h1": "An AI pilot program built to answer one question: should we expand?",
+ "eyebrow": "AI pilots · Large organizations",
+ "lede": "An AI pilot program has one job: to give the sponsor enough evidence to answer \"should we expand?\" with a yes, a no, or a not yet. Most pilots never answer it because nobody wrote down what would count. This page gives the pilot charter we use, section by section, including the stop rule.",
+ "sections": [
+  {
+   "h2": "What an AI pilot program looks like in most organizations today",
+   "body": "A team is given access and told to explore. There is no baseline, so nobody can say what changed. There is no end date, so it becomes \"the pilot\" for a year. Enthusiasts report great things; everyone else has quietly stopped. When the budget holder asks whether to fund a wider rollout, the answer is a slide of quotes.\n\nA pilot without a charter is a trial subscription. Our other services are on the [solutions page](/solutions/)."
   },
-  "fit": {
-    "smb": "You do not need a charter and a sponsor; you need three workflows and a few weeks. The typical packages on our small business page are built for that.",
-    "mid": "Worth borrowing in lighter form: write the question, the baseline and the decision date on one page before your first team starts. Not for you if a formal pilot would only delay a decision you have already made.",
-    "large": "The intended reader. It fits when there is a real decision to inform and someone willing to hear a no. Not for you if expansion is already committed and the pilot is for show."
+  {
+   "h2": "The pilot charter",
+   "body": "Two pages, signed by the sponsor before any build.\n\n- **The question.** One sentence. \"Should claims operations expand AI-assisted drafting to the other three regional teams?\"\n- **Team selection.** 15 to 40 people; high volume of repeatable written work; a lead who wants it; no major system change or reorganization in the period.\n- **Workflows.** Three to five, each with a baseline time measured over a sampled week before the pilot starts.\n- **Out of scope.** Data types and tasks excluded, stated plainly.\n- **Success measures.** Time per task, quality on a sampled check, and adoption by person. Targets set by the sponsor in advance.\n- **Checkpoints.** Weekly with the team, every two weeks with the sponsor.\n- **Stop rule.** For example: \"If by week 6 fewer than half the team use any workflow weekly, or sampled quality falls below the current standard, the pilot stops and we write up why.\"\n- **Decision date.** A fixed day on which the sponsor chooses: expand, extend once, or stop.\n\nThe stop rule is what makes the rest credible."
   },
-  "steps": [
-    {
-      "name": "Weeks 1 and 2: charter",
-      "detail": "Candidate team interviews, the question, criteria, draft charter. You supply the sponsor and a shortlist of teams."
-    },
-    {
-      "name": "Week 2 or 3: baseline",
-      "detail": "Five working days of logged tasks. Approvals run in parallel."
-    },
-    {
-      "name": "Weeks 3 to 5: build and train",
-      "detail": "Workflows built with the team, guardrails agreed, training by role."
-    },
-    {
-      "name": "Weeks 5 to 9: run",
-      "detail": "Weekly checkpoints, mid-point check against the stop rule."
-    },
-    {
-      "name": "Week 10: decide",
-      "detail": "Second sampled week, closing memo, decision on the agreed date."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How do we choose the right team for a pilot?",
-      "a": "The best pilot teams produce a lot of similar written work, have a manager who will attend every checkpoint, and are not in the middle of a system migration. Avoid the team with the most sensitive data and the team that is already overstretched."
-    },
-    {
-      "q": "How long should an AI pilot run?",
-      "a": "Around 10 weeks: two to set up and measure the baseline, two or three to build and train, five or so of live use. Shorter and habits have not formed. Much longer and it stops being a test. If you extend, do it once, for a stated reason, with a new decision date."
-    },
-    {
-      "q": "What do we measure, and what counts as success?",
-      "a": "Time per task against the baseline, quality on a sampled check by people who know the work, and how many of the team use each workflow weekly. The sponsor sets the targets first. Success is whatever was written in the charter, not what looks best afterwards."
-    },
-    {
-      "q": "What happens to the pilot team if we decide not to expand?",
-      "a": "They keep what works. A decision not to expand is about the wider organisation, not a verdict on the team. Workflows that earned their place can continue under the same guardrails, with an internal owner. Anything that did not is switched off cleanly."
-    },
-    {
-      "q": "How do you scope and price a pilot?",
-      "a": "A first call, then a written scope and a fixed fee for it, built from the four factors listed above. Any later phase is a separate quote, so approving a pilot commits you to the pilot only."
-    }
-  ],
-  "cta": {
-    "heading": "Talk to us about a pilot team",
-    "body": "Use the same short form. Tell us the team and the question the pilot should answer."
+  {
+   "h2": "What the model drafts and what your people decide",
+   "body": "We are Claude-first, so most pilots run on Anthropic's Claude; we find it the strongest for the long-document drafting pilots tend to test. The charter is model-agnostic. If your organization has standardized on Microsoft 365 Copilot or ChatGPT Enterprise, or requires open-weight models on its own infrastructure, the same structure applies.\n\nWhatever the model, it drafts and summarizes; people approve. In a pilot, reviewers also record what they corrected, because that record is evidence.\n\nLimits. A pilot shows what happened in one team, not that the result will transfer, which is why a second team follows before a department. Nor can it stand in for your security review: controls are agreed first, as described under [governance and guardrails](/solutions/ai-governance-guardrails/)."
+  },
+  {
+   "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+   "body": "We do not publish a price for pilots. Each is quoted as a fixed fee against a written scope: team size, number of workflows, how much approvals support you need, and duration.\n\nWhy a two-person studio? The people who write the charter are the people who sit with the team, and Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nWhat follows a successful pilot is set out in our [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/). The broader offer is on the [enterprise page](/solutions/enterprise/); a company of under 500 may be better served by the [mid-sized route](/solutions/mid-sized-companies/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Choosing the team and sponsor",
+   "before": "The most enthusiastic team volunteers, or the most senior executive nominates their own.",
+   "after": "A team picked against written criteria, with a sponsor who has authority to expand or stop.",
+   "how": "We interview two or three candidate teams and recommend one, with reasons."
+  },
+  {
+   "name": "Shortlisting workflows with a baseline",
+   "before": "Workflows are picked in a workshop. Nobody timed the old way.",
+   "after": "Three to five workflows, each with minutes per task recorded from a sampled week before anything changes.",
+   "how": "A short task audit; team members log real cases for five working days."
+  },
+  {
+   "name": "Weekly checkpoints",
+   "before": "Status is a monthly email saying things are going well.",
+   "after": "Thirty minutes a week with the team on what failed; a every two weeks page to the sponsor against the charter's measures.",
+   "how": "We chair and keep the log. Changes to instructions are made in the session."
+  },
+  {
+   "name": "The closing memo",
+   "before": "The pilot fades out or silently becomes permanent.",
+   "after": "Two pages on the decision date: results against targets, risks found, and a recommendation.",
+   "how": "Drafted from the weekly log and sampled checks, then reviewed with the team lead before it goes to the sponsor."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: a charter for a 25-person claims operations team",
+  "body": "Suppose the head of claims operations at an insurer sponsors a pilot in one regional team of 25.\n\n**The question.** Should AI-assisted drafting be extended to the other three regional teams next year?\n\n**Workflows.** Acknowledgment letters; file summaries for handover between adjusters; requests for missing documents; answers to procedural questions from the claims manual.\n\n**Out of scope.** Coverage decisions, reserve figures, anything in litigation, medical records.\n\n**Baseline.** Over one week, twelve adjusters log time on the four tasks. Say a file summary takes about 25 minutes and a missing-documents request about 10.\n\n**Measures.** Time per task from a second sampled week in week 8; 50 drafts checked by two team leaders against the current quality standard; weekly use by person.\n\n**Stop rule.** Under half the team active by week 6, or any letter sent with a wrong policy detail that review should have caught.\n\n**Decision date.** The Friday of week 10. The sponsor reads the memo and chooses.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "You do not need a charter and a sponsor; you need three workflows and a few weeks. The typical packages on our small business page are built for that.",
+  "mid": "Worth borrowing in lighter form: write the question, the baseline and the decision date on one page before your first team starts. Not for you if a formal pilot would only delay a decision you have already made.",
+  "large": "The intended reader. It fits when there is a real decision to inform and someone willing to hear a no. Not for you if expansion is already committed and the pilot is for show."
+ },
+ "steps": [
+  {
+   "name": "Weeks 1 and 2: charter",
+   "detail": "Candidate team interviews, the question, criteria, draft charter. You supply the sponsor and a shortlist of teams."
+  },
+  {
+   "name": "Week 2 or 3: baseline",
+   "detail": "Five working days of logged tasks. Approvals run in parallel."
+  },
+  {
+   "name": "Weeks 3 to 5: build and train",
+   "detail": "Workflows built with the team, guardrails agreed, training by role."
+  },
+  {
+   "name": "Weeks 5 to 9: run",
+   "detail": "Weekly checkpoints, mid-point check against the stop rule."
+  },
+  {
+   "name": "Week 10: decide",
+   "detail": "Second sampled week, closing memo, decision on the agreed date."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do we choose the right team for a pilot?",
+   "a": "The best pilot teams produce a lot of similar written work, have a manager who will attend every checkpoint, and are not in the middle of a system migration. Avoid the team with the most sensitive data and the team that is already overstretched."
+  },
+  {
+   "q": "How long should an AI pilot run?",
+   "a": "Around 10 weeks: two to set up and measure the baseline, two or three to build and train, five or so of live use. Shorter and habits have not formed. Much longer and it stops being a test. If you extend, do it once, for a stated reason, with a new decision date."
+  },
+  {
+   "q": "What do we measure, and what counts as success?",
+   "a": "Time per task against the baseline, quality on a sampled check by people who know the work, and how many of the team use each workflow weekly. The sponsor sets the targets first. Success is whatever was written in the charter, not what looks best afterwards."
+  },
+  {
+   "q": "What happens to the pilot team if we decide not to expand?",
+   "a": "They keep what works. A decision not to expand is about the wider organization, not a verdict on the team. Workflows that earned their place can continue under the same guardrails, with an internal owner. Anything that did not is switched off cleanly."
+  },
+  {
+   "q": "How do you scope and price a pilot?",
+   "a": "A first call, then a written scope and a fixed fee for it, built from the four factors listed above. Any later phase is a separate quote, so approving a pilot commits you to the pilot only."
+  }
+ ],
+ "cta": {
+  "heading": "Talk to us about a pilot team",
+  "body": "Use the same short form. Tell us the team and the question the pilot should answer."
+ }
 }

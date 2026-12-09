@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/insurance-agencies/renewals-and-remarketing/",
-  "title": "Insurance Agency Renewal Automation With Claude",
-  "meta_description": "Insurance agency renewal automation: renewal summaries, comparison notes and client emails drafted from your documents for a licensed agent to review.",
-  "h1": "Renewals prepared before the client calls you",
-  "eyebrow": "Insurance agencies · Renewals",
-  "lede": "Insurance agency renewal automation is mostly about preparation: the summary, the questionnaire, the comparison note and the emails that have to exist before a licensed agent gives advice. This page is for the principal or account manager of a small independent agency. It follows the 90-60-30 day timeline and separates what Claude (Anthropic's AI assistant) can draft from what remains licensed advice.",
-  "sections": [
-    {
-      "h2": "Where the hours go at renewal",
-      "body": "Renewals cluster. Commercial books pile up around the first of January and the first of July, and personal lines never stop. An account manager with forty renewals in a month has time to process them and little time to review them.\n\nSo the timeline slips. The questionnaire goes out late or not at all. Remarketing starts when the carrier's renewal terms arrive, with three weeks left. The client hears the new premium in the same email as the invoice. The account manager knows what a good renewal looks like and cannot reach it for every account."
-    },
-    {
-      "h2": "The 90-60-30 timeline: drafting versus advice",
-      "body": "**90 days out.** *Drafting:* a summary of the expiring policy, a client questionnaire on changes in operations, payroll, vehicles or property. *Agent:* decides whether to remarket.\n\n**60 days out.** *Drafting:* reminder for the questionnaire, submission cover notes from the client's answers. *Agent:* chooses markets and negotiates.\n\n**30 days out.** *Drafting:* a plain-language comparison note from the quotes received, the client email, a meeting agenda. *Agent:* checks every figure, recommends, and explains what is and is not covered.\n\n**After binding.** *Drafting:* a file note of what was offered, discussed and chosen. *Agent:* confirms it is accurate.\n\nDrafting is assembly from documents you already hold. The agent lines require a licence and stay there."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Coverage advice, recommendations, and any statement about whether a loss would be covered. Market selection and negotiation. Binding. The agent also owns the check: a comparison note is a reading aid, and the policy forms and quotes remain the source."
-    },
-    {
-      "h2": "Client data, errors and omissions exposure and carrier rules",
-      "body": "Client information is used on a business plan where data is not used for model training by default, and only the documents needed for the task.\n\nOn errors and omissions, the discipline is the one you already know: review before it leaves, and document. Ask your E&O carrier and any carriers you represent whether they have guidance on AI-assisted work, and follow it. We work within those rules and do not give insurance regulatory advice."
-    },
-    {
-      "h2": "What it costs, and whether it fits",
-      "body": "There is no price list. For an agency, the quote depends on the number of account managers and service staff, the lines you write, the workflows chosen and your management system. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign.\n\nAn agency of five to twenty people usually fits Foundations, with renewals as one workflow of three. Claude is our default for reading policy documents. Steps your management system already handles well, such as merge emails, stay there. Service teams should also read about [certificate and service requests](/industries/insurance-agencies/certificates-and-service-requests/). See [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) for the reminder side, the [insurance agencies overview](/industries/insurance-agencies/), and the [enterprise route](/solutions/enterprise/) for large brokerages."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "A 90-60-30 day renewal task list",
-      "before": "Renewals are worked from an expiration report in date order, and the early steps are skipped under pressure.",
-      "after": "Each week starts with a list by account: what is due at 90, 60 and 30 days, and what is already late.",
-      "how": "Claude builds the list from an expiration export. The account manager confirms it against the management system."
-    },
-    {
-      "name": "Renewal questionnaires and client emails",
-      "before": "A generic form goes out, or none, and changes in the client's business surface after binding.",
-      "after": "A short questionnaire tailored to the account's lines, with a clear email and one polite reminder.",
-      "how": "Drafted from the expiring policy summary and your templates. The account manager reads each before sending."
-    },
-    {
-      "name": "Plain-language comparison notes from quotes",
-      "before": "The agent builds a comparison by hand from PDFs the night before the client meeting.",
-      "after": "A side-by-side note of limits, deductibles, premiums and notable differences, each with its page reference.",
-      "how": "Claude extracts from the quotes supplied. A licensed agent verifies every line against the documents."
-    },
-    {
-      "name": "Documenting the conversation for the file",
-      "before": "File notes are written from memory days later, or not written.",
-      "after": "A dated note of options presented, the client's decision and any coverage declined, ready to save.",
-      "how": "The agent dictates or types rough notes. Claude formats them to your file note standard for the agent to confirm."
-    }
-  ],
-  "worked_example": {
-    "title": "Example: a commercial package renewing in 60 days",
-    "body": "As an example, imagine an eight-person agency. A contractor's commercial package renews in sixty days.\n\n**The summary.** The account manager exports the expiring policy documents. Claude drafts a one-page summary: lines of coverage, limits, deductibles, scheduled vehicles and locations, each with a page reference. She checks it against the declarations pages and fixes one vehicle count.\n\n**The questionnaire.** From the summary, Claude drafts eight questions specific to this account: new vehicles or drivers, payroll changes, new types of work, subcontractor use, equipment purchases. She sends it, and a reminder is drafted for day seven.\n\n**The comparison.** The client replies with two new trucks. The agent remarkets. When the incumbent's renewal and one alternative arrive, Claude drafts a comparison note with the differences in limits, deductibles and premium, and lists three exclusions that differ between the forms, with page numbers.\n\n**The check.** The agent verifies each line against both quotes, corrects the description of one exclusion and adds his recommendation in his own words.\n\n**The file.** After the client meeting, his rough notes become a dated file note that he reads and saves to the account.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/insurance-agencies/renewals-and-remarketing/",
+ "title": "Insurance Agency Renewal Automation With Claude",
+ "meta_description": "Insurance agency renewal automation: renewal summaries, comparison notes and client emails drafted from your documents for a licensed agent to review.",
+ "h1": "Renewals prepared before the client calls you",
+ "eyebrow": "Insurance agencies · Renewals",
+ "lede": "Insurance agency renewal automation is mostly about preparation: the summary, the questionnaire, the comparison note and the emails that have to exist before a licensed agent gives advice. This page is for the principal or account manager of a small independent agency. It follows the 90-60-30 day timeline and separates what Claude (Anthropic's AI assistant) can draft from what remains licensed advice.",
+ "sections": [
+  {
+   "h2": "Where the hours go at renewal",
+   "body": "Renewals cluster. Commercial books pile up around the first of January and the first of July, and personal lines never stop. An account manager with forty renewals in a month has time to process them and little time to review them.\n\nSo the timeline slips. The questionnaire goes out late or not at all. Remarketing starts when the carrier's renewal terms arrive, with three weeks left. The client hears the new premium in the same email as the invoice. The account manager knows what a good renewal looks like and cannot reach it for every account."
   },
-  "fit": {
-    "smb": "A fit for an independent agency where account managers carry heavy renewal months. Foundations covers it. Not for you if you hope to skip the review: the check by a licensed person is the workflow.",
-    "mid": "Agencies with separate service, marketing and production teams should plan this as a rollout so each team's handoff is designed. Start one team on a package.",
-    "large": "Large brokerages have compliance, legal and carrier relationships to consult first. That is a scoped engagement beginning with one pilot team, with no published price."
+  {
+   "h2": "The 90-60-30 timeline: drafting versus advice",
+   "body": "**90 days out.** *Drafting:* a summary of the expiring policy, a client questionnaire on changes in operations, payroll, vehicles or property. *Agent:* decides whether to remarket.\n\n**60 days out.** *Drafting:* reminder for the questionnaire, submission cover notes from the client's answers. *Agent:* chooses markets and negotiates.\n\n**30 days out.** *Drafting:* a plain-language comparison note from the quotes received, the client email, a meeting agenda. *Agent:* checks every figure, recommends, and explains what is and is not covered.\n\n**After binding.** *Drafting:* a file note of what was offered, discussed and chosen. *Agent:* confirms it is accurate.\n\nDrafting is assembly from documents you already hold. The agent lines require a license and stay there."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We walk one commercial and one personal renewal from 90 days to file note. You supply templates and three sample files."
-    },
-    {
-      "name": "Week 2: Set up",
-      "detail": "Accounts, a Project with your templates and standards, and written rules on review."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "The task list and questionnaire first, then comparison notes on live renewals."
-    },
-    {
-      "name": "Weeks 5 to 6: Train and review",
-      "detail": "Account managers bring real drafts each week. We adjust wording and checks."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Can Claude compare two policies accurately?",
-      "a": "It reads quotes and policy documents well and lays out limits, deductibles and differences clearly, with page references. It can also miss or misread something, as a tired person can. That is why the note is a draft for a licensed agent, who verifies every line against the source before a client sees it."
-    },
-    {
-      "q": "What about errors and omissions exposure?",
-      "a": "The safeguards are review and documentation, which this work strengthens when done properly: nothing reaches a client unread, and the file note gets written. Speak to your E&O carrier about any conditions or guidance on AI-assisted work. We cannot assess your exposure and will not pretend to."
-    },
-    {
-      "q": "Does this work with our agency management system?",
-      "a": "It works alongside it. Expiration lists and documents come out of the system as exports or PDFs, and finished notes and emails go back in as attachments or activities, by your staff. Where your system allows more, we look at it. The management system remains the record."
-    },
-    {
-      "q": "Who must review what before it reaches a client?",
-      "a": "A licensed agent reviews anything that describes coverage, compares options or could be read as a recommendation. An account manager can approve logistics emails and questionnaires. We write those two categories down for your agency, so nobody has to guess which one a document falls into."
-    },
-    {
-      "q": "Is this useful for personal lines and commercial?",
-      "a": "Yes, differently. Personal lines gain most from the task list, renewal emails and a short explanation of premium changes, at volume. Commercial accounts gain most from the questionnaire and the comparison note, where preparation per account is heaviest."
-    }
-  ],
-  "cta": {
-    "heading": "Get ahead of next quarter's renewals",
-    "body": "Send a few details and we will return a free Time-Back Plan in 2 business days: a homepage concept and 10 ideas, with the top 3 doable next week."
+  {
+   "h2": "What stays with your people",
+   "body": "Coverage advice, recommendations, and any statement about whether a loss would be covered. Market selection and negotiation. Binding. The agent also owns the check: a comparison note is a reading aid, and the policy forms and quotes remain the source."
+  },
+  {
+   "h2": "Client data, errors and omissions exposure and carrier rules",
+   "body": "Client information is used on a business plan where data is not used for model training by default, and only the documents needed for the task.\n\nOn errors and omissions, the discipline is the one you already know: review before it leaves, and document. Ask your E&O carrier and any carriers you represent whether they have guidance on AI-assisted work, and follow it. We work within those rules and do not give insurance regulatory advice."
+  },
+  {
+   "h2": "What it costs, and whether it fits",
+   "body": "There is no price list. For an agency, the quote depends on the number of account managers and service staff, the lines you write, the workflows chosen and your management system. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign.\n\nAn agency of five to twenty people usually fits Foundations, with renewals as one workflow of three. Claude is our default for reading policy documents. Steps your management system already handles well, such as merge emails, stay there. Service teams should also read about [certificate and service requests](/industries/insurance-agencies/certificates-and-service-requests/). See [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) for the reminder side, the [insurance agencies overview](/industries/insurance-agencies/), and the [enterprise route](/solutions/enterprise/) for large brokerages."
   }
+ ],
+ "workflows": [
+  {
+   "name": "A 90-60-30 day renewal task list",
+   "before": "Renewals are worked from an expiration report in date order, and the early steps are skipped under pressure.",
+   "after": "Each week starts with a list by account: what is due at 90, 60 and 30 days, and what is already late.",
+   "how": "Claude builds the list from an expiration export. The account manager confirms it against the management system."
+  },
+  {
+   "name": "Renewal questionnaires and client emails",
+   "before": "A generic form goes out, or none, and changes in the client's business surface after binding.",
+   "after": "A short questionnaire tailored to the account's lines, with a clear email and one polite reminder.",
+   "how": "Drafted from the expiring policy summary and your templates. The account manager reads each before sending."
+  },
+  {
+   "name": "Plain-language comparison notes from quotes",
+   "before": "The agent builds a comparison by hand from PDFs the night before the client meeting.",
+   "after": "A side-by-side note of limits, deductibles, premiums and notable differences, each with its page reference.",
+   "how": "Claude extracts from the quotes supplied. A licensed agent verifies every line against the documents."
+  },
+  {
+   "name": "Documenting the conversation for the file",
+   "before": "File notes are written from memory days later, or not written.",
+   "after": "A dated note of options presented, the client's decision and any coverage declined, ready to save.",
+   "how": "The agent dictates or types rough notes. Claude formats them to your file note standard for the agent to confirm."
+  }
+ ],
+ "worked_example": {
+  "title": "Example: a commercial package renewing in 60 days",
+  "body": "As an example, imagine an eight-person agency. A contractor's commercial package renews in sixty days.\n\n**The summary.** The account manager exports the expiring policy documents. Claude drafts a one-page summary: lines of coverage, limits, deductibles, scheduled vehicles and locations, each with a page reference. She checks it against the declarations pages and fixes one vehicle count.\n\n**The questionnaire.** From the summary, Claude drafts eight questions specific to this account: new vehicles or drivers, payroll changes, new types of work, subcontractor use, equipment purchases. She sends it, and a reminder is drafted for day seven.\n\n**The comparison.** The client replies with two new trucks. The agent remarkets. When the incumbent's renewal and one alternative arrive, Claude drafts a comparison note with the differences in limits, deductibles and premium, and lists three exclusions that differ between the forms, with page numbers.\n\n**The check.** The agent verifies each line against both quotes, corrects the description of one exclusion and adds his recommendation in his own words.\n\n**The file.** After the client meeting, his rough notes become a dated file note that he reads and saves to the account.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit for an independent agency where account managers carry heavy renewal months. Foundations covers it. Not for you if you hope to skip the review: the check by a licensed person is the workflow.",
+  "mid": "Agencies with separate service, marketing and production teams should plan this as a rollout so each team's handoff is designed. Start one team on a package.",
+  "large": "Large brokerages have compliance, legal and carrier relationships to consult first. That is a scoped engagement beginning with one pilot team, with no published price."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We walk one commercial and one personal renewal from 90 days to file note. You supply templates and three sample files."
+  },
+  {
+   "name": "Week 2: Set up",
+   "detail": "Accounts, a Project with your templates and standards, and written rules on review."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "The task list and questionnaire first, then comparison notes on live renewals."
+  },
+  {
+   "name": "Weeks 5 to 6: Train and review",
+   "detail": "Account managers bring real drafts each week. We adjust wording and checks."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can Claude compare two policies accurately?",
+   "a": "It reads quotes and policy documents well and lays out limits, deductibles and differences clearly, with page references. It can also miss or misread something, as a tired person can. That is why the note is a draft for a licensed agent, who verifies every line against the source before a client sees it."
+  },
+  {
+   "q": "What about errors and omissions exposure?",
+   "a": "The safeguards are review and documentation, which this work strengthens when done properly: nothing reaches a client unread, and the file note gets written. Speak to your E&O carrier about any conditions or guidance on AI-assisted work. We cannot assess your exposure and will not pretend to."
+  },
+  {
+   "q": "Does this work with our agency management system?",
+   "a": "It works alongside it. Expiration lists and documents come out of the system as exports or PDFs, and finished notes and emails go back in as attachments or activities, by your staff. Where your system allows more, we look at it. The management system remains the record."
+  },
+  {
+   "q": "Who must review what before it reaches a client?",
+   "a": "A licensed agent reviews anything that describes coverage, compares options or could be read as a recommendation. An account manager can approve logistics emails and questionnaires. We write those two categories down for your agency, so nobody has to guess which one a document falls into."
+  },
+  {
+   "q": "Is this useful for personal lines and commercial?",
+   "a": "Yes, differently. Personal lines gain most from the task list, renewal emails and a short explanation of premium changes, at volume. Commercial accounts gain most from the questionnaire and the comparison note, where preparation per account is heaviest."
+  }
+ ],
+ "cta": {
+  "heading": "Get ahead of next quarter's renewals",
+  "body": "Send a few details and we will return a free Time-Back Plan in 2 business days: a homepage concept and 10 ideas, with the top 3 doable next week."
+ }
 }

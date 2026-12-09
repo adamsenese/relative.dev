@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/veterinary-clinics/discharge-instructions-and-estimates/",
-  "title": "Veterinary Discharge Instructions and Estimates",
-  "meta_description": "Veterinary discharge instructions and estimate explanations drafted from your templates and the doctor's notes, reviewed by the veterinarian before use.",
-  "h1": "Discharge instructions written in minutes, reviewed by the doctor",
-  "eyebrow": "Veterinary clinics · Doctors and technicians",
-  "lede": "A good veterinary discharge instructions template is only half the job. Someone still has to turn the doctor's shorthand into two clear pages for a worried client, usually at the end of a surgical day. Claude (Anthropic's AI assistant) does that first draft from your clinic's own template and the doctor's notes. The veterinarian reviews it, and medication details are checked against the record every time.",
-  "sections": [
-    {
-      "h2": "Where the hours go on discharge instructions and estimates",
-      "body": "At four in the afternoon three surgical patients are ready to go home and the doctor who operated is in an appointment. The discharge sheets are either a generic handout with boxes ticked, or typed by a technician from scribbled notes while clients wait at reception.\n\nEstimates have the opposite problem. They are accurate and unreadable: a list of codes and a low-to-high range, with no explanation of why the range exists. Clients agree without understanding, then dispute the bill. Both documents are written, both follow a pattern, and both are done by clinical staff with no time to write."
-    },
-    {
-      "h2": "A discharge sheet outline to standardise on",
-      "body": "If your handouts vary by doctor, agree one outline first. This one works for most procedures.\n\n1. **What we did today.** Two sentences in plain words.\n2. **What to expect tonight.** Grogginess, appetite, the bandage or incision.\n3. **Medications.** A table-style list: name, what it is for, how much, how often, with or without food, when to give the next dose.\n4. **Activity.** What is allowed, in specifics: lead only, no stairs, crate when unsupervised, for how long.\n5. **Incision or wound care.** What normal looks like. Cone on.\n6. **Feeding.**\n7. **Call us if.** A short list of specific signs.\n8. **Next visit.** Date, purpose.\n9. **After hours.** Your emergency arrangement and number.\n\nThe doctor's notes fill 1, 3, 4 and 8. Clinic protocol fills the rest. That split is what makes drafting safe: nothing clinical is supplied by the tool."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "The veterinarian is responsible for every instruction. Review is a fixed step, not a courtesy: the doctor reads the sheet and initials it before it prints. Drug name, strength, dose and frequency are checked against the medical record and the dispensing label by a technician, line by line. Claude does not choose medications, adjust doses or add advice that is not in the notes or the protocol. If the notes are unclear, the draft leaves a visible gap."
-    },
-    {
-      "h2": "Client and patient records: what stays in your practice software",
-      "body": "The record of care stays in your practice management system, and the final discharge sheet is saved back to it as you do now. What goes into Claude is the doctor's notes for this visit, the patient's name, species and weight, and your templates. Use a business-grade plan where data is not used for model training by default. Controlled drug records and prescribing rules are unaffected and remain your responsibility. Claude is the default we set up; where your practice software has its own drafting feature that works, we build around it."
-    },
-    {
-      "h2": "What it costs",
-      "body": "We quote each engagement. What moves the number for a clinic is the number of doctors and locations, the workflows chosen, your practice software and whether the website is redesigned. Typical shapes are Foundations (about 6 weeks) and Full Studio (about 10 weeks, with a website redesign), and the quote is settled before we begin. Discharge sheets, estimate explanations and condition handouts are a natural three.\n\nThe front-desk counterpart is [client communication for vet clinics](/industries/veterinary-clinics/client-communications/), and the general method is on our [document drafting](/solutions/document-drafting/) page. Both sit under the [veterinary clinic hub](/industries/veterinary-clinics/). Groups with many hospitals: see [enterprise](/solutions/enterprise/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Discharge sheets from templates and doctor notes",
-      "before": "A technician types from shorthand, or a generic handout goes home.",
-      "after": "A complete draft in the clinic's outline is ready minutes after the doctor finishes notes.",
-      "how": "Your template and after-care protocols are the reference. The visit notes are the only patient-specific input."
-    },
-    {
-      "name": "Plain-language estimate explanations",
-      "before": "The estimate is a code list with a range. The client nods.",
-      "after": "A short cover paragraph: what is included, why there is a range, what would move it to the high end, what is not included.",
-      "how": "Drafted from the estimate lines exactly as entered. Figures are copied, never changed."
-    },
-    {
-      "name": "Client handouts for common conditions",
-      "before": "Handouts are photocopies of photocopies, or a web link.",
-      "after": "A one-page handout per common condition in your clinic's words, reviewed once by a doctor and reused.",
-      "how": "Written from your protocols with the medical director, not from general knowledge."
-    },
-    {
-      "name": "A medication and dose check before printing",
-      "before": "The check is informal and depends on who is on.",
-      "after": "Every sheet carries a check box per medication line, initialled by a technician against the record and the label.",
-      "how": "A step in the routine, not a feature of the software. The draft will not be marked final without it."
-    }
-  ],
-  "worked_example": {
-    "title": "A cruciate surgery discharge",
-    "body": "Consider, for example, a four-doctor practice sending home a Labrador after cruciate ligament surgery.\n\n**The input, 2:40pm.** The surgeon's notes, in shorthand: \"R stifle TPLO, uneventful. 34 kg. NSAID SID w/ food x14d, start tomorrow AM. Gabapentin BID-TID prn x10d. Cephalexin BID x7d. E-collar 14d. Strict rest, leash to toilet only, no stairs/jumping 8 wks. Ice 10 min TID x3d. Recheck + sutures 14d. Rads 8 wks.\"\n\n**The draft, 2:43pm.** Two pages in the clinic's outline. \"What we did today\" explains the operation in two sentences. Medications appear as a list, each with its purpose and timing, with strength and tablets per dose left as blanks marked \"confirm from label\". Activity is spelled out week by week from the clinic's orthopaedic protocol. \"Call us if\" lists six signs.\n\n**The technician's check, 2:50pm.** She fills the blanks from the dispensing labels and initials each medication line against the record.\n\n**The doctor's review, 3:05pm.** Three minutes between appointments. He changes \"short walks from week two\" to match what he wants for this dog, and initials.\n\n**3:30pm.** The owner leaves with two readable pages and a recheck booked. The sheet is saved to the record.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/veterinary-clinics/discharge-instructions-and-estimates/",
+ "title": "Veterinary Discharge Instructions and Estimates",
+ "meta_description": "Veterinary discharge instructions and estimate explanations drafted from your templates and the doctor's notes, reviewed by the veterinarian before use.",
+ "h1": "Discharge instructions written in minutes, reviewed by the doctor",
+ "eyebrow": "Veterinary clinics · Doctors and technicians",
+ "lede": "A good veterinary discharge instructions template is only half the job. Someone still has to turn the doctor's shorthand into two clear pages for a worried client, usually at the end of a surgical day. Claude (Anthropic's AI assistant) does that first draft from your clinic's own template and the doctor's notes. The veterinarian reviews it, and medication details are checked against the record every time.",
+ "sections": [
+  {
+   "h2": "Where the hours go on discharge instructions and estimates",
+   "body": "At four in the afternoon three surgical patients are ready to go home and the doctor who operated is in an appointment. The discharge sheets are either a generic handout with boxes checked, or typed by a technician from scribbled notes while clients wait at reception.\n\nEstimates have the opposite problem. They are accurate and unreadable: a list of codes and a low-to-high range, with no explanation of why the range exists. Clients agree without understanding, then dispute the bill. Both documents are written, both follow a pattern, and both are done by clinical staff with no time to write."
   },
-  "fit": {
-    "smb": "A fit for a practice doing surgery most days, where discharge writing lands on technicians. Foundations covers it. Not for you if you see mostly wellness visits; the volume will not repay the setup.",
-    "mid": "For a multi-hospital group or a referral centre, one outline across doctors is the real gain. Start one hospital or one service. Not for you if doctors will not agree a shared template.",
-    "large": "Large groups and teaching hospitals have medical records committees and platform constraints. We would scope a pilot for one service and quote it. Not a fit without a named clinical lead."
+  {
+   "h2": "A discharge sheet outline to standardize on",
+   "body": "If your handouts vary by doctor, agree one outline first. This one works for most procedures.\n\n1. **What we did today.** Two sentences in plain words.\n2. **What to expect tonight.** Grogginess, appetite, the bandage or incision.\n3. **Medications.** A table-style list: name, what it is for, how much, how often, with or without food, when to give the next dose.\n4. **Activity.** What is allowed, in specifics: lead only, no stairs, crate when unsupervised, for how long.\n5. **Incision or wound care.** What normal looks like. Cone on.\n6. **Feeding.**\n7. **Call us if.** A short list of specific signs.\n8. **Next visit.** Date, purpose.\n9. **After hours.** Your emergency arrangement and number.\n\nThe doctor's notes fill 1, 3, 4 and 8. Clinic protocol fills the rest. That split is what makes drafting safe: nothing clinical is supplied by the tool."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We watch an afternoon of discharges. You supply current handouts, your estimate format and ten sets of de-identified notes."
-    },
-    {
-      "name": "Week 2: Agree the outline",
-      "detail": "The doctors settle one discharge outline and the after-care protocols behind it. This is the hard step, and it is yours."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "Drafts for your three most common procedures, compared with sheets the doctors wrote themselves."
-    },
-    {
-      "name": "Week 5: Train",
-      "detail": "Technicians learn the check; doctors learn what to look for in two minutes."
-    },
-    {
-      "name": "Week 6 and after: Review",
-      "detail": "Review sessions go through every correction a doctor made."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Is it safe to use AI for discharge instructions?",
-      "a": "It is as safe as the review around it. The draft uses only the doctor's notes and clinic protocol, the veterinarian reads and approves it, and a technician checks each medication against the record. Without those steps we would not recommend it."
-    },
-    {
-      "q": "Who is responsible for the content?",
-      "a": "The veterinarian, exactly as with a sheet typed by a technician or printed from a library. A drafting tool does not change professional responsibility. That is why the doctor's initial is a required step and not an optional one."
-    },
-    {
-      "q": "Can it use our existing handouts?",
-      "a": "Yes, and it should. Your handouts and after-care protocols become the reference every draft is built from, so the wording stays the clinic's own. If they are inconsistent between doctors, we find that out in week one."
-    },
-    {
-      "q": "What patient and client information goes into Claude?",
-      "a": "The visit notes, pet's name, species, weight and the client's first name for the greeting. Not the full history, not payment details. The finished sheet is stored in your practice software as part of the record."
-    },
-    {
-      "q": "Does it save time for doctors or for technicians?",
-      "a": "Mostly technicians, who usually do the typing, and clients, who wait less at reception. Doctors swap writing or dictating for a short review."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "Within 2 business days: a homepage concept plus 10 ideas for your clinic, the top 3 doable next week."
+  {
+   "h2": "What stays with your people",
+   "body": "The veterinarian is responsible for every instruction. Review is a fixed step, not a courtesy: the doctor reads the sheet and initials it before it prints. Drug name, strength, dose and frequency are checked against the medical record and the dispensing label by a technician, line by line. Claude does not choose medications, adjust doses or add advice that is not in the notes or the protocol. If the notes are unclear, the draft leaves a visible gap."
+  },
+  {
+   "h2": "Client and patient records: what stays in your practice software",
+   "body": "The record of care stays in your practice management system, and the final discharge sheet is saved back to it as you do now. What goes into Claude is the doctor's notes for this visit, the patient's name, species and weight, and your templates. Use a business-grade plan where data is not used for model training by default. Controlled drug records and prescribing rules are unaffected and remain your responsibility. Claude is the default we set up; where your practice software has its own drafting feature that works, we build around it."
+  },
+  {
+   "h2": "What it costs",
+   "body": "We quote each engagement. What moves the number for a clinic is the number of doctors and locations, the workflows chosen, your practice software and whether the website is redesigned. Typical shapes are Foundations (about 6 weeks) and Full Studio (about 10 weeks, with a website redesign), and the quote is settled before we begin. Discharge sheets, estimate explanations and condition handouts are a natural three.\n\nThe front-desk counterpart is [client communication for vet clinics](/industries/veterinary-clinics/client-communications/), and the general method is on our [document drafting](/solutions/document-drafting/) page. Both sit under the [veterinary clinic hub](/industries/veterinary-clinics/). Groups with many hospitals: see [enterprise](/solutions/enterprise/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Discharge sheets from templates and doctor notes",
+   "before": "A technician types from shorthand, or a generic handout goes home.",
+   "after": "A complete draft in the clinic's outline is ready minutes after the doctor finishes notes.",
+   "how": "Your template and after-care protocols are the reference. The visit notes are the only patient-specific input."
+  },
+  {
+   "name": "Plain-language estimate explanations",
+   "before": "The estimate is a code list with a range. The client nods.",
+   "after": "A short cover paragraph: what is included, why there is a range, what would move it to the high end, what is not included.",
+   "how": "Drafted from the estimate lines exactly as entered. Figures are copied, never changed."
+  },
+  {
+   "name": "Client handouts for common conditions",
+   "before": "Handouts are photocopies of photocopies, or a web link.",
+   "after": "A one-page handout per common condition in your clinic's words, reviewed once by a doctor and reused.",
+   "how": "Written from your protocols with the medical director, not from general knowledge."
+  },
+  {
+   "name": "A medication and dose check before printing",
+   "before": "The check is informal and depends on who is on.",
+   "after": "Every sheet carries a check box per medication line, initialed by a technician against the record and the label.",
+   "how": "A step in the routine, not a feature of the software. The draft will not be marked final without it."
+  }
+ ],
+ "worked_example": {
+  "title": "A cruciate surgery discharge",
+  "body": "Consider, for example, a four-doctor practice sending home a Labrador after cruciate ligament surgery.\n\n**The input, 2:40pm.** The surgeon's notes, in shorthand: \"R stifle TPLO, uneventful. 34 kg. NSAID SID w/ food x14d, start tomorrow AM. Gabapentin BID-TID prn x10d. Cephalexin BID x7d. E-collar 14d. Strict rest, leash to toilet only, no stairs/jumping 8 wks. Ice 10 min TID x3d. Recheck + sutures 14d. Rads 8 wks.\"\n\n**The draft, 2:43pm.** Two pages in the clinic's outline. \"What we did today\" explains the operation in two sentences. Medications appear as a list, each with its purpose and timing, with strength and tablets per dose left as blanks marked \"confirm from label\". Activity is spelled out week by week from the clinic's orthopaedic protocol. \"Call us if\" lists six signs.\n\n**The technician's check, 2:50pm.** She fills the blanks from the dispensing labels and initials each medication line against the record.\n\n**The doctor's review, 3:05pm.** Three minutes between appointments. He changes \"short walks from week two\" to match what he wants for this dog, and initials.\n\n**3:30pm.** The owner leaves with two readable pages and a recheck booked. The sheet is saved to the record.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit for a practice doing surgery most days, where discharge writing lands on technicians. Foundations covers it. Not for you if you see mostly wellness visits; the volume will not repay the setup.",
+  "mid": "For a multi-hospital group or a referral center, one outline across doctors is the real gain. Start one hospital or one service. Not for you if doctors will not agree a shared template.",
+  "large": "Large groups and teaching hospitals have medical records committees and platform constraints. We would scope a pilot for one service and quote it. Not a fit without a named clinical lead."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We watch an afternoon of discharges. You supply current handouts, your estimate format and ten sets of de-identified notes."
+  },
+  {
+   "name": "Week 2: Agree the outline",
+   "detail": "The doctors settle one discharge outline and the after-care protocols behind it. This is the hard step, and it is yours."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "Drafts for your three most common procedures, compared with sheets the doctors wrote themselves."
+  },
+  {
+   "name": "Week 5: Train",
+   "detail": "Technicians learn the check; doctors learn what to look for in two minutes."
+  },
+  {
+   "name": "Week 6 and after: Review",
+   "detail": "Review sessions go through every correction a doctor made."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is it safe to use AI for discharge instructions?",
+   "a": "It is as safe as the review around it. The draft uses only the doctor's notes and clinic protocol, the veterinarian reads and approves it, and a technician checks each medication against the record. Without those steps we would not recommend it."
+  },
+  {
+   "q": "Who is responsible for the content?",
+   "a": "The veterinarian, exactly as with a sheet typed by a technician or printed from a library. A drafting tool does not change professional responsibility. That is why the doctor's initial is a required step and not an optional one."
+  },
+  {
+   "q": "Can it use our existing handouts?",
+   "a": "Yes, and it should. Your handouts and after-care protocols become the reference every draft is built from, so the wording stays the clinic's own. If they are inconsistent between doctors, we find that out in week one."
+  },
+  {
+   "q": "What patient and client information goes into Claude?",
+   "a": "The visit notes, pet's name, species, weight and the client's first name for the greeting. Not the full history, not payment details. The finished sheet is stored in your practice software as part of the record."
+  },
+  {
+   "q": "Does it save time for doctors or for technicians?",
+   "a": "Mostly technicians, who usually do the typing, and clients, who wait less at reception. Doctors swap writing or dictating for a short review."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "Within 2 business days: a homepage concept plus 10 ideas for your clinic, the top 3 doable next week."
+ }
 }

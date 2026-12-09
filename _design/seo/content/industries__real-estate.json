@@ -1,87 +1,87 @@
 {
-  "slug": "/industries/real-estate/",
-  "title": "AI for Real Estate Brokerages and Teams | Relative",
-  "meta_description": "AI for real estate brokerages: listing copy, lead follow-up and contract-to-close timelines drafted by Claude, checked by agents and coordinators.",
-  "h1": "AI for real estate brokerages: where the hours come back",
-  "eyebrow": "Real estate · Overview",
-  "lede": "AI for real estate brokerages is useful in two places: the writing agents owe every listing and lead, and the dates and emails coordinators manage from contract to close. Here is where Claude (Anthropic's AI assistant) fits, where fair housing and brokerage rules set limits, and which guide to read.",
-  "sections": [
-    {
-      "h2": "Where the week goes in real estate teams and brokerages",
-      "body": "Agents are paid for time with people and spend much of the week at a screen: descriptions, captions, lead replies, open house follow-ups, Friday updates to sellers, notes to past clients. Coordinators run a calendar for every open file, each with a dozen deadlines counted from different days, and a set of parties who all need telling.\n\nSpring multiplies both. Listings and files double and the head count does not. What gives way is the follow-up, and occasionally a date."
-    },
-    {
-      "h2": "Fair housing, brokerage rules and client data",
-      "body": "Listing copy describes the property, never the buyer, and every lead of the same type gets the same information at the same speed. A wording checklist catches the phrases that cause trouble, and your broker's advertising review still applies.\n\nEvery extracted contract date is checked by a coordinator against the contract before anyone relies on it. The broker sets the policy on tools and documents. Wire details, identity documents and financial paperwork stay out of any AI assistant."
-    },
-    {
-      "h2": "Guides for real estate teams and brokerages",
-      "body": "**[Listings and lead follow-up for agents](/industries/real-estate/listing-and-lead-follow-up/).** For solo agents and small teams. It includes a six-point fair housing wording checklist and follows one new listing through description, captions, open house follow-ups and seller update in a single sitting. It is also frank about when a solo agent does not need a package.\n\n**[Brokerage transaction coordination](/industries/real-estate/brokerage-transaction-coordination/).** For brokerages with coordinators. An executed purchase agreement becomes a timeline of 14 milestones with paragraph references, then drafted emails to each party, under a six-step date check you can adopt whatever tools you use. Read it if your coordinators are carrying too many files."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "Adam and Dom follow one listing or one file end to end, then build from your own writing and templates. Our default is Claude: it takes on an agent's voice from examples and reads contracts carefully. Many CRMs now include their own drafting features, and where those do a job adequately we say so instead of adding a tool.\n\nNearby: [property management](/industries/property-management/), [insurance agencies](/industries/insurance-agencies/) and [financial advisors](/industries/financial-advisors/). All sectors: the [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Listing copy with a wording check",
-      "before": "Written late, from the last one.",
-      "after": "A draft in your voice with risky phrases flagged.",
-      "how": "Your notes, past descriptions and the checklist sit in a Project. You verify every fact."
-    },
-    {
-      "name": "Lead and showing follow-ups",
-      "before": "Replies depend on where you are standing.",
-      "after": "The same sequence for every lead of a type, ready to personalise.",
-      "how": "Templates by inquiry type. You add the personal line and send."
-    },
-    {
-      "name": "Contract-to-close timelines",
-      "before": "Dates typed by hand into a calendar.",
-      "after": "A timeline with references and workings for the coordinator to check.",
-      "how": "Claude extracts against your milestone list. Nothing is sent until the check is done."
-    }
-  ],
-  "fit": {
-    "smb": "Solo agents and small teams: the free plan may be enough for one person. Teams of three or more fit the Foundations shape, quoted to the team. Not for you if you want messages sent unread.",
-    "mid": "Brokerages with coordinators and a marketing function: a package for one team, then a rollout scoped after a call.",
-    "large": "Multi-office and franchise groups: legal, compliance and brand first, then a scoped pilot office."
+ "slug": "/industries/real-estate/",
+ "title": "AI for Real Estate Brokerages and Teams | Relative",
+ "meta_description": "AI for real estate brokerages: listing copy, lead follow-up and contract-to-close timelines drafted by Claude, checked by agents and coordinators.",
+ "h1": "AI for real estate brokerages: where the hours come back",
+ "eyebrow": "Real estate · Overview",
+ "lede": "AI for real estate brokerages is useful in two places: the writing agents owe every listing and lead, and the dates and emails coordinators manage from contract to close. Here is where Claude (Anthropic's AI assistant) fits, where fair housing and brokerage rules set limits, and which guide to read.",
+ "sections": [
+  {
+   "h2": "Where the week goes in real estate teams and brokerages",
+   "body": "Agents are paid for time with people and spend much of the week at a screen: descriptions, captions, lead replies, open house follow-ups, Friday updates to sellers, notes to past clients. Coordinators run a calendar for every open file, each with a dozen deadlines counted from different days, and a set of parties who all need telling.\n\nSpring multiplies both. Listings and files double and the head count does not. What gives way is the follow-up, and occasionally a date."
   },
-  "steps": [
-    {
-      "name": "Free plan",
-      "detail": "A homepage concept and 10 ideas, the top 3 doable next week, within 2 business days."
-    },
-    {
-      "name": "Weeks 1 to 2",
-      "detail": "We follow a listing or a file, load your voice and templates, and write down the broker's rules."
-    },
-    {
-      "name": "Weeks 3 to 6",
-      "detail": "Workflows run on live listings and files, with weekly reviews of real drafts."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are real estate teams and brokerages using Claude day to day?",
-      "a": "Agents draft listing descriptions, captions, lead replies and seller updates from their own notes. Coordinators turn executed contracts into checked timelines and party emails. Brokers get a weekly summary of deadlines and files at risk. A person reads everything before it goes out."
-    },
-    {
-      "q": "What should a brokerage never hand to AI?",
-      "a": "Pricing advice, negotiation, contract interpretation, and any judgement about which leads deserve attention. Wire instructions and closing funds are never drafted or relayed by an assistant. Deadlines are never relied on until a coordinator has checked them against the contract."
-    },
-    {
-      "q": "What does it cost for a small brokerage, and how are larger ones priced?",
-      "a": "It depends on the number of agents and coordinators, transaction volume, the workflows chosen and your CRM. You get one quote, agreed before work starts; the free Time-Back Plan or a short call is how to get it. A larger brokerage puts one team on a package first; the remainder is scoped. Franchise groups are quoted."
-    },
-    {
-      "q": "Does it work with our CRM and transaction system?",
-      "a": "It works with what your CRM and transaction system can export and accept: lead lists, closing dates, executed contracts as PDFs. Those systems stay the record. Where a CRM's built-in assistant already covers a task, we would sooner you used it than paid for overlap."
-    }
-  ],
-  "cta": {
-    "heading": "Start with one listing or one file",
-    "body": "The free Time-Back Plan gives you a homepage concept plus 10 ideas, the top 3 doable next week, in 2 business days."
+  {
+   "h2": "Fair housing, brokerage rules and client data",
+   "body": "Listing copy describes the property, never the buyer, and every lead of the same type gets the same information at the same speed. A wording checklist catches the phrases that cause trouble, and your broker's advertising review still applies.\n\nEvery extracted contract date is checked by a coordinator against the contract before anyone relies on it. The broker sets the policy on tools and documents. Wire details, identity documents and financial paperwork stay out of any AI assistant."
+  },
+  {
+   "h2": "Guides for real estate teams and brokerages",
+   "body": "**[Listings and lead follow-up for agents](/industries/real-estate/listing-and-lead-follow-up/).** For solo agents and small teams. It includes a six-point fair housing wording checklist and follows one new listing through description, captions, open house follow-ups and seller update in a single sitting. It is also frank about when a solo agent does not need a package.\n\n**[Brokerage transaction coordination](/industries/real-estate/brokerage-transaction-coordination/).** For brokerages with coordinators. An executed purchase agreement becomes a timeline of 14 milestones with paragraph references, then drafted emails to each party, under a six-step date check you can adopt whatever tools you use. Read it if your coordinators are carrying too many files."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "Adam and Dom follow one listing or one file end to end, then build from your own writing and templates. Our default is Claude: it takes on an agent's voice from examples and reads contracts carefully. Many CRMs now include their own drafting features, and where those do a job adequately we say so instead of adding a tool.\n\nNearby: [property management](/industries/property-management/), [insurance agencies](/industries/insurance-agencies/) and [financial advisors](/industries/financial-advisors/). All sectors: the [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Listing copy with a wording check",
+   "before": "Written late, from the last one.",
+   "after": "A draft in your voice with risky phrases flagged.",
+   "how": "Your notes, past descriptions and the checklist sit in a Project. You verify every fact."
+  },
+  {
+   "name": "Lead and showing follow-ups",
+   "before": "Replies depend on where you are standing.",
+   "after": "The same sequence for every lead of a type, ready to personalize.",
+   "how": "Templates by inquiry type. You add the personal line and send."
+  },
+  {
+   "name": "Contract-to-close timelines",
+   "before": "Dates typed by hand into a calendar.",
+   "after": "A timeline with references and workings for the coordinator to check.",
+   "how": "Claude extracts against your milestone list. Nothing is sent until the check is done."
+  }
+ ],
+ "fit": {
+  "smb": "Solo agents and small teams: the free plan may be enough for one person. Teams of three or more fit the Foundations shape, quoted to the team. Not for you if you want messages sent unread.",
+  "mid": "Brokerages with coordinators and a marketing function: a package for one team, then a rollout scoped after a call.",
+  "large": "Multi-office and franchise groups: legal, compliance and brand first, then a scoped pilot office."
+ },
+ "steps": [
+  {
+   "name": "Free plan",
+   "detail": "A homepage concept and 10 ideas, the top 3 doable next week, within 2 business days."
+  },
+  {
+   "name": "Weeks 1 to 2",
+   "detail": "We follow a listing or a file, load your voice and templates, and write down the broker's rules."
+  },
+  {
+   "name": "Weeks 3 to 6",
+   "detail": "Workflows run on live listings and files, with weekly reviews of real drafts."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are real estate teams and brokerages using Claude day to day?",
+   "a": "Agents draft listing descriptions, captions, lead replies and seller updates from their own notes. Coordinators turn executed contracts into checked timelines and party emails. Brokers get a weekly summary of deadlines and files at risk. A person reads everything before it goes out."
+  },
+  {
+   "q": "What should a brokerage never hand to AI?",
+   "a": "Pricing advice, negotiation, contract interpretation, and any judgment about which leads deserve attention. Wire instructions and closing funds are never drafted or relayed by an assistant. Deadlines are never relied on until a coordinator has checked them against the contract."
+  },
+  {
+   "q": "What does it cost for a small brokerage, and how are larger ones priced?",
+   "a": "It depends on the number of agents and coordinators, transaction volume, the workflows chosen and your CRM. You get one quote, agreed before work starts; the free Time-Back Plan or a short call is how to get it. A larger brokerage puts one team on a package first; the remainder is scoped. Franchise groups are quoted."
+  },
+  {
+   "q": "Does it work with our CRM and transaction system?",
+   "a": "It works with what your CRM and transaction system can export and accept: lead lists, closing dates, executed contracts as PDFs. Those systems stay the record. Where a CRM's built-in assistant already covers a task, we would sooner you used it than paid for overlap."
+  }
+ ],
+ "cta": {
+  "heading": "Start with one listing or one file",
+  "body": "The free Time-Back Plan gives you a homepage concept plus 10 ideas, the top 3 doable next week, in 2 business days."
+ }
 }

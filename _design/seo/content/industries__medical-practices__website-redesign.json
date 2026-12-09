@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/medical-practices/website-redesign/",
-  "title": "Medical Practice Website Redesign | Relative",
-  "meta_description": "Medical practice website redesign: clear service and insurance pages, new patient steps that cut phone calls, and non-clinical inquiries sorted for staff.",
-  "h1": "A medical practice website that answers the questions your phones get",
-  "eyebrow": "Medical practices · Website",
-  "lede": "A medical practice website redesign should start with your front desk's call log, not a gallery of templates. It is written for a small practice whose phones carry questions the website ought to answer, and for whoever manages or owns it. It shows how ten common calls become the site's structure, with Claude (Anthropic's AI assistant) drafting from your staff's answers, and why health information stays out of the web forms.",
-  "sections": [
-    {
-      "h2": "Where the hours go when the website does not answer",
-      "body": "Listen to a front desk for a morning and the same calls repeat. Do you take my insurance? Are you accepting new patients? Where do I park? How do I get a refill? Can I get my records sent?\n\nMost practice websites answer none of this clearly. They have a mission statement, staff photos and a form inviting patients to type symptoms into a box. So the phone stays the only reliable route, and it peaks on Monday mornings, at a new plan year and in school physical season."
-    },
-    {
-      "h2": "The call log method",
-      "body": "Before any design, do this for one week:\n\n1. Put a tally sheet at each phone.\n2. Mark every call that is a question, not a booking or a clinical matter.\n3. Group the marks on Friday. Ten questions will cover most of them.\n4. For each, write the answer your best front desk person gives.\n5. Decide which page each answer belongs on.\n\nThose ten answers are the brief: an insurance page that names plans, new patient steps, a clear line on refills and records, and a phone number that is easy to find."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Clinical content is approved by a physician, without exception. The site describes services and logistics. It does not diagnose, triage or promise outcomes. Booking and clinical messaging stay in your scheduling tool and patient portal."
-    },
-    {
-      "h2": "Patient information: what stays out, and what your compliance adviser decides",
-      "body": "The contact form is limited to non-clinical requests and says so in plain words above the fields: for anything about your health, call us or use the patient portal. It asks for a name, contact details and a topic from a short list, with no free-text box inviting symptoms.\n\nWhether your forms, hosting and any tools around them meet your obligations is a question for your compliance adviser. We design to their answer and hold no healthcare certification."
-    },
-    {
-      "h2": "What it costs, and whether it fits",
-      "body": "Every engagement is scoped, so there is no figure to print here. For a private practice it comes down to the number of providers and sites, the workflows chosen, what your compliance adviser requires and whether the website is rebuilt. A short call or the free Time-Back Plan gets you a quote, agreed before work starts. Foundations runs about 6 weeks; Full Studio about 10, with a website.\n\nA redesign sits in Full Studio, alongside workflows such as those in [front office administration](/industries/medical-practices/front-office-admin/). Claude is our default for those. We pick another model when your existing tools or data rules make it the simpler choice. See [website redesign with AI workflows](/solutions/website-redesign-with-ai-workflows/), the [medical practices overview](/industries/medical-practices/) and, for groups, the [mid-sized company route](/solutions/mid-sized-companies/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Pages built from the front desk's most common calls",
-      "before": "Patients phone to ask about insurance, parking and new patient availability, because the site does not say.",
-      "after": "Each common question has a clear answer on an obvious page, written the way your best front desk person says it.",
-      "how": "Claude drafts page copy from the tally and staff's spoken answers. The manager and a physician approve it."
-    },
-    {
-      "name": "New patient steps and what to bring",
-      "before": "New patients arrive without cards or forms, and check-in runs late.",
-      "after": "A numbered page: before you come, what to bring, what the first visit involves, how billing works.",
-      "how": "Drafted from your welcome packet and policies, so the site and the packet say the same thing."
-    },
-    {
-      "name": "A contact form limited to non-clinical requests",
-      "before": "An open message box collects symptoms and medication questions the practice never asked for.",
-      "after": "A short form with a topic list and a plain notice sending health matters to the phone or portal.",
-      "how": "We design the fields and wording with you and your adviser. The form has no free-text health field."
-    },
-    {
-      "name": "General inquiries summarised for staff",
-      "before": "Form messages arrive one by one in a shared inbox and are read when someone has time.",
-      "after": "A daily summary by topic: billing questions, records requests, new patient interest, with who should reply.",
-      "how": "Claude sorts and summarises the limited form's submissions. A person writes or approves every reply."
-    }
-  ],
-  "worked_example": {
-    "title": "Example: ten phone questions become the site",
-    "body": "Say, for example, this is a four-provider internal medicine practice.\n\n**The tally.** After a week, the front desk sheet shows the top questions. Insurance leads, then new patient availability, refills, records requests, parking, forms, billing, hours, labs and referrals.\n\n**The answers.** The lead receptionist dictates how she answers each. Claude turns her notes into short drafts. For insurance, a page listing the plans the practice has confirmed, with a line advising patients to check with their insurer too.\n\n**The check.** The manager corrects the plan list against the practice's current contracts. A physician reviews the refill and referral wording, and adds that urgent concerns should never wait for a web reply.\n\n**The form.** The old open message box is replaced with name, contact details and a topic list: billing, records, new patient inquiry, other office matter. A sentence above it sends health questions to the phone or portal.\n\n**The result.** The ten answers sit on five pages. The form sends non-clinical requests into a daily summary for staff.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/medical-practices/website-redesign/",
+ "title": "Medical Practice Website Redesign | Relative",
+ "meta_description": "Medical practice website redesign: clear service and insurance pages, new patient steps that cut phone calls, and non-clinical inquiries sorted for staff.",
+ "h1": "A medical practice website that answers the questions your phones get",
+ "eyebrow": "Medical practices · Website",
+ "lede": "A medical practice website redesign should start with your front desk's call log, not a gallery of templates. It is written for a small practice whose phones carry questions the website ought to answer, and for whoever manages or owns it. It shows how ten common calls become the site's structure, with Claude (Anthropic's AI assistant) drafting from your staff's answers, and why health information stays out of the web forms.",
+ "sections": [
+  {
+   "h2": "Where the hours go when the website does not answer",
+   "body": "Listen to a front desk for a morning and the same calls repeat. Do you take my insurance? Are you accepting new patients? Where do I park? How do I get a refill? Can I get my records sent?\n\nMost practice websites answer none of this clearly. They have a mission statement, staff photos and a form inviting patients to type symptoms into a box. So the phone stays the only reliable route, and it peaks on Monday mornings, at a new plan year and in school physical season."
   },
-  "fit": {
-    "smb": "A fit for a small practice whose site is more than a few years old and whose phones are overloaded. Full Studio covers it. Not for you if you need online booking built from scratch: use your scheduling vendor's tool and we will link to it.",
-    "mid": "Multi-site groups need location pages, provider directories and often a brand decision first. That is a larger project we scope after a call.",
-    "large": "Hospital and health system sites are a different undertaking, with marketing, IT and compliance teams of their own. We would only take a bounded piece, scoped and quoted."
+  {
+   "h2": "The call log method",
+   "body": "Before any design, do this for one week:\n\n1. Put a tally sheet at each phone.\n2. Mark every call that is a question, not a booking or a clinical matter.\n3. Group the marks on Friday. Ten questions will cover most of them.\n4. For each, write the answer your best front desk person gives.\n5. Decide which page each answer belongs on.\n\nThose ten answers are the brief: an insurance page that names plans, new patient steps, a clear line on refills and records, and a phone number that is easy to find."
   },
-  "steps": [
-    {
-      "name": "Week 1: The call log",
-      "detail": "Your front desk tallies questions for a week. We review the current site with you."
-    },
-    {
-      "name": "Weeks 2 to 3: Structure and concept",
-      "detail": "The ten answers become a page plan and a homepage design for you to react to."
-    },
-    {
-      "name": "Weeks 4 to 6: Content",
-      "detail": "Copy is drafted from your answers and policies. A physician approves service descriptions."
-    },
-    {
-      "name": "Weeks 7 to 8: Build and form",
-      "detail": "The site is built, the limited form is tested, links to portal and scheduling are checked."
-    },
-    {
-      "name": "Weeks 9 to 10: Launch and workflows",
-      "detail": "The site goes live. Inquiry summaries and the other workflows are tuned in review sessions."
-    }
-  ],
-  "faq": [
-    {
-      "q": "What should patients be able to do on the website?",
-      "a": "Find out if you take their insurance, whether you are accepting new patients, where you are and when you are open. See what to bring. Reach your portal and scheduling in one click. Send a non-clinical request. Anything about their own health belongs on the phone or in the portal."
-    },
-    {
-      "q": "Should our contact form collect health information?",
-      "a": "Our advice is no. A general web form is the wrong place for symptoms or medication questions, both for privacy and because nobody is watching it as a clinical channel. We limit the form to non-clinical topics and say so clearly. Your compliance adviser should confirm the final wording and setup."
-    },
-    {
-      "q": "Can it link to our patient portal and scheduling?",
-      "a": "Yes. The site links out to the portal and the scheduling tool you already use, prominently and from every page where a patient might want them. Those systems keep handling logins, bookings and clinical messages, and none of that data passes through the website."
-    },
-    {
-      "q": "Who writes the content about our services?",
-      "a": "Your team supplies the substance and Claude drafts from it, so the wording is yours and not stock medical copy. A physician reads and approves every service description before it is published. We flag any sentence that sounds like a promise."
-    },
-    {
-      "q": "What does it cost and how long does it take?",
-      "a": "That depends on scope: the number of providers and sites, the workflows chosen, what your compliance adviser requires and whether the website is rebuilt. We give a private practice a clear quote, agreed up front, after the free Time-Back Plan or a short call. Your main effort is the call log in week one and approving content mid-project."
-    }
-  ],
-  "cta": {
-    "heading": "See your homepage before you decide",
-    "body": "The free Time-Back Plan includes a homepage concept for your practice plus 10 ideas, the top 3 doable next week, within 2 business days."
+  {
+   "h2": "What stays with your people",
+   "body": "Clinical content is approved by a physician, without exception. The site describes services and logistics. It does not diagnose, triage or promise outcomes. Booking and clinical messaging stay in your scheduling tool and patient portal."
+  },
+  {
+   "h2": "Patient information: what stays out, and what your compliance adviser decides",
+   "body": "The contact form is limited to non-clinical requests and says so in plain words above the fields: for anything about your health, call us or use the patient portal. It asks for a name, contact details and a topic from a short list, with no free-text box inviting symptoms.\n\nWhether your forms, hosting and any tools around them meet your obligations is a question for your compliance adviser. We design to their answer and hold no healthcare certification."
+  },
+  {
+   "h2": "What it costs, and whether it fits",
+   "body": "Every engagement is scoped, so there is no figure to print here. For a private practice it comes down to the number of providers and sites, the workflows chosen, what your compliance adviser requires and whether the website is rebuilt. A short call or the free Time-Back Plan gets you a quote, agreed before work starts. Foundations runs about 6 weeks; Full Studio about 10, with a website.\n\nA redesign sits in Full Studio, alongside workflows such as those in [front office administration](/industries/medical-practices/front-office-admin/). Claude is our default for those. We pick another model when your existing tools or data rules make it the simpler choice. See [website redesign with AI workflows](/solutions/website-redesign-with-ai-workflows/), the [medical practices overview](/industries/medical-practices/) and, for groups, the [mid-sized company route](/solutions/mid-sized-companies/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Pages built from the front desk's most common calls",
+   "before": "Patients phone to ask about insurance, parking and new patient availability, because the site does not say.",
+   "after": "Each common question has a clear answer on an obvious page, written the way your best front desk person says it.",
+   "how": "Claude drafts page copy from the tally and staff's spoken answers. The manager and a physician approve it."
+  },
+  {
+   "name": "New patient steps and what to bring",
+   "before": "New patients arrive without cards or forms, and check-in runs late.",
+   "after": "A numbered page: before you come, what to bring, what the first visit involves, how billing works.",
+   "how": "Drafted from your welcome packet and policies, so the site and the packet say the same thing."
+  },
+  {
+   "name": "A contact form limited to non-clinical requests",
+   "before": "An open message box collects symptoms and medication questions the practice never asked for.",
+   "after": "A short form with a topic list and a plain notice sending health matters to the phone or portal.",
+   "how": "We design the fields and wording with you and your adviser. The form has no free-text health field."
+  },
+  {
+   "name": "General inquiries summarized for staff",
+   "before": "Form messages arrive one by one in a shared inbox and are read when someone has time.",
+   "after": "A daily summary by topic: billing questions, records requests, new patient interest, with who should reply.",
+   "how": "Claude sorts and summarizes the limited form's submissions. A person writes or approves every reply."
+  }
+ ],
+ "worked_example": {
+  "title": "Example: ten phone questions become the site",
+  "body": "Say, for example, this is a four-provider internal medicine practice.\n\n**The tally.** After a week, the front desk sheet shows the top questions. Insurance leads, then new patient availability, refills, records requests, parking, forms, billing, hours, labs and referrals.\n\n**The answers.** The lead receptionist dictates how she answers each. Claude turns her notes into short drafts. For insurance, a page listing the plans the practice has confirmed, with a line advising patients to check with their insurer too.\n\n**The check.** The manager corrects the plan list against the practice's current contracts. A physician reviews the refill and referral wording, and adds that urgent concerns should never wait for a web reply.\n\n**The form.** The old open message box is replaced with name, contact details and a topic list: billing, records, new patient inquiry, other office matter. A sentence above it sends health questions to the phone or portal.\n\n**The result.** The ten answers sit on five pages. The form sends non-clinical requests into a daily summary for staff.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit for a small practice whose site is more than a few years old and whose phones are overloaded. Full Studio covers it. Not for you if you need online booking built from scratch: use your scheduling vendor's tool and we will link to it.",
+  "mid": "Multi-site groups need location pages, provider directories and often a brand decision first. That is a larger project we scope after a call.",
+  "large": "Hospital and health system sites are a different undertaking, with marketing, IT and compliance teams of their own. We would only take a bounded piece, scoped and quoted."
+ },
+ "steps": [
+  {
+   "name": "Week 1: The call log",
+   "detail": "Your front desk tallies questions for a week. We review the current site with you."
+  },
+  {
+   "name": "Weeks 2 to 3: Structure and concept",
+   "detail": "The ten answers become a page plan and a homepage design for you to react to."
+  },
+  {
+   "name": "Weeks 4 to 6: Content",
+   "detail": "Copy is drafted from your answers and policies. A physician approves service descriptions."
+  },
+  {
+   "name": "Weeks 7 to 8: Build and form",
+   "detail": "The site is built, the limited form is tested, links to portal and scheduling are checked."
+  },
+  {
+   "name": "Weeks 9 to 10: Launch and workflows",
+   "detail": "The site goes live. Inquiry summaries and the other workflows are tuned in review sessions."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What should patients be able to do on the website?",
+   "a": "Find out if you take their insurance, whether you are accepting new patients, where you are and when you are open. See what to bring. Reach your portal and scheduling in one click. Send a non-clinical request. Anything about their own health belongs on the phone or in the portal."
+  },
+  {
+   "q": "Should our contact form collect health information?",
+   "a": "Our advice is no. A general web form is the wrong place for symptoms or medication questions, both for privacy and because nobody is watching it as a clinical channel. We limit the form to non-clinical topics and say so clearly. Your compliance adviser should confirm the final wording and setup."
+  },
+  {
+   "q": "Can it link to our patient portal and scheduling?",
+   "a": "Yes. The site links out to the portal and the scheduling tool you already use, prominently and from every page where a patient might want them. Those systems keep handling logins, bookings and clinical messages, and none of that data passes through the website."
+  },
+  {
+   "q": "Who writes the content about our services?",
+   "a": "Your team supplies the substance and Claude drafts from it, so the wording is yours and not stock medical copy. A physician reads and approves every service description before it is published. We flag any sentence that sounds like a promise."
+  },
+  {
+   "q": "What does it cost and how long does it take?",
+   "a": "That depends on scope: the number of providers and sites, the workflows chosen, what your compliance adviser requires and whether the website is rebuilt. We give a private practice a clear quote, agreed up front, after the free Time-Back Plan or a short call. Your main effort is the call log in week one and approving content mid-project."
+  }
+ ],
+ "cta": {
+  "heading": "See your homepage before you decide",
+  "body": "The free Time-Back Plan includes a homepage concept for your practice plus 10 ideas, the top 3 doable next week, within 2 business days."
+ }
 }

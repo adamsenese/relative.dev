@@ -1,118 +1,118 @@
 {
-  "slug": "/platforms/chatgpt-enterprise-rollout/",
-  "title": "ChatGPT Enterprise Rollout: Pilot, Train, Measure",
-  "meta_description": "A ChatGPT Enterprise rollout plan from an independent studio: pilot team, shared workspaces and custom GPTs, guardrails, training and usage reviews.",
-  "h1": "A ChatGPT Enterprise rollout that gets past the first month",
-  "eyebrow": "ChatGPT Enterprise · Large organisations",
-  "lede": "A ChatGPT Enterprise rollout usually stalls for reasons unrelated to the product: seats were handed out, nothing shared was built, and nobody checks what is used. If your organisation has chosen ChatGPT Enterprise, we will not reopen that decision. This page shows how we get one pilot team working properly, then use it as the pattern for the rest.",
-  "sections": [
-    {
-      "h2": "You have chosen ChatGPT Enterprise: what decides whether it sticks",
-      "body": "Three things, and none of them is the model:\n\n- **Shared setups** built from each team's own documents, so nobody starts from an empty chat.\n- **A named owner** in each team who keeps those setups current.\n- **A weekly review** where people bring what worked and what did not.\n\nRelative is an independent studio. We are Claude-first by preference and have no commercial tie to OpenAI or to anyone else. The method here is the one we use on Claude, applied to OpenAI's product. Other platforms we work on are listed in the [platforms index](/platforms/)."
-    },
-    {
-      "h2": "Workspace setup: who owns what",
-      "body": "Write this on one page before anything else.\n\n- **IT owns** sign-in, seat assignment, offboarding and the workspace-wide settings: which connections and sharing options are switched on.\n- **Each team lead owns** the team's shared GPTs and projects, the documents inside them and their accuracy.\n- **The sponsor owns** the question the rollout must answer, and a monthly look at the numbers.\n\nA workspace nobody owns fills up with abandoned personal experiments, and new staff cannot tell which ones to trust."
-    },
-    {
-      "h2": "Shared GPTs and projects built from a team's own documents",
-      "body": "GPTs are custom versions of ChatGPT: a set of instructions and reference files, shared with a group. We write a five-line specification for each one before building it:\n\n1. **One job.** \"Drafts supplier replies\", not \"helps procurement\".\n2. **Sources.** The documents it draws on, each with an owner and a review date.\n3. **Instructions.** Tone, format, what to refuse, and when to say the documents do not contain the answer.\n4. **Three test questions** with answers the team already knows.\n5. **A maintainer**, by name.\n\nStart with five per team. Check which sharing and project features your current plan includes before promising them to staff."
-    },
-    {
-      "h2": "Guardrails and review points",
-      "body": "- **Data classes** stated in plain words, with examples from the team's own work.\n- **Review** by a named person before anything goes to a customer, a regulator or the board.\n- **Sharing scope** chosen on purpose: a GPT built on HR documents should not be visible to the whole organisation.\n\nThe fuller version is in the [enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/)."
-    },
-    {
-      "h2": "Where we would add a second model, and why",
-      "body": "Often nowhere. One assistant used well beats two used vaguely, and a stalled rollout is not fixed by buying another product.\n\nWe would add Claude (Anthropic's AI assistant) in three cases. A team whose work is long, careful documents, and who prefer its drafts in a side-by-side on their own material. Engineers who want Claude Code. Or a product feature whose test set favours another model. Each is a named exception with an owner, as described in [consolidating AI tools](/platforms/consolidating-ai-tools/)."
-    },
-    {
-      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
-      "body": "There is no published price. We quote once we know the size of the pilot team, the number of shared GPTs it needs, the training involved and what your security function must review. The quote covers one team, a written question and a stop rule, following our [pilot programme](/solutions/ai-pilot-program/) charter.\n\nWhy a two-person studio? Because the two who scope the pilot are the two who build and train. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. [Tell us about the team](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Usage review",
-      "before": "The sponsor knows how many seats were bought and little else.",
-      "after": "A short picture of who uses it weekly, for what, and who stopped after the first fortnight and why.",
-      "how": "Admin usage data where your plan provides it, plus fifteen-minute conversations with ten people."
-    },
-    {
-      "name": "Shared GPTs per team",
-      "before": "Hundreds of personal GPTs, most opened once.",
-      "after": "Five maintained GPTs per team, each with a specification, sources and an owner.",
-      "how": "Built with the people who will use them, from documents they trust."
-    },
-    {
-      "name": "Role-based training",
-      "before": "A one-hour webinar on prompting, attended once.",
-      "after": "Each role practises its own three tasks on live work, using the team's GPTs.",
-      "how": "Short sessions by role."
-    },
-    {
-      "name": "Weekly review and adoption report",
-      "before": "Adoption is reported as licences activated.",
-      "after": "The sponsor sees weekly users by team, tasks in regular use, sampled quality checks and what was dropped.",
-      "how": "Collected weekly by the team lead."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: restarting a stalled 600-seat rollout",
-    "note": "Illustrative example, not a client result.",
-    "body": "Imagine an organisation that bought 600 seats nine months ago. A usage review suggests that about a third of people open it in a typical week, mostly for one-off questions.\n\n**Weeks 1 to 2.** We choose one pilot team: 28 people in procurement, with a willing manager. Ten short interviews show the same pattern: a generic answer, then back to the old templates.\n\n**Weeks 3 to 5.** Five shared GPTs are built from procurement's own documents: supplier replies, contract summary, tender comparison, policy answers and the monthly spend commentary. Each has its three test questions. One fails its tests twice and is cut back to a narrower job.\n\n**Weeks 5 to 10.** Training by role, then a 30-minute review every week. The team lead keeps a simple tally: who used which GPT, and which drafts needed heavy editing.\n\n**Week 10.** The sponsor receives a four-page report and a recommendation for the second team. The other 572 seats have not been touched yet, on purpose."
+ "slug": "/platforms/chatgpt-enterprise-rollout/",
+ "title": "ChatGPT Enterprise Rollout: Pilot, Train, Measure",
+ "meta_description": "A ChatGPT Enterprise rollout plan from an independent studio: pilot team, shared workspaces and custom GPTs, guardrails, training and usage reviews.",
+ "h1": "A ChatGPT Enterprise rollout that gets past the first month",
+ "eyebrow": "ChatGPT Enterprise · Large organizations",
+ "lede": "A ChatGPT Enterprise rollout usually stalls for reasons unrelated to the product: seats were handed out, nothing shared was built, and nobody checks what is used. If your organization has chosen ChatGPT Enterprise, we will not reopen that decision. This page shows how we get one pilot team working properly, then use it as the pattern for the rest.",
+ "sections": [
+  {
+   "h2": "You have chosen ChatGPT Enterprise: what decides whether it sticks",
+   "body": "Three things, and none of them is the model:\n\n- **Shared setups** built from each team's own documents, so nobody starts from an empty chat.\n- **A named owner** in each team who keeps those setups current.\n- **A weekly review** where people bring what worked and what did not.\n\nRelative is an independent studio. We are Claude-first by preference and have no commercial tie to OpenAI or to anyone else. The method here is the one we use on Claude, applied to OpenAI's product. Other platforms we work on are listed in the [platforms index](/platforms/)."
   },
-  "fit": {
-    "smb": "Not for you. A small office does not need a pilot inside its own company. See the [small business page](/solutions/small-business/) for a simpler start.",
-    "mid": "A partial fit. With 100 to 499 people, use the workspace ownership page and the GPT specification, and run the whole thing with one team in six weeks. Not for you if no manager will give staff the time.",
-    "large": "Written for you, especially if seats are bought and usage is thin. Not for you if you expect a second licence purchase to fix adoption."
+  {
+   "h2": "Workspace setup: who owns what",
+   "body": "Write this on one page before anything else.\n\n- **IT owns** sign-in, seat assignment, offboarding and the workspace-wide settings: which connections and sharing options are switched on.\n- **Each team lead owns** the team's shared GPTs and projects, the documents inside them and their accuracy.\n- **The sponsor owns** the question the rollout must answer, and a monthly look at the numbers.\n\nA workspace nobody owns fills up with abandoned personal experiments, and new staff cannot tell which ones to trust."
   },
-  "steps": [
-    {
-      "name": "Weeks 1 to 2: review",
-      "detail": "Usage data, interviews, choice of pilot team. You supply admin access to reports and a sponsor."
-    },
-    {
-      "name": "Week 3: ownership",
-      "detail": "The one-page ownership sheet and the guardrails, agreed with IT."
-    },
-    {
-      "name": "Weeks 3 to 5: build",
-      "detail": "Five shared GPTs, specified and tested with the team."
-    },
-    {
-      "name": "Weeks 5 to 10: train and review",
-      "detail": "Sessions by role, then weekly reviews."
-    },
-    {
-      "name": "Week 10: report",
-      "detail": "Adoption report and a recommendation for the next team."
-    }
-  ],
-  "faq": [
-    {
-      "q": "We already bought ChatGPT Enterprise. Why is usage low?",
-      "a": "Usually because people were given an empty chat and an hour of general training. They tried it on a real task, got something generic and returned to what they knew. Usage rises when the tool already holds the team's documents and instructions, and when a manager asks about it every week."
-    },
-    {
-      "q": "You are a Claude-first studio. Why should you run this?",
-      "a": "Because the hard part is not specific to any vendor. Choosing a pilot team, building shared setups from real documents, training by role and reviewing weekly is the same craft on either product."
-    },
-    {
-      "q": "Should we build custom GPTs for each team?",
-      "a": "Yes, but few. Five that are maintained will be used. Fifty will not. Build them for the team's most repeated tasks and give each an owner."
-    },
-    {
-      "q": "What should we confirm with OpenAI directly?",
-      "a": "How your content is used and retained, where it is processed, which admin and usage reports your plan includes, how sharing of GPTs can be restricted, and what happens to data when a seat is removed. Ask for the current terms in writing."
-    },
-    {
-      "q": "Can ChatGPT Enterprise and Claude coexist?",
-      "a": "They can, if each has a stated job. A common pattern is one assistant as the default for everyone and the other for one or two named teams. What fails is leaving the choice to each person."
-    }
-  ],
-  "cta": {
-    "heading": "Talk to us about a pilot team",
-    "body": "Use the same short form. Tell us how many seats you hold, which team you would restart with, and what the sponsor needs to see."
+  {
+   "h2": "Shared GPTs and projects built from a team's own documents",
+   "body": "GPTs are custom versions of ChatGPT: a set of instructions and reference files, shared with a group. We write a five-line specification for each one before building it:\n\n1. **One job.** \"Drafts supplier replies\", not \"helps procurement\".\n2. **Sources.** The documents it draws on, each with an owner and a review date.\n3. **Instructions.** Tone, format, what to refuse, and when to say the documents do not contain the answer.\n4. **Three test questions** with answers the team already knows.\n5. **A maintainer**, by name.\n\nStart with five per team. Check which sharing and project features your current plan includes before promising them to staff."
+  },
+  {
+   "h2": "Guardrails and review points",
+   "body": "- **Data classes** stated in plain words, with examples from the team's own work.\n- **Review** by a named person before anything goes to a customer, a regulator or the board.\n- **Sharing scope** chosen on purpose: a GPT built on HR documents should not be visible to the whole organization.\n\nThe fuller version is in the [enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/)."
+  },
+  {
+   "h2": "Where we would add a second model, and why",
+   "body": "Often nowhere. One assistant used well beats two used vaguely, and a stalled rollout is not fixed by buying another product.\n\nWe would add Claude (Anthropic's AI assistant) in three cases. A team whose work is long, careful documents, and who prefer its drafts in a side-by-side on their own material. Engineers who want Claude Code. Or a product feature whose test set favors another model. Each is a named exception with an owner, as described in [consolidating AI tools](/platforms/consolidating-ai-tools/)."
+  },
+  {
+   "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+   "body": "There is no published price. We quote once we know the size of the pilot team, the number of shared GPTs it needs, the training involved and what your security function must review. The quote covers one team, a written question and a stop rule, following our [pilot program](/solutions/ai-pilot-program/) charter.\n\nWhy a two-person studio? Because the two who scope the pilot are the two who build and train. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. [Tell us about the team](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Usage review",
+   "before": "The sponsor knows how many seats were bought and little else.",
+   "after": "A short picture of who uses it weekly, for what, and who stopped after the first two weeks and why.",
+   "how": "Admin usage data where your plan provides it, plus fifteen-minute conversations with ten people."
+  },
+  {
+   "name": "Shared GPTs per team",
+   "before": "Hundreds of personal GPTs, most opened once.",
+   "after": "Five maintained GPTs per team, each with a specification, sources and an owner.",
+   "how": "Built with the people who will use them, from documents they trust."
+  },
+  {
+   "name": "Role-based training",
+   "before": "A one-hour webinar on prompting, attended once.",
+   "after": "Each role practices its own three tasks on live work, using the team's GPTs.",
+   "how": "Short sessions by role."
+  },
+  {
+   "name": "Weekly review and adoption report",
+   "before": "Adoption is reported as licenses activated.",
+   "after": "The sponsor sees weekly users by team, tasks in regular use, sampled quality checks and what was dropped.",
+   "how": "Collected weekly by the team lead."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: restarting a stalled 600-seat rollout",
+  "note": "Illustrative example, not a client result.",
+  "body": "Imagine an organization that bought 600 seats nine months ago. A usage review suggests that about a third of people open it in a typical week, mostly for one-off questions.\n\n**Weeks 1 to 2.** We choose one pilot team: 28 people in procurement, with a willing manager. Ten short interviews show the same pattern: a generic answer, then back to the old templates.\n\n**Weeks 3 to 5.** Five shared GPTs are built from procurement's own documents: supplier replies, contract summary, tender comparison, policy answers and the monthly spend commentary. Each has its three test questions. One fails its tests twice and is cut back to a narrower job.\n\n**Weeks 5 to 10.** Training by role, then a 30-minute review every week. The team lead keeps a simple tally: who used which GPT, and which drafts needed heavy editing.\n\n**Week 10.** The sponsor receives a four-page report and a recommendation for the second team. The other 572 seats have not been touched yet, on purpose."
+ },
+ "fit": {
+  "smb": "Not for you. A small office does not need a pilot inside its own company. See the [small business page](/solutions/small-business/) for a simpler start.",
+  "mid": "A partial fit. With 100 to 499 people, use the workspace ownership page and the GPT specification, and run the whole thing with one team in six weeks. Not for you if no manager will give staff the time.",
+  "large": "Written for you, especially if seats are bought and usage is thin. Not for you if you expect a second license purchase to fix adoption."
+ },
+ "steps": [
+  {
+   "name": "Weeks 1 to 2: review",
+   "detail": "Usage data, interviews, choice of pilot team. You supply admin access to reports and a sponsor."
+  },
+  {
+   "name": "Week 3: ownership",
+   "detail": "The one-page ownership sheet and the guardrails, agreed with IT."
+  },
+  {
+   "name": "Weeks 3 to 5: build",
+   "detail": "Five shared GPTs, specified and tested with the team."
+  },
+  {
+   "name": "Weeks 5 to 10: train and review",
+   "detail": "Sessions by role, then weekly reviews."
+  },
+  {
+   "name": "Week 10: report",
+   "detail": "Adoption report and a recommendation for the next team."
+  }
+ ],
+ "faq": [
+  {
+   "q": "We already bought ChatGPT Enterprise. Why is usage low?",
+   "a": "Usually because people were given an empty chat and an hour of general training. They tried it on a real task, got something generic and returned to what they knew. Usage rises when the tool already holds the team's documents and instructions, and when a manager asks about it every week."
+  },
+  {
+   "q": "You are a Claude-first studio. Why should you run this?",
+   "a": "Because the hard part is not specific to any vendor. Choosing a pilot team, building shared setups from real documents, training by role and reviewing weekly is the same craft on either product."
+  },
+  {
+   "q": "Should we build custom GPTs for each team?",
+   "a": "Yes, but few. Five that are maintained will be used. Fifty will not. Build them for the team's most repeated tasks and give each an owner."
+  },
+  {
+   "q": "What should we confirm with OpenAI directly?",
+   "a": "How your content is used and retained, where it is processed, which admin and usage reports your plan includes, how sharing of GPTs can be restricted, and what happens to data when a seat is removed. Ask for the current terms in writing."
+  },
+  {
+   "q": "Can ChatGPT Enterprise and Claude coexist?",
+   "a": "They can, if each has a stated job. A common pattern is one assistant as the default for everyone and the other for one or two named teams. What fails is leaving the choice to each person."
+  }
+ ],
+ "cta": {
+  "heading": "Talk to us about a pilot team",
+  "body": "Use the same short form. Tell us how many seats you hold, which team you would restart with, and what the sponsor needs to see."
+ }
 }

@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/financial-advisors/compliance-friendly-rollout/",
-  "title": "AI Policy and Rollout for RIA Firms | Relative",
-  "meta_description": "An AI policy and rollout plan for RIA firms: approved uses, supervision, recordkeeping and training, built with your chief compliance officer.",
-  "h1": "Rolling out AI at an advisory firm with the CCO in the room",
-  "eyebrow": "RIA firms · Policy and rollout",
-  "lede": "An AI policy for RIA firms works when the chief compliance officer helps write it, not when it is handed over for signature. This page is for the COO, operations lead or CCO of a firm with roughly 20 to 150 people. It structures a rollout of Claude (Anthropic's AI assistant), or whichever assistant the firm chooses, around three compliance concerns: approved uses, supervision of AI-assisted communications, and retention.",
-  "sections": [
-    {
-      "h2": "Where the hours go when there is no policy",
-      "body": "Without a policy, two things happen at once. Some people use whatever AI tool they found, quietly, with client names in it. Others use nothing, because nobody said they could. The CCO spends time answering one-off questions and worrying about the ones not being asked.\n\nMeanwhile operations carries the paper load that AI handles well and that involves no advice at all: onboarding packets, transfer follow-ups, service requests, procedures, meeting logistics."
-    },
-    {
-      "h2": "An approved-use register by role",
-      "body": "A policy people can follow is a table, not an essay. For each role, list what is approved, what is conditional and what is prohibited. An illustrative starting point for your CCO to amend:\n\n- **Operations and client service.** *Approved:* procedures, internal emails, onboarding checklists, status chasers. *Conditional:* client-facing emails, after review. *Prohibited:* account numbers, identity documents.\n- **Advisors.** *Approved:* agendas, internal notes. *Conditional:* recaps and client explanations, under supervision procedures. *Prohibited:* generating recommendations.\n- **Marketing.** *Conditional:* drafts, subject to your advertising review. *Prohibited:* performance claims and testimonials drafted by AI without review.\n- **Compliance.** *Approved:* summarising internal policies, drafting training.\n\nAdd the approved tools by name, and the date of last review."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Regulatory interpretation belongs to the CCO and the firm's compliance counsel. So do the decisions on supervision, on what is a record and on vendor due diligence. Advisors remain responsible for advice and for what they send. We bring structure, drafts, setup and training. We do not tell you what the rules require."
-    },
-    {
-      "h2": "Compliance review, recordkeeping and client data",
-      "body": "The rollout answers three questions in writing before the first advisor gets access.\n\n**Supervision.** How are AI-assisted client communications reviewed: pre-approval, sampling, or your existing email review? Who does it?\n\n**Retention.** Which outputs are records, where are they archived, and do prompts or drafts need keeping? Your counsel decides.\n\n**Data.** Which client information may enter which approved tool, on which plan, under what vendor terms? Confirm plan terms in the vendor's current documentation.\n\nClaude is our default. If the firm already licenses another assistant through its productivity suite, the policy should cover it and the register should name it."
-    },
-    {
-      "h2": "What it costs, and whether it fits",
-      "body": "Two doors. Operations or client service can start as one team on a package:\n\nEvery engagement is scoped, so there is no figure to print here. For an advisory firm it comes down to the number of advisors and staff, how much compliance review is involved, the workflows chosen and the systems they touch. A short call or the free Time-Back Plan gets you a quote, agreed before work starts. Foundations runs about 6 weeks; Full Studio about 10, with a website.\n\nA firm-wide rollout with advisors, phased seats and annual review is scoped and quoted after a call. Useful reading: our [AI policy template](/guides/ai-policy-template/), [governance and guardrails](/solutions/ai-governance-guardrails/) and the [Claude rollout for teams](/solutions/claude-team-rollout/). For what advisors will do, see [meeting prep and follow-up](/industries/financial-advisors/client-meeting-prep-and-follow-up/). The [wealth management overview](/industries/financial-advisors/) covers the sector, and very small firms should use the [small business route](/solutions/small-business/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "An approved-use register by role",
-      "before": "Use is unofficial and uneven. The CCO answers the same question differently on different days.",
-      "after": "A one-page register by role, with approved tools named, signed off by the CCO and reviewed on a schedule.",
-      "how": "We draft it from interviews with each team. The CCO and counsel amend and approve it."
-    },
-    {
-      "name": "Supervision and review of client communications",
-      "before": "Nobody can say which client emails were AI-assisted or whether anyone checked them.",
-      "after": "A written procedure: what is reviewed, by whom, how it is evidenced, and how it fits existing email review.",
-      "how": "Drafted with the CCO to extend procedures you already run, not to create a parallel system."
-    },
-    {
-      "name": "Operations workflows: onboarding paperwork, transfers, service requests",
-      "before": "Operations staff write the same chasers and checklists by hand for every new household.",
-      "after": "Checklists, status emails and internal handoffs drafted from templates, within the register's limits.",
-      "how": "A shared Project holds procedures and templates. Sensitive identifiers are excluded by rule and by training."
-    },
-    {
-      "name": "Training and annual policy review",
-      "before": "Training is a slide in the annual compliance meeting.",
-      "after": "Role-based sessions using the firm's real documents, an attestation, and a dated annual review.",
-      "how": "We run the first sessions and leave materials the CCO can reuse and update."
-    }
-  ],
-  "worked_example": {
-    "title": "Example: a 35-person RIA, phased",
-    "body": "For example, consider a 35-person firm: twelve advisors, nine in client service, six in operations, and the rest in investment, marketing and management. The COO sponsors. The CCO joins from the first call.\n\n**Month one.** Interviews show five people already using consumer AI tools. The CCO sets two non-negotiables: no account numbers or identity documents in any tool, and no advisor use until supervision is written. A draft register is produced and amended twice.\n\n**Month two.** Operations and client service get accounts and a shared Project with procedures and templates. They start with onboarding checklists and transfer status emails. Client-facing drafts are reviewed by a team lead before sending, under the conditional rule.\n\n**Month three.** The supervision procedure is signed: AI-assisted client emails fall under existing review, with recaps sampled monthly. Advisors join in two groups, each with a one-hour session on the register and the meeting workflows.\n\n**After.** The register carries a review date. New hires receive the training in their first week.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/financial-advisors/compliance-friendly-rollout/",
+ "title": "AI Policy and Rollout for RIA Firms | Relative",
+ "meta_description": "An AI policy and rollout plan for RIA firms: approved uses, supervision, recordkeeping and training, built with your chief compliance officer.",
+ "h1": "Rolling out AI at an advisory firm with the CCO in the room",
+ "eyebrow": "RIA firms · Policy and rollout",
+ "lede": "An AI policy for RIA firms works when the chief compliance officer helps write it, not when it is handed over for signature. This page is for the COO, operations lead or CCO of a firm with roughly 20 to 150 people. It structures a rollout of Claude (Anthropic's AI assistant), or whichever assistant the firm chooses, around three compliance concerns: approved uses, supervision of AI-assisted communications, and retention.",
+ "sections": [
+  {
+   "h2": "Where the hours go when there is no policy",
+   "body": "Without a policy, two things happen at once. Some people use whatever AI tool they found, quietly, with client names in it. Others use nothing, because nobody said they could. The CCO spends time answering one-off questions and worrying about the ones not being asked.\n\nMeanwhile operations carries the paper load that AI handles well and that involves no advice at all: onboarding packets, transfer follow-ups, service requests, procedures, meeting logistics."
   },
-  "fit": {
-    "smb": "A firm of five does not need a rollout plan. Write a one-page rule with whoever handles compliance and start with meeting workflows.",
-    "mid": "This is written for you. Not for you if the CCO has not agreed to take part: a policy written around compliance will be stopped by compliance.",
-    "large": "Large wealth managers with supervisory, legal and information security teams need a scoped engagement beginning with one pilot team. No price is published for that."
+  {
+   "h2": "An approved-use register by role",
+   "body": "A policy people can follow is a table, not an essay. For each role, list what is approved, what is conditional and what is prohibited. An illustrative starting point for your CCO to amend:\n\n- **Operations and client service.** *Approved:* procedures, internal emails, onboarding checklists, status chasers. *Conditional:* client-facing emails, after review. *Prohibited:* account numbers, identity documents.\n- **Advisors.** *Approved:* agendas, internal notes. *Conditional:* recaps and client explanations, under supervision procedures. *Prohibited:* generating recommendations.\n- **Marketing.** *Conditional:* drafts, subject to your advertising review. *Prohibited:* performance claims and testimonials drafted by AI without review.\n- **Compliance.** *Approved:* summarizing internal policies, drafting training.\n\nAdd the approved tools by name, and the date of last review."
   },
-  "steps": [
-    {
-      "name": "Weeks 1 to 2: Interviews and inventory",
-      "detail": "We talk to each team and list what is already in use. The CCO sets the non-negotiables."
-    },
-    {
-      "name": "Weeks 3 to 4: Register and procedures",
-      "detail": "Draft register, supervision procedure and data rule go to the CCO and counsel for amendment."
-    },
-    {
-      "name": "Weeks 5 to 8: Operations and client service",
-      "detail": "Accounts, shared Projects, training and two or three workflows, reviewed weekly."
-    },
-    {
-      "name": "Weeks 9 to 12: Advisors",
-      "detail": "Advisors join in groups once supervision procedures are signed. Timing depends on your review."
-    },
-    {
-      "name": "Ongoing: Review",
-      "detail": "Quarterly check of the register, annual policy review, and training for new hires."
-    }
-  ],
-  "faq": [
-    {
-      "q": "What should an RIA's AI policy cover?",
-      "a": "At minimum: approved tools, approved and prohibited uses by role, what client information may be entered, how AI-assisted communications are supervised, what is retained and where, vendor due diligence, training and how often the policy is reviewed. Your CCO and counsel decide the content. A register by role makes it usable day to day."
-    },
-    {
-      "q": "How should AI-assisted client communications be supervised?",
-      "a": "That is the CCO's decision. Common approaches are to treat them exactly like any other client communication under existing review, to require pre-approval for certain types, or to sample. What matters is that the procedure is written, someone is named, and there is evidence it happens."
-    },
-    {
-      "q": "Which team should start first?",
-      "a": "Operations or client service. Their work is high in volume, mostly procedural and furthest from advice, so the supervision questions are simpler. Their experience then informs the procedures advisors will work under. Starting with advisors tends to stall on questions that have not been answered yet."
-    },
-    {
-      "q": "Do you provide regulatory advice?",
-      "a": "No. We are not lawyers or compliance consultants, and we do not interpret regulatory requirements. We provide structure, draft documents for your CCO and counsel to amend, technical setup and training. Every regulatory call in the policy is made and owned by your firm."
-    },
-    {
-      "q": "How long does a firm-wide rollout take?",
-      "a": "For a firm of 20 to 150 people, plan on roughly three months to have operations working and advisors started, with the pace set mainly by your compliance review and counsel's availability. The first team can be productive within six weeks on a package while the rest is planned."
-    }
-  ],
-  "cta": {
-    "heading": "Bring your CCO to the first call",
-    "body": "Get a free Time-Back Plan in 2 business days. If you are planning a firm-wide rollout, say so in the form and we will set up a call with you and your compliance lead."
+  {
+   "h2": "What stays with your people",
+   "body": "Regulatory interpretation belongs to the CCO and the firm's compliance counsel. So do the decisions on supervision, on what is a record and on vendor due diligence. Advisors remain responsible for advice and for what they send. We bring structure, drafts, setup and training. We do not tell you what the rules require."
+  },
+  {
+   "h2": "Compliance review, recordkeeping and client data",
+   "body": "The rollout answers three questions in writing before the first advisor gets access.\n\n**Supervision.** How are AI-assisted client communications reviewed: pre-approval, sampling, or your existing email review? Who does it?\n\n**Retention.** Which outputs are records, where are they archived, and do prompts or drafts need keeping? Your counsel decides.\n\n**Data.** Which client information may enter which approved tool, on which plan, under what vendor terms? Confirm plan terms in the vendor's current documentation.\n\nClaude is our default. If the firm already licenses another assistant through its productivity suite, the policy should cover it and the register should name it."
+  },
+  {
+   "h2": "What it costs, and whether it fits",
+   "body": "Two doors. Operations or client service can start as one team on a package:\n\nEvery engagement is scoped, so there is no figure to print here. For an advisory firm it comes down to the number of advisors and staff, how much compliance review is involved, the workflows chosen and the systems they touch. A short call or the free Time-Back Plan gets you a quote, agreed before work starts. Foundations runs about 6 weeks; Full Studio about 10, with a website.\n\nA firm-wide rollout with advisors, phased seats and annual review is scoped and quoted after a call. Useful reading: our [AI policy template](/guides/ai-policy-template/), [governance and guardrails](/solutions/ai-governance-guardrails/) and the [Claude rollout for teams](/solutions/claude-team-rollout/). For what advisors will do, see [meeting prep and follow-up](/industries/financial-advisors/client-meeting-prep-and-follow-up/). The [wealth management overview](/industries/financial-advisors/) covers the sector, and very small firms should use the [small business route](/solutions/small-business/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "An approved-use register by role",
+   "before": "Use is unofficial and uneven. The CCO answers the same question differently on different days.",
+   "after": "A one-page register by role, with approved tools named, signed off by the CCO and reviewed on a schedule.",
+   "how": "We draft it from interviews with each team. The CCO and counsel amend and approve it."
+  },
+  {
+   "name": "Supervision and review of client communications",
+   "before": "Nobody can say which client emails were AI-assisted or whether anyone checked them.",
+   "after": "A written procedure: what is reviewed, by whom, how it is evidenced, and how it fits existing email review.",
+   "how": "Drafted with the CCO to extend procedures you already run, not to create a parallel system."
+  },
+  {
+   "name": "Operations workflows: onboarding paperwork, transfers, service requests",
+   "before": "Operations staff write the same chasers and checklists by hand for every new household.",
+   "after": "Checklists, status emails and internal handoffs drafted from templates, within the register's limits.",
+   "how": "A shared Project holds procedures and templates. Sensitive identifiers are excluded by rule and by training."
+  },
+  {
+   "name": "Training and annual policy review",
+   "before": "Training is a slide in the annual compliance meeting.",
+   "after": "Role-based sessions using the firm's real documents, an attestation, and a dated annual review.",
+   "how": "We run the first sessions and leave materials the CCO can reuse and update."
+  }
+ ],
+ "worked_example": {
+  "title": "Example: a 35-person RIA, phased",
+  "body": "For example, consider a 35-person firm: twelve advisors, nine in client service, six in operations, and the rest in investment, marketing and management. The COO sponsors. The CCO joins from the first call.\n\n**Month one.** Interviews show five people already using consumer AI tools. The CCO sets two non-negotiables: no account numbers or identity documents in any tool, and no advisor use until supervision is written. A draft register is produced and amended twice.\n\n**Month two.** Operations and client service get accounts and a shared Project with procedures and templates. They start with onboarding checklists and transfer status emails. Client-facing drafts are reviewed by a team lead before sending, under the conditional rule.\n\n**Month three.** The supervision procedure is signed: AI-assisted client emails fall under existing review, with recaps sampled monthly. Advisors join in two groups, each with a one-hour session on the register and the meeting workflows.\n\n**After.** The register carries a review date. New hires receive the training in their first week.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A firm of five does not need a rollout plan. Write a one-page rule with whoever handles compliance and start with meeting workflows.",
+  "mid": "This is written for you. Not for you if the CCO has not agreed to take part: a policy written around compliance will be stopped by compliance.",
+  "large": "Large wealth managers with supervisory, legal and information security teams need a scoped engagement beginning with one pilot team. No price is published for that."
+ },
+ "steps": [
+  {
+   "name": "Weeks 1 to 2: Interviews and inventory",
+   "detail": "We talk to each team and list what is already in use. The CCO sets the non-negotiables."
+  },
+  {
+   "name": "Weeks 3 to 4: Register and procedures",
+   "detail": "Draft register, supervision procedure and data rule go to the CCO and counsel for amendment."
+  },
+  {
+   "name": "Weeks 5 to 8: Operations and client service",
+   "detail": "Accounts, shared Projects, training and two or three workflows, reviewed weekly."
+  },
+  {
+   "name": "Weeks 9 to 12: Advisors",
+   "detail": "Advisors join in groups once supervision procedures are signed. Timing depends on your review."
+  },
+  {
+   "name": "Ongoing: Review",
+   "detail": "Quarterly check of the register, annual policy review, and training for new hires."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What should an RIA's AI policy cover?",
+   "a": "At minimum: approved tools, approved and prohibited uses by role, what client information may be entered, how AI-assisted communications are supervised, what is retained and where, vendor due diligence, training and how often the policy is reviewed. Your CCO and counsel decide the content. A register by role makes it usable day to day."
+  },
+  {
+   "q": "How should AI-assisted client communications be supervised?",
+   "a": "That is the CCO's decision. Common approaches are to treat them exactly like any other client communication under existing review, to require pre-approval for certain types, or to sample. What matters is that the procedure is written, someone is named, and there is evidence it happens."
+  },
+  {
+   "q": "Which team should start first?",
+   "a": "Operations or client service. Their work is high in volume, mostly procedural and furthest from advice, so the supervision questions are simpler. Their experience then informs the procedures advisors will work under. Starting with advisors tends to stall on questions that have not been answered yet."
+  },
+  {
+   "q": "Do you provide regulatory advice?",
+   "a": "No. We are not lawyers or compliance consultants, and we do not interpret regulatory requirements. We provide structure, draft documents for your CCO and counsel to amend, technical setup and training. Every regulatory call in the policy is made and owned by your firm."
+  },
+  {
+   "q": "How long does a firm-wide rollout take?",
+   "a": "For a firm of 20 to 150 people, plan on roughly three months to have operations working and advisors started, with the pace set mainly by your compliance review and counsel's availability. The first team can be productive within six weeks on a package while the rest is planned."
+  }
+ ],
+ "cta": {
+  "heading": "Bring your CCO to the first call",
+  "body": "Get a free Time-Back Plan in 2 business days. If you are planning a firm-wide rollout, say so in the form and we will set up a call with you and your compliance lead."
+ }
 }

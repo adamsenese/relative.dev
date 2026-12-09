@@ -1,114 +1,114 @@
 {
-  "slug": "/industries/dental-practices/multi-location-playbooks/",
-  "title": "AI for Dental Groups: One Playbook, Every Location",
-  "meta_description": "AI for dental groups: a searchable operations playbook, consistent patient messaging and office manager reporting across locations, set up with Claude.",
-  "h1": "One operations playbook across every location in a dental group",
-  "eyebrow": "Dental groups · Operations",
-  "lede": "AI for dental groups pays off first in operations, where each office has drifted into its own way of doing the same job. This page is for the operations lead or regional manager of a group with 3 to 30 locations. It covers how Claude (Anthropic's AI assistant) helps reconcile SOPs into one searchable playbook, give office managers sourced answers, and standardise the weekly report without flattening local judgement.",
-  "sections": [
-    {
-      "h2": "Where the hours go in multi-location operations",
-      "body": "Groups grow by acquisition and by opening new offices, and each one arrives with its own habits. One location charges a broken appointment fee on the second miss. Another never charges.\n\nThe cost lands on the operations lead. Office managers text the same questions. New hires are trained by whoever is free, so each location's habits are passed on. Monday's numbers arrive in six formats.\n\nNone of this is clinical. It is a documents problem."
-    },
-    {
-      "h2": "A rule for local differences: core, local, open",
-      "body": "Reconciling SOPs fails when it tries to make every office identical. Sort each procedure into one of three kinds instead.\n\n- **Core.** The group has one answer and every office follows it. Financial policy and complaint escalation usually belong here.\n- **Local.** A named location does it differently for a stated reason: a landlord's hours, a local employer's plan, a specialist on site. The playbook records the variation and the reason.\n- **Open.** Offices differ and nobody has decided. These go to the operations lead, with each office's practice listed.\n\nClaude does the comparison and produces the three lists. People make every decision on them."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Clinical protocols belong to the clinical director and stay outside this work unless they choose to add them. Decisions on every open item stay with the operations lead and owners. Office managers keep their discretion with the patient in front of them: the playbook states the policy and where exceptions are allowed."
-    },
-    {
-      "h2": "Patient information: what stays in your practice system",
-      "body": "A playbook is made of procedures, scripts and policies. It needs no patient records. The weekly report uses standard location-level exports: counts and totals such as appointments kept, broken appointments and new patients, with no patient-level rows. Your practice system remains the system of record. Anything touching patient details later is a separate decision for your compliance lead."
-    },
-    {
-      "h2": "What it costs, and whether it fits",
-      "body": "Two ways in. A typical package covers one team: the operations lead and a first set of office managers.\n\nWe quote each engagement. What moves the number for a dental office is the number of locations, how many people work the desk, the workflows you choose and whether the website needs rebuilding. Typical shapes are Foundations (about 6 weeks) and Full Studio (about 10 weeks, with a website redesign), and the quote is settled before we begin.\n\nA rollout across many locations is scoped and quoted after a call. Claude is our default for playbooks, since Projects keep answers tied to your documents. A group standardised on Microsoft 365 Copilot or Gemini for Google Workspace may be better served there. See the [Claude rollout for teams](/solutions/claude-team-rollout/), the [searchable team playbook](/solutions/team-playbook-knowledge-base/), the [small business route](/solutions/small-business/) for a single office, and the [dental practices overview](/industries/dental-practices/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Reconciling SOPs across locations into one playbook",
-      "before": "Each office keeps its own binder, shared drive folder or memory. Nobody has read them side by side.",
-      "after": "One playbook with core procedures, recorded local variations and a short list of open decisions.",
-      "how": "Claude compares the documents you supply, topic by topic, and reports where they agree, differ or say nothing. The operations lead rules on each difference."
-    },
-    {
-      "name": "Office manager questions answered with sources",
-      "before": "Questions go by text to the operations lead or a friendly peer, and the answer depends on who replies.",
-      "after": "Managers ask in plain words and get the policy, the section reference and any local variation.",
-      "how": "The approved playbook sits in a shared Project. Questions it cannot answer are logged as gaps."
-    },
-    {
-      "name": "A weekly location report from standard exports",
-      "before": "Reports are assembled by hand, each office in its own layout, and arrive too late to act on.",
-      "after": "A single-format summary by location, with changes from last week and outliers flagged for a conversation.",
-      "how": "Location-level exports are dropped in each Monday. Claude drafts the summary and the operations lead checks the figures against source."
-    },
-    {
-      "name": "Onboarding material for new front desk hires",
-      "before": "Training is shadowing. What a new hire learns depends on the office and the week.",
-      "after": "Role-based first-week guides, checklists and practice scenarios drawn from the playbook.",
-      "how": "Claude drafts the material from approved sections, so it updates when the playbook does."
-    }
-  ],
-  "worked_example": {
-    "title": "Example: six locations, one answer on broken appointments",
-    "body": "Take a six-location group, for example. The operations lead keeps hearing different answers to \"how do we handle a broken appointment?\"\n\n**The input.** Each office sends its written policy, or a paragraph describing what it actually does. Six documents go into the group's Project.\n\n**The comparison.** Claude lays them side by side. Four offices charge a fee after a second missed visit. One charges after the first. One never charges but requires a deposit to rebook.\n\n**The decision.** The operations lead and owners meet for thirty minutes. They make the second-miss fee core, allow the deposit rule as a local variation at the one office with a long waiting list,.\n\n**The result.** The playbook entry is rewritten and approved. When a manager at any location now asks the question, the answer cites the section and notes the single local variation. The patient script and new-hire guide are redrafted from the same entry.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/dental-practices/multi-location-playbooks/",
+ "title": "AI for Dental Groups: One Playbook, Every Location",
+ "meta_description": "AI for dental groups: a searchable operations playbook, consistent patient messaging and office manager reporting across locations, set up with Claude.",
+ "h1": "One operations playbook across every location in a dental group",
+ "eyebrow": "Dental groups · Operations",
+ "lede": "AI for dental groups pays off first in operations, where each office has drifted into its own way of doing the same job. This page is for the operations lead or regional manager of a group with 3 to 30 locations. It covers how Claude (Anthropic's AI assistant) helps reconcile SOPs into one searchable playbook, give office managers sourced answers, and standardize the weekly report without flattening local judgment.",
+ "sections": [
+  {
+   "h2": "Where the hours go in multi-location operations",
+   "body": "Groups grow by acquisition and by opening new offices, and each one arrives with its own habits. One location charges a broken appointment fee on the second miss. Another never charges.\n\nThe cost lands on the operations lead. Office managers text the same questions. New hires are trained by whoever is free, so each location's habits are passed on. Monday's numbers arrive in six formats.\n\nNone of this is clinical. It is a documents problem."
   },
-  "fit": {
-    "smb": "A single practice does not need this page. If you have one or two offices, start with the front desk workflows and a Foundations package.",
-    "mid": "This is written for you: 3 to 30 locations, an operations lead who is the bottleneck, and SOPs that disagree. Not for you if the owners are not ready to settle the open items, because the playbook will stall on them.",
-    "large": "Large DSOs with regional structures and a central IT function need a scoped engagement that starts with a pilot region. The method is the same. The approvals and the quote are not."
+  {
+   "h2": "A rule for local differences: core, local, open",
+   "body": "Reconciling SOPs fails when it tries to make every office identical. Sort each procedure into one of three kinds instead.\n\n- **Core.** The group has one answer and every office follows it. Financial policy and complaint escalation usually belong here.\n- **Local.** A named location does it differently for a stated reason: a landlord's hours, a local employer's plan, a specialist on site. The playbook records the variation and the reason.\n- **Open.** Offices differ and nobody has decided. These go to the operations lead, with each office's practice listed.\n\nClaude does the comparison and produces the three lists. People make every decision on them."
   },
-  "steps": [
-    {
-      "name": "Weeks 1 to 2: Gather and compare",
-      "detail": "Each location sends what it has, however rough. You name a playbook owner and three office managers to test with."
-    },
-    {
-      "name": "Weeks 3 to 4: Decide",
-      "detail": "We bring the core, local and open lists. The operations lead and owners settle the open items in two working sessions."
-    },
-    {
-      "name": "Weeks 5 to 6: Pilot offices",
-      "detail": "Three locations use the playbook and the report format. Gaps and wrong answers are fixed weekly."
-    },
-    {
-      "name": "Weeks 7 to 10: Remaining locations",
-      "detail": "Seats and training extend office by office, with onboarding material going live last."
-    },
-    {
-      "name": "Ongoing: Keep it current",
-      "detail": "A monthly review of logged gaps, with one named person approving every change."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How do we handle locations that do things differently?",
-      "a": "Record the difference instead of hiding it. Each procedure is marked core, local or open. Local variations are kept with the reason and the office they apply to, so a manager asking a question gets the answer for their location. Open items go to the operations lead with each office's current practice listed."
-    },
-    {
-      "q": "Who owns the playbook at group level?",
-      "a": "One named person, usually the director of operations, approves every change. Office managers can propose edits and report gaps, and clinical content stays with the clinical director. Without a single owner the playbook drifts back into several versions."
-    },
-    {
-      "q": "What data from the practice system is used?",
-      "a": "For the playbook, none. For the weekly report, location-level totals from standard exports, such as kept and broken appointment counts and new patient numbers. No patient-level rows are needed. If someone proposes adding more detailed data later, that goes to your compliance lead first."
-    },
-    {
-      "q": "How do we roll this out without disrupting offices?",
-      "a": "Start with three locations whose managers are willing, and add the rest in small groups. Each office needs about an hour of training and a named contact. Nothing changes in the practice system, so the schedule and the phones carry on as normal."
-    },
-    {
-      "q": "Is this a team rollout or a pilot?",
-      "a": "For most groups of this size it is a team rollout: one package for the first team, then a scoped plan for the remaining offices. A formal pilot with a charter and approvals pack suits larger organisations with security and procurement review."
-    }
-  ],
-  "cta": {
-    "heading": "One answer in every office",
-    "body": "Get a free Time-Back Plan in 2 business days, or say in the form that you are planning for several locations and we will set up a call about the rollout."
+  {
+   "h2": "What stays with your people",
+   "body": "Clinical protocols belong to the clinical director and stay outside this work unless they choose to add them. Decisions on every open item stay with the operations lead and owners. Office managers keep their discretion with the patient in front of them: the playbook states the policy and where exceptions are allowed."
+  },
+  {
+   "h2": "Patient information: what stays in your practice system",
+   "body": "A playbook is made of procedures, scripts and policies. It needs no patient records. The weekly report uses standard location-level exports: counts and totals such as appointments kept, broken appointments and new patients, with no patient-level rows. Your practice system remains the system of record. Anything touching patient details later is a separate decision for your compliance lead."
+  },
+  {
+   "h2": "What it costs, and whether it fits",
+   "body": "Two ways in. A typical package covers one team: the operations lead and a first set of office managers.\n\nWe quote each engagement. What moves the number for a dental office is the number of locations, how many people work the desk, the workflows you choose and whether the website needs rebuilding. Typical shapes are Foundations (about 6 weeks) and Full Studio (about 10 weeks, with a website redesign), and the quote is settled before we begin.\n\nA rollout across many locations is scoped and quoted after a call. Claude is our default for playbooks, since Projects keep answers tied to your documents. A group standardized on Microsoft 365 Copilot or Gemini for Google Workspace may be better served there. See the [Claude rollout for teams](/solutions/claude-team-rollout/), the [searchable team playbook](/solutions/team-playbook-knowledge-base/), the [small business route](/solutions/small-business/) for a single office, and the [dental practices overview](/industries/dental-practices/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Reconciling SOPs across locations into one playbook",
+   "before": "Each office keeps its own binder, shared drive folder or memory. Nobody has read them side by side.",
+   "after": "One playbook with core procedures, recorded local variations and a short list of open decisions.",
+   "how": "Claude compares the documents you supply, topic by topic, and reports where they agree, differ or say nothing. The operations lead rules on each difference."
+  },
+  {
+   "name": "Office manager questions answered with sources",
+   "before": "Questions go by text to the operations lead or a friendly peer, and the answer depends on who replies.",
+   "after": "Managers ask in plain words and get the policy, the section reference and any local variation.",
+   "how": "The approved playbook sits in a shared Project. Questions it cannot answer are logged as gaps."
+  },
+  {
+   "name": "A weekly location report from standard exports",
+   "before": "Reports are assembled by hand, each office in its own layout, and arrive too late to act on.",
+   "after": "A single-format summary by location, with changes from last week and outliers flagged for a conversation.",
+   "how": "Location-level exports are dropped in each Monday. Claude drafts the summary and the operations lead checks the figures against source."
+  },
+  {
+   "name": "Onboarding material for new front desk hires",
+   "before": "Training is shadowing. What a new hire learns depends on the office and the week.",
+   "after": "Role-based first-week guides, checklists and practice scenarios drawn from the playbook.",
+   "how": "Claude drafts the material from approved sections, so it updates when the playbook does."
+  }
+ ],
+ "worked_example": {
+  "title": "Example: six locations, one answer on broken appointments",
+  "body": "Take a six-location group, for example. The operations lead keeps hearing different answers to \"how do we handle a broken appointment?\"\n\n**The input.** Each office sends its written policy, or a paragraph describing what it actually does. Six documents go into the group's Project.\n\n**The comparison.** Claude lays them side by side. Four offices charge a fee after a second missed visit. One charges after the first. One never charges but requires a deposit to rebook.\n\n**The decision.** The operations lead and owners meet for thirty minutes. They make the second-miss fee core, allow the deposit rule as a local variation at the one office with a long waiting list,.\n\n**The result.** The playbook entry is rewritten and approved. When a manager at any location now asks the question, the answer cites the section and notes the single local variation. The patient script and new-hire guide are redrafted from the same entry.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A single practice does not need this page. If you have one or two offices, start with the front desk workflows and a Foundations package.",
+  "mid": "This is written for you: 3 to 30 locations, an operations lead who is the bottleneck, and SOPs that disagree. Not for you if the owners are not ready to settle the open items, because the playbook will stall on them.",
+  "large": "Large DSOs with regional structures and a central IT function need a scoped engagement that starts with a pilot region. The method is the same. The approvals and the quote are not."
+ },
+ "steps": [
+  {
+   "name": "Weeks 1 to 2: Gather and compare",
+   "detail": "Each location sends what it has, however rough. You name a playbook owner and three office managers to test with."
+  },
+  {
+   "name": "Weeks 3 to 4: Decide",
+   "detail": "We bring the core, local and open lists. The operations lead and owners settle the open items in two working sessions."
+  },
+  {
+   "name": "Weeks 5 to 6: Pilot offices",
+   "detail": "Three locations use the playbook and the report format. Gaps and wrong answers are fixed weekly."
+  },
+  {
+   "name": "Weeks 7 to 10: Remaining locations",
+   "detail": "Seats and training extend office by office, with onboarding material going live last."
+  },
+  {
+   "name": "Ongoing: Keep it current",
+   "detail": "A monthly review of logged gaps, with one named person approving every change."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do we handle locations that do things differently?",
+   "a": "Record the difference instead of hiding it. Each procedure is marked core, local or open. Local variations are kept with the reason and the office they apply to, so a manager asking a question gets the answer for their location. Open items go to the operations lead with each office's current practice listed."
+  },
+  {
+   "q": "Who owns the playbook at group level?",
+   "a": "One named person, usually the director of operations, approves every change. Office managers can propose edits and report gaps, and clinical content stays with the clinical director. Without a single owner the playbook drifts back into several versions."
+  },
+  {
+   "q": "What data from the practice system is used?",
+   "a": "For the playbook, none. For the weekly report, location-level totals from standard exports, such as kept and broken appointment counts and new patient numbers. No patient-level rows are needed. If someone proposes adding more detailed data later, that goes to your compliance lead first."
+  },
+  {
+   "q": "How do we roll this out without disrupting offices?",
+   "a": "Start with three locations whose managers are willing, and add the rest in small groups. Each office needs about an hour of training and a named contact. Nothing changes in the practice system, so the schedule and the phones carry on as normal."
+  },
+  {
+   "q": "Is this a team rollout or a pilot?",
+   "a": "For most groups of this size it is a team rollout: one package for the first team, then a scoped plan for the remaining offices. A formal pilot with a charter and approvals pack suits larger organizations with security and procurement review."
+  }
+ ],
+ "cta": {
+  "heading": "One answer in every office",
+  "body": "Get a free Time-Back Plan in 2 business days, or say in the form that you are planning for several locations and we will set up a call about the rollout."
+ }
 }

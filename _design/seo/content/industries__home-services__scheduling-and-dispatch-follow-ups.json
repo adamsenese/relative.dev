@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/home-services/scheduling-and-dispatch-follow-ups/",
-  "title": "AI Scheduling Help for HVAC and Plumbing Offices",
-  "meta_description": "AI scheduling help for HVAC and plumbing offices: confirmations, reschedules, on-the-way notes and post-job follow-ups drafted for the office to send.",
-  "h1": "The office messages around every job, drafted before you need them",
-  "eyebrow": "Home services · Dispatch",
-  "lede": "AI scheduling for HVAC and plumbing shops does not mean a machine building your board. Your dispatcher and your dispatch software do that. It means Claude (Anthropic's AI assistant) drafts the messages around every job from the day's schedule, so the dispatcher approves a batch in ten minutes instead of typing each one between phone calls.",
-  "sections": [
-    {
-      "h2": "Where the hours go on scheduling and customer updates",
-      "body": "Count the customer messages around one ordinary service call and you reach eight. Multiply by fourteen jobs and the dispatcher is expected to send over a hundred messages a day while answering the phone and moving the board. So the ones that feel optional get dropped: the delay notice, the job summary, the review request, the plan renewal. Those are the ones customers remember."
-    },
-    {
-      "h2": "The eight messages around one service call",
-      "body": "Use this as an audit. Tick the ones you send reliably today.\n\n1. **Booking confirmation.** Date, window, what to expect. *Drafted.*\n2. **Day-before reminder.** With anything to prepare: clear access, pets secured. *Drafted from tomorrow's export.*\n3. **On the way.** *Leave this to your dispatch software if it sends one from the technician's status.*\n4. **Running late.** New window, honest reason. *Drafted when the dispatcher flags the job.*\n5. **Reschedule.** Apology, two new options. *Drafted.*\n6. **Job summary.** What was done, what was found, what to watch. *Drafted from the technician's notes.*\n7. **Review request.** Sent only after a job closed without complaint. *Drafted, held for the dispatcher's yes.*\n8. **Next service or plan renewal.** *Drafted monthly from the agreement list.*\n\nSeven of the eight can be prepared ahead. None should go without a person's glance, and number 7 should never be automatic."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "The board. Who goes where, in what order, with which parts. The call to a customer whose job is slipping to tomorrow. Any message about a complaint, a callback or a price dispute. The dispatcher also decides which customers do not get a review request today."
-    },
-    {
-      "h2": "Customer details, pricing rules and who approves what",
-      "body": "The schedule export contains names, addresses and phone numbers. It is processed on a business-grade plan where data is not used for model training by default, and is not kept beyond what the workflow needs. Job summaries describe work done and never restate prices unless they match the invoice. Messages go out through the channel you already use, under your existing consent arrangements for texts. The dispatcher approves batches; the owner sets which message types need a second look. Claude is the default tool; if your dispatch platform has built-in AI that does a step well, we use that step."
-    },
-    {
-      "h2": "What it costs",
-      "body": "Cost follows scope: crew and office size, the state of your price book, the workflows you want and whether a new website is included. For a trades business that usually means Foundations, about 6 weeks, or Full Studio, about 10 weeks including a website. The free Time-Back Plan or a short call gets you a number, and nothing starts until you have agreed it.\n\nBefore the job is booked there is [lead follow-up](/industries/home-services/missed-calls-and-lead-follow-up/); the cross-industry version of this page is [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/). See the [home services hub](/industries/home-services/) for the full set. Operations with multiple branches: [mid-sized companies](/solutions/mid-sized-companies/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Next-day confirmations from the schedule export",
-      "before": "Reminders are sent if the afternoon is quiet.",
-      "after": "At 4pm a batch of reminders for tomorrow's jobs is ready, each with its window and prep note.",
-      "how": "Tomorrow's schedule is exported from your dispatch software. Prep notes come from a short table by job type."
-    },
-    {
-      "name": "Reschedule and delay messages",
-      "before": "The customer finds out the technician is late when the window has passed.",
-      "after": "The dispatcher flags a job; a message with the new window is drafted in the right tone at once.",
-      "how": "Three approved templates: running late, moved today, moved to another day."
-    },
-    {
-      "name": "Post-job summaries and review requests",
-      "before": "The invoice is the only record the customer gets.",
-      "after": "A short summary of the work in plain words, and, for clean jobs, a held review request.",
-      "how": "Written from technician notes on the completed-jobs export. Notes that mention a problem suppress the review request."
-    },
-    {
-      "name": "Maintenance plan renewal reminders",
-      "before": "Agreements lapse because nobody ran the list.",
-      "after": "On the 1st, a reminder is drafted for every plan expiring next month, naming the equipment and last visit.",
-      "how": "From your agreement list. The office reviews and sends."
-    }
-  ],
-  "worked_example": {
-    "title": "Tomorrow's 14 jobs, handled by 4:15",
-    "body": "Here is how an afternoon might look, for example, at a heating and cooling shop with five trucks in early autumn.\n\n**4:00pm.** The dispatcher exports tomorrow's schedule: fourteen jobs. A minute later fourteen reminder drafts are ready. Ten are furnace tune-ups with the standard prep note: clear a path to the unit, replace the filter if you have one. Three are repair calls. One is an install, with a note that the power will be off for part of the day.\n\n**4:05pm.** She scans them. One customer's record says \"gate code needed\"; she adds a line asking for it. She approves all fourteen.\n\n**4:08pm.** Two of today's jobs are running over. She flags tomorrow's first call for each affected technician. Two drafts appear: one moving a tune-up from 8am to 10am, one offering the customer a choice of tomorrow afternoon or Friday. She sends the first and phones the second, because that customer has been moved once already.\n\n**4:15pm.** From today's completed jobs, nine summaries are queued. Seven have review requests attached. Two do not: one technician's note says \"customer unhappy with wait\", another mentions a part on order. She approves the batch.\n\nThe phone rang four times during those fifteen minutes, and she answered each one.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/home-services/scheduling-and-dispatch-follow-ups/",
+ "title": "AI Scheduling Help for HVAC and Plumbing Offices",
+ "meta_description": "AI scheduling help for HVAC and plumbing offices: confirmations, reschedules, on-the-way notes and post-job follow-ups drafted for the office to send.",
+ "h1": "The office messages around every job, drafted before you need them",
+ "eyebrow": "Home services · Dispatch",
+ "lede": "AI scheduling for HVAC and plumbing shops does not mean a machine building your board. Your dispatcher and your dispatch software do that. It means Claude (Anthropic's AI assistant) drafts the messages around every job from the day's schedule, so the dispatcher approves a batch in ten minutes instead of typing each one between phone calls.",
+ "sections": [
+  {
+   "h2": "Where the hours go on scheduling and customer updates",
+   "body": "Count the customer messages around one ordinary service call and you reach eight. Multiply by fourteen jobs and the dispatcher is expected to send over a hundred messages a day while answering the phone and moving the board. So the ones that feel optional get dropped: the delay notice, the job summary, the review request, the plan renewal. Those are the ones customers remember."
   },
-  "fit": {
-    "smb": "A fit from about three trucks, where one person dispatches and answers phones. Foundations covers it. Not for you if you run one truck and text customers yourself as you go.",
-    "mid": "At 20 to 100 technicians with several dispatchers, the value is one standard across shifts and branches. Start one branch. Not for you if your platform's automated messaging already covers all eight well.",
-    "large": "Enterprise field service runs on platforms with customer communication built in. We would scope a pilot on message content for one region and quote it. Not a fit for replacing dispatch software."
+  {
+   "h2": "The eight messages around one service call",
+   "body": "Use this as an audit. Check off the ones you send reliably today.\n\n1. **Booking confirmation.** Date, window, what to expect. *Drafted.*\n2. **Day-before reminder.** With anything to prepare: clear access, pets secured. *Drafted from tomorrow's export.*\n3. **On the way.** *Leave this to your dispatch software if it sends one from the technician's status.*\n4. **Running late.** New window, honest reason. *Drafted when the dispatcher flags the job.*\n5. **Reschedule.** Apology, two new options. *Drafted.*\n6. **Job summary.** What was done, what was found, what to watch. *Drafted from the technician's notes.*\n7. **Review request.** Sent only after a job closed without complaint. *Drafted, held for the dispatcher's yes.*\n8. **Next service or plan renewal.** *Drafted monthly from the agreement list.*\n\nSeven of the eight can be prepared ahead. None should go without a person's glance, and number 7 should never be automatic."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We sit beside your dispatcher for a day and tick the eight. You supply a schedule export and sample technician notes."
-    },
-    {
-      "name": "Week 2: Set up",
-      "detail": "Accounts, templates in your voice, the prep-note table. You choose which messages need owner review."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "Confirmations first, then delays, then summaries. Each runs a week before the next is added."
-    },
-    {
-      "name": "Week 5 on: Train and review",
-      "detail": "Dispatcher training at the desk, then review sessions on messages that were edited or held."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Does this replace our dispatch software?",
-      "a": "No. Your software holds the board, the customer record and the invoice. This reads an export from it and prepares words. If your system already sends a message well, leave it there and use this for the ones it does not."
-    },
-    {
-      "q": "Can the dispatcher approve messages in batches?",
-      "a": "Yes, that is the design. Tomorrow's fourteen reminders appear together; the dispatcher scans, fixes the one with an odd access note and approves the lot. Delay messages are single, because each is a judgement."
-    },
-    {
-      "q": "What happens when a job runs long and the day shifts?",
-      "a": "The dispatcher moves the board as usual and flags the affected jobs. A delay or reschedule draft appears for each. The decision about which customer to move, and whether to ring them, stays human."
-    },
-    {
-      "q": "Can it write maintenance agreement reminders?",
-      "a": "Yes. From the agreement list it drafts a reminder naming the equipment, the last visit and the renewal date, with your current plan terms. It is a good first workflow because the list already exists and the season is predictable."
-    },
-    {
-      "q": "Is this worth it for a three-truck shop?",
-      "a": "Usually, if one person is both dispatcher and receptionist. At that size the eight messages are exactly what gets dropped. At one truck, probably not. The audit list above will tell you: count how many you send reliably."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "Tell us how many jobs you run a day. A homepage concept and 10 ideas arrive within 2 business days, the top 3 doable next week."
+  {
+   "h2": "What stays with your people",
+   "body": "The board. Who goes where, in what order, with which parts. The call to a customer whose job is slipping to tomorrow. Any message about a complaint, a callback or a price dispute. The dispatcher also decides which customers do not get a review request today."
+  },
+  {
+   "h2": "Customer details, pricing rules and who approves what",
+   "body": "The schedule export contains names, addresses and phone numbers. It is processed on a business-grade plan where data is not used for model training by default, and is not kept beyond what the workflow needs. Job summaries describe work done and never restate prices unless they match the invoice. Messages go out through the channel you already use, under your existing consent arrangements for texts. The dispatcher approves batches; the owner sets which message types need a second look. Claude is the default tool; if your dispatch platform has built-in AI that does a step well, we use that step."
+  },
+  {
+   "h2": "What it costs",
+   "body": "Cost follows scope: crew and office size, the state of your price book, the workflows you want and whether a new website is included. For a trades business that usually means Foundations, about 6 weeks, or Full Studio, about 10 weeks including a website. The free Time-Back Plan or a short call gets you a number, and nothing starts until you have agreed it.\n\nBefore the job is booked there is [lead follow-up](/industries/home-services/missed-calls-and-lead-follow-up/); the cross-industry version of this page is [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/). See the [home services hub](/industries/home-services/) for the full set. Operations with multiple branches: [mid-sized companies](/solutions/mid-sized-companies/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Next-day confirmations from the schedule export",
+   "before": "Reminders are sent if the afternoon is quiet.",
+   "after": "At 4pm a batch of reminders for tomorrow's jobs is ready, each with its window and prep note.",
+   "how": "Tomorrow's schedule is exported from your dispatch software. Prep notes come from a short table by job type."
+  },
+  {
+   "name": "Reschedule and delay messages",
+   "before": "The customer finds out the technician is late when the window has passed.",
+   "after": "The dispatcher flags a job; a message with the new window is drafted in the right tone at once.",
+   "how": "Three approved templates: running late, moved today, moved to another day."
+  },
+  {
+   "name": "Post-job summaries and review requests",
+   "before": "The invoice is the only record the customer gets.",
+   "after": "A short summary of the work in plain words, and, for clean jobs, a held review request.",
+   "how": "Written from technician notes on the completed-jobs export. Notes that mention a problem suppress the review request."
+  },
+  {
+   "name": "Maintenance plan renewal reminders",
+   "before": "Agreements lapse because nobody ran the list.",
+   "after": "On the 1st, a reminder is drafted for every plan expiring next month, naming the equipment and last visit.",
+   "how": "From your agreement list. The office reviews and sends."
+  }
+ ],
+ "worked_example": {
+  "title": "Tomorrow's 14 jobs, handled by 4:15",
+  "body": "Here is how an afternoon might look, for example, at a heating and cooling shop with five trucks in early autumn.\n\n**4:00pm.** The dispatcher exports tomorrow's schedule: fourteen jobs. A minute later fourteen reminder drafts are ready. Ten are furnace tune-ups with the standard prep note: clear a path to the unit, replace the filter if you have one. Three are repair calls. One is an install, with a note that the power will be off for part of the day.\n\n**4:05pm.** She scans them. One customer's record says \"gate code needed\"; she adds a line asking for it. She approves all fourteen.\n\n**4:08pm.** Two of today's jobs are running over. She flags tomorrow's first call for each affected technician. Two drafts appear: one moving a tune-up from 8am to 10am, one offering the customer a choice of tomorrow afternoon or Friday. She sends the first and phones the second, because that customer has been moved once already.\n\n**4:15pm.** From today's completed jobs, nine summaries are queued. Seven have review requests attached. Two do not: one technician's note says \"customer unhappy with wait\", another mentions a part on order. She approves the batch.\n\nThe phone rang four times during those fifteen minutes, and she answered each one.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit from about three trucks, where one person dispatches and answers phones. Foundations covers it. Not for you if you run one truck and text customers yourself as you go.",
+  "mid": "At 20 to 100 technicians with several dispatchers, the value is one standard across shifts and branches. Start one branch. Not for you if your platform's automated messaging already covers all eight well.",
+  "large": "Enterprise field service runs on platforms with customer communication built in. We would scope a pilot on message content for one region and quote it. Not a fit for replacing dispatch software."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We sit beside your dispatcher for a day and check off the eight. You supply a schedule export and sample technician notes."
+  },
+  {
+   "name": "Week 2: Set up",
+   "detail": "Accounts, templates in your voice, the prep-note table. You choose which messages need owner review."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "Confirmations first, then delays, then summaries. Each runs a week before the next is added."
+  },
+  {
+   "name": "Week 5 on: Train and review",
+   "detail": "Dispatcher training at the desk, then review sessions on messages that were edited or held."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does this replace our dispatch software?",
+   "a": "No. Your software holds the board, the customer record and the invoice. This reads an export from it and prepares words. If your system already sends a message well, leave it there and use this for the ones it does not."
+  },
+  {
+   "q": "Can the dispatcher approve messages in batches?",
+   "a": "Yes, that is the design. Tomorrow's fourteen reminders appear together; the dispatcher scans, fixes the one with an odd access note and approves the lot. Delay messages are single, because each is a judgment."
+  },
+  {
+   "q": "What happens when a job runs long and the day shifts?",
+   "a": "The dispatcher moves the board as usual and flags the affected jobs. A delay or reschedule draft appears for each. The decision about which customer to move, and whether to ring them, stays human."
+  },
+  {
+   "q": "Can it write maintenance agreement reminders?",
+   "a": "Yes. From the agreement list it drafts a reminder naming the equipment, the last visit and the renewal date, with your current plan terms. It is a good first workflow because the list already exists and the season is predictable."
+  },
+  {
+   "q": "Is this worth it for a three-truck shop?",
+   "a": "Usually, if one person is both dispatcher and receptionist. At that size the eight messages are exactly what gets dropped. At one truck, probably not. The audit list above will tell you: count how many you send reliably."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "Tell us how many jobs you run a day. A homepage concept and 10 ideas arrive within 2 business days, the top 3 doable next week."
+ }
 }

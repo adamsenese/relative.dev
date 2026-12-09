@@ -1,91 +1,91 @@
 {
-  "slug": "/industries/logistics/",
-  "title": "AI for Logistics Companies | Relative",
-  "meta_description": "AI for logistics companies: quote requests extracted, replies drafted with the rate left to the rep, status notes from tracking exports. Where to begin.",
-  "h1": "AI for logistics companies: where the hours come back",
-  "eyebrow": "Logistics · Brokers, carriers, 3PLs",
-  "lede": "AI for logistics companies earns its keep in the inbox. Brokers, carriers and 3PLs run on email that has to be read, retyped and answered before a load or a customer moves on. This page maps the week, picks the workflows to start with, sets out what stays human, and points you to a detailed guide for each.",
-  "sections": [
-    {
-      "h2": "Where the week goes in a logistics company",
-      "body": "The day starts before seven with overnight quote requests, each in a different shape. Reps pull out lane, dates, equipment and weight by hand, then price, and the accessorial buried in line six of the email, a liftgate or a delivery appointment, is the one that gets missed. Tenders arrive and need accepting. By mid-morning the questions begin: where is my shipment, can I have the proof of delivery, please resend the invoice. Coordinators look each one up. Afternoons bring exceptions: a missed pickup, a refused delivery, a new carrier whose onboarding packet is still short an insurance certificate.\n\nThe work is urgent and repetitive at once, so nobody has a quiet hour to fix it."
-    },
-    {
-      "h2": "Customer rates, carrier data and the system of record",
-      "body": "Rates are the most sensitive numbers you hold, so we design workflows that do not need them: the assistant extracts and drafts, and the rep supplies the price. The TMS or WMS stays the system of record, read through exports, with nothing written back automatically. Accounts whose contracts bar AI tools are excluded by rule.\n\nClaude (Anthropic's AI assistant) is our default because it sticks to a field list and flags gaps instead of guessing. If your company has standardised on another assistant, such as ChatGPT Enterprise, we build the same routine there."
-    },
-    {
-      "h2": "Guides for logistics companies",
-      "body": "**[Freight quote and tender emails](/industries/logistics/quote-and-tender-emails/).** For spot desks and customer service teams. It supplies an eleven-field extraction sheet, shows a morning of seventy quote requests handled with the rate left to the rep, and covers status updates and carrier document chasers.\n\n**[Customer portal development](/industries/logistics/customer-portal-development/).** For operations leaders tired of lookup emails. Start with a one-week tally of what customers ask, check whether your software vendor's portal already answers it, and if not, scope three screens fed from exports you already produce."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "Adam and Dom sit with a desk for a morning before proposing anything. Workflows for one desk are packages with a clear quote agreed up front; portals and multi-office rollouts are scoped and quoted. We start small on purpose. Companies in [manufacturing](/industries/manufacturing/) and [professional services](/industries/professional-services/) face related problems, and every sector is listed on the [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Freight quote requests answered while the load is still available",
-      "before": "Eleven fields keyed by hand from every messy email.",
-      "after": "A filled sheet and a drafted reply, rate left blank for the rep.",
-      "how": "An assistant reads against your field list; reps check each row."
-    },
-    {
-      "name": "A customer portal that answers \"where is my shipment?\" before they ask",
-      "before": "Coordinators answer the same three lookups all day.",
-      "after": "Customers sign in and find status, documents and invoices themselves.",
-      "how": "Three screens fed by scheduled exports."
-    },
-    {
-      "name": "Customer status updates from tracking exports",
-      "before": "Updates go out only when a customer asks.",
-      "after": "A morning batch of status notes, exceptions first.",
-      "how": "Drafted from the tracking report for a coordinator to review."
-    }
-  ],
-  "fit": {
-    "smb": "A small brokerage where the owner quotes can start with Foundations. Not for you if a dozen quote emails would be a busy day.",
-    "mid": "A broker, carrier or 3PL with several reps starts with one desk on a package. Not for you if nearly all volume moves through portals and EDI.",
-    "large": "A large operator gets a scoped pilot on one desk or region with IT and security involved and no published price. Not for you if the goal is automated pricing."
+ "slug": "/industries/logistics/",
+ "title": "AI for Logistics Companies | Relative",
+ "meta_description": "AI for logistics companies: quote requests extracted, replies drafted with the rate left to the rep, status notes from tracking exports. Where to begin.",
+ "h1": "AI for logistics companies: where the hours come back",
+ "eyebrow": "Logistics · Brokers, carriers, 3PLs",
+ "lede": "AI for logistics companies earns its keep in the inbox. Brokers, carriers and 3PLs run on email that has to be read, retyped and answered before a load or a customer moves on. This page maps the week, picks the workflows to start with, sets out what stays human, and points you to a detailed guide for each.",
+ "sections": [
+  {
+   "h2": "Where the week goes in a logistics company",
+   "body": "The day starts before seven with overnight quote requests, each in a different shape. Reps pull out lane, dates, equipment and weight by hand, then price, and the accessorial buried in line six of the email, a liftgate or a delivery appointment, is the one that gets missed. Tenders arrive and need accepting. By mid-morning the questions begin: where is my shipment, can I have the proof of delivery, please resend the invoice. Coordinators look each one up. Afternoons bring exceptions: a missed pickup, a refused delivery, a new carrier whose onboarding packet is still short an insurance certificate.\n\nThe work is urgent and repetitive at once, so nobody has a quiet hour to fix it."
   },
-  "steps": [
-    {
-      "name": "Free plan",
-      "detail": "Send the form with your desk size. The Time-Back Plan follows within 2 business days."
-    },
-    {
-      "name": "Count",
-      "detail": "A week of quote and status emails tallied by type."
-    },
-    {
-      "name": "Agree the format",
-      "detail": "Field list, reply template and excluded accounts."
-    },
-    {
-      "name": "Run on live email",
-      "detail": "Reps correct drafts; instructions improve weekly."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are logistics companies using Claude day to day?",
-      "a": "To pull shipment details out of quote emails into a standard format, draft replies for reps to price and send, prepare customer status notes from tracking exports and chase carriers for missing documents. Pricing, carrier choice and tender acceptance remain with people."
-    },
-    {
-      "q": "What should a company never hand to AI?",
-      "a": "The rate, carrier selection, credit decisions, and the call or email when a shipment is late or damaged. Contract rate tables should stay out of the setup. Accounts with contractual restrictions on AI tools are excluded entirely."
-    },
-    {
-      "q": "What does it cost for a small company, and how are larger ones priced?",
-      "a": "It depends on the number of reps, daily email volume, the workflows chosen and what your TMS can export. You get one quote, agreed before work starts; the free Time-Back Plan or a short call is how to get it. Portals and multi-office rollouts are scoped and quoted."
-    },
-    {
-      "q": "Does it work with our TMS or WMS?",
-      "a": "It works alongside your TMS or WMS, using the exports and reports they produce. No ready-made connector is promised. What yours can send and receive is established in the first week."
-    }
-  ],
-  "cta": {
-    "heading": "Start with a free Time-Back Plan",
-    "body": "Tell us about your desk and its inbox. Within 2 business days you get a homepage concept and 10 ideas, the top 3 doable next week."
+  {
+   "h2": "Customer rates, carrier data and the system of record",
+   "body": "Rates are the most sensitive numbers you hold, so we design workflows that do not need them: the assistant extracts and drafts, and the rep supplies the price. The TMS or WMS stays the system of record, read through exports, with nothing written back automatically. Accounts whose contracts bar AI tools are excluded by rule.\n\nClaude (Anthropic's AI assistant) is our default because it sticks to a field list and flags gaps instead of guessing. If your company has standardized on another assistant, such as ChatGPT Enterprise, we build the same routine there."
+  },
+  {
+   "h2": "Guides for logistics companies",
+   "body": "**[Freight quote and tender emails](/industries/logistics/quote-and-tender-emails/).** For spot desks and customer service teams. It supplies an eleven-field extraction sheet, shows a morning of seventy quote requests handled with the rate left to the rep, and covers status updates and carrier document chasers.\n\n**[Customer portal development](/industries/logistics/customer-portal-development/).** For operations leaders tired of lookup emails. Start with a one-week tally of what customers ask, check whether your software vendor's portal already answers it, and if not, scope three screens fed from exports you already produce."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "Adam and Dom sit with a desk for a morning before proposing anything. Workflows for one desk are packages with a clear quote agreed up front; portals and multi-office rollouts are scoped and quoted. We start small on purpose. Companies in [manufacturing](/industries/manufacturing/) and [professional services](/industries/professional-services/) face related problems, and every sector is listed on the [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Freight quote requests answered while the load is still available",
+   "before": "Eleven fields keyed by hand from every messy email.",
+   "after": "A filled sheet and a drafted reply, rate left blank for the rep.",
+   "how": "An assistant reads against your field list; reps check each row."
+  },
+  {
+   "name": "A customer portal that answers \"where is my shipment?\" before they ask",
+   "before": "Coordinators answer the same three lookups all day.",
+   "after": "Customers sign in and find status, documents and invoices themselves.",
+   "how": "Three screens fed by scheduled exports."
+  },
+  {
+   "name": "Customer status updates from tracking exports",
+   "before": "Updates go out only when a customer asks.",
+   "after": "A morning batch of status notes, exceptions first.",
+   "how": "Drafted from the tracking report for a coordinator to review."
+  }
+ ],
+ "fit": {
+  "smb": "A small brokerage where the owner quotes can start with Foundations. Not for you if a dozen quote emails would be a busy day.",
+  "mid": "A broker, carrier or 3PL with several reps starts with one desk on a package. Not for you if nearly all volume moves through portals and EDI.",
+  "large": "A large operator gets a scoped pilot on one desk or region with IT and security involved and no published price. Not for you if the goal is automated pricing."
+ },
+ "steps": [
+  {
+   "name": "Free plan",
+   "detail": "Send the form with your desk size. The Time-Back Plan follows within 2 business days."
+  },
+  {
+   "name": "Count",
+   "detail": "A week of quote and status emails tallied by type."
+  },
+  {
+   "name": "Agree the format",
+   "detail": "Field list, reply template and excluded accounts."
+  },
+  {
+   "name": "Run on live email",
+   "detail": "Reps correct drafts; instructions improve weekly."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are logistics companies using Claude day to day?",
+   "a": "To pull shipment details out of quote emails into a standard format, draft replies for reps to price and send, prepare customer status notes from tracking exports and chase carriers for missing documents. Pricing, carrier choice and tender acceptance remain with people."
+  },
+  {
+   "q": "What should a company never hand to AI?",
+   "a": "The rate, carrier selection, credit decisions, and the call or email when a shipment is late or damaged. Contract rate tables should stay out of the setup. Accounts with contractual restrictions on AI tools are excluded entirely."
+  },
+  {
+   "q": "What does it cost for a small company, and how are larger ones priced?",
+   "a": "It depends on the number of reps, daily email volume, the workflows chosen and what your TMS can export. You get one quote, agreed before work starts; the free Time-Back Plan or a short call is how to get it. Portals and multi-office rollouts are scoped and quoted."
+  },
+  {
+   "q": "Does it work with our TMS or WMS?",
+   "a": "It works alongside your TMS or WMS, using the exports and reports they produce. No ready-made connector is promised. What yours can send and receive is established in the first week."
+  }
+ ],
+ "cta": {
+  "heading": "Start with a free Time-Back Plan",
+  "body": "Tell us about your desk and its inbox. Within 2 business days you get a homepage concept and 10 ideas, the top 3 doable next week."
+ }
 }

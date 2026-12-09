@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/accounting/client-document-requests/",
-  "title": "Automate Client Document Requests for Accounting Firms",
-  "meta_description": "Automate client document requests: Claude tracks what each client owes you, drafts polite reminders and escalations, and your staff approve and send.",
-  "h1": "Stop chasing clients for documents by hand",
-  "eyebrow": "Accounting firms · Bookkeeping and tax",
-  "lede": "If your bookkeepers spend the first week of every month asking for the same bank statements from the same clients, you can automate client document requests without losing the personal tone. One tracker, a three-step reminder ladder, and a weekly list for the partner. Claude (Anthropic's AI assistant) drafts each message; a person on your team sends it.",
-  "sections": [
-    {
-      "h2": "Where the hours go when you chase documents",
-      "body": "Chasing is invisible work. Nobody books time to it, yet every late statement pushes a close, and every pushed close lands on the same two weeks. The cost is remembering who was asked, on which channel, for which month, and whether what arrived was what you requested.\n\nMost firms run this from memory and a flagged inbox. That works at fifteen clients. At sixty, somebody is always forgotten, and it is usually the quiet client who would have sent it if asked twice."
-    },
-    {
-      "h2": "The tracker and the reminder ladder",
-      "body": "The tracker is one sheet in the spreadsheet you already use. One row per request, with these columns:\n\n- Client and contact name\n- Item requested, and the period it covers\n- Why it is needed, in one plain sentence\n- Date asked, and channel (email or portal)\n- Rung reached: 1, 2 or 3\n- Received? Correct? Notes\n\nThe ladder has three rungs. Sample wording:\n\n1. **Day 3, a nudge.** \"Hi Sam, a quick reminder that we still need the May statement for the account ending 4412. It lets us reconcile and send your report by the 15th.\"\n2. **Day 7, a consequence.** \"We are holding May open for this one statement. If it reaches us by Thursday, your report still goes out on time.\"\n3. **Day 10, a person.** \"I will call you tomorrow morning to sort this out in five minutes.\" The partner sees this row on the weekly list.\n\nNothing in rung three is automated. That is the point of it."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "The relationship does. A bookkeeper knows that one client is in hospital and another always pays attention after payroll week. Claude does not know that unless it is in the notes, so a person reads every draft and may hold it. Closing a month on an estimate or charging a late fee is the partner's call."
-    },
-    {
-      "h2": "Client financial data: what goes into Claude and what stays put",
-      "body": "The tracker holds names of documents, not their contents. Statements stay in your portal or ledger software. We set up a business-grade plan where data is not used for model training by default and write a short rule on what staff may paste in. Your confidentiality duties to clients are yours to interpret. Claude is our default tool; if your firm has standardised on a different assistant, we will build on that where it suits the job better."
-    },
-    {
-      "h2": "What it costs",
-      "body": "The honest answer on cost: it depends on headcount, the service lines involved, how many workflows you want and whether the website is part of it. A small accounting firm typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built.\n\nMost firms pair it with [tax season intake](/industries/accounting/tax-season-intake/) or with [month-end close reporting](/industries/accounting/month-end-close-reporting/), since late documents are what delay both. See the other [accounting firm workflows](/industries/accounting/) for the full set. Larger firms should look at how we work with [large organisations](/solutions/enterprise/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "A request tracker in your existing spreadsheet",
-      "before": "Open requests live in sent folders and in people's heads.",
-      "after": "Every request is a row with a date, a rung and a status that anyone on the team can read.",
-      "how": "Claude turns the month's standing request list into rows and updates them from a paste of what arrived. A bookkeeper confirms each match."
-    },
-    {
-      "name": "Reminders that escalate politely",
-      "before": "The second reminder reads exactly like the first, or it reads annoyed.",
-      "after": "Each rung has its own tone and names the specific item, period and date.",
-      "how": "Your wording for each rung sits in the Project instructions along with a few past emails, so drafts sound like the firm."
-    },
-    {
-      "name": "A weekly 'who owes what' summary",
-      "before": "The partner learns a client is three weeks behind when the report is late.",
-      "after": "Every Monday the partner gets a half page: clients at rung three, what each one blocks, and a suggested call order.",
-      "how": "Claude summarises the tracker. The partner decides who to ring."
-    },
-    {
-      "name": "Plain reasons for each document",
-      "before": "Clients ignore requests they do not understand, such as a loan statement or a merchant report.",
-      "after": "Each request carries one sentence on what the document is for and where to find it.",
-      "how": "A short library of explanations is written once, reviewed by a senior, and reused."
-    }
-  ],
-  "worked_example": {
-    "title": "One late client, ten days",
-    "body": "Picture a monthly bookkeeping client, for example a café owner, who is late every month.\n\n- **Day 0, the 1st.** The standing request goes out: bank statement, card processor report, payroll summary. Three rows open in the tracker.\n- **Day 3.** The payroll summary has arrived. Two rows remain. Claude drafts the nudge, naming both items and the 15th as the report date. The bookkeeper reads it in a batch with six others and sends.\n- **Day 5.** The owner uploads a card report for the wrong month. The row changes to \"received, not correct\" and a two-line reply is drafted with the right date range.\n- **Day 7.** One item left: the bank statement. The rung-two message goes out with Thursday as the hold date.\n- **Day 10.** Still nothing. The row moves to rung three and appears on the partner's Monday list with a note: \"Blocks May close. Third month running.\" The partner calls, and agrees with the owner to set up read-only statement access.\n\nThe outcome that matters is the last line. The ladder handled the routine and surfaced a pattern a person could fix for good.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/accounting/client-document-requests/",
+ "title": "Automate Client Document Requests for Accounting Firms",
+ "meta_description": "Automate client document requests: Claude tracks what each client owes you, drafts polite reminders and escalations, and your staff approve and send.",
+ "h1": "Stop chasing clients for documents by hand",
+ "eyebrow": "Accounting firms · Bookkeeping and tax",
+ "lede": "If your bookkeepers spend the first week of every month asking for the same bank statements from the same clients, you can automate client document requests without losing the personal tone. One tracker, a three-step reminder ladder, and a weekly list for the partner. Claude (Anthropic's AI assistant) drafts each message; a person on your team sends it.",
+ "sections": [
+  {
+   "h2": "Where the hours go when you chase documents",
+   "body": "Chasing is invisible work. Nobody books time to it, yet every late statement pushes a close, and every pushed close lands on the same two weeks. The cost is remembering who was asked, on which channel, for which month, and whether what arrived was what you requested.\n\nMost firms run this from memory and a flagged inbox. That works at fifteen clients. At sixty, somebody is always forgotten, and it is usually the quiet client who would have sent it if asked twice."
   },
-  "fit": {
-    "smb": "A good fit for a firm with twenty or more recurring clients. It fits inside Foundations. Not for you if the delay is your own review queue and not the clients; fix that first.",
-    "mid": "Works well for a client accounting team where each bookkeeper keeps a private list. Start with one pod on a package. Not for you if your portal already tracks and reminds well enough.",
-    "large": "At a large firm this is a feature of the engagement platform, not a spreadsheet. We would scope and quote a pilot around wording and escalation rules only. Not a fit if you want that platform replaced."
+  {
+   "h2": "The tracker and the reminder ladder",
+   "body": "The tracker is one sheet in the spreadsheet you already use. One row per request, with these columns:\n\n- Client and contact name\n- Item requested, and the period it covers\n- Why it is needed, in one plain sentence\n- Date asked, and channel (email or portal)\n- Rung reached: 1, 2 or 3\n- Received? Correct? Notes\n\nThe ladder has three rungs. Sample wording:\n\n1. **Day 3, a nudge.** \"Hi Sam, a quick reminder that we still need the May statement for the account ending 4412. It lets us reconcile and send your report by the 15th.\"\n2. **Day 7, a consequence.** \"We are holding May open for this one statement. If it reaches us by Thursday, your report still goes out on time.\"\n3. **Day 10, a person.** \"I will call you tomorrow morning to sort this out in five minutes.\" The partner sees this row on the weekly list.\n\nNothing in rung three is automated. That is the point of it."
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We sit with one bookkeeper through a real chase cycle. You supply last month's request list and ten emails you were happy with."
-    },
-    {
-      "name": "Week 2: Set up",
-      "detail": "Accounts, a Project with your templates, and the tracker tab added to your spreadsheet."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "The ladder and the Monday summary run on a few clients. You decide the day counts and who is exempt."
-    },
-    {
-      "name": "Week 5 on: Train and review",
-      "detail": "Team training, then review sessions where we adjust wording that clients reacted to."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How do we keep reminders from sounding robotic?",
-      "a": "By feeding in how your firm already writes. Ten real emails teach more than a tone description. Each draft names the client, the item and the reason, and the bookkeeper can add a personal line before sending."
-    },
-    {
-      "q": "Can it track requests across email and our portal?",
-      "a": "The tracker records the channel for each request. Where your portal can export an activity log, that updates the rows; where it cannot, a bookkeeper pastes in what arrived, which takes a minute per client."
-    },
-    {
-      "q": "What if a client sends the wrong document?",
-      "a": "The row is marked received but not correct, and a reply is drafted that says what came in, what was needed, and how to tell them apart. Typical cases: a transaction list in place of a statement, or the wrong month."
-    },
-    {
-      "q": "Is this useful for monthly bookkeeping and tax?",
-      "a": "It is more useful monthly, because the same request repeats twelve times and patterns show. After a quarter the tracker tells you which clients need a standing calendar reminder and which need read-only bank access discussed."
-    },
-    {
-      "q": "How much staff time does document chasing usually take?",
-      "a": "We will not quote an industry figure, because we do not have an honest one. Measure it: for one close, have each bookkeeper tally every chase message and call. That count, per client, is the baseline we work from in the audit."
-    }
-  ],
-  "cta": {
-    "heading": "Find out what chasing really costs you",
-    "body": "Ask for a free Time-Back Plan: a homepage concept plus 10 ideas for your firm, the top 3 doable next week, within 2 business days."
+  {
+   "h2": "What stays with your people",
+   "body": "The relationship does. A bookkeeper knows that one client is in hospital and another always pays attention after payroll week. Claude does not know that unless it is in the notes, so a person reads every draft and may hold it. Closing a month on an estimate or charging a late fee is the partner's call."
+  },
+  {
+   "h2": "Client financial data: what goes into Claude and what stays put",
+   "body": "The tracker holds names of documents, not their contents. Statements stay in your portal or ledger software. We set up a business-grade plan where data is not used for model training by default and write a short rule on what staff may paste in. Your confidentiality duties to clients are yours to interpret. Claude is our default tool; if your firm has standardized on a different assistant, we will build on that where it suits the job better."
+  },
+  {
+   "h2": "What it costs",
+   "body": "The honest answer on cost: it depends on headcount, the service lines involved, how many workflows you want and whether the website is part of it. A small accounting firm typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built.\n\nMost firms pair it with [tax season intake](/industries/accounting/tax-season-intake/) or with [month-end close reporting](/industries/accounting/month-end-close-reporting/), since late documents are what delay both. See the other [accounting firm workflows](/industries/accounting/) for the full set. Larger firms should look at how we work with [large organizations](/solutions/enterprise/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "A request tracker in your existing spreadsheet",
+   "before": "Open requests live in sent folders and in people's heads.",
+   "after": "Every request is a row with a date, a rung and a status that anyone on the team can read.",
+   "how": "Claude turns the month's standing request list into rows and updates them from a paste of what arrived. A bookkeeper confirms each match."
+  },
+  {
+   "name": "Reminders that escalate politely",
+   "before": "The second reminder reads exactly like the first, or it reads annoyed.",
+   "after": "Each rung has its own tone and names the specific item, period and date.",
+   "how": "Your wording for each rung sits in the Project instructions along with a few past emails, so drafts sound like the firm."
+  },
+  {
+   "name": "A weekly 'who owes what' summary",
+   "before": "The partner learns a client is three weeks behind when the report is late.",
+   "after": "Every Monday the partner gets a half page: clients at rung three, what each one blocks, and a suggested call order.",
+   "how": "Claude summarizes the tracker. The partner decides who to ring."
+  },
+  {
+   "name": "Plain reasons for each document",
+   "before": "Clients ignore requests they do not understand, such as a loan statement or a merchant report.",
+   "after": "Each request carries one sentence on what the document is for and where to find it.",
+   "how": "A short library of explanations is written once, reviewed by a senior, and reused."
+  }
+ ],
+ "worked_example": {
+  "title": "One late client, ten days",
+  "body": "Picture a monthly bookkeeping client, for example a café owner, who is late every month.\n\n- **Day 0, the 1st.** The standing request goes out: bank statement, card processor report, payroll summary. Three rows open in the tracker.\n- **Day 3.** The payroll summary has arrived. Two rows remain. Claude drafts the nudge, naming both items and the 15th as the report date. The bookkeeper reads it in a batch with six others and sends.\n- **Day 5.** The owner uploads a card report for the wrong month. The row changes to \"received, not correct\" and a two-line reply is drafted with the right date range.\n- **Day 7.** One item left: the bank statement. The rung-two message goes out with Thursday as the hold date.\n- **Day 10.** Still nothing. The row moves to rung three and appears on the partner's Monday list with a note: \"Blocks May close. Third month running.\" The partner calls, and agrees with the owner to set up read-only statement access.\n\nThe outcome that matters is the last line. The ladder handled the routine and surfaced a pattern a person could fix for good.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A good fit for a firm with twenty or more recurring clients. It fits inside Foundations. Not for you if the delay is your own review queue and not the clients; fix that first.",
+  "mid": "Works well for a client accounting team where each bookkeeper keeps a private list. Start with one pod on a package. Not for you if your portal already tracks and reminds well enough.",
+  "large": "At a large firm this is a feature of the engagement platform, not a spreadsheet. We would scope and quote a pilot around wording and escalation rules only. Not a fit if you want that platform replaced."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We sit with one bookkeeper through a real chase cycle. You supply last month's request list and ten emails you were happy with."
+  },
+  {
+   "name": "Week 2: Set up",
+   "detail": "Accounts, a Project with your templates, and the tracker tab added to your spreadsheet."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "The ladder and the Monday summary run on a few clients. You decide the day counts and who is exempt."
+  },
+  {
+   "name": "Week 5 on: Train and review",
+   "detail": "Team training, then review sessions where we adjust wording that clients reacted to."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do we keep reminders from sounding robotic?",
+   "a": "By feeding in how your firm already writes. Ten real emails teach more than a tone description. Each draft names the client, the item and the reason, and the bookkeeper can add a personal line before sending."
+  },
+  {
+   "q": "Can it track requests across email and our portal?",
+   "a": "The tracker records the channel for each request. Where your portal can export an activity log, that updates the rows; where it cannot, a bookkeeper pastes in what arrived, which takes a minute per client."
+  },
+  {
+   "q": "What if a client sends the wrong document?",
+   "a": "The row is marked received but not correct, and a reply is drafted that says what came in, what was needed, and how to tell them apart. Typical cases: a transaction list in place of a statement, or the wrong month."
+  },
+  {
+   "q": "Is this useful for monthly bookkeeping and tax?",
+   "a": "It is more useful monthly, because the same request repeats twelve times and patterns show. After a quarter the tracker tells you which clients need a standing calendar reminder and which need read-only bank access discussed."
+  },
+  {
+   "q": "How much staff time does document chasing usually take?",
+   "a": "We will not quote an industry figure, because we do not have an honest one. Measure it: for one close, have each bookkeeper tally every chase message and call. That count, per client, is the baseline we work from in the audit."
+  }
+ ],
+ "cta": {
+  "heading": "Find out what chasing really costs you",
+  "body": "Ask for a free Time-Back Plan: a homepage concept plus 10 ideas for your firm, the top 3 doable next week, within 2 business days."
+ }
 }

@@ -1,114 +1,114 @@
 {
-  "slug": "/development/shopify-migration/",
-  "title": "Shopify Migration Services: Replatform Without Loss",
-  "meta_description": "Shopify migration services: products, customers, orders, URLs and redirects moved with a tested plan, so search traffic and repeat buyers survive the move.",
-  "h1": "A Shopify migration that keeps your traffic and your customers",
-  "eyebrow": "Shopify migration · Mid-sized brands",
-  "lede": "Shopify migration services are judged by two numbers a month after launch: organic traffic and repeat orders. Both depend on dull, careful work done before launch day: mapping every field, redirecting every URL, and rehearsing the move on real data. This page is a checklist you can hold any agency to, ours included.",
-  "sections": [
-    {
-      "h2": "Do you need a Shopify migration at all? An honest test",
-      "body": "Replatforming is disruptive, so the reason should be concrete. Good reasons: the current platform needs a developer for every small change, hosting and plugin upkeep eat a real share of someone's week, or checkout problems cost orders. Weak reasons: the store looks tired, or a competitor moved.\n\nA tired store may only need a redesign where it is. Operational pain, such as support volume or manual reporting, can be eased with an AI workflow without moving anything. Migrate when the platform itself is the constraint."
-    },
-    {
-      "h2": "The migration checklist",
-      "body": "Ask any agency to show you each of these in writing.\n\n1. **Data map.** Every product, variant, customer and order field, with its destination in Shopify or a note that it is being dropped.\n2. **Redirect list.** Every indexed URL matched to its new address. Shopify has its own URL patterns for products and collections, so most addresses change.\n3. **App inventory.** Each plugin on the old store, with its replacement or retirement.\n4. **Subscriptions and accounts plan.** How recurring orders carry over and how customers regain access.\n5. **Rehearsal run.** A full practice migration into a private store.\n6. **Launch plan.** Hour by hour, with a rollback decision point.\n7. **First-week watch list.** What gets checked daily, and by whom."
-    },
-    {
-      "h2": "What we build, and what we leave out",
-      "body": "The first version is a like-for-like store that trades from day one: catalogue, customer records, order history, a theme designed for your brand and every redirect in place. We leave out features the old store never had. Mixing a replatform with a wish list is the commonest way these projects slip. Improvements follow the first clean month, scoped as described under [Shopify development](/development/shopify-development/). Brands with a heavy app stack should also read [development for DTC brands](/industries/ecommerce/shopify-development-dtc-brands/)."
-    },
-    {
-      "h2": "Who you work with, and what we need from you",
-      "body": "Adam and Dom plan the migration and carry it out. From you we need admin access and a full export from the current platform, the list of plugins and integrations, access to analytics and search console so the redirect list reflects real traffic, and one person who can make field-by-field decisions quickly. We also need your trading calendar, because the launch date is chosen around it."
-    },
-    {
-      "h2": "How a migration is scoped and quoted",
-      "body": "There is no standard package. The quote depends on catalogue size, the integrations to replace, how many years of order history you want carried over, whether subscriptions are involved, and how much new design the theme needs. Related services are on the [development index](/development/), or [describe your current store](/hire/#start) and we will come back with questions."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Data mapping for products, customers and order history",
-      "before": "An export goes through an import tool and customers find the gaps: missing variants, merged options, orders with no line items.",
-      "after": "A field-by-field map agreed before any data moves, with known losses written down.",
-      "how": "We draft the map from your export and test awkward cases such as bundles first."
-    },
-    {
-      "name": "URL redirect map to protect search traffic",
-      "before": "Old product and category addresses return errors, and pages that ranked for years drop out of results.",
-      "after": "Every address with traffic or links points to its closest new equivalent on day one.",
-      "how": "Built from a crawl plus your analytics, sorted so the most valuable pages are checked by hand."
-    },
-    {
-      "name": "A rehearsal migration and test checklist",
-      "before": "The first full run happens on launch night, and so do the surprises.",
-      "after": "A practice run tested against a checklist: sample orders, logins, tax and shipping at checkout, emails, redirects.",
-      "how": "Every failure becomes a fix or a recorded decision before the real date."
-    },
-    {
-      "name": "Launch-day and first-week monitoring plan",
-      "before": "The store goes live and problems surface through customer complaints.",
-      "after": "A written timeline, a named person per check, and a daily review for the first week.",
-      "how": "Agreed a week ahead, including the point at which we would roll back."
-    }
-  ],
-  "worked_example": {
-    "title": "A 1,200-product catalogue, from mapping to launch weekend",
-    "body": "Consider, as an example, a homeware brand moving 1,200 products from a self-hosted store. The numbers are illustrative.\n\n**Mapping.** The export shows about 4,300 variants. Thirty products use a custom engraving field with no direct equivalent, so it is rebuilt as a product-page feature and tested on five items before the rest.\n\n**Redirect list.** A crawl finds roughly 3,900 indexed addresses. The 300 with the most traffic are matched by hand, category pages are mapped to collections, and forty retired campaign pages point to the nearest live collection.\n\n**Rehearsal.** Two weeks before launch, everything moves into a private store. Testing shows customer tags did not carry over and one shipping rule is wrong for oversized items. Both are fixed and re-run.\n\n**Launch weekend.** The brand picks a quiet weekend six weeks clear of peak. Orders freeze on Saturday evening, the final data moves overnight, checks run on Sunday morning and the domain switches by midday. Customers get an email inviting them to activate their account.\n\n**First week.** Eleven missed addresses turn up in the morning error review and are redirected the same day.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/development/shopify-migration/",
+ "title": "Shopify Migration Services: Replatform Without Loss",
+ "meta_description": "Shopify migration services: products, customers, orders, URLs and redirects moved with a tested plan, so search traffic and repeat buyers survive the move.",
+ "h1": "A Shopify migration that keeps your traffic and your customers",
+ "eyebrow": "Shopify migration · Mid-sized brands",
+ "lede": "Shopify migration services are judged by two numbers a month after launch: organic traffic and repeat orders. Both depend on dull, careful work done before launch day: mapping every field, redirecting every URL, and rehearsing the move on real data. This page is a checklist you can hold any agency to, ours included.",
+ "sections": [
+  {
+   "h2": "Do you need a Shopify migration at all? An honest test",
+   "body": "Replatforming is disruptive, so the reason should be concrete. Good reasons: the current platform needs a developer for every small change, hosting and plugin upkeep eat a real share of someone's week, or checkout problems cost orders. Weak reasons: the store looks tired, or a competitor moved.\n\nA tired store may only need a redesign where it is. Operational pain, such as support volume or manual reporting, can be eased with an AI workflow without moving anything. Migrate when the platform itself is the constraint."
   },
-  "fit": {
-    "smb": "A fit for a small store that has truly outgrown its platform. Not for you if the catalogue is a few dozen products; rebuilding by hand is often quicker than migrating.",
-    "mid": "The core reader here: an established brand with years of order history, a real search footprint and a small ecommerce team. Not for you if the move must land inside peak season.",
-    "large": "A fit for one brand or region within a group, planned with central IT and security and quoted once integrations are understood. Not for you if the store leans on deep custom back-end systems."
+  {
+   "h2": "The migration checklist",
+   "body": "Ask any agency to show you each of these in writing.\n\n1. **Data map.** Every product, variant, customer and order field, with its destination in Shopify or a note that it is being dropped.\n2. **Redirect list.** Every indexed URL matched to its new address. Shopify has its own URL patterns for products and collections, so most addresses change.\n3. **App inventory.** Each plugin on the old store, with its replacement or retirement.\n4. **Subscriptions and accounts plan.** How recurring orders carry over and how customers regain access.\n5. **Rehearsal run.** A full practice migration into a private store.\n6. **Launch plan.** Hour by hour, with a rollback decision point.\n7. **First-week watch list.** What gets checked daily, and by whom."
   },
-  "steps": [
-    {
-      "name": "Discovery",
-      "detail": "Exports, access and the plugin inventory. You name the decision-maker and share the trading calendar."
-    },
-    {
-      "name": "Mapping and design",
-      "detail": "The data map and redirect list are drafted while the new theme is designed. You approve each."
-    },
-    {
-      "name": "Build and rehearsal",
-      "detail": "Theme build, feature replacements and a full practice migration. Your team tests against the checklist."
-    },
-    {
-      "name": "Launch",
-      "detail": "Order freeze, final data move, checks and domain switch on the agreed quiet date."
-    },
-    {
-      "name": "First week",
-      "detail": "Daily monitoring of errors, orders and search visibility, with fixes made the same day."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Will we lose search rankings when we migrate?",
-      "a": "Some movement in the first weeks is normal after any change of platform, and nobody can honestly promise none. What protects you is a complete redirect list, page titles and content carried across, and a first-week error check. Ask to see the redirect list before launch."
-    },
-    {
-      "q": "What data can and cannot be moved?",
-      "a": "Products, variants, images, customers and historical orders can generally be carried over. Customer passwords cannot; people are invited to set a new one. Reviews, gift card balances, loyalty points and custom fields depend on the tools involved, so each gets its own line in the data map."
-    },
-    {
-      "q": "How long does a migration take?",
-      "a": "The duration is in the quote because it follows from catalogue size, integrations and how much design is new. The calendar matters as much as the effort: we plan backwards from a quiet trading period and leave room for a rehearsal and a re-run."
-    },
-    {
-      "q": "What happens to subscriptions and customer accounts?",
-      "a": "Customer records move, and each customer activates their account by email. Subscriptions are more delicate because stored payment details sit with your payment provider and subscription tool. Whether they transfer depends on both, so we confirm during discovery and write the plan down before committing to a date."
-    },
-    {
-      "q": "How is a migration quoted?",
-      "a": "From the written scope: catalogue size, order history depth, integrations to replace, subscriptions and the amount of new theme design. Exclusions are listed as clearly as inclusions. We do not quote before seeing an export of your data."
-    }
-  ],
-  "cta": {
-    "heading": "Tell us about your current store",
-    "body": "Use the short form to say what platform you are on and why you want to leave it. We reply with questions, then a scoped quote."
+  {
+   "h2": "What we build, and what we leave out",
+   "body": "The first version is a like-for-like store that trades from day one: catalog, customer records, order history, a theme designed for your brand and every redirect in place. We leave out features the old store never had. Mixing a replatform with a wish list is the commonest way these projects slip. Improvements follow the first clean month, scoped as described under [Shopify development](/development/shopify-development/). Brands with a heavy app stack should also read [development for DTC brands](/industries/ecommerce/shopify-development-dtc-brands/)."
+  },
+  {
+   "h2": "Who you work with, and what we need from you",
+   "body": "Adam and Dom plan the migration and carry it out. From you we need admin access and a full export from the current platform, the list of plugins and integrations, access to analytics and search console so the redirect list reflects real traffic, and one person who can make field-by-field decisions quickly. We also need your trading calendar, because the launch date is chosen around it."
+  },
+  {
+   "h2": "How a migration is scoped and quoted",
+   "body": "There is no standard package. The quote depends on catalog size, the integrations to replace, how many years of order history you want carried over, whether subscriptions are involved, and how much new design the theme needs. Related services are on the [development index](/development/), or [describe your current store](/hire/#start) and we will come back with questions."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Data mapping for products, customers and order history",
+   "before": "An export goes through an import tool and customers find the gaps: missing variants, merged options, orders with no line items.",
+   "after": "A field-by-field map agreed before any data moves, with known losses written down.",
+   "how": "We draft the map from your export and test awkward cases such as bundles first."
+  },
+  {
+   "name": "URL redirect map to protect search traffic",
+   "before": "Old product and category addresses return errors, and pages that ranked for years drop out of results.",
+   "after": "Every address with traffic or links points to its closest new equivalent on day one.",
+   "how": "Built from a crawl plus your analytics, sorted so the most valuable pages are checked by hand."
+  },
+  {
+   "name": "A rehearsal migration and test checklist",
+   "before": "The first full run happens on launch night, and so do the surprises.",
+   "after": "A practice run tested against a checklist: sample orders, logins, tax and shipping at checkout, emails, redirects.",
+   "how": "Every failure becomes a fix or a recorded decision before the real date."
+  },
+  {
+   "name": "Launch-day and first-week monitoring plan",
+   "before": "The store goes live and problems surface through customer complaints.",
+   "after": "A written timeline, a named person per check, and a daily review for the first week.",
+   "how": "Agreed a week ahead, including the point at which we would roll back."
+  }
+ ],
+ "worked_example": {
+  "title": "A 1,200-product catalog, from mapping to launch weekend",
+  "body": "Consider, as an example, a homeware brand moving 1,200 products from a self-hosted store. The numbers are illustrative.\n\n**Mapping.** The export shows about 4,300 variants. Thirty products use a custom engraving field with no direct equivalent, so it is rebuilt as a product-page feature and tested on five items before the rest.\n\n**Redirect list.** A crawl finds roughly 3,900 indexed addresses. The 300 with the most traffic are matched by hand, category pages are mapped to collections, and forty retired campaign pages point to the nearest live collection.\n\n**Rehearsal.** Two weeks before launch, everything moves into a private store. Testing shows customer tags did not carry over and one shipping rule is wrong for oversized items. Both are fixed and re-run.\n\n**Launch weekend.** The brand picks a quiet weekend six weeks clear of peak. Orders freeze on Saturday evening, the final data moves overnight, checks run on Sunday morning and the domain switches by midday. Customers get an email inviting them to activate their account.\n\n**First week.** Eleven missed addresses turn up in the morning error review and are redirected the same day.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit for a small store that has truly outgrown its platform. Not for you if the catalog is a few dozen products; rebuilding by hand is often quicker than migrating.",
+  "mid": "The core reader here: an established brand with years of order history, a real search footprint and a small ecommerce team. Not for you if the move must land inside peak season.",
+  "large": "A fit for one brand or region within a group, planned with central IT and security and quoted once integrations are understood. Not for you if the store leans on deep custom back-end systems."
+ },
+ "steps": [
+  {
+   "name": "Discovery",
+   "detail": "Exports, access and the plugin inventory. You name the decision-maker and share the trading calendar."
+  },
+  {
+   "name": "Mapping and design",
+   "detail": "The data map and redirect list are drafted while the new theme is designed. You approve each."
+  },
+  {
+   "name": "Build and rehearsal",
+   "detail": "Theme build, feature replacements and a full practice migration. Your team tests against the checklist."
+  },
+  {
+   "name": "Launch",
+   "detail": "Order freeze, final data move, checks and domain switch on the agreed quiet date."
+  },
+  {
+   "name": "First week",
+   "detail": "Daily monitoring of errors, orders and search visibility, with fixes made the same day."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Will we lose search rankings when we migrate?",
+   "a": "Some movement in the first weeks is normal after any change of platform, and nobody can honestly promise none. What protects you is a complete redirect list, page titles and content carried across, and a first-week error check. Ask to see the redirect list before launch."
+  },
+  {
+   "q": "What data can and cannot be moved?",
+   "a": "Products, variants, images, customers and historical orders can generally be carried over. Customer passwords cannot; people are invited to set a new one. Reviews, gift card balances, loyalty points and custom fields depend on the tools involved, so each gets its own line in the data map."
+  },
+  {
+   "q": "How long does a migration take?",
+   "a": "The duration is in the quote because it follows from catalog size, integrations and how much design is new. The calendar matters as much as the effort: we plan backwards from a quiet trading period and leave room for a rehearsal and a re-run."
+  },
+  {
+   "q": "What happens to subscriptions and customer accounts?",
+   "a": "Customer records move, and each customer activates their account by email. Subscriptions are more delicate because stored payment details sit with your payment provider and subscription tool. Whether they transfer depends on both, so we confirm during discovery and write the plan down before committing to a date."
+  },
+  {
+   "q": "How is a migration quoted?",
+   "a": "From the written scope: catalog size, order history depth, integrations to replace, subscriptions and the amount of new theme design. Exclusions are listed as clearly as inclusions. We do not quote before seeing an export of your data."
+  }
+ ],
+ "cta": {
+  "heading": "Tell us about your current store",
+  "body": "Use the short form to say what platform you are on and why you want to leave it. We reply with questions, then a scoped quote."
+ }
 }

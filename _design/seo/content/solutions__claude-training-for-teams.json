@@ -1,106 +1,106 @@
 {
-  "slug": "/solutions/claude-training-for-teams/",
-  "title": "Claude Training for Teams: Role-Based, On Your Work",
-  "meta_description": "Claude training for teams built on your real documents and tasks, by role, with weekly review sessions so habits stick after the workshop ends.",
-  "h1": "Claude training for teams, taught on your own work",
-  "eyebrow": "Team training · Mid-sized teams",
-  "lede": "Claude training for teams works when Anthropic's Claude is taught on the team's own letters, reports and inboxes, by role, with the shared Projects already in place and a review session the week after. Taught any other way it fades within weeks. Below are sample session plans for four roles and the routine that keeps the habit alive.",
-  "sections": [
-    {
-      "h2": "What Claude training looks like in most teams today",
-      "body": "A 90-minute webinar for the whole company. The trainer writes a poem about the office dog, summarises a news article and shows a slide on prompt structure. On Thursday, a coordinator opens Claude, pastes in a client email, gets a reply that sounds nothing like the firm, and closes the tab.\n\nNothing was wrong with the session. It was not about her work, and nobody came back to ask how it went. Training is one part of the rollout work described across our [solutions pages](/solutions/)."
-    },
-    {
-      "h2": "Sample session plans by role",
-      "body": "Each session is 60 minutes, six to ten people, and ends with one workflow the group will use the next morning.\n\n- **Front desk and reception.** Replying to routine inquiries from the reply Project. Spotting what must be passed to a person. Exercise: ten real emails from last week.\n- **Coordinators and administrators.** Turning notes into a letter or summary from a template. Checking names, dates and figures against the source. Exercise: yesterday's meeting notes.\n- **Managers.** Reviewing a draft quickly and well. Reading the weekly report draft. Giving feedback that improves the Project instructions instead of fixing one output.\n- **Partners and directors.** What Claude is and is not reliable for. The firm's data rule. First drafts of proposals and difficult emails. How to answer staff questions about jobs.\n\nNotice what is absent: a general lesson on prompting. People learn that faster from a working example in their own Project than from a framework."
-    },
-    {
-      "h2": "What Claude drafts and what your people decide",
-      "body": "Every session teaches the same review habit, because it is the part people skip: read the draft against the source, check every name, date and figure, and change the tone until you would sign it. Claude can state things confidently that are wrong. Staff need to have seen that happen, in training, on a harmless example.\n\nThree limits. Training cannot fix a missing template or an unclear process; it exposes them. And it should never be the place where staff first hear what the company's rules are. Agree those beforehand. For the people side of a bigger programme, see [AI change management](/solutions/ai-change-management/).\n\nSessions are Claude-centred because Claude is what we recommend and set up by default. Where a team works in ChatGPT, Microsoft 365 Copilot or another assistant, the review habits are the same and we teach on that."
-    },
-    {
-      "h2": "What it costs: packages for one team, a scoped quote for several",
-      "body": "Training is included in both typical packages, alongside the setup it depends on. There is no price list. For one team, the quote depends on the number of roles and people to train, whether the Projects already exist and how many review sessions follow. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign. Claude seats are billed separately by Anthropic.\n\nTraining for several departments, or training added to a rollout you are running yourselves, is quoted after a short call. Both routes are described on the [mid-sized companies page](/solutions/mid-sized-companies/). A firm of fewer than 50 will find the [small business page](/solutions/small-business/) closer to its needs."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Role-based sessions",
-      "before": "One session for everyone, built on invented examples.",
-      "after": "A separate hour per role, built from tasks collected in the audit. People leave having done a piece of their own work.",
-      "how": "We write each plan from interview notes and a sample of that role's real documents."
-    },
-    {
-      "name": "A shared prompt and template library",
-      "before": "Good prompts are passed around in chat messages and lost.",
-      "after": "Tested instructions and templates live inside the team's Projects, where the next person finds them without asking.",
-      "how": "Built during setup; see [Claude Projects setup](/solutions/claude-projects-setup/). Training shows people where things are and how to suggest a change."
-    },
-    {
-      "name": "Review habits",
-      "before": "Drafts are skimmed and sent, or distrusted and rewritten from scratch.",
-      "after": "A short, taught checklist: source, names, dates, figures, tone. Reviewers know what they are responsible for.",
-      "how": "Practised in every session on drafts with deliberate errors planted in them."
-    },
-    {
-      "name": "Weekly review sessions",
-      "before": "Training is an event. There is no next step.",
-      "after": "Thirty to 45 minutes a week where people bring what went wrong and instructions are fixed on the spot.",
-      "how": "We run the first four to eight, then hand the chair to someone on your team."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: three sessions for an office team",
-    "body": "Say an operations office of eight has had its Projects set up the week before.\n\n**Session 1, Tuesday: the inbox.** Everyone brings five emails they answered last week. They draft replies in the reply Project and compare them with what they actually sent. Two instructions are corrected live: the sign-off, and how the firm refers to its turnaround times. *Next morning:* routine replies start from a draft.\n\n**Session 2, the following Tuesday: letters and summaries.** The group turns one set of meeting notes into a client summary using the template. One draft contains a wrong date, planted on purpose. Half the room misses it. The review checklist is introduced then, not before. *Next morning:* meeting summaries.\n\n**Session 3, a week later: questions and the weekly report.** People ask the playbook Project things a new starter would ask, and check each answer against its source document. The manager reviews the report draft in front of the group. *Next morning:* the Friday report starts from a draft.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/solutions/claude-training-for-teams/",
+ "title": "Claude Training for Teams: Role-Based, On Your Work",
+ "meta_description": "Claude training for teams built on your real documents and tasks, by role, with weekly review sessions so habits stick after the workshop ends.",
+ "h1": "Claude training for teams, taught on your own work",
+ "eyebrow": "Team training · Mid-sized teams",
+ "lede": "Claude training for teams works when Anthropic's Claude is taught on the team's own letters, reports and inboxes, by role, with the shared Projects already in place and a review session the week after. Taught any other way it fades within weeks. Below are sample session plans for four roles and the routine that keeps the habit alive.",
+ "sections": [
+  {
+   "h2": "What Claude training looks like in most teams today",
+   "body": "A 90-minute webinar for the whole company. The trainer writes a poem about the office dog, summarizes a news article and shows a slide on prompt structure. On Thursday, a coordinator opens Claude, pastes in a client email, gets a reply that sounds nothing like the firm, and closes the tab.\n\nNothing was wrong with the session. It was not about her work, and nobody came back to ask how it went. Training is one part of the rollout work described across our [solutions pages](/solutions/)."
   },
-  "fit": {
-    "smb": "Useful, but as part of a package, not alone. With fewer than 15 people one or two sessions cover everyone. Not for you if nobody has Claude set up yet: do that first.",
-    "mid": "The intended reader. Best when Projects exist, team leads attend their team's session, and an hour a week is protected for reviews. Not for you if you want a one-off keynote to tick a box.",
-    "large": "Role-based sessions scale through champions: we train them, they train their teams. It is scoped as part of a pilot or department rollout, not sold as a course catalogue. Not for you if you need accredited training with a formal qualification."
+  {
+   "h2": "Sample session plans by role",
+   "body": "Each session is 60 minutes, six to ten people, and ends with one workflow the group will use the next morning.\n\n- **Front desk and reception.** Replying to routine inquiries from the reply Project. Spotting what must be passed to a person. Exercise: ten real emails from last week.\n- **Coordinators and administrators.** Turning notes into a letter or summary from a template. Checking names, dates and figures against the source. Exercise: yesterday's meeting notes.\n- **Managers.** Reviewing a draft quickly and well. Reading the weekly report draft. Giving feedback that improves the Project instructions instead of fixing one output.\n- **Partners and directors.** What Claude is and is not reliable for. The firm's data rule. First drafts of proposals and difficult emails. How to answer staff questions about jobs.\n\nNotice what is absent: a general lesson on prompting. People learn that faster from a working example in their own Project than from a framework."
   },
-  "steps": [
-    {
-      "name": "Week 1: collect real tasks",
-      "detail": "Short interviews by role. You supply examples of each role's routine work and confirm your data rule."
-    },
-    {
-      "name": "Week 2: confirm the setup",
-      "detail": "Projects and templates must be in place. If they are not, training waits."
-    },
-    {
-      "name": "Weeks 3 to 5: sessions by role",
-      "detail": "One 60-minute session per role per week, remote, six to ten people each."
-    },
-    {
-      "name": "Weeks 4 to 8: weekly reviews",
-      "detail": "A standing review per team. Instructions are corrected in the session."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How long is the training and how many people per session?",
-      "a": "Sessions are 60 minutes, with six to ten people who share a role. A typical office team needs two or three sessions over consecutive weeks. Larger groups make it a lecture; shorter sessions do not leave time for people to do a real task and have it checked."
-    },
-    {
-      "q": "Do people need Claude experience beforehand?",
-      "a": "No. If they can write an email they can do the first session. Mixed groups are fine too. People who have experimented already tend to help their neighbours, and they usually have one or two habits worth correcting, such as trusting a figure without checking it."
-    },
-    {
-      "q": "Is training remote or in person?",
-      "a": "Remote by default, on video with screens shared, because people then practise at their own desk with their own files. That matters more than being in a room together. Sessions avoid your busy periods, and recordings are kept for people who join later."
-    },
-    {
-      "q": "Can you train only, without the setup and workflow work?",
-      "a": "Only where the setup already exists and is sound. Training people on an empty workspace is the pattern this page warns about. If you have Projects and templates in place, we will look at them first and tell you honestly whether training alone will do."
-    },
-    {
-      "q": "How do you handle staff who are sceptical or worried about their jobs?",
-      "a": "Directly, and with their manager present. We say what the tool will be used for here, which is the routine drafting people rarely enjoy, and what stays with them. Scepticism is welcome: sceptics make good reviewers. The harder questions about roles belong to your leadership, and we help them prepare honest answers."
-    }
-  ],
-  "cta": {
-    "heading": "Get a free Time-Back Plan, or talk to us about a rollout",
-    "body": "Use the same short form. Training several teams? Say so and we will set up a call."
+  {
+   "h2": "What Claude drafts and what your people decide",
+   "body": "Every session teaches the same review habit, because it is the part people skip: read the draft against the source, check every name, date and figure, and change the tone until you would sign it. Claude can state things confidently that are wrong. Staff need to have seen that happen, in training, on a harmless example.\n\nThree limits. Training cannot fix a missing template or an unclear process; it exposes them. And it should never be the place where staff first hear what the company's rules are. Agree those beforehand. For the people side of a bigger program, see [AI change management](/solutions/ai-change-management/).\n\nSessions are Claude-centered because Claude is what we recommend and set up by default. Where a team works in ChatGPT, Microsoft 365 Copilot or another assistant, the review habits are the same and we teach on that."
+  },
+  {
+   "h2": "What it costs: packages for one team, a scoped quote for several",
+   "body": "Training is included in both typical packages, alongside the setup it depends on. There is no price list. For one team, the quote depends on the number of roles and people to train, whether the Projects already exist and how many review sessions follow. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign. Claude seats are billed separately by Anthropic.\n\nTraining for several departments, or training added to a rollout you are running yourselves, is quoted after a short call. Both routes are described on the [mid-sized companies page](/solutions/mid-sized-companies/). A firm of fewer than 50 will find the [small business page](/solutions/small-business/) closer to its needs."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Role-based sessions",
+   "before": "One session for everyone, built on invented examples.",
+   "after": "A separate hour per role, built from tasks collected in the audit. People leave having done a piece of their own work.",
+   "how": "We write each plan from interview notes and a sample of that role's real documents."
+  },
+  {
+   "name": "A shared prompt and template library",
+   "before": "Good prompts are passed around in chat messages and lost.",
+   "after": "Tested instructions and templates live inside the team's Projects, where the next person finds them without asking.",
+   "how": "Built during setup; see [Claude Projects setup](/solutions/claude-projects-setup/). Training shows people where things are and how to suggest a change."
+  },
+  {
+   "name": "Review habits",
+   "before": "Drafts are skimmed and sent, or distrusted and rewritten from scratch.",
+   "after": "A short, taught checklist: source, names, dates, figures, tone. Reviewers know what they are responsible for.",
+   "how": "Practiced in every session on drafts with deliberate errors planted in them."
+  },
+  {
+   "name": "Weekly review sessions",
+   "before": "Training is an event. There is no next step.",
+   "after": "Thirty to 45 minutes a week where people bring what went wrong and instructions are fixed on the spot.",
+   "how": "We run the first four to eight, then hand the chair to someone on your team."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: three sessions for an office team",
+  "body": "Say an operations office of eight has had its Projects set up the week before.\n\n**Session 1, Tuesday: the inbox.** Everyone brings five emails they answered last week. They draft replies in the reply Project and compare them with what they actually sent. Two instructions are corrected live: the sign-off, and how the firm refers to its turnaround times. *Next morning:* routine replies start from a draft.\n\n**Session 2, the following Tuesday: letters and summaries.** The group turns one set of meeting notes into a client summary using the template. One draft contains a wrong date, planted on purpose. Half the room misses it. The review checklist is introduced then, not before. *Next morning:* meeting summaries.\n\n**Session 3, a week later: questions and the weekly report.** People ask the playbook Project things a new starter would ask, and check each answer against its source document. The manager reviews the report draft in front of the group. *Next morning:* the Friday report starts from a draft.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Useful, but as part of a package, not alone. With fewer than 15 people one or two sessions cover everyone. Not for you if nobody has Claude set up yet: do that first.",
+  "mid": "The intended reader. Best when Projects exist, team leads attend their team's session, and an hour a week is protected for reviews. Not for you if you want a one-off keynote to check a box.",
+  "large": "Role-based sessions scale through champions: we train them, they train their teams. It is scoped as part of a pilot or department rollout, not sold as a course catalog. Not for you if you need accredited training with a formal qualification."
+ },
+ "steps": [
+  {
+   "name": "Week 1: collect real tasks",
+   "detail": "Short interviews by role. You supply examples of each role's routine work and confirm your data rule."
+  },
+  {
+   "name": "Week 2: confirm the setup",
+   "detail": "Projects and templates must be in place. If they are not, training waits."
+  },
+  {
+   "name": "Weeks 3 to 5: sessions by role",
+   "detail": "One 60-minute session per role per week, remote, six to ten people each."
+  },
+  {
+   "name": "Weeks 4 to 8: weekly reviews",
+   "detail": "A standing review per team. Instructions are corrected in the session."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How long is the training and how many people per session?",
+   "a": "Sessions are 60 minutes, with six to ten people who share a role. A typical office team needs two or three sessions over consecutive weeks. Larger groups make it a lecture; shorter sessions do not leave time for people to do a real task and have it checked."
+  },
+  {
+   "q": "Do people need Claude experience beforehand?",
+   "a": "No. If they can write an email they can do the first session. Mixed groups are fine too. People who have experimented already tend to help their neighbors, and they usually have one or two habits worth correcting, such as trusting a figure without checking it."
+  },
+  {
+   "q": "Is training remote or in person?",
+   "a": "Remote by default, on video with screens shared, because people then practice at their own desk with their own files. That matters more than being in a room together. Sessions avoid your busy periods, and recordings are kept for people who join later."
+  },
+  {
+   "q": "Can you train only, without the setup and workflow work?",
+   "a": "Only where the setup already exists and is sound. Training people on an empty workspace is the pattern this page warns about. If you have Projects and templates in place, we will look at them first and tell you honestly whether training alone will do."
+  },
+  {
+   "q": "How do you handle staff who are sceptical or worried about their jobs?",
+   "a": "Directly, and with their manager present. We say what the tool will be used for here, which is the routine drafting people rarely enjoy, and what stays with them. Scepticism is welcome: sceptics make good reviewers. The harder questions about roles belong to your leadership, and we help them prepare honest answers."
+  }
+ ],
+ "cta": {
+  "heading": "Get a free Time-Back Plan, or talk to us about a rollout",
+  "body": "Use the same short form. Training several teams? Say so and we will set up a call."
+ }
 }

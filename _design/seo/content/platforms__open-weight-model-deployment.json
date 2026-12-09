@@ -1,118 +1,118 @@
 {
-  "slug": "/platforms/open-weight-model-deployment/",
-  "title": "Open-Weight Model Deployment for Private AI Needs",
-  "meta_description": "Open-weight model deployment for workloads that must stay in your environment: when Llama or Mistral models are the right call, and what running one takes.",
-  "h1": "Open-weight models for the workloads that cannot leave your environment",
-  "eyebrow": "Open-weight models · Large organisations",
-  "lede": "Open-weight model deployment is the right answer for a small number of workloads: those whose data truly may not leave your environment. It is also real operational work, and most requests for it turn out not to need it. This page starts with the test we apply, then covers what running open-weight models such as Meta's Llama and Mistral AI's models involves.",
-  "sections": [
-    {
-      "h2": "Do you need this? The test we apply first",
-      "body": "Ask where the requirement comes from.\n\n- **Policy or regulation.** A written rule that names what is prohibited.\n- **Contract.** A client clause about where their data may be processed.\n- **Preference.** A general unease about sending data out.\n\nFor the first two, read the exact wording. Many rules forbid training on the data, or require a particular region or retention period. A business plan's terms, or a model reached through a cloud provider you already contract with, may satisfy that. For the third, the answer is nearly always a hosted model on proper business terms.\n\nWe would sooner lose this project than help you run servers you do not need. Relative is an independent studio and Claude-first, so a hosted model is our starting assumption. See the [platforms index](/platforms/) for the rest."
-    },
-    {
-      "h2": "When open-weight models are the right call",
-      "body": "- The wording really does forbid the data leaving your network.\n- The environment is isolated by design.\n- A narrow task runs at such volume that, after an honest sum including staff time, your own deployment costs less.\n- You must keep one exact model unchanged for years, for reproducibility."
-    },
-    {
-      "h2": "What running a model yourself involves",
-      "body": "- Hardware or private cloud capacity, sized for peak use.\n- Serving software, access control and logging.\n- Monitoring of output quality as well as uptime.\n- Updates: new releases, security patches, re-testing after each.\n- A named owner in infrastructure, and cover when they are away.\n- A cost that does not fall to zero when nobody is using it.\n\nYour team is the vendor."
-    },
-    {
-      "h2": "Choosing a model: licence, size and the job",
-      "body": "**Licence first.** Every open-weight model carries its own licence, and some restrict commercial use or attach conditions. Your legal team reads the licence for the exact release you intend to run.\n\n**Size second.** Choose the smallest model that passes your test set. Smaller models need less hardware and respond faster.\n\n**The job third.** In our experience narrow tasks, such as classifying, extracting and routing, are where a modest model on your own hardware does well. Open-ended drafting asks more. We make no general performance claims: your test set decides."
-    },
-    {
-      "h2": "Where a hosted model still does the rest",
-      "body": "A private deployment for one workload does not mean private everything. Staff carry on with a hosted assistant for general work, under your normal data rules. The restricted workload runs inside. One page tells people which lane a document belongs in, and the same switchable layer we use for [API integrations](/platforms/openai-api-implementation/) can route between them. How the lanes are chosen is in our [multi-model strategy](/platforms/multi-model-ai-strategy/)."
-    },
-    {
-      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
-      "body": "There is no published price. We quote once we know the workload, the size of the test set, what infrastructure exists and what security must review. The quote covers one narrow workload as a pilot. Hardware and hosting are your costs, estimated with your infrastructure team.\n\nWhy two people for this? The two who scope it do the work, and your infrastructure team runs the deployment: we do not hold the keys. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. [Tell us about the workload](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "A requirement check",
-      "before": "\"It must be on-premise\" is repeated in meetings and nobody has read the clause.",
-      "after": "A one-page note quoting the rule, with a conclusion: self-host, cloud provider route or hosted business plan.",
-      "how": "Read with your legal and security contacts. They decide what the wording means."
-    },
-    {
-      "name": "One narrow workload with a test set",
-      "before": "The plan is a private assistant for everything.",
-      "after": "One task, a few hundred real examples and a pass bar agreed with the team that owns it.",
-      "how": "Examples are prepared inside your environment and never leave it."
-    },
-    {
-      "name": "Deployment with your infrastructure team",
-      "before": "A proof of concept runs on one engineer's machine.",
-      "after": "A service in your environment with access control, logging and a documented way to rebuild it.",
-      "how": "Built by your infrastructure team with us alongside, following your change process."
-    },
-    {
-      "name": "Monitoring, updates and an owner",
-      "before": "The model is installed once and left.",
-      "after": "A named owner, a monthly sample of outputs and a routine for testing new releases.",
-      "how": "The test set is re-run before any change goes live."
-    }
-  ],
-  "worked_example": {
-    "title": "For example: one classification workload for a records team",
-    "note": "Illustrative example, not a client result.",
-    "body": "Picture a records team in a 3,000-person organisation. Its documents may not leave the network, under a written retention and handling policy.\n\n**Requirement check, week 1.** Legal and security read the policy with us. It names the document class and prohibits external processing. This one is real.\n\n**The workload.** Not \"an assistant for records\". One job: assigning each incoming document to one of 14 categories and flagging those needing a person's review. The team does this by hand for about 2,000 documents a month.\n\n**Test set, weeks 2 to 3.** The team labels 300 past documents. Pass bar: agreement with the human label on 270, and every uncertain case flagged for review.\n\n**Model choice, weeks 3 to 4.** Legal reviews the licences of two candidates. Infrastructure runs both on existing hardware. The smaller one meets the bar.\n\n**Deployment, weeks 5 to 8.** Infrastructure stands up the service behind existing access controls. For the first month every classification is checked by a person. After that, flagged items and a 10% sample.\n\n**Everything else** the records team does, such as drafting procedures and summarising public guidance, stays on the organisation's hosted assistant."
+ "slug": "/platforms/open-weight-model-deployment/",
+ "title": "Open-Weight Model Deployment for Private AI Needs",
+ "meta_description": "Open-weight model deployment for workloads that must stay in your environment: when Llama or Mistral models are the right call, and what running one takes.",
+ "h1": "Open-weight models for the workloads that cannot leave your environment",
+ "eyebrow": "Open-weight models · Large organizations",
+ "lede": "Open-weight model deployment is the right answer for a small number of workloads: those whose data truly may not leave your environment. It is also real operational work, and most requests for it turn out not to need it. This page starts with the test we apply, then covers what running open-weight models such as Meta's Llama and Mistral AI's models involves.",
+ "sections": [
+  {
+   "h2": "Do you need this? The test we apply first",
+   "body": "Ask where the requirement comes from.\n\n- **Policy or regulation.** A written rule that names what is prohibited.\n- **Contract.** A client clause about where their data may be processed.\n- **Preference.** A general unease about sending data out.\n\nFor the first two, read the exact wording. Many rules forbid training on the data, or require a particular region or retention period. A business plan's terms, or a model reached through a cloud provider you already contract with, may satisfy that. For the third, the answer is nearly always a hosted model on proper business terms.\n\nWe would sooner lose this project than help you run servers you do not need. Relative is an independent studio and Claude-first, so a hosted model is our starting assumption. See the [platforms index](/platforms/) for the rest."
   },
-  "fit": {
-    "smb": "Almost never. A small business should not run its own models. A business plan from a hosted provider meets nearly every small-office need: see [small business](/solutions/small-business/).",
-    "mid": "Only with an infrastructure team and a written rule that requires it. Not for you if the driver is cost alone and nobody has done the full sum.",
-    "large": "Written for you, for one workload at a time. Not for you if no one in infrastructure will own the service after the pilot."
+  {
+   "h2": "When open-weight models are the right call",
+   "body": "- The wording really does forbid the data leaving your network.\n- The environment is isolated by design.\n- A narrow task runs at such volume that, after an honest sum including staff time, your own deployment costs less.\n- You must keep one exact model unchanged for years, for reproducibility."
   },
-  "steps": [
-    {
-      "name": "Week 1: requirement check",
-      "detail": "Read the rule with legal and security. You supply the document and the people who interpret it."
-    },
-    {
-      "name": "Weeks 2 to 3: test set",
-      "detail": "Real examples labelled by the owning team, inside your environment."
-    },
-    {
-      "name": "Weeks 3 to 4: choose",
-      "detail": "Licence review, then candidates run against the test set."
-    },
-    {
-      "name": "Weeks 5 to 8: deploy",
-      "detail": "Your infrastructure team builds the service, with full human checking at first."
-    },
-    {
-      "name": "Week 9 on: operate",
-      "detail": "Owner, monitoring and an update routine."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Do we really need an on-premise model?",
-      "a": "Probably not. Most requirements we see concern training, retention or region, which a hosted business plan or a cloud provider route can often meet. If the exact wording forbids the data leaving your environment, then yes, for that workload."
-    },
-    {
-      "q": "Which open-weight model should we use?",
-      "a": "The smallest one that passes your test set and whose licence your legal team accepts. Meta's Llama and Mistral AI's models are common candidates. We do not name a winner here, because releases change often and the right choice depends on your task and hardware."
-    },
-    {
-      "q": "Who runs and maintains it?",
-      "a": "Your infrastructure team. We help scope, test and deploy, and write the runbook with them. If nobody inside will own patches, monitoring and re-testing, do not start. An unowned model is worse than no model."
-    },
-    {
-      "q": "How does quality compare with hosted models for our task?",
-      "a": "It depends on the task, and only a test on your own examples will tell you. Narrow, well-defined jobs are the likeliest to do well."
-    },
-    {
-      "q": "Can private and hosted models be used together?",
-      "a": "Yes, and that is the usual result: a hosted assistant for general work and a private model for the one restricted workload. One page tells staff which is which."
-    }
-  ],
-  "cta": {
-    "heading": "Talk to us about a pilot workload",
-    "body": "Use the same short form. Tell us the workload and quote the rule that keeps it inside your environment."
+  {
+   "h2": "What running a model yourself involves",
+   "body": "- Hardware or private cloud capacity, sized for peak use.\n- Serving software, access control and logging.\n- Monitoring of output quality as well as uptime.\n- Updates: new releases, security patches, re-testing after each.\n- A named owner in infrastructure, and cover when they are away.\n- A cost that does not fall to zero when nobody is using it.\n\nYour team is the vendor."
+  },
+  {
+   "h2": "Choosing a model: license, size and the job",
+   "body": "**License first.** Every open-weight model carries its own license, and some restrict commercial use or attach conditions. Your legal team reads the license for the exact release you intend to run.\n\n**Size second.** Choose the smallest model that passes your test set. Smaller models need less hardware and respond faster.\n\n**The job third.** In our experience narrow tasks, such as classifying, extracting and routing, are where a modest model on your own hardware does well. Open-ended drafting asks more. We make no general performance claims: your test set decides."
+  },
+  {
+   "h2": "Where a hosted model still does the rest",
+   "body": "A private deployment for one workload does not mean private everything. Staff carry on with a hosted assistant for general work, under your normal data rules. The restricted workload runs inside. One page tells people which lane a document belongs in, and the same switchable layer we use for [API integrations](/platforms/openai-api-implementation/) can route between them. How the lanes are chosen is in our [multi-model strategy](/platforms/multi-model-ai-strategy/)."
+  },
+  {
+   "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+   "body": "There is no published price. We quote once we know the workload, the size of the test set, what infrastructure exists and what security must review. The quote covers one narrow workload as a pilot. Hardware and hosting are your costs, estimated with your infrastructure team.\n\nWhy two people for this? The two who scope it do the work, and your infrastructure team runs the deployment: we do not hold the keys. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. [Tell us about the workload](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "A requirement check",
+   "before": "\"It must be on-premise\" is repeated in meetings and nobody has read the clause.",
+   "after": "A one-page note quoting the rule, with a conclusion: self-host, cloud provider route or hosted business plan.",
+   "how": "Read with your legal and security contacts. They decide what the wording means."
+  },
+  {
+   "name": "One narrow workload with a test set",
+   "before": "The plan is a private assistant for everything.",
+   "after": "One task, a few hundred real examples and a pass bar agreed with the team that owns it.",
+   "how": "Examples are prepared inside your environment and never leave it."
+  },
+  {
+   "name": "Deployment with your infrastructure team",
+   "before": "A proof of concept runs on one engineer's machine.",
+   "after": "A service in your environment with access control, logging and a documented way to rebuild it.",
+   "how": "Built by your infrastructure team with us alongside, following your change process."
+  },
+  {
+   "name": "Monitoring, updates and an owner",
+   "before": "The model is installed once and left.",
+   "after": "A named owner, a monthly sample of outputs and a routine for testing new releases.",
+   "how": "The test set is re-run before any change goes live."
+  }
+ ],
+ "worked_example": {
+  "title": "For example: one classification workload for a records team",
+  "note": "Illustrative example, not a client result.",
+  "body": "Picture a records team in a 3,000-person organization. Its documents may not leave the network, under a written retention and handling policy.\n\n**Requirement check, week 1.** Legal and security read the policy with us. It names the document class and prohibits external processing. This one is real.\n\n**The workload.** Not \"an assistant for records\". One job: assigning each incoming document to one of 14 categories and flagging those needing a person's review. The team does this by hand for about 2,000 documents a month.\n\n**Test set, weeks 2 to 3.** The team labels 300 past documents. Pass bar: agreement with the human label on 270, and every uncertain case flagged for review.\n\n**Model choice, weeks 3 to 4.** Legal reviews the licenses of two candidates. Infrastructure runs both on existing hardware. The smaller one meets the bar.\n\n**Deployment, weeks 5 to 8.** Infrastructure stands up the service behind existing access controls. For the first month every classification is checked by a person. After that, flagged items and a 10% sample.\n\n**Everything else** the records team does, such as drafting procedures and summarizing public guidance, stays on the organization's hosted assistant."
+ },
+ "fit": {
+  "smb": "Almost never. A small business should not run its own models. A business plan from a hosted provider meets nearly every small-office need: see [small business](/solutions/small-business/).",
+  "mid": "Only with an infrastructure team and a written rule that requires it. Not for you if the driver is cost alone and nobody has done the full sum.",
+  "large": "Written for you, for one workload at a time. Not for you if no one in infrastructure will own the service after the pilot."
+ },
+ "steps": [
+  {
+   "name": "Week 1: requirement check",
+   "detail": "Read the rule with legal and security. You supply the document and the people who interpret it."
+  },
+  {
+   "name": "Weeks 2 to 3: test set",
+   "detail": "Real examples labeled by the owning team, inside your environment."
+  },
+  {
+   "name": "Weeks 3 to 4: choose",
+   "detail": "License review, then candidates run against the test set."
+  },
+  {
+   "name": "Weeks 5 to 8: deploy",
+   "detail": "Your infrastructure team builds the service, with full human checking at first."
+  },
+  {
+   "name": "Week 9 on: operate",
+   "detail": "Owner, monitoring and an update routine."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do we really need an on-premise model?",
+   "a": "Probably not. Most requirements we see concern training, retention or region, which a hosted business plan or a cloud provider route can often meet. If the exact wording forbids the data leaving your environment, then yes, for that workload."
+  },
+  {
+   "q": "Which open-weight model should we use?",
+   "a": "The smallest one that passes your test set and whose license your legal team accepts. Meta's Llama and Mistral AI's models are common candidates. We do not name a winner here, because releases change often and the right choice depends on your task and hardware."
+  },
+  {
+   "q": "Who runs and maintains it?",
+   "a": "Your infrastructure team. We help scope, test and deploy, and write the runbook with them. If nobody inside will own patches, monitoring and re-testing, do not start. An unowned model is worse than no model."
+  },
+  {
+   "q": "How does quality compare with hosted models for our task?",
+   "a": "It depends on the task, and only a test on your own examples will tell you. Narrow, well-defined jobs are the likeliest to do well."
+  },
+  {
+   "q": "Can private and hosted models be used together?",
+   "a": "Yes, and that is the usual result: a hosted assistant for general work and a private model for the one restricted workload. One page tells staff which is which."
+  }
+ ],
+ "cta": {
+  "heading": "Talk to us about a pilot workload",
+  "body": "Use the same short form. Tell us the workload and quote the rule that keeps it inside your environment."
+ }
 }

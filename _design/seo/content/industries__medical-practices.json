@@ -1,91 +1,91 @@
 {
-  "slug": "/industries/medical-practices/",
-  "title": "AI for Medical Practices | Relative",
-  "meta_description": "AI for medical practices, begun where no patient information is needed: the office manual, notices, authorization templates and the website.",
-  "h1": "AI for medical practices: where the hours come back",
-  "eyebrow": "Medical practices · Overview",
-  "lede": "AI for medical practices should begin on the administrative side, where no patient information is needed: the office manual, notices, vendor email, letter templates and the website. This overview explains where Claude (Anthropic's AI assistant) helps a private practice, where the line sits, and which of three guides to read first.",
-  "sections": [
-    {
-      "h2": "Where the week goes in medical practices",
-      "body": "A practice manager's week is split between the people in the building and the paper behind them. Staff ask policy questions. Suppliers and payers need chasing. Notices need writing each time hours or policies change. The authorization team rebuilds similar letters from memory. The phones carry questions the website should have answered.\n\nThe year has a rhythm: new plan years in January, school and sports forms in late summer, open enrolment and flu clinics in autumn. Each brings another round of scripts, notices and staff questions."
-    },
-    {
-      "h2": "Patient information: what stays out, and what your compliance adviser decides",
-      "body": "Our starting rule is that no patient health information goes into an AI assistant. The work on these pages is chosen so that none is needed. Records stay in the EHR.\n\nWhether your practice ever goes beyond that, under what agreements and on which plan, is for you and your compliance adviser. Confirm plan terms in the vendor's current documentation. We build to your decision and give no legal or regulatory advice."
-    },
-    {
-      "h2": "Guides for medical practices",
-      "body": "**[AI for medical office administration](/industries/medical-practices/front-office-admin/).** For the practice manager of a small practice. It lists twelve tasks involving no patient information and follows a manager's Monday through a vendor dispute, a policy update and a welcome packet. Start here if you are the bottleneck.\n\n**[Prior authorization letters](/industries/medical-practices/prior-authorization-letters/).** For groups with an authorization team. It separates the template and criteria-checklist layer, which needs no patient data, from the individual letter, which waits for your compliance decisions. Read it if letters vary by who wrote them.\n\n**[Medical practice website redesign](/industries/medical-practices/website-redesign/).** For practices whose phones are overloaded. A one-week call tally becomes the site's structure, and the contact form is limited to non-clinical requests. Read it if patients phone to ask what the site should say."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "Adam and Dom listen first, then build from your own manual, templates and call log. You see real drafts every week. Our default is Claude, because it reads long policy documents carefully. A practice already on Microsoft 365 Copilot may sensibly keep email drafting there, and we will say so.\n\nRelated sectors: [dental practices](/industries/dental-practices/) and [health systems](/industries/healthcare-administration/). Everything else is on the [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Answers from the office manual",
-      "before": "Staff interrupt the manager for every policy question.",
-      "after": "A sourced answer from the manual, and a list of gaps to write up.",
-      "how": "The manual and handbook are loaded into a shared Claude Project."
-    },
-    {
-      "name": "Authorization templates and criteria checklists",
-      "before": "Each coordinator adapts an old letter.",
-      "after": "One approved template per high-volume procedure, with a payer checklist.",
-      "how": "Built from de-identified past letters and published payer policies, verified by staff."
-    },
-    {
-      "name": "A website built from the call log",
-      "before": "Phones answer what the site does not.",
-      "after": "Ten common questions become clear pages, and the form stops inviting symptoms.",
-      "how": "Staff tally calls for a week. Claude drafts copy from their answers for physician approval."
-    }
-  ],
-  "fit": {
-    "smb": "A practice of up to about forty staff: Foundations, or Full Studio with the website, quoted by providers, sites and workflows. Not for you if you want AI in the exam room. We do not start there.",
-    "mid": "A multi-site group: a package for one admin or authorization team, then a scoped rollout.",
-    "large": "Hospital departments and health systems: see the health systems overview. A scoped pilot, no published price."
+ "slug": "/industries/medical-practices/",
+ "title": "AI for Medical Practices | Relative",
+ "meta_description": "AI for medical practices, begun where no patient information is needed: the office manual, notices, authorization templates and the website.",
+ "h1": "AI for medical practices: where the hours come back",
+ "eyebrow": "Medical practices · Overview",
+ "lede": "AI for medical practices should begin on the administrative side, where no patient information is needed: the office manual, notices, vendor email, letter templates and the website. This overview explains where Claude (Anthropic's AI assistant) helps a private practice, where the line sits, and which of three guides to read first.",
+ "sections": [
+  {
+   "h2": "Where the week goes in medical practices",
+   "body": "A practice manager's week is split between the people in the building and the paper behind them. Staff ask policy questions. Suppliers and payers need chasing. Notices need writing each time hours or policies change. The authorization team rebuilds similar letters from memory. The phones carry questions the website should have answered.\n\nThe year has a rhythm: new plan years in January, school and sports forms in late summer, open enrolment and flu clinics in autumn. Each brings another round of scripts, notices and staff questions."
   },
-  "steps": [
-    {
-      "name": "Free plan",
-      "detail": "A homepage concept and 10 ideas for your practice, top 3 doable next week, within 2 business days."
-    },
-    {
-      "name": "Weeks 1 to 2",
-      "detail": "We review a real week and you confirm the no-patient-information rule in writing with your adviser."
-    },
-    {
-      "name": "Weeks 3 to 6",
-      "detail": "Three workflows go live in turn, followed by staff training and weekly reviews."
-    },
-    {
-      "name": "Weeks 7 to 10",
-      "detail": "On Full Studio, the website is built and launched alongside two more workflows."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are medical practices using Claude day to day?",
-      "a": "For non-clinical paperwork. Managers ask the office manual questions, draft notices and vendor letters, turn meeting notes into minutes and maintain letter templates. Authorization teams keep criteria checklists current. In each case a person reads the result, and the EHR is left alone."
-    },
-    {
-      "q": "What should a practice never hand to AI?",
-      "a": "Clinical judgement, triage, anything said to a patient about their own care, and coding or medical necessity decisions. Do not enter patient information unless your compliance adviser has approved exactly how. Hiring and disciplinary decisions stay with people as well."
-    },
-    {
-      "q": "How soon does the front office feel it?",
-      "a": "The first workflow is usually in use in week three of a Foundations engagement, and the manual search tends to cut interruptions straight away. We do not promise a figure. The weekly review sessions exist so you can see for yourself what is being used."
-    },
-    {
-      "q": "Does it work with our EHR and billing system?",
-      "a": "Yes, by staying beside it. The EHR, billing system, payer portals and patient portal carry on unchanged. The workflows run on documents, templates and business email. Your new website links out to the portal and scheduling tool you already have."
-    }
-  ],
-  "cta": {
-    "heading": "Start on the non-clinical side",
-    "body": "Ask for a free Time-Back Plan: a homepage concept plus 10 ideas, the top 3 doable next week, in 2 business days."
+  {
+   "h2": "Patient information: what stays out, and what your compliance adviser decides",
+   "body": "Our starting rule is that no patient health information goes into an AI assistant. The work on these pages is chosen so that none is needed. Records stay in the EHR.\n\nWhether your practice ever goes beyond that, under what agreements and on which plan, is for you and your compliance adviser. Confirm plan terms in the vendor's current documentation. We build to your decision and give no legal or regulatory advice."
+  },
+  {
+   "h2": "Guides for medical practices",
+   "body": "**[AI for medical office administration](/industries/medical-practices/front-office-admin/).** For the practice manager of a small practice. It lists twelve tasks involving no patient information and follows a manager's Monday through a vendor dispute, a policy update and a welcome packet. Start here if you are the bottleneck.\n\n**[Prior authorization letters](/industries/medical-practices/prior-authorization-letters/).** For groups with an authorization team. It separates the template and criteria-checklist layer, which needs no patient data, from the individual letter, which waits for your compliance decisions. Read it if letters vary by who wrote them.\n\n**[Medical practice website redesign](/industries/medical-practices/website-redesign/).** For practices whose phones are overloaded. A one-week call tally becomes the site's structure, and the contact form is limited to non-clinical requests. Read it if patients phone to ask what the site should say."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "Adam and Dom listen first, then build from your own manual, templates and call log. You see real drafts every week. Our default is Claude, because it reads long policy documents carefully. A practice already on Microsoft 365 Copilot may sensibly keep email drafting there, and we will say so.\n\nRelated sectors: [dental practices](/industries/dental-practices/) and [health systems](/industries/healthcare-administration/). Everything else is on the [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Answers from the office manual",
+   "before": "Staff interrupt the manager for every policy question.",
+   "after": "A sourced answer from the manual, and a list of gaps to write up.",
+   "how": "The manual and handbook are loaded into a shared Claude Project."
+  },
+  {
+   "name": "Authorization templates and criteria checklists",
+   "before": "Each coordinator adapts an old letter.",
+   "after": "One approved template per high-volume procedure, with a payer checklist.",
+   "how": "Built from de-identified past letters and published payer policies, verified by staff."
+  },
+  {
+   "name": "A website built from the call log",
+   "before": "Phones answer what the site does not.",
+   "after": "Ten common questions become clear pages, and the form stops inviting symptoms.",
+   "how": "Staff tally calls for a week. Claude drafts copy from their answers for physician approval."
+  }
+ ],
+ "fit": {
+  "smb": "A practice of up to about forty staff: Foundations, or Full Studio with the website, quoted by providers, sites and workflows. Not for you if you want AI in the exam room. We do not start there.",
+  "mid": "A multi-site group: a package for one admin or authorization team, then a scoped rollout.",
+  "large": "Hospital departments and health systems: see the health systems overview. A scoped pilot, no published price."
+ },
+ "steps": [
+  {
+   "name": "Free plan",
+   "detail": "A homepage concept and 10 ideas for your practice, top 3 doable next week, within 2 business days."
+  },
+  {
+   "name": "Weeks 1 to 2",
+   "detail": "We review a real week and you confirm the no-patient-information rule in writing with your adviser."
+  },
+  {
+   "name": "Weeks 3 to 6",
+   "detail": "Three workflows go live in turn, followed by staff training and weekly reviews."
+  },
+  {
+   "name": "Weeks 7 to 10",
+   "detail": "On Full Studio, the website is built and launched alongside two more workflows."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are medical practices using Claude day to day?",
+   "a": "For non-clinical paperwork. Managers ask the office manual questions, draft notices and vendor letters, turn meeting notes into minutes and maintain letter templates. Authorization teams keep criteria checklists current. In each case a person reads the result, and the EHR is left alone."
+  },
+  {
+   "q": "What should a practice never hand to AI?",
+   "a": "Clinical judgment, triage, anything said to a patient about their own care, and coding or medical necessity decisions. Do not enter patient information unless your compliance adviser has approved exactly how. Hiring and disciplinary decisions stay with people as well."
+  },
+  {
+   "q": "How soon does the front office feel it?",
+   "a": "The first workflow is usually in use in week three of a Foundations engagement, and the manual search tends to cut interruptions straight away. We do not promise a figure. The weekly review sessions exist so you can see for yourself what is being used."
+  },
+  {
+   "q": "Does it work with our EHR and billing system?",
+   "a": "Yes, by staying beside it. The EHR, billing system, payer portals and patient portal carry on unchanged. The workflows run on documents, templates and business email. Your new website links out to the portal and scheduling tool you already have."
+  }
+ ],
+ "cta": {
+  "heading": "Start on the non-clinical side",
+  "body": "Ask for a free Time-Back Plan: a homepage concept plus 10 ideas, the top 3 doable next week, in 2 business days."
+ }
 }

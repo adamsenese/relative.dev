@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/ecommerce/customer-support-and-operations/",
-  "title": "AI for Ecommerce Customer Service and Operations",
-  "meta_description": "AI for ecommerce customer service: order, return and product questions drafted from your policies and order data for your team to send.",
-  "h1": "Ecommerce customer service that keeps up on a sale weekend",
-  "eyebrow": "Ecommerce · Support and operations",
-  "lede": "AI for ecommerce customer service is not a chatbot on your storefront. It is a drafting layer behind your support team: messages sorted by reason, replies written from your policies and order data, and an agent approving each one. The time to set it up is well before the sale weekend.",
-  "sections": [
-    {
-      "h2": "Where the hours go in ecommerce support and operations",
-      "body": "Volume in a support inbox follows the promotional calendar with a delay. The sale runs Friday to Sunday; the questions land Monday to Thursday. Most fall into a few reasons: where is my order, how do I return this, the wrong item arrived, will this fit, can I change my address. Each needs a lookup in the order system, a check against policy and a reply in the brand's voice.\n\nA second stream gets less attention: supplier updates on late stock, wholesale enquiries and carrier claims, usually handled by whoever has time. Our [ecommerce hub](/industries/ecommerce/) describes how the rest of the week divides."
-    },
-    {
-      "h2": "A pre-peak checklist",
-      "body": "Work through this eight to ten weeks before your biggest sale, with or without us.\n\n1. **Write the policies down as you apply them**, including the exceptions agents make by habit.\n2. **Refresh the macros.** Retire the unused; add this year's promotion terms.\n3. **Agree a triage scheme**: five to eight contact reasons, each with an owner.\n4. **Decide the approval rules**: which replies an agent may send after a glance, and which need a lead.\n5. **Rehearse on last year's peak inbox** and read every draft.\n6. **Set the escalation path** for money, safety and angry customers."
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Refund decisions, exceptions to policy, anything involving a damaged or unsafe product, complaints with a legal edge, and every wholesale price. The assistant can prepare the reply and lay out the facts; a person makes the call. Tone on difficult messages stays human too. A customer who has written three times should hear from someone who has read all three."
-    },
-    {
-      "h2": "Customer data, store access and who can change what",
-      "body": "The workflow reads from exports or connections your systems allow: order number, items, status, tracking. It does not need payment details and should not be given them. It drafts; it does not issue refunds, edit orders or change stock. Those permissions stay with named staff in your store admin.\n\nTeams work on business-grade plans where your data is not used to train models by default. We default to Anthropic's Claude, which in our experience holds a brand voice and a policy document well. If your company has standardised on ChatGPT Enterprise or another assistant, we design around that."
-    },
-    {
-      "h2": "What it costs, and whether this fits your brand",
-      "body": "One support team starts on a typical package. The honest answer on cost: it depends on team size, order volume, the store and helpdesk systems involved and how many workflows you want. A brand's support team typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built. Several teams or regions are a scoped conversation.\n\nThe same pattern outside ecommerce is covered under [support reply drafting](/teams/customer-support/reply-drafting/) and [shared inbox triage](/solutions/email-inbox-triage/). To begin, [request a free Time-Back Plan](/hire/#start)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Sorting messages by order, return, product and wholesale",
-      "before": "One queue, oldest first. An urgent address change sits behind forty where-is-my-order questions.",
-      "after": "Every message tagged with a reason and urgency, with time-sensitive ones on top.",
-      "how": "The assistant classifies against your agreed reasons. A lead spot-checks the tags daily at first."
-    },
-    {
-      "name": "Drafted replies from policies and order data",
-      "before": "An agent looks up the order, finds the macro, edits it and pastes in the tracking link, sixty times a day.",
-      "after": "A draft with the order status, tracking link and correct policy wording in place. The agent reads, adjusts and sends.",
-      "how": "Written from your policy document, macros and the order export, in your brand voice."
-    },
-    {
-      "name": "Supplier and wholesale correspondence",
-      "before": "Supplier chasers go out when someone remembers; wholesale enquiries wait days.",
-      "after": "A weekly list of late purchase orders with chasers drafted, and wholesale replies prepared for the account owner.",
-      "how": "Built from your purchase order sheet and wholesale terms. Prices are never drafted without a person."
-    },
-    {
-      "name": "A weekly report on contact reasons",
-      "before": "Everyone senses that sizing questions are up, but nobody has counted.",
-      "after": "A one-page Monday summary: contact reasons by volume, and which product pages generate questions.",
-      "how": "Compiled from the week's tagged messages and reviewed by the support lead."
-    }
-  ],
-  "worked_example": {
-    "title": "The Monday after a sale: 400 messages",
-    "body": "Imagine the morning at a homeware brand with four support agents. The numbers are an illustration.\n\n**08:00.** The inbox holds 400 messages from the weekend. The triage workflow has tagged them: 230 where-is-my-order, 70 returns, 45 product questions, 30 address or order changes, 15 damaged items, 10 wholesale.\n\n**08:15.** The lead scans the 30 change requests first, because those orders have not shipped yet. Drafts are ready; she approves 26 and handles four by phone.\n\n**08:45.** Agents open the where-is-my-order batch. Each draft was written from the morning's order export and already contains the status and tracking link. For 190 orders in transit, the agent reads and sends. For 40 not yet dispatched, the draft gives the dispatch window from the sale terms and is flagged for a second look.\n\n**10:30.** Damaged-item messages go to the senior agent. Drafts apologise and ask for a photo; the refund-or-replace decision is hers.\n\n**Friday.** The weekly report shows that a third of product questions concerned one lamp's bulb fitting. The ecommerce manager adds that detail to the product page.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/ecommerce/customer-support-and-operations/",
+ "title": "AI for Ecommerce Customer Service and Operations",
+ "meta_description": "AI for ecommerce customer service: order, return and product questions drafted from your policies and order data for your team to send.",
+ "h1": "Ecommerce customer service that keeps up on a sale weekend",
+ "eyebrow": "Ecommerce · Support and operations",
+ "lede": "AI for ecommerce customer service is not a chatbot on your storefront. It is a drafting layer behind your support team: messages sorted by reason, replies written from your policies and order data, and an agent approving each one. The time to set it up is well before the sale weekend.",
+ "sections": [
+  {
+   "h2": "Where the hours go in ecommerce support and operations",
+   "body": "Volume in a support inbox follows the promotional calendar with a delay. The sale runs Friday to Sunday; the questions land Monday to Thursday. Most fall into a few reasons: where is my order, how do I return this, the wrong item arrived, will this fit, can I change my address. Each needs a lookup in the order system, a check against policy and a reply in the brand's voice.\n\nA second stream gets less attention: supplier updates on late stock, wholesale inquiries and carrier claims, usually handled by whoever has time. Our [ecommerce hub](/industries/ecommerce/) describes how the rest of the week divides."
   },
-  "fit": {
-    "smb": "A fit for a small brand where the founder still answers support. Foundations covers triage, drafted replies and one more workflow. Not for you if you receive a few messages a day.",
-    "mid": "The intended reader: a support team of three or more with predictable peaks. Start one team on a package before peak. Not for you if policies are unwritten and nobody will write them.",
-    "large": "A fit for one brand or region as a pilot, scoped with your security and customer-data owners and quoted. Not for you if you want customer-facing automation with no agent review."
+  {
+   "h2": "A pre-peak checklist",
+   "body": "Work through this eight to ten weeks before your biggest sale, with or without us.\n\n1. **Write the policies down as you apply them**, including the exceptions agents make by habit.\n2. **Refresh the macros.** Retire the unused; add this year's promotion terms.\n3. **Agree a triage scheme**: five to eight contact reasons, each with an owner.\n4. **Decide the approval rules**: which replies an agent may send after a glance, and which need a lead.\n5. **Rehearse on last year's peak inbox** and read every draft.\n6. **Set the escalation path** for money, safety and angry customers."
   },
-  "steps": [
-    {
-      "name": "Weeks 1 to 2: audit and setup",
-      "detail": "We read a sample of real messages and your policies. You agree the contact reasons and approval rules."
-    },
-    {
-      "name": "Weeks 3 to 4: triage and drafted replies",
-      "detail": "Run on live messages with agents approving everything. Drafts are corrected in weekly reviews."
-    },
-    {
-      "name": "Week 5: third workflow",
-      "detail": "Supplier chasers or the weekly report, whichever saves more."
-    },
-    {
-      "name": "Week 6: training and rehearsal",
-      "detail": "Agent training and a rehearsal on last year's peak inbox."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Is this a chatbot on the storefront?",
-      "a": "No. Nothing here talks to customers on its own. The assistant works behind the scenes, sorting incoming messages and preparing replies that a member of your team reads and sends. A customer-facing assistant would be a separate decision with its own risks."
-    },
-    {
-      "q": "Does it work with our helpdesk and Shopify?",
-      "a": "It works from what your systems can share: exports of orders and tickets at the simplest, direct connections where your tools allow them. We promise no specific integration before seeing your setup. The audit checks what your helpdesk and store can provide."
-    },
-    {
-      "q": "How does it handle refunds and exceptions?",
-      "a": "It does not decide them. For a refund request, the draft sets out the order facts and the relevant policy line and proposes wording. A named person approves or changes the outcome, and the refund itself is issued by that person in your store admin. Exceptions are flagged, never auto-approved."
-    },
-    {
-      "q": "What customer data does it use?",
-      "a": "The minimum needed to answer: name, order number, items, status and tracking. Payment details are not required and should be excluded from any export. Your team works on a business-grade plan where data is not used for model training by default. If you operate under specific privacy rules, your own counsel should confirm the setup."
-    },
-    {
-      "q": "When should we set this up before peak season?",
-      "a": "Eight to ten weeks ahead is comfortable. That allows time to write policies down, run the workflow on ordinary volume, correct the drafts and rehearse on last year's peak. Starting two weeks before a major sale is too late to build trust with the agents who must rely on it."
-    }
-  ],
-  "cta": {
-    "heading": "Get a free Time-Back Plan",
-    "body": "Tell us about your support team and your next peak. Rolling out to several teams? Say so in the form and we will set up a call."
+  {
+   "h2": "What stays with your people",
+   "body": "Refund decisions, exceptions to policy, anything involving a damaged or unsafe product, complaints with a legal edge, and every wholesale price. The assistant can prepare the reply and lay out the facts; a person makes the call. Tone on difficult messages stays human too. A customer who has written three times should hear from someone who has read all three."
+  },
+  {
+   "h2": "Customer data, store access and who can change what",
+   "body": "The workflow reads from exports or connections your systems allow: order number, items, status, tracking. It does not need payment details and should not be given them. It drafts; it does not issue refunds, edit orders or change stock. Those permissions stay with named staff in your store admin.\n\nTeams work on business-grade plans where your data is not used to train models by default. We default to Anthropic's Claude, which in our experience holds a brand voice and a policy document well. If your company has standardized on ChatGPT Enterprise or another assistant, we design around that."
+  },
+  {
+   "h2": "What it costs, and whether this fits your brand",
+   "body": "One support team starts on a typical package. The honest answer on cost: it depends on team size, order volume, the store and helpdesk systems involved and how many workflows you want. A brand's support team typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built. Several teams or regions are a scoped conversation.\n\nThe same pattern outside ecommerce is covered under [support reply drafting](/teams/customer-support/reply-drafting/) and [shared inbox triage](/solutions/email-inbox-triage/). To begin, [request a free Time-Back Plan](/hire/#start)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Sorting messages by order, return, product and wholesale",
+   "before": "One queue, oldest first. An urgent address change sits behind forty where-is-my-order questions.",
+   "after": "Every message tagged with a reason and urgency, with time-sensitive ones on top.",
+   "how": "The assistant classifies against your agreed reasons. A lead spot-checks the tags daily at first."
+  },
+  {
+   "name": "Drafted replies from policies and order data",
+   "before": "An agent looks up the order, finds the macro, edits it and pastes in the tracking link, sixty times a day.",
+   "after": "A draft with the order status, tracking link and correct policy wording in place. The agent reads, adjusts and sends.",
+   "how": "Written from your policy document, macros and the order export, in your brand voice."
+  },
+  {
+   "name": "Supplier and wholesale correspondence",
+   "before": "Supplier chasers go out when someone remembers; wholesale inquiries wait days.",
+   "after": "A weekly list of late purchase orders with chasers drafted, and wholesale replies prepared for the account owner.",
+   "how": "Built from your purchase order sheet and wholesale terms. Prices are never drafted without a person."
+  },
+  {
+   "name": "A weekly report on contact reasons",
+   "before": "Everyone senses that sizing questions are up, but nobody has counted.",
+   "after": "A one-page Monday summary: contact reasons by volume, and which product pages generate questions.",
+   "how": "Compiled from the week's tagged messages and reviewed by the support lead."
+  }
+ ],
+ "worked_example": {
+  "title": "The Monday after a sale: 400 messages",
+  "body": "Imagine the morning at a homeware brand with four support agents. The numbers are an illustration.\n\n**08:00.** The inbox holds 400 messages from the weekend. The triage workflow has tagged them: 230 where-is-my-order, 70 returns, 45 product questions, 30 address or order changes, 15 damaged items, 10 wholesale.\n\n**08:15.** The lead scans the 30 change requests first, because those orders have not shipped yet. Drafts are ready; she approves 26 and handles four by phone.\n\n**08:45.** Agents open the where-is-my-order batch. Each draft was written from the morning's order export and already contains the status and tracking link. For 190 orders in transit, the agent reads and sends. For 40 not yet dispatched, the draft gives the dispatch window from the sale terms and is flagged for a second look.\n\n**10:30.** Damaged-item messages go to the senior agent. Drafts apologize and ask for a photo; the refund-or-replace decision is hers.\n\n**Friday.** The weekly report shows that a third of product questions concerned one lamp's bulb fitting. The ecommerce manager adds that detail to the product page.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit for a small brand where the founder still answers support. Foundations covers triage, drafted replies and one more workflow. Not for you if you receive a few messages a day.",
+  "mid": "The intended reader: a support team of three or more with predictable peaks. Start one team on a package before peak. Not for you if policies are unwritten and nobody will write them.",
+  "large": "A fit for one brand or region as a pilot, scoped with your security and customer-data owners and quoted. Not for you if you want customer-facing automation with no agent review."
+ },
+ "steps": [
+  {
+   "name": "Weeks 1 to 2: audit and setup",
+   "detail": "We read a sample of real messages and your policies. You agree the contact reasons and approval rules."
+  },
+  {
+   "name": "Weeks 3 to 4: triage and drafted replies",
+   "detail": "Run on live messages with agents approving everything. Drafts are corrected in weekly reviews."
+  },
+  {
+   "name": "Week 5: third workflow",
+   "detail": "Supplier chasers or the weekly report, whichever saves more."
+  },
+  {
+   "name": "Week 6: training and rehearsal",
+   "detail": "Agent training and a rehearsal on last year's peak inbox."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is this a chatbot on the storefront?",
+   "a": "No. Nothing here talks to customers on its own. The assistant works behind the scenes, sorting incoming messages and preparing replies that a member of your team reads and sends. A customer-facing assistant would be a separate decision with its own risks."
+  },
+  {
+   "q": "Does it work with our helpdesk and Shopify?",
+   "a": "It works from what your systems can share: exports of orders and tickets at the simplest, direct connections where your tools allow them. We promise no specific integration before seeing your setup. The audit checks what your helpdesk and store can provide."
+  },
+  {
+   "q": "How does it handle refunds and exceptions?",
+   "a": "It does not decide them. For a refund request, the draft sets out the order facts and the relevant policy line and proposes wording. A named person approves or changes the outcome, and the refund itself is issued by that person in your store admin. Exceptions are flagged, never auto-approved."
+  },
+  {
+   "q": "What customer data does it use?",
+   "a": "The minimum needed to answer: name, order number, items, status and tracking. Payment details are not required and should be excluded from any export. Your team works on a business-grade plan where data is not used for model training by default. If you operate under specific privacy rules, your own counsel should confirm the setup."
+  },
+  {
+   "q": "When should we set this up before peak season?",
+   "a": "Eight to ten weeks ahead is comfortable. That allows time to write policies down, run the workflow on ordinary volume, correct the drafts and rehearse on last year's peak. Starting two weeks before a major sale is too late to build trust with the agents who must rely on it."
+  }
+ ],
+ "cta": {
+  "heading": "Get a free Time-Back Plan",
+  "body": "Tell us about your support team and your next peak. Rolling out to several teams? Say so in the form and we will set up a call."
+ }
 }

@@ -286,7 +286,7 @@ def nice_date(iso):
     if not m:
         return iso
     months = 'January February March April May June July August September October November December'.split()
-    return f'{int(m.group(3))} {months[int(m.group(2)) - 1]} {m.group(1)}'
+    return f'{months[int(m.group(2)) - 1]} {int(m.group(3))}, {m.group(1)}'
 
 
 def ai_block(live=lambda slug: False, here=None, tag='section', cls='block ai', hid='ai-h'):
@@ -420,7 +420,7 @@ def render(page, c, by_slug, content, logo_html, opts, rep):
     parts.append('<section class="block" aria-labelledby="fit-h">\n<p class="lab">By size</p>\n<h2 id="fit-h">Is this a fit?</h2>\n<div class="cols">\n'
                  f'<div><h3>Small business</h3><p>{inline(fit["smb"].strip(), ctx)}</p></div>\n'
                  f'<div><h3>Mid-sized company</h3><p>{inline(fit["mid"].strip(), ctx)}</p></div>\n'
-                 f'<div><h3>Large organisation</h3><p>{inline(fit["large"].strip(), ctx)}</p></div>\n</div>\n</section>')
+                 f'<div><h3>Large organization</h3><p>{inline(fit["large"].strip(), ctx)}</p></div>\n</div>\n</section>')
 
     if show_packages and cost_at is None:
         parts.append(SHAPES)

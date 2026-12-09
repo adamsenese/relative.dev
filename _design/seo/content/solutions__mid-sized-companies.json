@@ -1,105 +1,105 @@
 {
-  "slug": "/solutions/mid-sized-companies/",
-  "title": "AI for Mid-Sized Companies: Team by Team | Relative",
-  "meta_description": "AI for mid-sized companies: start with one team on a typical package, then roll out department by department with training, guardrails and weekly reviews.",
-  "h1": "AI for mid-sized companies: start with one team, then roll out",
-  "eyebrow": "Mid-sized companies · 50 to 499",
-  "lede": "AI for mid-sized companies is a sequencing problem. You are too large for everyone to learn by watching the owner, and too lean for a programme office. What works with Claude (Anthropic's AI assistant) is one team first, on a typical package, then a planned rollout department by department.",
-  "sections": [
-    {
-      "h2": "What changes between 10 people and 200",
-      "body": "At ten people, one set of templates serves everyone. At 200, finance and client service need different documents, reviewers and limits; IT has a view; someone asks about policy. Seats bought for everyone go quiet unless each has a workflow attached. The technology is the same. What changes is ownership: who runs the workspace, who maintains each team's content, who chairs the review."
-    },
-    {
-      "h2": "Two ways to start: one team, or a planned rollout",
-      "body": "**One team on a typical package.** The honest answer on cost: it depends on the size of that team, the workflows chosen, the systems involved and how many departments follow. A first team typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built. Claude seats are billed separately by Anthropic. This suits one department of up to about 50.\n\n**A planned rollout.** Several departments, sequenced, with a seat plan and a policy, scoped and quoted after a call.\n\nMany companies do the first, then the second. Read [a Claude Team rollout](/solutions/claude-team-rollout/) for the seat order, [Claude implementation for mid-sized teams](/solutions/claude-implementation-services/) for who does what, and [rolling out to a 200-person team](/guides/roll-out-claude-200-person-team/) for the phases.\n\nWe are Claude-first, and will argue for it where teams draft and summarise all day. If parts of your company are committed to Microsoft 365 Copilot, Gemini for Google Workspace or ChatGPT Enterprise, we plan around that."
-    },
-    {
-      "h2": "The buying committee, and what each person needs",
-      "body": "- **The sponsor:** a first team, a date, and a way to know whether it worked.\n- **IT or your MSP:** which plan and how people sign in. See [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/).\n- **Finance or compliance:** a written data rule and named reviewers.\n- **Team leads:** the hours required. About two a week for builders."
-    },
-    {
-      "h2": "Workflows by function, and guardrails",
-      "body": "Function pages cover [operations](/teams/operations/), [finance](/teams/finance/), [HR](/teams/hr/), [sales](/teams/sales/), [customer support](/teams/customer-support/), [legal operations](/teams/legal-ops/) and [IT and knowledge](/teams/it-knowledge/). Cross-team workflows include [a team playbook](/solutions/team-playbook-knowledge-base/) and [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/). For policy, cut the [AI policy template](/guides/ai-policy-template/) to one page per team and teach it in [role-based training](/solutions/claude-training-for-teams/)."
-    },
-    {
-      "h2": "Custom web apps and internal tools, when a workflow is not enough",
-      "body": "Sometimes the answer is software: a portal or an approval tool. That is scoped [development work](/development/), and we will say when a workflow would do. Smaller firm? See [small business](/solutions/small-business/). Larger? [Enterprise teams](/solutions/enterprise/). Everything is on the [solutions index](/solutions/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "One-team start",
-      "before": "Seats for everyone, a workflow for no one.",
-      "after": "One department with three working workflows and an owner.",
-      "how": "A typical package, quoted up front."
-    },
-    {
-      "name": "Department-by-department rollout",
-      "before": "All departments launch together and stall together.",
-      "after": "Teams go live in sequence, each faster than the last.",
-      "how": "A scoped plan with a seat order."
-    },
-    {
-      "name": "Guardrails and an AI policy",
-      "before": "A paragraph in the handbook.",
-      "after": "One page per team: what may go in, who reviews.",
-      "how": "Written with IT and compliance."
-    },
-    {
-      "name": "Training and weekly reviews",
-      "before": "A company-wide webinar.",
-      "after": "An hour per role, then a standing review.",
-      "how": "We chair the first few, then hand over."
-    }
-  ],
-  "fit": {
-    "smb": "Under 50 people you need neither sequencing nor a committee. Use the small business page.",
-    "mid": "For you, if someone has authority to choose the first team. Not for you if leadership has not agreed staff may use AI on client work.",
-    "large": "At 500 or more, start with a formal pilot and an approvals pack; see the enterprise page."
+ "slug": "/solutions/mid-sized-companies/",
+ "title": "AI for Mid-Sized Companies: Team by Team | Relative",
+ "meta_description": "AI for mid-sized companies: start with one team on a typical package, then roll out department by department with training, guardrails and weekly reviews.",
+ "h1": "AI for mid-sized companies: start with one team, then roll out",
+ "eyebrow": "Mid-sized companies · 50 to 499",
+ "lede": "AI for mid-sized companies is a sequencing problem. You are too large for everyone to learn by watching the owner, and too lean for a program office. What works with Claude (Anthropic's AI assistant) is one team first, on a typical package, then a planned rollout department by department.",
+ "sections": [
+  {
+   "h2": "What changes between 10 people and 200",
+   "body": "At ten people, one set of templates serves everyone. At 200, finance and client service need different documents, reviewers and limits; IT has a view; someone asks about policy. Seats bought for everyone go quiet unless each has a workflow attached. The technology is the same. What changes is ownership: who runs the workspace, who maintains each team's content, who chairs the review."
   },
-  "steps": [
-    {
-      "name": "Free plan or first call",
-      "detail": "Use the form. Mention if several teams are involved."
-    },
-    {
-      "name": "First team",
-      "detail": "Six to ten weeks: audit, setup, workflows, training, reviews."
-    },
-    {
-      "name": "Plan the rollout",
-      "detail": "Seat order, policy and a quote for the remaining departments."
-    },
-    {
-      "name": "Hand over",
-      "detail": "Internal owners for the workspace, each Project and each review."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Should we start with one team or everyone?",
-      "a": "One team. It gives IT and compliance something concrete to assess, shows other departments a working example and contains early mistakes. Later teams move faster because the plan, sign-in and core rules exist."
-    },
-    {
-      "q": "Who should own the rollout?",
-      "a": "A sponsor in the business, usually the COO or head of operations, with IT owning access and each department owning its content. Rollouts owned by IT alone tend to be secure and unused."
-    },
-    {
-      "q": "How is a multi-team rollout priced?",
-      "a": "There is no list price. For a first team the quote turns on the size of that team, the workflows chosen, the systems involved and how many departments follow, and it is agreed up front with no surprise invoices. Ask for the free Time-Back Plan or a short call to get a number. Beyond that we send a written plan with teams, workflows, training and a fixed fee. You approve each phase separately."
-    },
-    {
-      "q": "What do IT and compliance need from us?",
-      "a": "A decision on the plan, the systems in scope and your data classification. We give them a clear account of what goes in, who reviews and where output is stored. We hold no certifications and say so."
-    },
-    {
-      "q": "How do we keep usage up after launch?",
-      "a": "Attach every seat to a workflow, keep a weekly review in each team and name an owner for each Project. When something goes unused, ask why in the review. Usage follows usefulness."
-    }
-  ],
-  "cta": {
-    "heading": "Get a free Time-Back Plan, or talk to us about a rollout",
-    "body": "Use the same short form. Rolling out to several teams? Say so and we will set up a call."
+  {
+   "h2": "Two ways to start: one team, or a planned rollout",
+   "body": "**One team on a typical package.** The honest answer on cost: it depends on the size of that team, the workflows chosen, the systems involved and how many departments follow. A first team typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built. Claude seats are billed separately by Anthropic. This suits one department of up to about 50.\n\n**A planned rollout.** Several departments, sequenced, with a seat plan and a policy, scoped and quoted after a call.\n\nMany companies do the first, then the second. Read [a Claude Team rollout](/solutions/claude-team-rollout/) for the seat order, [Claude implementation for mid-sized teams](/solutions/claude-implementation-services/) for who does what, and [rolling out to a 200-person team](/guides/roll-out-claude-200-person-team/) for the phases.\n\nWe are Claude-first, and will argue for it where teams draft and summarize all day. If parts of your company are committed to Microsoft 365 Copilot, Gemini for Google Workspace or ChatGPT Enterprise, we plan around that."
+  },
+  {
+   "h2": "The buying committee, and what each person needs",
+   "body": "- **The sponsor:** a first team, a date, and a way to know whether it worked.\n- **IT or your MSP:** which plan and how people sign in. See [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/).\n- **Finance or compliance:** a written data rule and named reviewers.\n- **Team leads:** the hours required. About two a week for builders."
+  },
+  {
+   "h2": "Workflows by function, and guardrails",
+   "body": "Function pages cover [operations](/teams/operations/), [finance](/teams/finance/), [HR](/teams/hr/), [sales](/teams/sales/), [customer support](/teams/customer-support/), [legal operations](/teams/legal-ops/) and [IT and knowledge](/teams/it-knowledge/). Cross-team workflows include [a team playbook](/solutions/team-playbook-knowledge-base/) and [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/). For policy, cut the [AI policy template](/guides/ai-policy-template/) to one page per team and teach it in [role-based training](/solutions/claude-training-for-teams/)."
+  },
+  {
+   "h2": "Custom web apps and internal tools, when a workflow is not enough",
+   "body": "Sometimes the answer is software: a portal or an approval tool. That is scoped [development work](/development/), and we will say when a workflow would do. Smaller firm? See [small business](/solutions/small-business/). Larger? [Enterprise teams](/solutions/enterprise/). Everything is on the [solutions index](/solutions/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "One-team start",
+   "before": "Seats for everyone, a workflow for no one.",
+   "after": "One department with three working workflows and an owner.",
+   "how": "A typical package, quoted up front."
+  },
+  {
+   "name": "Department-by-department rollout",
+   "before": "All departments launch together and stall together.",
+   "after": "Teams go live in sequence, each faster than the last.",
+   "how": "A scoped plan with a seat order."
+  },
+  {
+   "name": "Guardrails and an AI policy",
+   "before": "A paragraph in the handbook.",
+   "after": "One page per team: what may go in, who reviews.",
+   "how": "Written with IT and compliance."
+  },
+  {
+   "name": "Training and weekly reviews",
+   "before": "A company-wide webinar.",
+   "after": "An hour per role, then a standing review.",
+   "how": "We chair the first few, then hand over."
+  }
+ ],
+ "fit": {
+  "smb": "Under 50 people you need neither sequencing nor a committee. Use the small business page.",
+  "mid": "For you, if someone has authority to choose the first team. Not for you if leadership has not agreed staff may use AI on client work.",
+  "large": "At 500 or more, start with a formal pilot and an approvals pack; see the enterprise page."
+ },
+ "steps": [
+  {
+   "name": "Free plan or first call",
+   "detail": "Use the form. Mention if several teams are involved."
+  },
+  {
+   "name": "First team",
+   "detail": "Six to ten weeks: audit, setup, workflows, training, reviews."
+  },
+  {
+   "name": "Plan the rollout",
+   "detail": "Seat order, policy and a quote for the remaining departments."
+  },
+  {
+   "name": "Hand over",
+   "detail": "Internal owners for the workspace, each Project and each review."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Should we start with one team or everyone?",
+   "a": "One team. It gives IT and compliance something concrete to assess, shows other departments a working example and contains early mistakes. Later teams move faster because the plan, sign-in and core rules exist."
+  },
+  {
+   "q": "Who should own the rollout?",
+   "a": "A sponsor in the business, usually the COO or head of operations, with IT owning access and each department owning its content. Rollouts owned by IT alone tend to be secure and unused."
+  },
+  {
+   "q": "How is a multi-team rollout priced?",
+   "a": "There is no list price. For a first team the quote turns on the size of that team, the workflows chosen, the systems involved and how many departments follow, and it is agreed up front with no surprise invoices. Ask for the free Time-Back Plan or a short call to get a number. Beyond that we send a written plan with teams, workflows, training and a fixed fee. You approve each phase separately."
+  },
+  {
+   "q": "What do IT and compliance need from us?",
+   "a": "A decision on the plan, the systems in scope and your data classification. We give them a clear account of what goes in, who reviews and where output is stored. We hold no certifications and say so."
+  },
+  {
+   "q": "How do we keep usage up after launch?",
+   "a": "Attach every seat to a workflow, keep a weekly review in each team and name an owner for each Project. When something goes unused, ask why in the review. Usage follows usefulness."
+  }
+ ],
+ "cta": {
+  "heading": "Get a free Time-Back Plan, or talk to us about a rollout",
+  "body": "Use the same short form. Rolling out to several teams? Say so and we will set up a call."
+ }
 }

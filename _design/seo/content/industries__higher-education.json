@@ -1,91 +1,91 @@
 {
-  "slug": "/industries/higher-education/",
-  "title": "Claude for Higher Education Staff | Relative",
-  "meta_description": "Claude for higher education administration: inboxes answered from published policy, committee papers and procedures, piloted in one unit for one term.",
-  "h1": "Claude for higher education: where the hours come back",
-  "eyebrow": "Higher education · Overview",
-  "lede": "Claude (Anthropic's AI assistant) for higher education, as we approach it, means an assistant working for administrative staff: inboxes answered from published policy, committee papers, procedures and routine reports. Teaching and research are out of scope. This overview explains where a unit-level pilot fits and which of two guides to read.",
-  "sections": [
-    {
-      "h2": "Where the week goes in colleges and universities",
-      "body": "Universities are run by offices. Admissions and student services answer thousands of questions whose answers are already published. Deans' and department offices produce committee papers, minutes, annual reports and letters on a fixed calendar. New staff learn procedures by asking around.\n\nThe academic year sets the peaks: application deadlines, registration, the start and end of term, budget and promotion cycles. In a decentralised institution each unit copes on its own, while the institution-wide conversation about AI concerns the classroom."
-    },
-    {
-      "h2": "Student records, data classification and procurement",
-      "body": "The pilots described here are scoped so that individual student records are not needed. Inbox drafts answer only from public policy, and record-specific questions go to staff. Unit pilots work under your existing data classification policy, with restricted categories excluded.\n\nYour registrar, privacy office and counsel decide how records law applies. IT security and procurement decide the platform route. We supply documentation, claim no certifications and publish no price for institutional work."
-    },
-    {
-      "h2": "Guides for colleges and universities",
-      "body": "**[Admissions and student services inboxes](/industries/higher-education/admissions-and-student-services-inboxes/).** For directors of admissions, registrars and student services leads. A three-lane rule sorts messages into general, record-specific and sensitive. Only the first lane gets a draft, each citing its published page, and staff approve every reply. Read it before your next deadline season.\n\n**[An administrative staff pilot](/industries/higher-education/administrative-staff-pilot/).** For chiefs of staff and unit heads. A one-page charter, three workflows, one term, and a factual report to shared governance at the end. Read it if you want a result to show a committee instead of a proposal to debate."
-    },
-    {
-      "h2": "What working with a two-person studio looks like",
-      "body": "Institutions reasonably ask why they would use a small studio. The two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nWork is scoped and quoted for one unit and one term or peak period, with a stop rule. We are Claude-first for policy-grounded answers and long documents. Where the institution already holds an agreement for Gemini for Google Workspace, Microsoft 365 Copilot or ChatGPT, the pilot should normally use it: the agreement and the security review are the slow parts.\n\nRelated sectors: [local government](/industries/local-government/) and [nonprofits](/industries/nonprofits/). See the [AI pilot programme](/solutions/ai-pilot-program/) and the [industries index](/industries/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Inbox answers from published policy",
-      "before": "Staff retype answers the website already gives.",
-      "after": "Sourced drafts for general questions, approved by staff. Record-specific messages routed without a draft.",
-      "how": "The library is public pages only. A lane rule decides what may be drafted."
-    },
-    {
-      "name": "Committee papers and minutes",
-      "before": "Two days of formatting after every meeting.",
-      "after": "Draft minutes and actions the same day, for the chair.",
-      "how": "Notes and the agenda go in. The committee's own format comes out."
-    },
-    {
-      "name": "Procedure search for unit staff",
-      "before": "Procedures learned by asking around.",
-      "after": "An answer with its source and date, and a note where two documents disagree.",
-      "how": "The unit handbook and published procedures are loaded into a shared Project."
-    }
-  ],
-  "fit": {
-    "smb": "A small college or a single programme office: a lighter version of the same charter. Our small-business packages may apply, so ask.",
-    "mid": "A mid-sized institution or one school within it: a pilot in one office with a short approvals path. Not for you without a unit head as sponsor.",
-    "large": "Large and decentralised universities: one unit, existing data rules, the reviews your institution requires, scoped and quoted."
+ "slug": "/industries/higher-education/",
+ "title": "Claude for Higher Education Staff | Relative",
+ "meta_description": "Claude for higher education administration: inboxes answered from published policy, committee papers and procedures, piloted in one unit for one term.",
+ "h1": "Claude for higher education: where the hours come back",
+ "eyebrow": "Higher education · Overview",
+ "lede": "Claude (Anthropic's AI assistant) for higher education, as we approach it, means an assistant working for administrative staff: inboxes answered from published policy, committee papers, procedures and routine reports. Teaching and research are out of scope. This overview explains where a unit-level pilot fits and which of two guides to read.",
+ "sections": [
+  {
+   "h2": "Where the week goes in colleges and universities",
+   "body": "Universities are run by offices. Admissions and student services answer thousands of questions whose answers are already published. Deans' and department offices produce committee papers, minutes, annual reports and letters on a fixed calendar. New staff learn procedures by asking around.\n\nThe academic year sets the peaks: application deadlines, registration, the start and end of term, budget and promotion cycles. In a decentralized institution each unit copes on its own, while the institution-wide conversation about AI concerns the classroom."
   },
-  "steps": [
-    {
-      "name": "Scoping conversation",
-      "detail": "Tell us the unit and the question. We return a draft charter and a fixed quote."
-    },
-    {
-      "name": "Approvals",
-      "detail": "Documentation for IT security, the privacy office and procurement, at your institution's pace."
-    },
-    {
-      "name": "Pilot",
-      "detail": "One term or one peak period of real use, with staff reviewing every output."
-    },
-    {
-      "name": "Report",
-      "detail": "A short factual account for the sponsor and for governance."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How are colleges and universities using Claude day to day?",
-      "a": "On the administrative side: drafting replies to general inquiries from published policy, preparing committee minutes and papers from notes, answering staff questions about procedures with sources, and drafting routine reports from aggregate exports. Staff approve everything. We do not work on teaching, assessment or research uses."
-    },
-    {
-      "q": "What should an institution never hand to AI?",
-      "a": "Admissions and aid decisions, appeals, anything about an individual's academic or employment record, and messages from someone in distress. Academic judgement belongs to faculty and its governance. Restricted data under your classification policy stays out unless your own offices have approved a route."
-    },
-    {
-      "q": "What does it cost for a small institution, and how are larger ones priced?",
-      "a": "Institutional work is scoped, not priced from a list. The quote reflects the unit, the number of staff, the workflows and the reviews required, and it is fixed for the pilot. Very small schools may fit our published small business packages, which are described elsewhere on the site."
-    },
-    {
-      "q": "Does it work with our student system and CRM?",
-      "a": "It sits beside your student system, CRM and document stores, which remain the systems of record. Inputs are public pages, notes and standard aggregate exports. If the institution already has an agreement with an AI vendor, we would normally build the pilot on that platform."
-    }
-  ],
-  "cta": {
-    "heading": "Talk to us about a pilot team",
-    "body": "Use the short form to name the unit and the question the pilot should answer. We reply with questions, then a draft charter."
+  {
+   "h2": "Student records, data classification and procurement",
+   "body": "The pilots described here are scoped so that individual student records are not needed. Inbox drafts answer only from public policy, and record-specific questions go to staff. Unit pilots work under your existing data classification policy, with restricted categories excluded.\n\nYour registrar, privacy office and counsel decide how records law applies. IT security and procurement decide the platform route. We supply documentation, claim no certifications and publish no price for institutional work."
+  },
+  {
+   "h2": "Guides for colleges and universities",
+   "body": "**[Admissions and student services inboxes](/industries/higher-education/admissions-and-student-services-inboxes/).** For directors of admissions, registrars and student services leads. A three-lane rule sorts messages into general, record-specific and sensitive. Only the first lane gets a draft, each citing its published page, and staff approve every reply. Read it before your next deadline season.\n\n**[An administrative staff pilot](/industries/higher-education/administrative-staff-pilot/).** For chiefs of staff and unit heads. A one-page charter, three workflows, one term, and a factual report to shared governance at the end. Read it if you want a result to show a committee instead of a proposal to debate."
+  },
+  {
+   "h2": "What working with a two-person studio looks like",
+   "body": "Institutions reasonably ask why they would use a small studio. The two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nWork is scoped and quoted for one unit and one term or peak period, with a stop rule. We are Claude-first for policy-grounded answers and long documents. Where the institution already holds an agreement for Gemini for Google Workspace, Microsoft 365 Copilot or ChatGPT, the pilot should normally use it: the agreement and the security review are the slow parts.\n\nRelated sectors: [local government](/industries/local-government/) and [nonprofits](/industries/nonprofits/). See the [AI pilot program](/solutions/ai-pilot-program/) and the [industries index](/industries/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Inbox answers from published policy",
+   "before": "Staff retype answers the website already gives.",
+   "after": "Sourced drafts for general questions, approved by staff. Record-specific messages routed without a draft.",
+   "how": "The library is public pages only. A lane rule decides what may be drafted."
+  },
+  {
+   "name": "Committee papers and minutes",
+   "before": "Two days of formatting after every meeting.",
+   "after": "Draft minutes and actions the same day, for the chair.",
+   "how": "Notes and the agenda go in. The committee's own format comes out."
+  },
+  {
+   "name": "Procedure search for unit staff",
+   "before": "Procedures learned by asking around.",
+   "after": "An answer with its source and date, and a note where two documents disagree.",
+   "how": "The unit handbook and published procedures are loaded into a shared Project."
+  }
+ ],
+ "fit": {
+  "smb": "A small college or a single program office: a lighter version of the same charter. Our small-business packages may apply, so ask.",
+  "mid": "A mid-sized institution or one school within it: a pilot in one office with a short approvals path. Not for you without a unit head as sponsor.",
+  "large": "Large and decentralized universities: one unit, existing data rules, the reviews your institution requires, scoped and quoted."
+ },
+ "steps": [
+  {
+   "name": "Scoping conversation",
+   "detail": "Tell us the unit and the question. We return a draft charter and a fixed quote."
+  },
+  {
+   "name": "Approvals",
+   "detail": "Documentation for IT security, the privacy office and procurement, at your institution's pace."
+  },
+  {
+   "name": "Pilot",
+   "detail": "One term or one peak period of real use, with staff reviewing every output."
+  },
+  {
+   "name": "Report",
+   "detail": "A short factual account for the sponsor and for governance."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How are colleges and universities using Claude day to day?",
+   "a": "On the administrative side: drafting replies to general inquiries from published policy, preparing committee minutes and papers from notes, answering staff questions about procedures with sources, and drafting routine reports from aggregate exports. Staff approve everything. We do not work on teaching, assessment or research uses."
+  },
+  {
+   "q": "What should an institution never hand to AI?",
+   "a": "Admissions and aid decisions, appeals, anything about an individual's academic or employment record, and messages from someone in distress. Academic judgment belongs to faculty and its governance. Restricted data under your classification policy stays out unless your own offices have approved a route."
+  },
+  {
+   "q": "What does it cost for a small institution, and how are larger ones priced?",
+   "a": "Institutional work is scoped, not priced from a list. The quote reflects the unit, the number of staff, the workflows and the reviews required, and it is fixed for the pilot. Very small schools may fit our published small business packages, which are described elsewhere on the site."
+  },
+  {
+   "q": "Does it work with our student system and CRM?",
+   "a": "It sits beside your student system, CRM and document stores, which remain the systems of record. Inputs are public pages, notes and standard aggregate exports. If the institution already has an agreement with an AI vendor, we would normally build the pilot on that platform."
+  }
+ ],
+ "cta": {
+  "heading": "Talk to us about a pilot team",
+  "body": "Use the short form to name the unit and the question the pilot should answer. We reply with questions, then a draft charter."
+ }
 }

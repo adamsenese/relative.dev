@@ -1,110 +1,110 @@
 {
-  "slug": "/industries/real-estate/listing-and-lead-follow-up/",
-  "title": "AI for Real Estate Agents: Listings and Follow-Up",
-  "meta_description": "AI for real estate agents: listing descriptions, lead replies, showing feedback and past-client check-ins drafted in your voice for you to approve.",
-  "h1": "AI for real estate agents who would rather be showing homes",
-  "eyebrow": "Real estate · Agents and teams",
-  "lede": "AI for real estate agents earns its place on the writing that follows every listing and every lead: the description, the captions, the showing follow-ups, the Friday seller update. This page is for solo agents and small teams. It is organised around an agent's week, with Claude (Anthropic's AI assistant) drafting and you approving, and it is careful about fair housing in both listing copy and follow-up.",
-  "sections": [
-    {
-      "h2": "Where the hours go between showings",
-      "body": "An agent's week has two kinds of time: time with people, and time at a screen making sure nobody feels forgotten.\n\nA new listing needs a description, three social captions and an email to the sphere. A Sunday open house produces a sign-in sheet and fifteen follow-ups owed by Monday. Sellers want a weekly update. Portal leads expect a reply in minutes. Past clients should hear from you each anniversary. In spring all of it doubles, and gets written at eleven at night or not at all."
-    },
-    {
-      "h2": "A fair housing wording checklist for listing copy",
-      "body": "Use this on every description, whoever or whatever drafted it. It is a working aid, not legal advice. Your broker and local rules have the final say.\n\n1. **Describe the property, not the buyer.** \"Three bedrooms and a fenced yard\", not who would be perfect for it.\n2. **No reference to protected characteristics**, directly or by hint: family status, religion, national origin, disability, age and the others your law lists.\n3. **Be careful with neighbourhood words.** \"Safe\", \"exclusive\" and \"desirable\" say something about people. Name facts: distance to the station, the park, the high street.\n4. **State accessibility features plainly** as features: step-free entry, wide doorways.\n5. **Check photos and captions** against the same rules.\n6. **Same information, same speed, for every lead.**"
-    },
-    {
-      "h2": "What stays with your people",
-      "body": "Pricing advice, negotiation, anything about contract terms, and every conversation where a client is anxious. Facts about the property are yours to verify: square footage, year built, what conveys. Claude drafts from what you tell it and can be confidently wrong. You read every word before it goes out under your licence."
-    },
-    {
-      "h2": "Fair housing, brokerage rules and client data",
-      "body": "Follow-up cadences are built to treat every lead alike: the same sequence, timing and information for the same type of inquiry. Never ask an AI to guess who a lead is or what they can afford.\n\nYour brokerage may have its own policy on AI tools, advertising review and where client data may go. Check before you start, and check your MLS rules on descriptions. Client details are used on a business plan where data is not used for model training by default. Keep identity and financial documents out."
-    },
-    {
-      "h2": "What it costs, and whether it fits",
-      "body": "There is no price list. For a team or brokerage, the quote depends on the number of agents and coordinators, transaction volume, the workflows chosen and your CRM. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign.\n\nFor a solo agent that is a real decision, and the FAQ below is blunt about it. We start with Claude and will suggest a different model if your CRM already includes one that does the job. Brokerages with coordinators should read about [transaction coordination](/industries/real-estate/brokerage-transaction-coordination/). See also [CRM follow-ups](/teams/sales/crm-follow-ups/), the [real estate overview](/industries/real-estate/) and the [mid-sized company route](/solutions/mid-sized-companies/)."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Listing descriptions checked against a fair housing wording list",
-      "before": "The description is written late, borrows phrases from the last one and is never checked against anything.",
-      "after": "A draft in your voice from your walkthrough notes, with any phrase that fails the checklist flagged.",
-      "how": "Your notes and past descriptions go into a Project with the checklist. You verify every fact and your broker's rules apply."
-    },
-    {
-      "name": "Lead replies and showing follow-ups",
-      "before": "Replies depend on where you are when the lead arrives. Open house follow-ups slip to Wednesday.",
-      "after": "A reply for each inquiry type is ready to personalise, and Sunday's follow-ups are drafted by Sunday night.",
-      "how": "One sequence per inquiry type, identical for every lead. You add the personal line and send."
-    },
-    {
-      "name": "Weekly seller update emails",
-      "before": "Updates are skipped in quiet weeks, which is when sellers worry most.",
-      "after": "Every Friday: showings, feedback themes, online views, what happens next, in four short paragraphs.",
-      "how": "You paste the week's showing feedback and numbers. Claude drafts and you add your judgement."
-    },
-    {
-      "name": "Past-client check-ins on a calendar",
-      "before": "Good intentions, a holiday card and silence.",
-      "after": "A dated list of anniversaries and check-ins, each with a short draft that sounds like you.",
-      "how": "Built from a CRM export of closing dates. You decide who gets a note and who gets a call."
-    }
-  ],
-  "worked_example": {
-    "title": "Example: a new listing, written up in one sitting",
-    "body": "As an example, follow a two-agent team with a new listing on a Thursday.\n\n**The input.** After the walkthrough, the agent dictates notes: three bedrooms, two baths, kitchen redone recently, south-facing garden, garage, ten minutes on foot to the station.\n\n**The description.** Claude drafts 180 words. The checklist flags one phrase, \"ideal for a young family\", and proposes \"three bedrooms on one level and an enclosed garden\". She accepts it and corrects the garage from double to single.\n\n**The caption.** A shorter version for social, plus an alternative that leads with the kitchen.\n\n**The follow-ups.** For Sunday's open house, three drafts are prepared in advance: visitors who asked for details, visitors working with another agent, and neighbours. Each gets the same property information.\n\n**The seller update.** A template is set for Friday.\n\n**The check.** She reads everything aloud once, sends the description to her broker's advertising review and schedules the captions. Nothing has gone out unread.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/industries/real-estate/listing-and-lead-follow-up/",
+ "title": "AI for Real Estate Agents: Listings and Follow-Up",
+ "meta_description": "AI for real estate agents: listing descriptions, lead replies, showing feedback and past-client check-ins drafted in your voice for you to approve.",
+ "h1": "AI for real estate agents who would rather be showing homes",
+ "eyebrow": "Real estate · Agents and teams",
+ "lede": "AI for real estate agents earns its place on the writing that follows every listing and every lead: the description, the captions, the showing follow-ups, the Friday seller update. This page is for solo agents and small teams. It is organized around an agent's week, with Claude (Anthropic's AI assistant) drafting and you approving, and it is careful about fair housing in both listing copy and follow-up.",
+ "sections": [
+  {
+   "h2": "Where the hours go between showings",
+   "body": "An agent's week has two kinds of time: time with people, and time at a screen making sure nobody feels forgotten.\n\nA new listing needs a description, three social captions and an email to the sphere. A Sunday open house produces a sign-in sheet and fifteen follow-ups owed by Monday. Sellers want a weekly update. Portal leads expect a reply in minutes. Past clients should hear from you each anniversary. In spring all of it doubles, and gets written at eleven at night or not at all."
   },
-  "fit": {
-    "smb": "A fit for a team of three to fifteen with shared listings and leads. For a solo agent, the free plan may be all you need. Not for you if you want messages sent without reading them.",
-    "mid": "Brokerages with a marketing or coordination team should set shared standards first: templates, the wording checklist, one review rule. Start one team on a package.",
-    "large": "Large brokerages and franchise groups need legal, compliance and brand involved before agents get tools. That is a scoped engagement starting with one pilot office."
+  {
+   "h2": "A fair housing wording checklist for listing copy",
+   "body": "Use this on every description, whoever or whatever drafted it. It is a working aid, not legal advice. Your broker and local rules have the final say.\n\n1. **Describe the property, not the buyer.** \"Three bedrooms and a fenced yard\", not who would be perfect for it.\n2. **No reference to protected characteristics**, directly or by hint: family status, religion, national origin, disability, age and the others your law lists.\n3. **Be careful with neighborhood words.** \"Safe\", \"exclusive\" and \"desirable\" say something about people. Name facts: distance to the station, the park, the high street.\n4. **State accessibility features plainly** as features: step-free entry, wide doorways.\n5. **Check photos and captions** against the same rules.\n6. **Same information, same speed, for every lead.**"
   },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We go through one listing and one week of leads with you. You supply ten things you have written and like."
-    },
-    {
-      "name": "Week 2: Set up",
-      "detail": "Accounts, a Project with your voice, the checklist and your brokerage's rules."
-    },
-    {
-      "name": "Weeks 3 to 4: Build",
-      "detail": "Listing copy and lead replies first, then seller updates on a live listing."
-    },
-    {
-      "name": "Weeks 5 to 6: Train and review",
-      "detail": "Weekly sessions on real drafts. Past-client check-ins are added last."
-    }
-  ],
-  "faq": [
-    {
-      "q": "How do I keep listing copy compliant with fair housing rules?",
-      "a": "Run every description through a wording checklist like the one on this page, and have your broker review where required. The checklist goes into the setup so drafts are flagged before you see them. That reduces mistakes. It does not replace your own reading or your broker's advertising policy."
-    },
-    {
-      "q": "Will my emails sound like every other agent's?",
-      "a": "Only if you give it nothing of yours. We load descriptions, emails and updates you have written, plus a note on phrases you would never use. Drafts then start in your register. The personal line about the kitchen they loved is still yours to add."
-    },
-    {
-      "q": "Does it work with my CRM?",
-      "a": "It works with what your CRM can export and accept: a list of leads, closing dates, notes. Many CRMs also have their own built-in AI features, and where those do the job we will tell you to use them. Drafts go back in by copy and paste or as your systems allow."
-    },
-    {
-      "q": "What should I never hand to an AI?",
-      "a": "Pricing opinions presented as fact, contract advice, and any decision about which leads deserve attention. Do not enter identity documents, bank details or pre-approval letters. Do not ask it to describe the ideal buyer. Each is licensed judgement, sensitive data or a fair housing problem."
-    },
-    {
-      "q": "Is the Foundations package overkill for a solo agent?",
-      "a": "Often, yes. A solo agent with modest volume can get most of the benefit from a single Claude subscription, a well-built Project and an afternoon of setup. The free plan will show you the three things to do first. Foundations makes sense for teams, or solo agents with assistants and heavy volume."
-    }
-  ],
-  "cta": {
-    "heading": "Get your week back, starting with one listing",
-    "body": "Tell us how you work and we will send a free Time-Back Plan within 2 business days: a homepage concept and 10 ideas, the top 3 doable next week."
+  {
+   "h2": "What stays with your people",
+   "body": "Pricing advice, negotiation, anything about contract terms, and every conversation where a client is anxious. Facts about the property are yours to verify: square footage, year built, what conveys. Claude drafts from what you tell it and can be confidently wrong. You read every word before it goes out under your license."
+  },
+  {
+   "h2": "Fair housing, brokerage rules and client data",
+   "body": "Follow-up cadences are built to treat every lead alike: the same sequence, timing and information for the same type of inquiry. Never ask an AI to guess who a lead is or what they can afford.\n\nYour brokerage may have its own policy on AI tools, advertising review and where client data may go. Check before you start, and check your MLS rules on descriptions. Client details are used on a business plan where data is not used for model training by default. Keep identity and financial documents out."
+  },
+  {
+   "h2": "What it costs, and whether it fits",
+   "body": "There is no price list. For a team or brokerage, the quote depends on the number of agents and coordinators, transaction volume, the workflows chosen and your CRM. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign.\n\nFor a solo agent that is a real decision, and the FAQ below is blunt about it. We start with Claude and will suggest a different model if your CRM already includes one that does the job. Brokerages with coordinators should read about [transaction coordination](/industries/real-estate/brokerage-transaction-coordination/). See also [CRM follow-ups](/teams/sales/crm-follow-ups/), the [real estate overview](/industries/real-estate/) and the [mid-sized company route](/solutions/mid-sized-companies/)."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Listing descriptions checked against a fair housing wording list",
+   "before": "The description is written late, borrows phrases from the last one and is never checked against anything.",
+   "after": "A draft in your voice from your walkthrough notes, with any phrase that fails the checklist flagged.",
+   "how": "Your notes and past descriptions go into a Project with the checklist. You verify every fact and your broker's rules apply."
+  },
+  {
+   "name": "Lead replies and showing follow-ups",
+   "before": "Replies depend on where you are when the lead arrives. Open house follow-ups slip to Wednesday.",
+   "after": "A reply for each inquiry type is ready to personalize, and Sunday's follow-ups are drafted by Sunday night.",
+   "how": "One sequence per inquiry type, identical for every lead. You add the personal line and send."
+  },
+  {
+   "name": "Weekly seller update emails",
+   "before": "Updates are skipped in quiet weeks, which is when sellers worry most.",
+   "after": "Every Friday: showings, feedback themes, online views, what happens next, in four short paragraphs.",
+   "how": "You paste the week's showing feedback and numbers. Claude drafts and you add your judgment."
+  },
+  {
+   "name": "Past-client check-ins on a calendar",
+   "before": "Good intentions, a holiday card and silence.",
+   "after": "A dated list of anniversaries and check-ins, each with a short draft that sounds like you.",
+   "how": "Built from a CRM export of closing dates. You decide who gets a note and who gets a call."
+  }
+ ],
+ "worked_example": {
+  "title": "Example: a new listing, written up in one sitting",
+  "body": "As an example, follow a two-agent team with a new listing on a Thursday.\n\n**The input.** After the walkthrough, the agent dictates notes: three bedrooms, two baths, kitchen redone recently, south-facing garden, garage, ten minutes on foot to the station.\n\n**The description.** Claude drafts 180 words. The checklist flags one phrase, \"ideal for a young family\", and proposes \"three bedrooms on one level and an enclosed garden\". She accepts it and corrects the garage from double to single.\n\n**The caption.** A shorter version for social, plus an alternative that leads with the kitchen.\n\n**The follow-ups.** For Sunday's open house, three drafts are prepared in advance: visitors who asked for details, visitors working with another agent, and neighbors. Each gets the same property information.\n\n**The seller update.** A template is set for Friday.\n\n**The check.** She reads everything aloud once, sends the description to her broker's advertising review and schedules the captions. Nothing has gone out unread.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "A fit for a team of three to fifteen with shared listings and leads. For a solo agent, the free plan may be all you need. Not for you if you want messages sent without reading them.",
+  "mid": "Brokerages with a marketing or coordination team should set shared standards first: templates, the wording checklist, one review rule. Start one team on a package.",
+  "large": "Large brokerages and franchise groups need legal, compliance and brand involved before agents get tools. That is a scoped engagement starting with one pilot office."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We go through one listing and one week of leads with you. You supply ten things you have written and like."
+  },
+  {
+   "name": "Week 2: Set up",
+   "detail": "Accounts, a Project with your voice, the checklist and your brokerage's rules."
+  },
+  {
+   "name": "Weeks 3 to 4: Build",
+   "detail": "Listing copy and lead replies first, then seller updates on a live listing."
+  },
+  {
+   "name": "Weeks 5 to 6: Train and review",
+   "detail": "Weekly sessions on real drafts. Past-client check-ins are added last."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I keep listing copy compliant with fair housing rules?",
+   "a": "Run every description through a wording checklist like the one on this page, and have your broker review where required. The checklist goes into the setup so drafts are flagged before you see them. That reduces mistakes. It does not replace your own reading or your broker's advertising policy."
+  },
+  {
+   "q": "Will my emails sound like every other agent's?",
+   "a": "Only if you give it nothing of yours. We load descriptions, emails and updates you have written, plus a note on phrases you would never use. Drafts then start in your register. The personal line about the kitchen they loved is still yours to add."
+  },
+  {
+   "q": "Does it work with my CRM?",
+   "a": "It works with what your CRM can export and accept: a list of leads, closing dates, notes. Many CRMs also have their own built-in AI features, and where those do the job we will tell you to use them. Drafts go back in by copy and paste or as your systems allow."
+  },
+  {
+   "q": "What should I never hand to an AI?",
+   "a": "Pricing opinions presented as fact, contract advice, and any decision about which leads deserve attention. Do not enter identity documents, bank details or pre-approval letters. Do not ask it to describe the ideal buyer. Each is licensed judgment, sensitive data or a fair housing problem."
+  },
+  {
+   "q": "Is the Foundations package overkill for a solo agent?",
+   "a": "Often, yes. A solo agent with modest volume can get most of the benefit from a single Claude subscription, a well-built Project and an afternoon of setup. The free plan will show you the three things to do first. Foundations makes sense for teams, or solo agents with assistants and heavy volume."
+  }
+ ],
+ "cta": {
+  "heading": "Get your week back, starting with one listing",
+  "body": "Tell us how you work and we will send a free Time-Back Plan within 2 business days: a homepage concept and 10 ideas, the top 3 doable next week."
+ }
 }

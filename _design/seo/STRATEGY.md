@@ -497,3 +497,10 @@ How to talk about cost:
 - **"Fixed price"** claims become "a clear quote agreed up front". "One-time" is fine when describing the shape (not a retainer), but don't promise a price.
 - **Third-party prices** (e.g. Anthropic seat costs) stay out as well. Say they're billed by the vendor on its current terms.
 - **The cost guide** (`/guides/ai-consultant-cost/`) explains pricing models and the factors that drive cost, without quoting Relative's prices or market rates as fact.
+
+## Language: American English (founders' rule)
+Relative is an American company. Write in **US English**:
+- Spelling: organization, prioritize, summarize, analyze, program, center, catalog, license (noun and verb), judgment, color, behavior, toward, inquiry.
+- Vocabulary: two weeks, not fortnight; vacation, not holiday; check a box, not tick; ZIP code; schedule, not rota.
+- Dates: "December 9, 2026".
+- Keep "adviser" in "registered investment adviser", the US legal term.

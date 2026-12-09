@@ -1,94 +1,94 @@
 {
-  "slug": "/solutions/claude-consultant/",
-  "title": "Claude Consultant for Business Teams | Relative",
-  "meta_description": "Sample page for template testing: what a Claude consultant does in weeks 1 to 6, how it is quoted, and when not to hire one.",
-  "h1": "A Claude consultant for teams that want their week back",
-  "eyebrow": "Claude consulting · Sample page",
-  "lede": "This sample page exercises every block of the template: long sections with lists and links, before and after workflows, a worked example, the fit section, packages, steps and questions.",
-  "sections": [
-    {
-      "h2": "What a Claude consultant does, and what it does not",
-      "body": "A consultant does four things, in order: audits a real week, sets up accounts and Projects, builds a small number of workflows, and comes back weekly to fix what did not stick. The full list of services is on the [solutions index](/solutions/).\n\nWhat a consultant does not do: replace your judgement, run your client relationships, or give legal, tax or medical advice. Claude drafts. Your people decide.\n\n### What you supply\n\n- One person who can say yes or no within a day.\n- Ten real examples of each document you want drafted.\n- An hour a week from the people who will run the workflows.\n\n### When not to hire one\n\nIf nobody on the team loses more than an hour a week to admin, keep your money. A link to a page that does not exist yet, such as the [workflow audit](/solutions/ai-workflow-audit/), is rendered as plain text until that page is built."
-    },
-    {
-      "h2": "Guardrails",
-      "body": "Every workflow keeps a person reviewing before anything goes out. We set up business plans where your data is not used for model training, and we keep sensitive records where they already live.\n\n1. Decide what Claude may draft.\n2. Decide who reviews it.\n3. Write both down in one page the whole team can find."
-    }
-  ],
-  "workflows": [
-    {
-      "name": "Workflow audit",
-      "before": "Nobody knows which tasks eat the week, so the loudest complaint wins.",
-      "after": "One week of real tasks, mapped and ranked by hours returned.",
-      "how": "Short interviews and a shared log, summarised with Claude and checked with each person."
-    },
-    {
-      "name": "Claude setup",
-      "before": "One shared login and prompts saved in someone's notes.",
-      "after": "Accounts for everyone, Projects loaded with the firm's own documents and templates.",
-      "how": "Claude for Teams, one Project per job, written instructions and a review rule in each."
-    },
-    {
-      "name": "First three workflows",
-      "before": "Each person has a private way of doing the same task.",
-      "after": "Three reviewed workflows the whole team runs the same way.",
-      "how": "Built side by side with the people who will run them, then documented."
-    },
-    {
-      "name": "Weekly reviews",
-      "before": "New habits fade by week three.",
-      "after": "A standing half hour that fixes what did not stick.",
-      "how": "We look at real outputs from the week and adjust the instructions."
-    }
-  ],
-  "worked_example": {
-    "title": "A 12-person firm, six weeks",
-    "body": "A 12-person firm starts with one shared login. In week one we log where forty hours go. In weeks two to four we set up accounts and three workflows: intake replies, engagement letters and the Monday report.\n\n- Week 1: the audit finds eleven hours a week in the inbox.\n- Week 3: drafts arrive sorted, with replies in the firm's voice.\n- Week 6: the team runs all three without us in the room.",
-    "note": "Illustrative example, not a client result."
+ "slug": "/solutions/claude-consultant/",
+ "title": "Claude Consultant for Business Teams | Relative",
+ "meta_description": "Sample page for template testing: what a Claude consultant does in weeks 1 to 6, how it is quoted, and when not to hire one.",
+ "h1": "A Claude consultant for teams that want their week back",
+ "eyebrow": "Claude consulting · Sample page",
+ "lede": "This sample page exercises every block of the template: long sections with lists and links, before and after workflows, a worked example, the fit section, packages, steps and questions.",
+ "sections": [
+  {
+   "h2": "What a Claude consultant does, and what it does not",
+   "body": "A consultant does four things, in order: audits a real week, sets up accounts and Projects, builds a small number of workflows, and comes back weekly to fix what did not stick. The full list of services is on the [solutions index](/solutions/).\n\nWhat a consultant does not do: replace your judgment, run your client relationships, or give legal, tax or medical advice. Claude drafts. Your people decide.\n\n### What you supply\n\n- One person who can say yes or no within a day.\n- Ten real examples of each document you want drafted.\n- An hour a week from the people who will run the workflows.\n\n### When not to hire one\n\nIf nobody on the team loses more than an hour a week to admin, keep your money. A link to a page that does not exist yet, such as the [workflow audit](/solutions/ai-workflow-audit/), is rendered as plain text until that page is built."
   },
-  "fit": {
-    "smb": "Yes. Foundations covers the audit, setup, first workflows and training in about six weeks.",
-    "mid": "Yes, for one team at a time. Start with a package, then talk to us about the next team.",
-    "large": "Usually as a scoped pilot. See the [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/)."
-  },
-  "steps": [
-    {
-      "name": "Week 1: Listen",
-      "detail": "We shadow how your week really goes and find the hours worth winning back."
-    },
-    {
-      "name": "Weeks 2 to 4: Build",
-      "detail": "We set Claude up for your team and build the workflows with you."
-    },
-    {
-      "name": "Weeks 5 and 6: Review",
-      "detail": "Weekly sessions on real work until it is second nature."
-    },
-    {
-      "name": "After: Playbook",
-      "detail": "Everything is documented and yours. No lock-in."
-    }
-  ],
-  "faq": [
-    {
-      "q": "What does a Claude consultant actually do in the first two weeks?",
-      "a": "Week one is the audit: a log of where the hours go and a ranked list of what to hand over. Week two is setup: accounts, Projects and your own documents."
-    },
-    {
-      "q": "Do we need Claude accounts before we talk to you?",
-      "a": "No. We recommend the right plan during the audit."
-    },
-    {
-      "q": "What does it cost, and is it a one-time fee?",
-      "a": "It depends on team size, the number of workflows and the systems involved. You get a clear quote agreed before work starts. Claude itself is billed by Anthropic on its current terms."
-    },
-    {
-      "q": "Will you work with our IT person?",
-      "a": "Yes. We would rather they were in the room from the first week."
-    }
-  ],
-  "cta": {
-    "heading": "See what a week back looks like",
-    "body": "Tell us a little about your week and we will send a free Time-Back Plan, made just for you."
+  {
+   "h2": "Guardrails",
+   "body": "Every workflow keeps a person reviewing before anything goes out. We set up business plans where your data is not used for model training, and we keep sensitive records where they already live.\n\n1. Decide what Claude may draft.\n2. Decide who reviews it.\n3. Write both down in one page the whole team can find."
   }
+ ],
+ "workflows": [
+  {
+   "name": "Workflow audit",
+   "before": "Nobody knows which tasks eat the week, so the loudest complaint wins.",
+   "after": "One week of real tasks, mapped and ranked by hours returned.",
+   "how": "Short interviews and a shared log, summarized with Claude and checked with each person."
+  },
+  {
+   "name": "Claude setup",
+   "before": "One shared login and prompts saved in someone's notes.",
+   "after": "Accounts for everyone, Projects loaded with the firm's own documents and templates.",
+   "how": "Claude for Teams, one Project per job, written instructions and a review rule in each."
+  },
+  {
+   "name": "First three workflows",
+   "before": "Each person has a private way of doing the same task.",
+   "after": "Three reviewed workflows the whole team runs the same way.",
+   "how": "Built side by side with the people who will run them, then documented."
+  },
+  {
+   "name": "Weekly reviews",
+   "before": "New habits fade by week three.",
+   "after": "A standing half hour that fixes what did not stick.",
+   "how": "We look at real outputs from the week and adjust the instructions."
+  }
+ ],
+ "worked_example": {
+  "title": "A 12-person firm, six weeks",
+  "body": "A 12-person firm starts with one shared login. In week one we log where forty hours go. In weeks two to four we set up accounts and three workflows: intake replies, engagement letters and the Monday report.\n\n- Week 1: the audit finds eleven hours a week in the inbox.\n- Week 3: drafts arrive sorted, with replies in the firm's voice.\n- Week 6: the team runs all three without us in the room.",
+  "note": "Illustrative example, not a client result."
+ },
+ "fit": {
+  "smb": "Yes. Foundations covers the audit, setup, first workflows and training in about six weeks.",
+  "mid": "Yes, for one team at a time. Start with a package, then talk to us about the next team.",
+  "large": "Usually as a scoped pilot. See the [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/)."
+ },
+ "steps": [
+  {
+   "name": "Week 1: Listen",
+   "detail": "We shadow how your week really goes and find the hours worth winning back."
+  },
+  {
+   "name": "Weeks 2 to 4: Build",
+   "detail": "We set Claude up for your team and build the workflows with you."
+  },
+  {
+   "name": "Weeks 5 and 6: Review",
+   "detail": "Weekly sessions on real work until it is second nature."
+  },
+  {
+   "name": "After: Playbook",
+   "detail": "Everything is documented and yours. No lock-in."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does a Claude consultant actually do in the first two weeks?",
+   "a": "Week one is the audit: a log of where the hours go and a ranked list of what to hand over. Week two is setup: accounts, Projects and your own documents."
+  },
+  {
+   "q": "Do we need Claude accounts before we talk to you?",
+   "a": "No. We recommend the right plan during the audit."
+  },
+  {
+   "q": "What does it cost, and is it a one-time fee?",
+   "a": "It depends on team size, the number of workflows and the systems involved. You get a clear quote agreed before work starts. Claude itself is billed by Anthropic on its current terms."
+  },
+  {
+   "q": "Will you work with our IT person?",
+   "a": "Yes. We would rather they were in the room from the first week."
+  }
+ ],
+ "cta": {
+  "heading": "See what a week back looks like",
+  "body": "Tell us a little about your week and we will send a free Time-Back Plan, made just for you."
+ }
 }
