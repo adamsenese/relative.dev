@@ -1,0 +1,97 @@
+{
+  "slug": "/industries/veterinary-clinics/",
+  "title": "AI for Veterinary Clinics | Relative",
+  "meta_description": "AI for veterinary clinics: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "h1": "AI for veterinary clinics: where the hours come back",
+  "eyebrow": "Veterinary clinics · Independent practices",
+  "lede": "AI for veterinary clinics should take writing off the team without touching medicine. We set up Claude (Anthropic's AI assistant) to draft reminders, check-ins, discharge sheets and estimate explanations from your own protocols and the doctor's notes. Staff send them, veterinarians approve anything clinical, and no client gets medical advice from software.",
+  "sections": [
+    {
+      "h2": "Where the week goes in veterinary clinics",
+      "body": "Stand at the front desk for an hour. The phone rings while a client checks out, a refill request waits, and a new-puppy family needs forms. Nobody has sent yesterday's post-surgery check-ins. In the back, a technician types discharge instructions from a doctor's shorthand while the client waits, and a doctor finishes records after closing.\n\nStaffing is the root of it. When a clinic is short at the desk or among technicians, written work gets done last and under pressure. The calendar adds load: spring and summer bring parasite season and new pets,.\n\nBeyond client messages and discharge sheets, the same approach suits internal work: a searchable protocol manual for new hires and referral letters drafted for the doctor to edit."
+    },
+    {
+      "h2": "Client and patient records: what stays in your practice software",
+      "body": "Your practice management system remains the medical record. Workflows use small exports, such as a due list or yesterday's procedures, and the notes for a single visit. We use business-grade plans where data is not used for model training.\n\nThe firm line is clinical advice. Only a veterinarian with a relationship to that patient advises on its care, and your state's practice rules govern who may say what. Every workflow routes symptom and medication questions to the medical team, and a doctor approves every discharge sheet.\n\nWe are Claude-first for its plain, kind writing. If your practice software ships a drafting or dictation feature the doctors already like, we build around it."
+    },
+    {
+      "h2": "Guides for veterinary clinics",
+      "body": "**[Client communication for a short-staffed clinic](/industries/veterinary-clinics/client-communications/).** Reminders and post-visit check-ins in the clinic's own voice, plus a wall list that separates what the front desk may answer from what must go to a technician or doctor.\n\n**[Discharge instructions and estimates](/industries/veterinary-clinics/discharge-instructions-and-estimates/).** A nine-part discharge outline, shorthand notes turned into a readable handout, a medication check against the record, and estimates explained in plain language so the range makes sense."
+    },
+    {
+      "h2": "What working with a two-person studio looks like",
+      "body": "Adam and Dom spend a morning in the clinic, out of the way, then build over three weeks using your handouts and protocols. Training comes in short sessions so the desk stays covered. Everything is documented and yours.\n\nClinics with similar pressures: [dental practices](/industries/dental-practices/) and [medical practices](/industries/medical-practices/). Also [home services](/industries/home-services/) and [accounting firms](/industries/accounting/). All sectors: the [industries index](/industries/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Client messages",
+      "before": "System-generated reminders; check-in calls that do not happen.",
+      "after": "Warm, named messages drafted each morning for the desk to send.",
+      "how": "From due-list and procedure exports and your reminder protocol."
+    },
+    {
+      "name": "Discharge and after-care documents",
+      "before": "Typed by technicians from shorthand at the busiest time of day.",
+      "after": "A full draft in the clinic's outline, checked and approved by the veterinarian.",
+      "how": "Your templates plus the visit notes; medication lines verified against the record."
+    },
+    {
+      "name": "Estimates and handouts",
+      "before": "Code lists and photocopied sheets.",
+      "after": "A plain explanation with each estimate and a consistent handout library.",
+      "how": "Figures copied from the estimate as entered; handouts reviewed by a doctor once."
+    },
+    {
+      "name": "Team knowledge",
+      "before": "New staff ask the longest-serving technician everything.",
+      "after": "Staff search the clinic's own protocol manual and get the page it came from.",
+      "how": "Your written protocols as the only source."
+    }
+  ],
+  "fit": {
+    "smb": "One to eight doctors: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a website redesign. Not for you if the team cannot spare an hour a week for six weeks.",
+    "mid": "Groups of several hospitals: start one hospital on a package and carry the templates across, or plan it on a call. Not for you if nobody can align protocols between sites.",
+    "large": "Corporate groups and teaching hospitals: a scoped, quoted pilot for one region or service with a named clinical lead. No package price. Not a fit without that lead."
+  },
+  "steps": [
+    {
+      "name": "Ask for the free plan",
+      "detail": "Tell us your doctor count and where the desk is stretched. A homepage concept and 10 ideas arrive in 2 business days."
+    },
+    {
+      "name": "Collect your protocols",
+      "detail": "Reminder schedule, pre-visit sheets, discharge handouts, estimate format."
+    },
+    {
+      "name": "Begin with one procedure",
+      "detail": "Dental or spay and neuter check-ins are a gentle first workflow."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How are veterinary clinics using Claude day to day?",
+      "a": "For drafting: vaccine reminders, post-procedure check-ins, answers to hours-and-policy questions, discharge sheets from doctor notes and estimate explanations. People at the clinic review and send every one."
+    },
+    {
+      "q": "What should a clinic never hand to AI?",
+      "a": "Diagnosis, triage of symptoms, and medication or dose decisions. Conversations about prognosis or euthanasia are human from the start."
+    },
+    {
+      "q": "What does it cost for a small clinic, and how are larger ones priced?",
+      "a": "$9,000 for Foundations or $12,000 for Full Studio, one-time. The optional Care Plan is $99 a month, billed annually. Hospital groups are scoped and quoted after a conversation."
+    },
+    {
+      "q": "How long before we see hours back?",
+      "a": "Check-in messages are usually going out by week three. Discharge drafting follows once the doctors have agreed one outline, which is the step that takes longest."
+    },
+    {
+      "q": "Does it work with the software we already use?",
+      "a": "Yes, beside your practice management system. It uses exports you already produce, and finished documents are saved back as usual."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "A homepage concept plus 10 ideas for your clinic, the top 3 doable next week."
+  }
+}

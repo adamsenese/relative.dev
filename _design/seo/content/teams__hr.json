@@ -1,0 +1,87 @@
+{
+  "slug": "/teams/hr/",
+  "title": "Claude for HR and People Teams | Relative",
+  "meta_description": "Claude for HR and people teams: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
+  "h1": "Claude for HR and people teams: the recurring work worth handing over",
+  "eyebrow": "Teams · HR and people",
+  "lede": "Claude for HR and people teams works on policy and process, and stays away from people's personal circumstances. Handbook questions, onboarding plans and manager checklists can be drafted from your own documents. Anything about an individual's health, pay or performance goes to a person.",
+  "sections": [
+    {
+      "h2": "The recurring work in HR, sorted by risk",
+      "body": "HR has plenty of repeatable writing and the most sensitive information of any function. Sorting by risk makes it workable.\n\n**Hand over the first draft.** Answers to policy questions, with the clause cited. Role-based onboarding plans. Welcome notes and first-week schedules. Job descriptions from a template. Manager reminders and checklists.\n\n**Draft, with HR checking every word.** Policy updates. All-staff announcements. Interview question sets. Summaries of anonymous survey comments.\n\n**Keep with people.** Anything about a named employee: performance, pay, health, grievances, investigations, accommodations. Hiring and firing decisions. Legal interpretation.\n\nA simple test: if the document would sit in a personnel file, Claude (Anthropic's AI assistant) should not be drafting it."
+    },
+    {
+      "h2": "Controls: who approves, what is logged",
+      "body": "The document set is approved by HR and holds policies, not personnel records. There is no link to payroll or the HRIS. Staff are told not to enter sensitive details, and questions of that kind are routed to a named contact. Your HR lead and counsel decide what the policies say. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nWe build this on Claude first. It cites sources and says when a policy is silent, and that is what an HR assistant needs most. If your HRIS has a built-in assistant your staff already use, we will weigh that fairly."
+    },
+    {
+      "h2": "Guides for HR teams",
+      "body": "**[An employee handbook assistant that cites the policy and knows its limits](/teams/hr/employee-handbook-answers/).** For a small HR team answering the same questions every week. Three lanes: policy answered with a citation, personal matters routed to HR, legal questions left to counsel. Includes a 30-question test to run before launch.\n\n**[Employee onboarding that is ready before the new hire is](/teams/hr/onboarding/).** For organisations hiring at volume across departments. A template library by job family and one intake sheet produce the 30-60-90 plan, the welcome note and the manager checklist. Scoped, and piloted in one business unit."
+    },
+    {
+      "h2": "Starting, and what it costs",
+      "body": "Two doors. For one team the published packages apply: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a website redesign included. The Care Plan is $99 a month, billed annually. Large organisations get a scoped pilot with no published price: see [the enterprise page](/solutions/enterprise/). Next door is [Claude for sales and proposal teams](/teams/sales/), and every function is in the [teams index](/teams/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Policy answers with citations",
+      "before": "HR retypes the leave policy several times a week.",
+      "after": "Staff get the clause quoted, with a contact for anything personal.",
+      "how": "Approved policies in a Project, tested on 30 real questions."
+    },
+    {
+      "name": "Onboarding plans by role",
+      "before": "Plan quality depends on which manager you get.",
+      "after": "A drafted plan, welcome note and checklist for every starter.",
+      "how": "Job-family templates plus an intake sheet. The manager approves."
+    },
+    {
+      "name": "Job descriptions and adverts",
+      "before": "Last year's advert, edited in a hurry.",
+      "after": "A draft in your format from the hiring manager's notes.",
+      "how": "HR checks wording, requirements and anything with legal weight."
+    }
+  ],
+  "fit": {
+    "smb": "From about 25 staff with a written handbook, Foundations covers a handbook assistant and onboarding checklists. Not if policies are unwritten.",
+    "mid": "A strong fit for an HR team of two to six. Start with one package and the handbook.",
+    "large": "Scoped and piloted in one business unit or country, with privacy and employee relations involved from the start."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Gather current policies",
+      "detail": "Retire old versions. Settle contradictions."
+    },
+    {
+      "name": "Week 2: Define what is never handled",
+      "detail": "The routing list and contacts for personal and legal matters."
+    },
+    {
+      "name": "Weeks 3 to 4: Test, then open",
+      "detail": "Thirty real questions marked by HR. Managers first, then all staff."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which HR tasks suit Claude, and which do not?",
+      "a": "Policy and process tasks suit it: answering handbook questions, drafting onboarding plans, preparing checklists and job descriptions. Tasks about an identifiable person do not: performance, pay, health, complaints, disciplinary matters. Selection decisions stay human too. If HR would keep it confidential, leave it out."
+    },
+    {
+      "q": "What controls should stay in place?",
+      "a": "HR approval of every document loaded and every template used. A written routing rule for personal and legal questions. A named owner who updates the set when policy changes. And guidance to staff on what not to type. Your privacy lead should see the design before launch."
+    },
+    {
+      "q": "Does it work beside the systems we already run?",
+      "a": "Yes, and deliberately apart from them. The HRIS and payroll keep their records and nothing reads from or writes to them. Claude works from policy documents and an intake sheet with a handful of non-sensitive fields. That separation is what keeps employee data out of scope."
+    },
+    {
+      "q": "How does one team start, and how is a larger rollout scoped?",
+      "a": "A small or mid-sized HR team starts with a package, usually with the handbook assistant first. A large organisation starts with a scoped pilot in one unit, quoted after we understand the hiring volume and the reviews required. Anyone can begin with the free Time-Back Plan."
+    }
+  ],
+  "cta": {
+    "heading": "See what HR could stop retyping",
+    "body": "The free Time-Back Plan arrives within 2 business days: a homepage concept and 10 ideas, the top 3 doable next week. Larger organisation? Tell us the unit you would pilot in."
+  }
+}

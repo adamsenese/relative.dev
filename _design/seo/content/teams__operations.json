@@ -1,0 +1,91 @@
+{
+  "slug": "/teams/operations/",
+  "title": "Claude for Operations Teams | Relative",
+  "meta_description": "Claude for operations teams: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
+  "h1": "Claude for operations teams: the recurring work worth handing over",
+  "eyebrow": "Teams · Operations",
+  "lede": "Claude for operations teams is most useful on the work that recurs: the same messages, the same procedures, the same weekly summary. This page sorts that work by how safely a draft can be handed over, names the controls to keep, and sets out a first month for one team.",
+  "sections": [
+    {
+      "h2": "The recurring work in operations, sorted by risk",
+      "body": "Operations is where everything without another home ends up, which makes it rich in repeatable text work.\n\n**Hand over the first draft.** Procedures written up from recordings. Meeting notes and action lists. Routine replies from a shared mailbox. Weekly status summaries from a tracker export. Vendor follow-ups.\n\n**Draft, with a named checker.** Customer-facing notices about delays or changes. Incident summaries. Anything quoting a date, a price or a commitment.\n\n**Keep with people.** Prioritising between departments. Supplier negotiations. Safety decisions. Deciding that a process should change, as opposed to describing it."
+    },
+    {
+      "h2": "Controls: who approves, what is logged",
+      "body": "A named person reads every draft before it leaves the team, and the draft says what it was built from. Procedures carry an owner and a review date. A person reviews before anything goes out. We set teams up on business-grade Claude (Anthropic's AI assistant) plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nOur default is Claude, because operations work is long documents and careful instructions, where we find it strongest. If your company runs on Microsoft 365 Copilot or Gemini for Google Workspace and staff live in those apps, we may build there instead."
+    },
+    {
+      "h2": "Guides for operations teams",
+      "body": "**[SOP documentation that gets written, and then gets used](/teams/operations/sop-documentation/).** Starts from how procedures are really captured, a screen recording or a voice note, and ends with a seven-part format, a named owner and a review date. Includes a test worth stealing: can a new hire follow the page without asking anyone?\n\n**[Shared inbox automation, so nothing sits unowned](/teams/operations/shared-inbox-triage/).** Treats info@ as an ownership problem. A routing table maps each category to one owner and a response time, routine replies are drafted, and a 4pm report lists what has waited longest."
+    },
+    {
+      "h2": "Starting, and what it costs",
+      "body": "For one team the published packages apply: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a website redesign included. The Care Plan is $99 a month, billed annually. A rollout across several teams is scoped after a call. Finance work is mapped in [Claude for finance teams](/teams/finance/), and every function is listed in the [teams index](/teams/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Procedures from recordings",
+      "before": "The expert never finds the afternoon to write it down.",
+      "after": "A one-page draft the morning after a 15-minute recording, ready for the owner to correct.",
+      "how": "Transcript and template in a shared Project. The owner approves."
+    },
+    {
+      "name": "Shared mailbox triage",
+      "before": "Everyone reads the message. Nobody owns it.",
+      "after": "A category, an owner and a due time on every message.",
+      "how": "Claude classifies against a routing table the team lead maintains."
+    },
+    {
+      "name": "Weekly operations summary",
+      "before": "Friday afternoon is spent assembling numbers into prose.",
+      "after": "A drafted summary from the tracker export, with exceptions listed first.",
+      "how": "The manager checks the figures and adds the judgement."
+    }
+  ],
+  "fit": {
+    "smb": "A fit when one office manager is the operations team. Foundations covers three workflows. Not for you if nothing repeats weekly.",
+    "mid": "The intended reader: a team of three to twenty with shared mailboxes and undocumented process. Start with one team.",
+    "large": "Works as a scoped pilot in one department. Not for you if the process is already run inside a workflow platform that does this."
+  },
+  "steps": [
+    {
+      "name": "Week 1: List and sort",
+      "detail": "The team lists recurring tasks and sorts them into the three bands."
+    },
+    {
+      "name": "Week 2: Build two workflows",
+      "detail": "Usually SOP capture and inbox triage, from your own documents."
+    },
+    {
+      "name": "Week 3: Run with review",
+      "detail": "Every draft is checked. Corrections go back into the instructions."
+    },
+    {
+      "name": "Week 4: Decide",
+      "detail": "Keep, fix or drop each workflow. Choose the next one."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which operations tasks suit Claude, and which do not?",
+      "a": "Tasks that recur, produce text and already have someone checking the result: procedures, routine replies, summaries, follow-ups. Tasks that do not: choosing between competing priorities, negotiating, or anything where the right answer depends on knowledge nobody has written down. Start with the first kind."
+    },
+    {
+      "q": "What controls should stay in place?",
+      "a": "Every control you have now. Add three: a named reviewer for each type of output, a record of what each draft was built from, and an owner with a review date for every procedure. A step that needs a manager's sign-off still does."
+    },
+    {
+      "q": "Does it work beside the systems we already run?",
+      "a": "Yes. Most operations workflows start from what your systems already produce: an export, a mailbox, a recording, a tracker. Nothing needs replacing. Where a closer connection would help, we check what your tools and IT policy permit before proposing it."
+    },
+    {
+      "q": "How does one team start, and how is a larger rollout scoped?",
+      "a": "One team starts with a package and three to five workflows over six to ten weeks. For several teams we hold a call, agree which goes first and what the others need, then quote. Either way the first step can be the free Time-Back Plan, which arrives in 2 business days."
+    }
+  ],
+  "cta": {
+    "heading": "See what your operations team could hand over",
+    "body": "The free Time-Back Plan: 10 ideas, the top 3 doable next week, within 2 business days. For several teams, say so in the form and we will set up a call."
+  }
+}

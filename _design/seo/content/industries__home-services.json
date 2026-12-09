@@ -1,0 +1,91 @@
+{
+  "slug": "/industries/home-services/",
+  "title": "AI for Home Service Businesses | Relative",
+  "meta_description": "AI for home service businesses: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "h1": "AI for home service businesses: where the hours come back",
+  "eyebrow": "Home services · Owner-led businesses",
+  "lede": "AI for home service businesses is not about robots on the tools. It is about the office work that waits until you are off them: estimates, lead replies, confirmations, the website form. We set up Claude (Anthropic's AI assistant) to draft those from your price book and schedule, and you or your office manager approve and send.",
+  "sections": [
+    {
+      "h2": "Where the week goes in home service and trades businesses",
+      "body": "The work day ends at five. The business day does not. An owner-operator's evening is three estimates to type, four voicemails to return, tomorrow's customers to confirm and a web form that says \"need a quote, call me\". The office manager, if there is one, has spent the day on the phone.\n\nThen the seasons arrive. The first hot week and the first freeze bring a rush of calls, and spring brings the estimate rush for exterior trades. The paperwork peaks exactly when nobody has an evening free."
+    },
+    {
+      "h2": "Customer details, pricing rules and who approves what",
+      "body": "Two things need protecting. Your **price book** is how you make a living: it stays in your own account on a business-grade plan where data is not used for model training, and drafts use your prices without inventing any. Your **customers' details** are used to prepare their quote or message and nothing more.\n\nThen one decision: who may send what without the owner seeing it. Start strict.\n\nWe set up Claude by default because, in our experience, it is very good at turning rough notes into clear writing. If your field service software has a built-in assistant that does a step well, we leave that step there."
+    },
+    {
+      "h2": "Guides for home service and trades businesses",
+      "body": "**[Estimates and quotes](/industries/home-services/estimates-and-quotes/).** Dictate a six-part site note from the truck and get a line-item draft from your price book, with a missed-items check for permits, haul-away and code extras.\n\n**[Missed calls and lead follow-up](/industries/home-services/missed-calls-and-lead-follow-up/).** The six places leads really arrive, pulled into one morning list sorted by hours waiting, with a reply drafted for each.\n\n**[Scheduling and dispatch follow-ups](/industries/home-services/scheduling-and-dispatch-follow-ups/).** The eight customer messages around a single service call, and how a dispatcher approves tomorrow's batch in minutes.\n\n**[A contractor website redesign](/industries/home-services/website-redesign/).** A quote request form that collects job type, photos, address and timing, so your first reply is an estimate window."
+    },
+    {
+      "h2": "What working with a two-person studio looks like",
+      "body": "You deal with Adam and Dom directly. We fit around your day: a ride-along or a look through recent quotes in week one, builds in weeks two to four, short review sessions after. You keep everything.\n\nSimilar front-desk pressure: [veterinary clinics](/industries/veterinary-clinics/) and [property management companies](/industries/property-management/). All sectors: the [industries index](/industries/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Estimates",
+      "before": "Typed at night from memory and a notepad.",
+      "after": "Drafted from a voice note before you leave the street; you check the total.",
+      "how": "Your price book and a checklist per job type."
+    },
+    {
+      "name": "Leads",
+      "before": "Scattered across voicemail, texts, forms and listing sites.",
+      "after": "One list each morning, every lead with a status and a drafted reply.",
+      "how": "Sources forwarded to one place where your systems allow."
+    },
+    {
+      "name": "Customer updates",
+      "before": "Confirmations and job summaries sent when there is time.",
+      "after": "Batches drafted from the schedule export for the dispatcher to approve.",
+      "how": "Templates in your voice; review requests held for a person's yes."
+    }
+  ],
+  "fit": {
+    "smb": "This hub is written for you: one to about twenty-five trucks. Foundations is $9,000 over 6 weeks; Full Studio is $12,000 over 10 weeks with a new website. Not for you if you write two quotes a week.",
+    "mid": "Multi-branch operators: start one branch on a package and standardise from there, or plan it on a call. Not for you if your platform already covers these messages well.",
+    "large": "Franchise systems and national brands: a scoped, quoted pilot in one market, within franchisor and platform rules. No package price. Not a fit as a dispatch platform replacement."
+  },
+  "steps": [
+    {
+      "name": "Send for the free plan",
+      "detail": "Tell us your trade and crew size. In 2 business days you get a homepage concept and 10 ideas, the top 3 doable next week."
+    },
+    {
+      "name": "Dig out the price book",
+      "detail": "Whatever state it is in. Cleaning it up is the first real step."
+    },
+    {
+      "name": "Start with one job type",
+      "detail": "Your most common job, quoted and followed up the new way for two weeks."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How are home service and trades businesses using Claude day to day?",
+      "a": "For the writing around the work: turning site notes into estimates, summarising voicemails, drafting lead replies, next-day confirmations, job summaries and plan renewal reminders. A person reads and sends each one."
+    },
+    {
+      "q": "What should a business never hand to AI?",
+      "a": "Setting prices, diagnosing a fault unseen, safety calls such as a gas smell, anything about code compliance, and complaint handling. Those need your trade knowledge and your name."
+    },
+    {
+      "q": "What does it cost for a small business, and how are larger ones priced?",
+      "a": "$9,000 for Foundations or $12,000 for Full Studio including the website, one-time. The Care Plan is $99 a month, billed annually. Multi-branch and franchise work is scoped and quoted."
+    },
+    {
+      "q": "How long before we see hours back?",
+      "a": "The first workflow is normally in daily use by week three or four. Estimates tend to show it first."
+    },
+    {
+      "q": "Does it work with the software we already use?",
+      "a": "It works alongside your field service and phone systems through exports, forwarded emails and, where they allow, a closer link. Your schedule, customer records and invoices stay put."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "A homepage concept and 10 ideas for your business, within 2 business days."
+  }
+}

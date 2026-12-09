@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "Where the week goes in law firms",
-      "body": "Take a managing attorney's Tuesday. Before nine: three weekend inquiries, read in full, one of them urgent in its third paragraph. Mid-morning: an engagement letter adapted from the last one. Lunch: two clients asking for an update. Afternoon: an associate abstracting a lease by hand while a paralegal asks how the firm handles a filing fee. Evening: billing narratives.\n\nEach task sits close to legal work without being it, and each is rule-bound enough to draft. Volume varies by practice: consumer firms drown in intake, transactional groups in documents, litigators in deadlines and correspondence."
+      "body": "Take a managing attorney's Tuesday. Before nine: three weekend inquiries, read in full, one of them urgent in its third paragraph. Mid-morning: an engagement letter adapted from an old one. Lunch: two clients asking for an update. Afternoon: an associate abstracting a lease by hand while a paralegal asks how the firm handles a filing fee.\n\nEach task sits close to legal work without being it, and each is rule-bound enough to draft. The mix varies: consumer firms drown in intake, transactional groups in documents."
     },
     {
       "h2": "Confidentiality, privilege and your bar's AI guidance",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "What working with a two-person studio looks like",
-      "body": "Adam and Dom do the work themselves: listening in week one, building in weeks two to four, then review sessions until the routines hold. Attorney time is modest and scheduled. You keep everything we build.\n\nRelated sectors: [accounting firms](/industries/accounting/), [professional services](/industries/professional-services/) and in-house [legal operations](/teams/legal-ops/). All sectors are on the [industries index](/industries/)."
+      "body": "Adam and Dom do the work themselves: listening in week one, building in weeks two to four, then review sessions until the routines hold. You keep everything we build.\n\nRelated sectors: [accounting firms](/industries/accounting/), [professional services](/industries/professional-services/) and in-house [legal operations](/teams/legal-ops/). All sectors are on the [industries index](/industries/)."
     }
   ],
   "workflows": [
@@ -65,19 +65,19 @@
   "faq": [
     {
       "q": "How are law firms using Claude day to day?",
-      "a": "In the firms' work we set up: summarising inquiries, drafting letters from templates, preparing status updates, first-pass document abstracts and answering staff questions from the procedures manual. A lawyer reviews anything that reaches a client."
+      "a": "In the workflows we set up: summarising inquiries, drafting letters from templates, preparing status updates, first-pass document abstracts and answering staff questions from the procedures manual. A lawyer reviews anything that reaches a client."
     },
     {
       "q": "What should a firm never hand to AI?",
-      "a": "Legal advice, the decision to take a matter, conflict decisions, deadline calculation and anything filed with a court without full verification. Citations must always be checked against the source by a person."
+      "a": "Legal advice, the decision to take a matter, conflict decisions, deadline calculation and anything filed with a court. Citations must always be checked against the source by a person."
     },
     {
       "q": "What does it cost for a small firm, and how are larger ones priced?",
-      "a": "Small firms pay $9,000 or $12,000, one-time, depending on package, with an optional $99 a month Care Plan billed annually. Large firms receive a fixed quote for a scoped pilot. We publish no price for that."
+      "a": "Small firms pay $9,000 or $12,000, one-time, with an optional $99 a month Care Plan billed annually. Large firms receive a fixed quote for a scoped pilot. We publish no price for that."
     },
     {
       "q": "How long before we see hours back?",
-      "a": "Intake summaries are often live in week three. The fuller effect comes after the review sessions, once drafts need few corrections. We would sooner measure it with you than promise a number."
+      "a": "Intake summaries are often live in week three. The fuller effect comes after the review sessions, once drafts need few corrections."
     },
     {
       "q": "Does it work with the software we already use?",

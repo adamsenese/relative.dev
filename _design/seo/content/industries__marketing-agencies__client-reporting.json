@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "Where the hours go in client reporting",
-      "body": "The first week of the month disappears. Each account manager exports from the ad platforms, analytics and the email tool, pastes figures into a deck, and then stares at the notes field. Senior people write good commentary and have no time. Junior people have time and write \"impressions were up 12%\".\n\nClients do not read the charts. They read the first paragraph and the recommendations, and they judge the agency on whether those sound like someone is paying attention. For the wider picture, see our page on [AI for marketing agencies](/industries/marketing-agencies/)."
+      "body": "The first week of the month disappears. Each account manager exports from the ad platforms, analytics and the email tool, pastes figures into a deck, and then stares at the notes field. Senior people write good commentary and have no time. Junior people have time and write \"impressions were up 12%\".\n\nClients read the first paragraph and the recommendations, and judge the agency on whether those sound like someone is paying attention. For the wider picture, see our page on [AI for marketing agencies](/industries/marketing-agencies/)."
     },
     {
       "h2": "A house structure for commentary",
@@ -88,11 +88,11 @@
     },
     {
       "q": "How do we stop wrong numbers reaching a client?",
-      "a": "With a reconciliation step that is separate from drafting. Every figure in the commentary is listed next to the cell it came from, and mismatches are flagged for the account manager, who clears the list before the report can go. It does not make errors impossible, but it catches the common ones: wrong period, wrong column, careless rounding."
+      "a": "With a reconciliation step that is separate from drafting. Every figure in the commentary is listed next to the cell it came from, and mismatches are flagged for the account manager, who clears the list before the report can go. It catches the common errors: wrong period, wrong column, careless rounding."
     },
     {
       "q": "Can each client have a different format?",
-      "a": "Yes. The visual template, the metrics and the vocabulary can differ per client and are stored in that client's workspace. What stays constant is the five-part logic underneath. A client who wants a one-paragraph email still gets a headline, changes, causes and next steps, just compressed."
+      "a": "Yes. The visual template, the metrics and the vocabulary can differ per client and are stored in that client's workspace. What stays constant is the five-part logic underneath. A client who wants a one-paragraph email still gets all five, compressed."
     },
     {
       "q": "How does it handle a bad month?",

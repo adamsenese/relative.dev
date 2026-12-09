@@ -96,7 +96,7 @@
     },
     {
       "q": "Who approves messages before they are sent?",
-      "a": "A client service representative approves routine batches. A technician approves anything that touches after-care. The medical director approves the templates once. Nothing reaches a client straight from a draft."
+      "a": "A client service representative approves routine batches such as reminders. A technician approves anything that touches after-care. The medical director approves the templates once, at set-up. Nothing reaches a client straight from a draft."
     },
     {
       "q": "How much front desk time can this return?",

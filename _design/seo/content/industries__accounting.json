@@ -8,19 +8,19 @@
   "sections": [
     {
       "h2": "Where the week goes in accounting firms",
-      "body": "Follow a senior through a week in February. Monday: an hour finding out which of forty clients have uploaded anything. Tuesday: two hours of reminder emails, each slightly rewritten. Wednesday: a prospect inquiry that takes three exchanges to understand. Thursday: flux commentary for six clients, typed from last month's. Friday: answering a junior's question that is already in a memo nobody can find.\n\nPerhaps a third of that needed an accountant. The rest was reading, sorting and first drafts, and it is seasonal: intake peaks January to March, close work every month, extensions in September and October. Any plan that ignores the calendar will fail in busy season."
+      "body": "Follow a senior through a week in February. Monday: an hour finding out which of forty clients have uploaded anything. Tuesday: two hours of reminder emails, each slightly rewritten. Wednesday: a prospect inquiry that takes three exchanges to understand. Thursday: flux commentary for six clients, typed from last month's. Friday: a junior's question that a lost memo already answers.\n\nOnly part of that needed an accountant. The rest was reading, sorting and first drafts, and it is seasonal: intake peaks January to March, close comes monthly, extensions in September and October."
     },
     {
       "h2": "Client financial data: what goes into Claude and what stays put",
-      "body": "Tax software, ledgers and portals stay the system of record. Workflows use exports and document lists, on business-grade plans where data is not used for model training. Your confidentiality duties, the rules on tax return information and your written security plan are yours and your counsel's to interpret. We build inside that reading and hold no compliance credentials of our own.\n\nWe are Claude-first because it is strong at long documents and at writing in a firm's voice. A firm deep in Microsoft 365 may sensibly keep spreadsheet tasks in Copilot, and we will say so."
+      "body": "Tax software, ledgers and portals stay the system of record. Workflows use exports and document lists, on business-grade plans where data is not used for model training. Your confidentiality duties, the rules on tax return information and your written security plan are yours and your counsel's to interpret.\n\nWe are Claude-first because it is strong at long documents and at writing in a firm's voice. A firm deep in Microsoft 365 may sensibly keep spreadsheet tasks in Copilot, and we will say so."
     },
     {
       "h2": "Guides for accounting firms",
-      "body": "**[Tax season client intake](/industries/accounting/tax-season-intake/).** Built on the tax calendar: what to prepare in November, what runs January to March, and a per-client missing-items checklist drawn from last year's documents. Read it in the autumn, not in February.\n\n**[Client document requests](/industries/accounting/client-document-requests/).** A tracker layout for the spreadsheet you already have and a three-rung reminder ladder with sample wording. Most useful for monthly bookkeeping, where the same request repeats twelve times a year.\n\n**[A website redesign that screens inquiries](/industries/accounting/website-redesign/).** How clients choose a firm, the seven intake fields worth asking, and how to decline poor-fit work politely before a partner spends an hour on it.\n\n**[Month-end close and client reports](/industries/accounting/month-end-close-reporting/).** For CAS teams: variance commentary drafted from two exports, with a staff, manager and partner review ladder and thresholds per client.\n\n**[Rolling Claude out across a CPA firm](/industries/accounting/claude-rollout-for-cpa-firms/).** For multi-partner firms: blackout dates, a client data rule the partners sign, and different Projects for tax, CAS, audit and advisory."
+      "body": "**[Tax season client intake](/industries/accounting/tax-season-intake/).** Built on the tax calendar: what to prepare in November, what runs January to March, and a per-client missing-items checklist drawn from last year's documents.\n\n**[Client document requests](/industries/accounting/client-document-requests/).** A tracker layout for the spreadsheet you already have and a three-rung reminder ladder with sample wording. Most useful for monthly bookkeeping.\n\n**[A website redesign that screens inquiries](/industries/accounting/website-redesign/).** How clients choose a firm, the seven intake fields worth asking, and how to decline poor-fit work politely before a partner spends an hour on it.\n\n**[Month-end close and client reports](/industries/accounting/month-end-close-reporting/).** For CAS teams: variance commentary drafted from two exports, with a staff, manager and partner review ladder and thresholds per client.\n\n**[Rolling Claude out across a CPA firm](/industries/accounting/claude-rollout-for-cpa-firms/).** For multi-partner firms: blackout dates, a client data rule the partners sign, and different Projects for tax, CAS, audit and advisory."
     },
     {
       "h2": "What working with a two-person studio looks like",
-      "body": "You work with Adam and Dom from the first email to the last review session. Week one we listen. Weeks two to four we build. After that come weekly reviews, paused for your deadlines. Everything is documented and yours to keep.\n\nNeighbouring sectors face similar pressures: see [law firms](/industries/law-firms/), [financial advisors](/industries/financial-advisors/) and [professional services](/industries/professional-services/), or the full [industries index](/industries/)."
+      "body": "You work with Adam and Dom from the first email to the last review session. Week one we listen, weeks two to four we build, then weekly reviews, paused for your deadlines. Everything is documented and yours.\n\nNeighbouring sectors: [law firms](/industries/law-firms/), [financial advisors](/industries/financial-advisors/) and [professional services](/industries/professional-services/), or the full [industries index](/industries/)."
     }
   ],
   "workflows": [
@@ -65,7 +65,7 @@
   "faq": [
     {
       "q": "How are accounting firms using Claude day to day?",
-      "a": "For drafting and sorting, in our set-ups: missing-item lists, reminder emails, variance commentary, cover notes, answers from firm memos. Each has a named reviewer. It is not preparing returns or posting entries."
+      "a": "For drafting and sorting: missing-item lists, reminder emails, variance commentary, cover notes, answers from firm memos. Each has a named reviewer. It is not preparing returns or posting entries."
     },
     {
       "q": "What should a firm never hand to AI?",
@@ -77,11 +77,11 @@
     },
     {
       "q": "How long before we see hours back?",
-      "a": "The first workflow is usually in use by week three or four of a package. Expect the first live cycle to feel slower while people check everything, and the second to feel different."
+      "a": "The first workflow is usually in use by week three or four of a package. Expect the first live cycle to feel slower while people check everything."
     },
     {
       "q": "Does it work with the software we already use?",
-      "a": "It works beside your tax, ledger and portal software, using their exports and logs, connected where those systems allow it. Nothing is replaced, and we check your set-up before promising anything."
+      "a": "It works beside your tax, ledger and portal software, using their exports and logs, connected where those systems allow it. Nothing is replaced."
     }
   ],
   "cta": {

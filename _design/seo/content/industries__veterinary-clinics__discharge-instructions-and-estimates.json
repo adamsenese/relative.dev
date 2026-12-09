@@ -96,7 +96,7 @@
     },
     {
       "q": "Can it use our existing handouts?",
-      "a": "Yes, and it should. Your handouts and protocols become the reference the drafts are built from. If they are inconsistent between doctors, we find that out in week one."
+      "a": "Yes, and it should. Your handouts and after-care protocols become the reference every draft is built from, so the wording stays the clinic's own. If they are inconsistent between doctors, we find that out in week one."
     },
     {
       "q": "What patient and client information goes into Claude?",
@@ -104,7 +104,7 @@
     },
     {
       "q": "Does it save time for doctors or for technicians?",
-      "a": "Mostly technicians, who usually do the typing, and clients, who wait less. Doctors swap writing or dictating for a short review."
+      "a": "Mostly technicians, who usually do the typing, and clients, who wait less at reception. Doctors swap writing or dictating for a short review."
     }
   ],
   "cta": {

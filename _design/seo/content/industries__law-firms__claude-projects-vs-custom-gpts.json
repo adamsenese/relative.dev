@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "The short answer, by firm size",
-      "body": "- **Solo and small firms:** pick one and learn it properly. If the firm already pays for one, that is usually the answer.\n- **Mid-sized firms:** choose on sharing and admin controls, because your problem is consistency across practice groups.\n- **Large firms:** security, client guidelines and existing enterprise agreements decide it. Test within what is approved.\n\nOur own default is Claude Projects. In our work Claude reads long documents closely and holds to a style guide, and the Project model suits how a practice group shares material. We would choose a custom GPT where a firm is already committed to ChatGPT Enterprise, or where its clients' guidelines permit only that. This is a working preference, not a benchmark, so run the tests below."
+      "body": "- **Solo and small firms:** pick one and learn it properly. If the firm already pays for one, that is usually the answer.\n- **Mid-sized firms:** choose on sharing and admin controls, because your problem is consistency across practice groups.\n- **Large firms:** security, client guidelines and existing enterprise agreements decide it. Test within what is approved.\n\nOur default is Claude Projects. In our work Claude reads long documents closely and holds to a style guide, and Projects suit how a practice group shares material. We would choose a custom GPT where a firm is already committed to ChatGPT Enterprise, or where its clients' guidelines permit only that. This is a working preference, not a benchmark, so run the tests below."
     },
     {
       "h2": "What each one is",
@@ -16,7 +16,7 @@
     },
     {
       "h2": "Test 1: a 90-page lease against your checklist",
-      "body": "Load a long commercial lease and your abstraction checklist, and ask for each item with its section reference.\n\nScore what matters: did it find the clause, is the section reference right, did it say \"not found\" when the lease is silent, and did it catch the amendment at the back that changes the term? Count errors per tool on the same document. A result may not hold after either product updates, so date it."
+      "body": "Load a long commercial lease and your abstraction checklist, and ask for each item with its section reference.\n\nScore what matters: did it find the clause, is the section reference right, did it say \"not found\" when the lease is silent, and did it catch the amendment that changes the term? Count errors per tool, and date the result."
     },
     {
       "h2": "Test 2: drafting in the firm's style from a clause bank",
@@ -28,7 +28,7 @@
     },
     {
       "h2": "A decision guide",
-      "body": "- **You need one assistant for three people:** either. Choose the one you already hold seats for.\n- **You need a clause bank shared across a group:** whichever passed Test 2 and limits access the way you need.\n- **Clients' outside counsel guidelines name permitted tools:** that list decides.\n- **The firm already has an enterprise agreement with one vendor:** start there, and test the other only if a task fails.\n\nFor the general comparison, see [Claude vs ChatGPT for business](/guides/claude-vs-chatgpt-for-business/). If you choose Claude, [Claude Projects setup](/solutions/claude-projects-setup/) describes the work. More [law firm guides](/industries/law-firms/) sit on the hub.\n\nOne practice group can start on a package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks. Several groups are planned on a call and quoted."
+      "body": "- **You need a clause bank shared across a group:** whichever passed Test 2 and limits access the way you need.\n- **Clients' outside counsel guidelines name permitted tools:** that list decides.\n- **The firm already has an enterprise agreement with one vendor:** start there, and test the other only if a task fails.\n\nFor the general comparison, see [Claude vs ChatGPT for business](/guides/claude-vs-chatgpt-for-business/). If you choose Claude, [Claude Projects setup](/solutions/claude-projects-setup/) describes the work. More [law firm guides](/industries/law-firms/) sit on the hub.\n\nOne practice group can start on a package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks. Several groups are planned on a call and quoted."
     }
   ],
   "workflows": [
@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "One task, both tools: a 90-page lease",
-    "body": "Here is how the comparison might look, for example, at a 45-lawyer firm with a real estate group.\n\n1. **The set-up.** A senior associate takes a signed retail lease from a closed matter, with two amendments. She loads the firm's 28-item checklist into a Claude Project and a custom GPT, with identical instructions: quote the language, cite the section, write \"not found\" where silent.\n2. **The run.** She asks each for the abstract, then asks three follow-ups: the renewal notice window, who pays for roof repairs, and whether assignment needs consent.\n3. **The scoring.** A second associate, who abstracted this lease by hand last year, marks each of the 28 items: correct, wrong, or missed. He notes separately whether the second amendment's change to the term was caught.\n4. **The record.** For each tool: errors out of 28, time to verify, and any confident wrong answer. The last weighs most.\n\nWe have left the scores out. They would be invented, and someone else's lease should not decide your choice.",
+    "body": "Here is how the comparison might look, for example, at a 45-lawyer firm with a real estate group.\n\n1. **The set-up.** A senior associate takes a signed retail lease from a closed matter, with two amendments. She loads the firm's 28-item checklist into a Claude Project and a custom GPT, with identical instructions: quote the language, cite the section, write \"not found\" where silent.\n2. **The run.** She asks each for the abstract, then asks three follow-ups: the renewal notice window, who pays for roof repairs, and whether assignment needs consent.\n3. **The scoring.** A second associate, who abstracted this lease by hand last year, marks each of the 28 items: correct, wrong, or missed. He notes separately whether the second amendment's change to the term was caught.\n4. **The record.** For each tool: errors out of 28, time to verify, and any confident wrong answer. The last weighs most.\n\nWe have left the scores out. They would be invented.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -100,11 +100,11 @@
     },
     {
       "q": "Can we use both?",
-      "a": "Yes, with one as the approved default and the other for named tasks. The cost is two sets of rules and training. Below about fifty lawyers, one tool used well usually beats two used unevenly."
+      "a": "Yes, with one as the default and the other for named tasks. The cost is two sets of rules and training. Below about fifty lawyers, one tool used well usually beats two used unevenly."
     },
     {
       "q": "What should we test before deciding?",
-      "a": "Accuracy on your longest document type, faithfulness to your clause bank, behaviour when the answer is not in the documents, and the sharing model."
+      "a": "Four things: accuracy on your longest document type, faithfulness to your clause bank, behaviour when the answer is not in the documents, and the sharing model. Use closed matters, so you already know the right answers."
     }
   ],
   "cta": {

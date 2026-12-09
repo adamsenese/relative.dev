@@ -1,0 +1,87 @@
+{
+  "slug": "/teams/finance/",
+  "title": "Claude for Finance Teams | Relative",
+  "meta_description": "Claude for finance teams: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
+  "h1": "Claude for finance teams: the recurring work worth handing over",
+  "eyebrow": "Teams · Finance",
+  "lede": "Claude for finance teams belongs around the ledger, not in it. The correspondence, explanations and commentary that surround payables, receivables and the close can be drafted from your own exports. Posting, approving and paying stay exactly where your controls put them.",
+  "sections": [
+    {
+      "h2": "The recurring work in finance, sorted by risk",
+      "body": "Finance teams are right to be cautious, so sort the work by risk.\n\n**Hand over the first draft.** Payment reminders from the aged receivables report. Replies to vendor status queries. Variance commentary from a trial balance export. Expense policy answers. Meeting packs assembled from existing reports.\n\n**Draft, with a named checker.** Exception summaries for the controller. Board and lender commentary. Messages to customers in dispute. Anything containing a figure that leaves the team.\n\n**Keep with people.** Journal entries, coding decisions, approvals, payment release, vendor bank detail changes, estimates and judgements, and every conclusion your auditors rely on.\n\nThe first band is writing about numbers your systems already hold. Claude (Anthropic's AI assistant) should never be the source of a figure."
+    },
+    {
+      "h2": "Controls: who approves, what is logged",
+      "body": "Segregation of duties is untouched, because Claude holds no credentials for your finance system and takes no place in the approval matrix. The sender checks every drafted figure against the system. Requests to change bank details are flagged for your verification procedure and never answered from a draft. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nWe build finance workflows on Claude by default. It reads long exports carefully and says \"not found\" when a line is missing. If your finance suite has its own assistant and the work lives inside it, that may be the better tool."
+    },
+    {
+      "h2": "Guides for finance teams",
+      "body": "**[AI for the accounts payable work around the invoice](/teams/finance/accounts-payable/).** For larger AP functions. Explicitly not invoice-capture software: it covers the AP mailbox, payment status replies from the aged payables export, six-line exception summaries and approval reminders to budget holders. Scoped with a pilot team.\n\n**[Collections emails that are firm, polite and on time](/teams/finance/accounts-receivable-collections/).** For a small finance team without a credit controller. A four-rung reminder ladder with sample tone, tiers for key accounts, a weekly call list for balances that need a person."
+    },
+    {
+      "h2": "Starting, and what it costs",
+      "body": "For one team the published packages apply: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a website redesign included. The Care Plan is $99 a month, billed annually. Multi-entity or shared services work is scoped and quoted. People processes are covered in [Claude for HR and people teams](/teams/hr/), and all functions in the [teams index](/teams/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Collections run",
+      "before": "One template to everyone, sent when there is time.",
+      "after": "Tiered drafts every week from a same-morning export, plus a call list.",
+      "how": "The AR lead approves and sends the batch."
+    },
+    {
+      "name": "Vendor query replies",
+      "before": "Each status question is a lookup and a retyped answer.",
+      "after": "A drafted reply matched to the export line, verified by the specialist.",
+      "how": "No match in the export means no draft."
+    },
+    {
+      "name": "Month-end commentary",
+      "before": "Variance notes are written late on day five.",
+      "after": "A first draft from the trial balance comparison, with the largest movements listed.",
+      "how": "The controller confirms causes. Claude does not guess them."
+    }
+  ],
+  "fit": {
+    "smb": "Useful for an owner or bookkeeper chasing invoices and answering suppliers. Foundations covers it.",
+    "mid": "The main reader: two to ten people in finance, close under pressure, correspondence crowding it. Start with one package.",
+    "large": "A scoped pilot in one AP, AR or reporting team, with internal audit informed from the start. No package price applies."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Map the exports",
+      "detail": "Which reports your system produces, how often, and who may see them."
+    },
+    {
+      "name": "Week 2: Agree wording and limits",
+      "detail": "Reminder ladder, reply templates, and a written list of what is never drafted."
+    },
+    {
+      "name": "Weeks 3 to 4: Parallel run and review",
+      "detail": "Drafts beside the current process, every figure checked. The controller decides what stays."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which finance tasks suit Claude, and which do not?",
+      "a": "Writing about numbers suits it: reminders, status replies, variance commentary, summaries of exceptions. Producing or changing numbers does not. It should not post, code, approve or estimate. If a task ends in a ledger entry or a signature, a person does it."
+    },
+    {
+      "q": "What controls should stay in place?",
+      "a": "Segregation of duties, approval limits, three-way match, vendor change verification and your close checklist, all unchanged. On top of those, every drafted figure is checked against the system before sending, and the list of things Claude never drafts is written down and shown to your auditors."
+    },
+    {
+      "q": "Does it work beside the systems we already run?",
+      "a": "It works from their exports. If your accounting or ERP system can produce aged receivables, aged payables and a trial balance as spreadsheets, that is enough to begin. Nothing is written back to the ledger, and no finance system needs replacing."
+    },
+    {
+      "q": "How does one team start, and how is a larger rollout scoped?",
+      "a": "A single finance team starts with a published package and usually three workflows. Shared services, several entities or a large AP function are scoped individually after a call, beginning with one pilot team. The free Time-Back Plan is a no-cost first look."
+    }
+  ],
+  "cta": {
+    "heading": "Find the finance work worth handing over",
+    "body": "Ask for the free Time-Back Plan and get 10 ideas within 2 business days, the top 3 doable next week. Several teams or entities? Note it in the form and we will arrange a call."
+  }
+}

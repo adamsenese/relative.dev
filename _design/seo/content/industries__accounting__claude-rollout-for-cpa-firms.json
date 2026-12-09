@@ -3,7 +3,7 @@
   "title": "Claude for CPA Firms: A Firm-Wide Rollout Plan",
   "meta_description": "Claude for CPA firms with 20 to 200 staff: partner buy-in, a data rule for client information, shared Projects by service line, training and reviews.",
   "h1": "Rolling Claude out across a multi-partner CPA firm",
-  "eyebrow": "Accounting firms · 50 to 500 people",
+  "eyebrow": "CPA firms · Mid-sized",
   "lede": "Anthropic's Claude for CPA firms is rarely a software question. Seats are easy to buy. The hard parts are partners who disagree, a calendar with four months you cannot touch, confidentiality duties to clients, and service lines that need different set-ups. This page is a rollout plan for a multi-partner firm that accounts for all four.",
   "sections": [
     {
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A 60-person firm, June to December",
-    "body": "Here is how the sequence might run, for example, at a 60-person firm with tax, CAS and a small audit group.\n\n- **May.** The managing partner names the CAS partner as sponsor. Blackout dates are written down. The risk partner and counsel agree the data rule in two meetings; all nine partners sign.\n- **June.** Tax and CAS get seats: about thirty people. Tax builds an intake Project and a notice-response Project. CAS builds one Project per pilot client for close commentary.\n- **July and August.** Role-based training runs in four short sessions. Review sessions happen fortnightly.\n- **September.** The extension deadlines pause everything for tax. Audit joins, deliberately narrow: methodology questions and first drafts of planning memos, reviewed as any junior's work would be.\n- **October to November.** A second round of workflows for CAS. The firm administrator takes over the calendar.\n- **December.** Freeze. A one-page \"what is live\" guide goes to all staff before busy season.",
+    "body": "Here is how the sequence might run, for example, at a 60-person firm with tax, CAS and a small audit group.\n\n- **May.** The managing partner names the CAS partner as sponsor. Blackout dates are written down. The risk partner and counsel agree the data rule in two meetings; all nine partners sign.\n- **June.** Tax and CAS get seats: about thirty people. Tax builds an intake Project and a notice-response Project. CAS builds one Project per pilot client for close commentary.\n- **July and August.** Role-based training runs in four short sessions. Review sessions happen fortnightly.\n- **September.** The extension deadlines pause everything for tax. Audit joins, deliberately narrow: methodology questions and first drafts of planning memos, reviewed as any junior's work would be.\n- **October to November.** A second round of workflows for CAS. The firm administrator takes over the calendar.\n- **December.** Freeze. A one-page \"what is live\" guide goes to all staff.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -96,7 +96,7 @@
     },
     {
       "q": "Should every staff member get a seat?",
-      "a": "Not on day one. Give seats to the first service line and its partners, then add as each line has Projects and training ready."
+      "a": "Not on day one. Give seats to the first service line and its partners, then add people as each line has its Projects and training ready."
     },
     {
       "q": "How do we get sceptical partners on board?",

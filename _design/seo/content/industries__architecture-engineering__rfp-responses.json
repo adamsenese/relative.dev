@@ -4,23 +4,23 @@
   "meta_description": "AI for architecture and engineering RFP responses: project sheets, resumes and narratives assembled from your library for the marketing team to refine.",
   "h1": "RFP and qualifications responses assembled from your own project record",
   "eyebrow": "Architecture and engineering · Marketing",
-  "lede": "AI for architecture firm RFP responses is a library problem before it is a writing problem. If project sheets and resumes are current, tagged and in one place, an assistant can assemble a tailored qualifications package in hours. This page is written for the marketing coordinator at a firm of 50 to 300 who builds every submission and would like the last two days before a deadline back.",
+  "lede": "AI for architecture firm RFP responses is a library problem before it is a writing problem. If project sheets and resumes are current, tagged and in one place, an assistant can assemble a tailored qualifications package in hours. This page is for the marketing coordinator at a firm of 50 to 300 who builds every submission.",
   "sections": [
     {
       "h2": "Where the hours go on RFP and qualifications responses",
-      "body": "A request arrives with a 40-page document, a scoring matrix and three required forms. The coordinator reads it all to find the page limit and the selection criteria. Then the hunt begins: which projects are relevant, where the latest version of each sheet is, whether the project manager's resume mentions the right licence, and who has photos.\n\nPrincipals write the approach narrative the night before. The coordinator lays it out, counts pages, discovers the limit includes the cover letter, and cuts. Pursuits are frequent and deadlines immovable, so marketing lives in a permanent final week. The [architecture and engineering overview](/industries/architecture-engineering/) shows the rest of the firm's admin load."
+      "body": "A request arrives with a 40-page document, a scoring matrix and three required forms. The coordinator reads it all to find the page limit and the selection criteria. Then the hunt begins: which projects are relevant, where the latest sheet is, whether the project manager's resume mentions the right licence.\n\nPrincipals write the approach narrative the night before. The coordinator lays it out, discovers the page limit includes the cover letter, and cuts. Marketing lives in a permanent final week. The [architecture and engineering overview](/industries/architecture-engineering/) shows the rest of the firm's admin load."
     },
     {
       "h2": "Building the library from years of old submissions",
-      "body": "Do not try to clean everything. Work in this order:\n\n1. **Pick the 40 projects you cite most.** Give each a master sheet: client type, location, size, cost, dates, services, team, a 150-word description and a 50-word version.\n2. **Tag each one**: building type or discipline, delivery method, public or private, key features.\n3. **Rebuild resumes** for the 25 people you propose most often, each with a project list linked to the master sheets.\n4. **Collect approach text** from your last ten submissions by topic: quality control, schedule management, community engagement.\n5. **Have project managers verify facts once.** After that, the master sheet is the only source.\n\nAn assistant can do the first pass of extraction from old documents. A person must confirm every figure."
+      "body": "Do not try to clean everything. Work in this order:\n\n1. **Pick the 40 projects you cite most.** Give each a master sheet: client type, location, size, cost, dates, services, team, and a long and short description.\n2. **Tag each one**: building type or discipline, delivery method, public or private, key features.\n3. **Rebuild resumes** for the 25 people you propose most often, each with a project list linked to the master sheets.\n4. **Collect approach text** from your last ten submissions by topic: quality control, schedule management, community engagement.\n5. **Have project managers verify facts once.** After that, the master sheet is the only source.\n\nAn assistant can do the first pass of extraction. A person must confirm every figure."
     },
     {
       "h2": "What stays with your people",
-      "body": "The go or no-go decision. Team selection. The approach itself: how the firm would tackle this site, this client, this schedule. Fee proposals. And every factual claim about a project or a person's qualifications, which someone with authority must verify. Marketing assembles and refines; principals decide and sign."
+      "body": "The go or no-go decision, team selection, fee proposals, and the approach itself. Every factual claim about a project or a person's qualifications must be verified by someone with authority. Marketing assembles and refines; principals decide and sign."
     },
     {
       "h2": "Project confidentiality and professional sign-off",
-      "body": "Some clients restrict how their projects may be described or shown. Record those restrictions on the master sheet so they travel with it. Registrations, licence numbers and certifications on resumes must be exactly right, since misstatements in a public submission carry professional and legal consequences. Treat anything involving licensure as requiring sign-off from the individual concerned.\n\nFirms work on business-grade plans where content is not used for model training. Our default is Claude (Anthropic's AI assistant), which we find reliable at following selection criteria through a long request document. Firms standardised on Microsoft 365 Copilot can run the same process there, and we will set it up that way."
+      "body": "Some clients restrict how their projects may be described or shown. Record those restrictions on the master sheet. Registrations and licence numbers on resumes must be exactly right, since misstatements in a public submission carry professional and legal consequences. Anything involving licensure needs sign-off from the individual concerned.\n\nFirms work on business-grade plans where content is not used for model training. Our default is Claude (Anthropic's AI assistant), which we find reliable at following selection criteria through a long request document. Firms standardised on Microsoft 365 Copilot can run the same process there."
     },
     {
       "h2": "What it costs, and whether this fits your firm",
@@ -38,7 +38,7 @@
       "name": "Project sheets and resumes tailored to selection criteria",
       "before": "The same ten sheets go into every submission, with a find and replace on the client's name.",
       "after": "A shortlist of the most relevant projects with descriptions reworded toward the stated criteria, and resumes reordered to match.",
-      "how": "Selected from tagged master sheets. Facts are carried over unchanged; only emphasis and order shift."
+      "how": "Selected from tagged master sheets. Facts carry over unchanged; only emphasis shifts."
     },
     {
       "name": "Approach narratives drafted from past submissions",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A public-sector qualifications request in two days",
-    "body": "Here is how a pursuit would run at, for example, a 110-person architecture and engineering firm. The scenario is illustrative.\n\n**Day 1, 09:00.** A county issues a request for qualifications for a new branch library. The document runs to 38 pages. The coordinator loads it and receives a go or no-go summary within minutes: five selection criteria with weights, a 20-page limit excluding forms, three required forms, a pre-submission meeting next Tuesday, and one red flag, a requirement for experience on at least three public libraries in the last ten years.\n\n**Day 1, 11:00.** Principals meet for fifteen minutes with the summary. The firm has four qualifying libraries. They decide to pursue and name the team.\n\n**Day 1, afternoon.** The workflow proposes six projects from the tagged library: the four libraries and two civic buildings with community engagement, the highest-weighted criterion. Descriptions are reworded to lead with public process. Resumes for the five named staff are reordered so library experience comes first.\n\n**Day 2, morning.** The principal-in-charge dictates her thoughts on the site. An approach draft comes back in the required four topics. She rewrites two sections.\n\n**Day 2, afternoon.** The compliance list shows 27 requirements. Two are open: a notarised form and a missing licence number. Both are closed before layout is finalised.",
+    "body": "Here is how a pursuit would run at, for example, a 110-person architecture and engineering firm. The scenario is illustrative.\n\n**Day 1, 09:00.** A county issues a request for qualifications for a new branch library. The document runs to 38 pages. The coordinator loads it and receives a go or no-go summary within minutes: five selection criteria with weights, a 20-page limit excluding forms, three required forms, a pre-submission meeting next Tuesday, and one red flag, a requirement for experience on at least three public libraries in the last ten years.\n\n**Day 1, 11:00.** Principals meet for fifteen minutes. The firm has four qualifying libraries, so they pursue and name the team.\n\n**Day 1, afternoon.** The workflow proposes six projects from the tagged library: the four libraries and two civic buildings with community engagement, the highest-weighted criterion. Descriptions are reworded to lead with public process. Resumes for the five named staff are reordered so library experience comes first.\n\n**Day 2, morning.** The principal-in-charge dictates her thoughts on the site. An approach draft comes back; she rewrites two sections.\n\n**Day 2, afternoon.** The compliance list shows 27 requirements. Two are open: a notarised form and a missing licence number. Both are closed before layout is finalised.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -84,23 +84,23 @@
   "faq": [
     {
       "q": "How do we build a library from years of old proposals?",
-      "a": "Start small. Choose the forty projects and twenty-five people you cite most, and create one verified master record for each. An assistant can pull a first draft of each record out of old submissions, but a project manager must confirm sizes, costs and dates. Everything else stays in the archive until a pursuit needs it."
+      "a": "Start small: one verified master record for each of the projects and people you cite most. An assistant can pull a first draft of each record from old submissions, but a project manager must confirm sizes, costs and dates. Everything else stays in the archive until a pursuit needs it."
     },
     {
       "q": "Will narratives sound generic?",
-      "a": "They will if the principal contributes nothing specific. The draft reuses your firm's own language on method and process, which is at least yours. What makes a narrative persuasive is the part about this site and this client, and that comes from the principal's notes. Ten minutes of dictation changes the result markedly."
+      "a": "They will if the principal contributes nothing specific. The draft reuses your firm's own language on method and process. What persuades is the part about this site and this client, and that comes from the principal's notes. Ten minutes of dictation changes the result markedly."
     },
     {
       "q": "Can it tailor resumes to each pursuit?",
-      "a": "Yes, by reordering and trimming. Relevant projects move to the top, descriptions emphasise the matching role, and length is cut to the request's limit. Facts are never changed: titles, registrations, years and project roles come straight from the verified resume. The individual should review any resume going into a public submission."
+      "a": "Yes, by reordering and trimming. Relevant projects move to the top and length is cut to the request's limit. Facts are never changed: titles, registrations, years and project roles come straight from the verified resume. The individual should review any resume going into a public submission."
     },
     {
       "q": "How do we keep project facts accurate?",
-      "a": "With a single master sheet per project that a project manager has verified, and a rule that submissions draw only from it. Tailoring changes wording and emphasis, not figures. When a project's cost or completion date changes, it is updated once, in the master, by a named owner."
+      "a": "With one master sheet per project, verified by a project manager, and a rule that submissions draw only from it. Tailoring changes wording and emphasis, not figures. When a cost or completion date changes, a named owner updates the master once."
     },
     {
       "q": "How does this fit a small marketing team?",
-      "a": "It is designed for one. A coordinator working alone gains the most, because the reading, hunting and checking are what consume their week. The library takes real effort in the first month. After that, each new pursuit adds to it instead of starting over."
+      "a": "It is designed for one. A coordinator working alone gains the most, because the reading, hunting and checking are what consume their week. The library takes real effort in the first month. After that, each pursuit adds to it."
     }
   ],
   "cta": {

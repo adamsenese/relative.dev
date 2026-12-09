@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs",
-      "body": "Foundations is $9,000, one-time, over 6 weeks, and includes 3 workflows: intake checklists, chase emails and preparer summaries fit inside it. Full Studio is $12,000 over 10 weeks and adds a [website redesign with an intake form that screens inquiries](/industries/accounting/website-redesign/). The optional Care Plan is $99 a month, billed annually.\n\nA firm with several offices or service lines should read [Claude for mid-sized companies](/solutions/mid-sized-companies/) first."
+      "body": "Foundations is $9,000, one-time, over 6 weeks, and includes 3 workflows: intake checklists, chase emails and preparer summaries fit inside it. Full Studio is $12,000 over 10 weeks and adds a [website redesign with an intake form that screens inquiries](/industries/accounting/website-redesign/). The optional Care Plan is $99 a month, billed annually.\n\nThe method beyond tax is on our [client intake automation](/solutions/client-intake-automation/) page. A firm with several offices should read [Claude for mid-sized companies](/solutions/mid-sized-companies/) first."
     }
   ],
   "workflows": [
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A returning 1040 client, start to finish",
-    "body": "Here is how this would run, for example, at an eight-person firm with a returning couple.\n\n1. **The input.** Last year's file shows nine document types: two W-2s, a 1098, three 1099-INTs, a 1099-DIV, a consolidated brokerage 1099 and a childcare statement. That becomes the expected list.\n2. **The send.** On 8 January the admin approves a batch of forty organizer emails.\n3. **The comparison.** By 2 February they have uploaded six files. Claude matches five to the list, marks one as \"unclear: looks like a year-end summary, not a 1099\", and lists four items outstanding. The organizer notes say they sold a rental share, so a K-1 is added as a question.\n4. **The draft.** A short email is drafted: thanks for the six, here are the four still needed, and one question about the sale.\n5. **The check.** The admin reads it, corrects the bank's name, and sends it from her own address.\n6. **The handoff.** When the last item arrives, the preparer opens the file with a summary on top.\n\nFor year-round chasing, see [monthly document requests](/industries/accounting/client-document-requests/).",
+    "body": "Here is how this would run, for example, at an eight-person firm with a returning couple.\n\n1. **The input.** Last year's file shows nine document types: two W-2s, a 1098, three 1099-INTs, a 1099-DIV, a consolidated brokerage 1099 and a childcare statement. That becomes the expected list.\n2. **The send.** On 8 January the admin approves a batch of forty organizer emails.\n3. **The comparison.** By 2 February they have uploaded six files. Claude matches five to the list, marks one as \"unclear: looks like a year-end summary, not a 1099\", and lists four items outstanding. The organizer notes say they sold a rental share, so a K-1 is added as a question.\n4. **The draft.** A short email is drafted: thanks for the six, here are the four still needed, and one question about the sale.\n5. **The check.** The admin corrects the bank's name and sends it from her own address.\n6. **The handoff.** When the last item arrives, the preparer opens the file with a summary on top.\n\nFor year-round chasing, see [monthly document requests](/industries/accounting/client-document-requests/).",
     "note": "Illustrative example, not a client result."
   },
   "fit": {

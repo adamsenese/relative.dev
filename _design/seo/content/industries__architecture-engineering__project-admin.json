@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "Where the hours go in project administration",
-      "body": "In a firm of five or fifteen, the person running the project is also its secretary. A site meeting takes an hour; writing it up takes another. RFIs arrive from the contractor in batches and each needs logging, routing, answering and logging again. Submittals need tracking. The client wants a progress note. A new enquiry needs a fee proposal, and the last similar one is in someone's sent folder.\n\nNone of this is what clients hire an architect or engineer for, and most of it lands on Friday afternoon or Sunday evening. See how this fits the wider firm on our [architecture and engineering page](/industries/architecture-engineering/)."
+      "body": "In a firm of five or fifteen, the person running the project is also its secretary. A site meeting takes an hour; writing it up takes another. RFIs arrive from the contractor in batches and each needs logging, routing, answering and logging again. Submittals need tracking. The client wants a progress note. A new enquiry needs a fee proposal, and the last similar one is in someone's sent folder. Most of it lands on Friday afternoon. See how this fits the wider firm on our [architecture and engineering page](/industries/architecture-engineering/)."
     },
     {
       "h2": "A hand-off list you can use",
@@ -16,15 +16,15 @@
     },
     {
       "h2": "Project confidentiality and professional sign-off",
-      "body": "Your professional obligations do not change because a draft was prepared by software. You remain responsible for every response issued under your name, so review is not optional and should be recorded. Check client agreements for confidentiality terms, and exclude projects with security or disclosure restrictions. If you are unsure how your licensing board or professional liability insurer views AI-assisted drafting, ask them; that is their call, not ours.\n\nPractices work on business-grade plans where project content is not used for model training."
+      "body": "Your professional obligations do not change because a draft was prepared by software. You remain responsible for every response issued under your name, so review is not optional. Check client agreements for confidentiality terms, and exclude projects with security restrictions. If you are unsure how your licensing board or liability insurer views AI-assisted drafting, ask them; that is their call, not ours.\n\nPractices work on business-grade plans where project content is not used for model training."
     },
     {
       "h2": "Drawings, and which assistant we use",
-      "body": "An assistant can read text on a sheet or in a specification you provide: notes, schedules, section references. It should not be trusted to interpret geometry or dimensions, and we do not set it up to. Its job is to find where the documents already answer a question.\n\nWe default to Anthropic's Claude because it stays close to the source text and flags what it cannot find. If your practice has standardised on Microsoft 365 Copilot or ChatGPT, the minutes and updates workflows transfer readily, and we will say where we think results differ."
+      "body": "An assistant can read text on a sheet or in a specification you provide: notes, schedules, section references. It should not be trusted to interpret geometry or dimensions. Its job is to find where the documents already answer a question.\n\nWe default to Anthropic's Claude because it stays close to the source text and flags what it cannot find. If your practice has standardised on Microsoft 365 Copilot or ChatGPT, the minutes and updates workflows transfer readily."
     },
     {
       "h2": "What it costs, and whether this fits your firm",
-      "body": "**Foundations** is $9,000 over 6 weeks: an audit of where your admin time goes, Claude setup, 3 workflows (typically minutes, RFI drafts and fee proposals), training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a redesign of the practice's website and two more workflows. The Care Plan is $99 a month, billed annually.\n\nFirms that pursue public work should also read about [RFP and qualifications responses](/industries/architecture-engineering/rfp-responses/). Fee proposals follow the pattern on our [proposal and quote automation](/solutions/proposal-and-quote-automation/) page. Begin with [a free Time-Back Plan](/hire/#start)."
+      "body": "**Foundations** is $9,000 over 6 weeks: an audit, Claude setup, 3 workflows (typically minutes, RFI drafts and fee proposals), training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a redesign of the practice's website and two more workflows. The Care Plan is $99 a month, billed annually.\n\nFirms that pursue public work should also read about [RFP and qualifications responses](/industries/architecture-engineering/rfp-responses/). Fee proposals follow the pattern on our [proposal and quote automation](/solutions/proposal-and-quote-automation/) page. Begin with [a free Time-Back Plan](/hire/#start)."
     }
   ],
   "workflows": [
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A weekly site meeting, written up the same afternoon",
-    "body": "Here is how a Thursday would go at, for example, an eight-person practice with a school extension on site. The details are a scenario.\n\n**10:00.** The project architect attends the weekly site meeting and takes notes on a tablet in her usual shorthand.\n\n**11:45, back at the desk.** She pastes the notes into the minutes workflow. Fifteen minutes later she is reading draft minutes in the firm's template: six attendees, four decisions, eleven actions each with an owner and a date. She corrects one owner and adds a sentence about the weather delay.\n\n**12:15.** Three RFIs arrived overnight. The workflow drafts replies to two. One asks which door hardware set applies to a corridor door; the draft cites the door schedule sheet and the hardware section of the specification. One asks for a finish confirmation already given in the finishes schedule. She checks both references against the drawings, edits a phrase and issues them.\n\n**The third RFI** asks whether a beam can be notched for a duct. The workflow has flagged it as a design question and drafted nothing but a log entry. She forwards it to the structural engineer.\n\n**13:00.** Minutes issued, log updated, and a client update drafted from the minutes for her to send on Friday.",
+    "body": "Here is how a Thursday would go at, for example, an eight-person practice with a school extension on site. The details are a scenario.\n\n**10:00.** The project architect attends the weekly site meeting and takes notes on a tablet in her usual shorthand.\n\n**11:45, back at the desk.** She pastes the notes into the minutes workflow. Fifteen minutes later she is reading draft minutes in the firm's template: six attendees, four decisions, eleven actions each with an owner and a date. She corrects one owner and adds a line about the weather delay.\n\n**12:15.** Three RFIs arrived overnight. The workflow drafts replies to two. One asks which hardware set applies to a corridor door; the draft cites the door schedule and the hardware section of the specification. The other asks for a finish already given in the finishes schedule. She checks both references against the drawings and issues them.\n\n**The third RFI** asks whether a beam can be notched for a duct. The workflow has flagged it as a design question and drafted nothing but a log entry. She forwards it to the structural engineer.\n\n**13:00.** Minutes issued, log updated, and a client update drafted for her to send on Friday.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -84,7 +84,7 @@
   "faq": [
     {
       "q": "What should an architect never hand to AI?",
-      "a": "Design decisions, code and life-safety interpretation, review of submittals and shop drawings, site observation reports, and anything you sign or seal. Those carry your professional responsibility and require your judgement. An assistant can prepare paperwork around them, but the substance and the signature are yours."
+      "a": "Design decisions, code and life-safety interpretation, review of submittals and shop drawings, site observation reports, and anything you sign or seal. Those carry your professional responsibility and require your judgement. The substance and the signature are yours, whoever drafted the cover note."
     },
     {
       "q": "Can it work with drawings?",
@@ -92,15 +92,15 @@
     },
     {
       "q": "How do we protect project confidentiality?",
-      "a": "Use a business-grade plan where content is not used to train models, limit access to the project team, and keep an exclusion list for projects with security or contractual restrictions. Read the confidentiality clause in each client agreement. Where a client prohibits third-party tools, that project simply stays out."
+      "a": "Use a business-grade plan where content is not used to train models, limit access to the project team, and keep an exclusion list for projects with security or contractual restrictions. Read the confidentiality clause in each client agreement. Where a client prohibits third-party tools, that project stays out."
     },
     {
       "q": "Does it work with our project management software?",
-      "a": "It works alongside it. Minutes, replies and log entries are drafted for you to paste or upload into the system you use, and status summaries are built from the logs it exports. We make no promise of a direct connection to any particular product; the audit shows what yours allows."
+      "a": "It works alongside it. Minutes, replies and log entries are drafted for you to paste into the system you use, and status summaries are built from its exports. We make no promise of a direct connection to any particular product; the audit shows what yours allows."
     },
     {
       "q": "Is this practical for a firm of five?",
-      "a": "Yes, and small firms often gain most because there is no administrator to absorb the paperwork. The setup uses your existing templates, so nothing about your documents changes. What it asks of you is a few hours a week for six weeks and the discipline to review every draft."
+      "a": "Yes. Small firms often gain most, with no administrator to absorb the paperwork. The setup uses your existing templates. What it asks of you is a few hours a week for six weeks and the discipline to review every draft."
     }
   ],
   "cta": {

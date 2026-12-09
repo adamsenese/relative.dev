@@ -1,0 +1,119 @@
+{
+  "slug": "/teams/",
+  "title": "Claude for Business Teams, by Function | Relative",
+  "meta_description": "Claude for business teams by function: operations, finance, HR, sales, support, legal operations and IT. The work to hand over and the controls to keep.",
+  "h1": "Claude for business teams: pick your function",
+  "eyebrow": "Teams · By function",
+  "lede": "Claude for business teams by function: this index is for department leads at mid-sized and large organisations who want to start with their own team's recurring work. Each section names that work and the one control that matters most there. We set up Anthropic's Claude by default and say plainly when another tool fits a team better.",
+  "sections": [
+    {
+      "h2": "Operations",
+      "body": "The recurring work: shared inboxes, procedures that live in people's heads, vendor and customer follow-ups. The control that matters: **ownership**. Every drafted reply and every SOP has a named person who approves it. Start at [Claude for operations teams](/teams/operations/)."
+    },
+    {
+      "h2": "Finance",
+      "body": "Invoice coding queries, collections emails, month-end commentary. The control: **figures come from the ledger, never from the draft**. See [finance teams](/teams/finance/)."
+    },
+    {
+      "h2": "HR and people",
+      "body": "Onboarding packs, handbook questions, policy letters. The control: **confidentiality and consistency**. Answers quote the handbook; anything about an individual's circumstances goes to an HR partner. See [HR teams](/teams/hr/)."
+    },
+    {
+      "h2": "Sales and proposals",
+      "body": "CRM follow-ups, proposals, RFP responses. The control: **approved claims only**. Drafts draw on a maintained library of what the company may say about pricing, security and references. See [sales teams](/teams/sales/)."
+    },
+    {
+      "h2": "Customer support",
+      "body": "Reply drafting and knowledge base upkeep. The control: **the knowledge base is the source**. See [customer support teams](/teams/customer-support/)."
+    },
+    {
+      "h2": "Legal operations",
+      "body": "Contract intake, NDAs, template drafting. The control: **counsel's playbook decides**. Drafts follow positions your lawyers have written down; the rest is escalated. See [legal operations](/teams/legal-ops/)."
+    },
+    {
+      "h2": "IT and knowledge management",
+      "body": "Admin set-up, permissions, internal knowledge search. The control: **access follows existing permissions**. A search assistant should never show someone a document they could not already open. See [IT and knowledge teams](/teams/it-knowledge/)."
+    },
+    {
+      "h2": "Which team should go first?",
+      "body": "Pick the team that scores highest on four questions:\n\n1. Is the work repetitive and written?\n2. Does the source material already exist: templates, a knowledge base, past examples?\n3. Is there a lead who wants it and will review weekly?\n4. Is the data low-sensitivity enough to clear quickly?\n\nOne team can begin on a published package: Foundations, $9,000 over 6 weeks, or Full Studio, $12,000 over 10 weeks. Several teams are planned on a call and quoted; see [Claude for mid-sized companies](/solutions/mid-sized-companies/) and, for 500 people and up, [enterprise](/solutions/enterprise/). Smaller companies: [small business](/solutions/small-business/).\n\nOn tools: we are Claude-first because it suits writing-heavy work and shared Projects fit how departments hold knowledge. A company standardised on Microsoft 365 Copilot or ChatGPT Enterprise can run the same playbook there. Looking by sector instead? Try the [industries index](/industries/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Operations",
+      "before": "A shared inbox answered by whoever sees it first, in their own words.",
+      "after": "Messages sorted, replies drafted from SOPs, each approved by a named owner.",
+      "how": "A team Project holding procedures and templates."
+    },
+    {
+      "name": "Finance",
+      "before": "Collections and coding queries written one at a time.",
+      "after": "Drafts prepared from the aging report and vendor history for a clerk to check and send.",
+      "how": "Exports from the finance system; figures always verified against it."
+    },
+    {
+      "name": "HR",
+      "before": "The same handbook questions answered by email each week.",
+      "after": "Answers quote the handbook with its section; sensitive questions go to a person.",
+      "how": "The current handbook and policies as the only source."
+    },
+    {
+      "name": "Sales",
+      "before": "Proposals rebuilt from the last one, with old claims left in.",
+      "after": "First drafts from discovery notes and an approved content library.",
+      "how": "A maintained library with an owner for each section."
+    },
+    {
+      "name": "Customer support",
+      "before": "Agents search, paraphrase and hope the article is current.",
+      "after": "Draft replies cite the article used; gaps are logged for the knowledge owner.",
+      "how": "Your knowledge base, with a weekly upkeep routine."
+    }
+  ],
+  "fit": {
+    "smb": "Under 50 people, one package usually covers the whole company. Not for you if you want a function-by-function rollout; you do not need one yet.",
+    "mid": "Between 50 and 499 people, start one function on a package and extend, or plan several on a call. Not for you if no department lead will own the weekly review.",
+    "large": "At 500 and up, a department-level pilot is scoped and quoted, working with IT, security and procurement. No package price. Not a fit if central policy forbids departmental pilots."
+  },
+  "steps": [
+    {
+      "name": "Choose the first team",
+      "detail": "Use the four questions above. Name the lead."
+    },
+    {
+      "name": "Agree the control",
+      "detail": "Write down the one rule that matters most for that function and who enforces it."
+    },
+    {
+      "name": "Run three workflows",
+      "detail": "Six weeks, weekly reviews, measured against how the work was done before."
+    },
+    {
+      "name": "Decide what is next",
+      "detail": "Extend to a second team using the first team's lessons, or stop."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which function should start first?",
+      "a": "The one with repetitive written work, existing source material, a willing lead and data that clears review quickly. Often that is operations or customer support, but a keen finance lead beats a reluctant support lead."
+    },
+    {
+      "q": "Can one department start without a company-wide decision?",
+      "a": "Usually yes, if IT knows and a basic data rule is in place. One team on a business plan, with a written scope, is a reasonable way to learn before the company commits."
+    },
+    {
+      "q": "How do you work with IT?",
+      "a": "As a guest. IT or your managed service provider owns accounts, sign-on and access. We bring a set-up checklist, answer the security questionnaire honestly and hand over documentation they can maintain."
+    },
+    {
+      "q": "How is a multi-team rollout priced?",
+      "a": "The first team can use a published package. Beyond that we scope by number of teams, workflows per team, training and review cadence, then give a fixed quote. For organisations of 500 or more there is no package price at all."
+    }
+  ],
+  "cta": {
+    "heading": "One team, or several?",
+    "body": "Get a free Time-Back Plan in 2 business days. Rolling out to several teams? Say so in the form and we will set up a call."
+  }
+}

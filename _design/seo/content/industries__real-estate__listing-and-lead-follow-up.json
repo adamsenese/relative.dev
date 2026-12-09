@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "Where the hours go between showings",
-      "body": "An agent's week has two kinds of time: time with people, and time at a screen making sure nobody feels forgotten.\n\nA new listing needs a description, three social captions and an email to the sphere. A Sunday open house produces a sign-in sheet and fifteen follow-ups owed by Monday. Sellers want a weekly update. Portal leads expect a reply within minutes. Past clients should hear from you each anniversary. In spring all of it doubles, and gets written at eleven at night or not at all."
+      "body": "An agent's week has two kinds of time: time with people, and time at a screen making sure nobody feels forgotten.\n\nA new listing needs a description, three social captions and an email to the sphere. A Sunday open house produces a sign-in sheet and fifteen follow-ups owed by Monday. Sellers want a weekly update. Portal leads expect a reply in minutes. Past clients should hear from you each anniversary. In spring all of it doubles, and gets written at eleven at night or not at all."
     },
     {
       "h2": "A fair housing wording checklist for listing copy",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "Example: a new listing, written up in one sitting",
-    "body": "Here is how this would go, for example, for a two-agent team taking a new listing on a Thursday.\n\n**The input.** After the walkthrough, the agent dictates notes: three bedrooms, two baths, kitchen redone recently, south-facing garden, garage, ten minutes on foot to the station.\n\n**The description.** Claude drafts 180 words. The checklist flags one phrase, \"ideal for a young family\", and proposes \"three bedrooms on one level and an enclosed garden\". She accepts it and corrects the garage from double to single.\n\n**The caption.** A shorter version for social, plus an alternative that leads with the kitchen.\n\n**The follow-ups.** For Sunday's open house, three drafts are prepared in advance: visitors who asked for details, visitors working with another agent, and neighbours. Each gets the same property information.\n\n**The seller update.** A template is set for Friday, waiting for showing counts and feedback.\n\n**The check.** She reads everything aloud once, sends the description to her broker's advertising review and schedules the captions. Nothing has gone out unread.",
+    "body": "Here is how this would go, for example, for a two-agent team taking a new listing on a Thursday.\n\n**The input.** After the walkthrough, the agent dictates notes: three bedrooms, two baths, kitchen redone recently, south-facing garden, garage, ten minutes on foot to the station.\n\n**The description.** Claude drafts 180 words. The checklist flags one phrase, \"ideal for a young family\", and proposes \"three bedrooms on one level and an enclosed garden\". She accepts it and corrects the garage from double to single.\n\n**The caption.** A shorter version for social, plus an alternative that leads with the kitchen.\n\n**The follow-ups.** For Sunday's open house, three drafts are prepared in advance: visitors who asked for details, visitors working with another agent, and neighbours. Each gets the same property information.\n\n**The seller update.** A template is set for Friday.\n\n**The check.** She reads everything aloud once, sends the description to her broker's advertising review and schedules the captions. Nothing has gone out unread.",
     "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
   },
   "fit": {
@@ -96,7 +96,7 @@
     },
     {
       "q": "What should I never hand to an AI?",
-      "a": "Pricing opinions presented as fact, contract advice, and any decision about which leads deserve attention. Do not enter identity documents, bank details or pre-approval letters. Do not ask it to describe the ideal buyer. Those are either licensed judgement, sensitive data or a fair housing problem."
+      "a": "Pricing opinions presented as fact, contract advice, and any decision about which leads deserve attention. Do not enter identity documents, bank details or pre-approval letters. Do not ask it to describe the ideal buyer. Each is licensed judgement, sensitive data or a fair housing problem."
     },
     {
       "q": "Is the Foundations package overkill for a solo agent?",

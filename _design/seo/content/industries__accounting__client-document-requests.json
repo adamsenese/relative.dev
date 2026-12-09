@@ -61,7 +61,7 @@
   "fit": {
     "smb": "A good fit for a firm with twenty or more recurring clients. It fits inside Foundations. Not for you if the delay is your own review queue and not the clients; fix that first.",
     "mid": "Works well for a client accounting team where each bookkeeper keeps a private list. Start with one pod on a package. Not for you if your portal already tracks and reminds well enough.",
-    "large": "At a large firm this is a feature of the engagement platform, not a spreadsheet. We would scope a pilot around the wording and the escalation rules only, quoted after a conversation."
+    "large": "At a large firm this is a feature of the engagement platform, not a spreadsheet. We would scope and quote a pilot around wording and escalation rules only. Not a fit if you want that platform replaced."
   },
   "steps": [
     {
@@ -88,7 +88,7 @@
     },
     {
       "q": "Can it track requests across email and our portal?",
-      "a": "The tracker records the channel for each request. Where your portal can export an activity log, that updates the rows; where it cannot, a bookkeeper pastes in what arrived."
+      "a": "The tracker records the channel for each request. Where your portal can export an activity log, that updates the rows; where it cannot, a bookkeeper pastes in what arrived, which takes a minute per client."
     },
     {
       "q": "What if a client sends the wrong document?",
