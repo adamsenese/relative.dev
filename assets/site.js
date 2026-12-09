@@ -249,6 +249,8 @@ function playWeekFallback(ch) {
 /* ------------------------------------------------------------------ *
  * 4. Chapters, progress and tone (6.4.2 to 6.4.5)
  * ------------------------------------------------------------------ */
+// chrome that sits over the field on every screen: kept quiet when a chapter has room in its six
+const chromeQuiet = ['#edgeTime', '#edgeEvening', '.bar .brand', '.bar nav'].map((q) => document.querySelector(q)).filter(Boolean);
 const chapters = [...document.querySelectorAll('.chapter')].map((el) => {
     let params = {};
     try { params = JSON.parse(el.dataset.params || '{}'); } catch (e) { /* keep {} */ }
@@ -258,7 +260,7 @@ const chapters = [...document.querySelectorAll('.chapter')].map((el) => {
         mode: el.dataset.progress || 'pass',
         tone: el.dataset.tone || 'paper',
         stage: el.querySelector('[data-stage]'),
-        quiet: [...el.querySelectorAll('[data-quiet]')].slice(0, 6),
+        quiet: [...el.querySelectorAll('[data-quiet]'), ...chromeQuiet].slice(0, 6),
         slides: [...el.querySelectorAll('[data-slide]')],
     };
 });
@@ -322,6 +324,11 @@ function measure() {
 
     // tone: the slide under a line a quarter of the way down, else the chapter
     let next = act.tone;
+    // a dusk chapter without slides (/hire's ending) waits until the chapter before it has left under the bar
+    if (next === 'dusk' && !act.slides.length) {
+        const i = chapters.indexOf(act);
+        if (i > 0 && chapters[i - 1].el.getBoundingClientRect().bottom > (bar ? bar.offsetHeight : 64)) next = chapters[i - 1].tone;
+    }
     const probe = vh * 0.25;
     for (const s of act.slides) {
         const sr = s.getBoundingClientRect();

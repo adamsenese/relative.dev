@@ -104,7 +104,7 @@ export function stageCamera(cam, f) {
 // Top/bottom faces: density * mix(uLo, 1, lambert). Side faces: 0.25 lower. A = nearness from view depth.
 export function slabMaterial(lo = 0.55) {
   return new THREE.ShaderMaterial({
-    uniforms: { uLight: { value: new THREE.Vector3(0, 0, 1) }, uPoint: { value: 0 }, uLo: { value: lo }, uGain: { value: 1 }, uNear: { value: new THREE.Vector2(8, 14) } },
+    uniforms: { uLight: { value: new THREE.Vector3(0, 0, 1) }, uPoint: { value: 0 }, uLo: { value: lo }, uGain: { value: 1 }, uAtt: { value: 0.03 }, uSide: { value: 0.25 }, uNear: { value: new THREE.Vector2(8, 14) } },
     vertexShader: /* glsl */`
       attribute vec4 aTint; varying vec4 vTint; varying vec3 vN; varying vec3 vW; varying float vTop; varying float vZ;
       void main(){
@@ -114,15 +114,15 @@ export function slabMaterial(lo = 0.55) {
         vec4 v = viewMatrix * w; vZ = -v.z; gl_Position = projectionMatrix * v;
       }`,
     fragmentShader: /* glsl */`
-      uniform vec3 uLight; uniform float uPoint, uLo, uGain; uniform vec2 uNear;
+      uniform vec3 uLight; uniform float uPoint, uLo, uGain, uAtt, uSide; uniform vec2 uNear;
       varying vec4 vTint; varying vec3 vN; varying vec3 vW; varying float vTop; varying float vZ;
       void main(){
         vec3 n = normalize(vN);
         vec3 l = uPoint > 0.5 ? uLight - vW : uLight;
-        float att = uPoint > 0.5 ? 1.0 / (1.0 + dot(l, l) * 0.03) : 1.0;
+        float att = uPoint > 0.5 ? 1.0 / (1.0 + dot(l, l) * uAtt) : 1.0;
         float lam = clamp(abs(dot(n, normalize(l))) * att * uGain, 0.0, 1.0);
         float d = vTint.x * mix(uLo, 1.0, lam);
-        if (vTop < 0.5) d = max(d - 0.25, 0.14);
+        if (vTop < 0.5) d = max(d - uSide, 0.14);
         d *= vTint.w;
         if (d < 0.01) discard;
         float near = 1.0 - clamp((vZ - uNear.x) / (uNear.y - uNear.x), 0.0, 1.0);

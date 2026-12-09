@@ -136,8 +136,9 @@ function make(canvas, opt) {
     u.uPtr.value.set(ptr.x, ptr.y, ptr.has && !isStill ? 0.25 + 0.75 * ptr.energy : 0);
     for (let i = 0; i < 4; i++) {
       const p = pulses[i];
-      if (p) { p.t += dt; u.uPulse.value[i].set(p.x, p.y, 900 * p.t, Math.pow(clamp(1 - p.t / 1.6), 1.5)); u.uPulseTint.value[i].set(p.tint === 'clay' ? 1 : 0, p.tint === 'blue' ? 1 : 0); }
-      else u.uPulse.value[i].set(0, 0, 0, 0);
+      const L = lattice.pulse;                                // full strength, fading only in the last third
+      if (p) { p.t += dt; L.uPulse.value[i].set(p.x, p.y, 900 * p.t, clamp(p.t / 0.08) * clamp((1.6 - p.t) / 0.53)); L.uPulseTint.value[i].set(p.tint === 'clay' ? 1 : 0, p.tint === 'blue' ? 1 : 0); }
+      else L.uPulse.value[i].set(0, 0, 0, 0);
     }
     for (let i = pulses.length - 1; i >= 0; i--) if (pulses[i].t > 1.6) pulses.splice(i, 1);
     lattice.persist(hasA, hasB);

@@ -45,15 +45,16 @@ void main(){
     // water: bands compressed toward the horizon, strongest in the column under the sun
     float v = (cpx.y - hy) / max(uStage.y + uStage.w - hy, 1.0);
     float band = smoothstep(-0.25, 0.6, sin(5.2 / (v + 0.11) + uTime * 1.5708));
-    float wid = R * (0.3 + 1.25 * v), dx = abs(cpx.x - sun.x);
-    float col = smoothstep(wid, wid * 0.35, dx);
+    // the reflection: widest just under the sun, narrowing and dimming toward the viewer
+    float wid = R * mix(0.95, 0.3, smoothstep(0.0, 0.8, v)), dx = abs(cpx.x - sun.x);
+    float col = smoothstep(wid, wid * 0.4, dx) * smoothstep(0.85, 0.12, v);
     float r = hash21(cell + floor(uTime / 0.48 + hash21(cell + 9.0) * 4.0) * 7.3);
-    float inCol = col * band * step(0.12, r) * mix(0.5, 0.72 + 0.2 * smoothstep(0.6, 1.0, uP), r);
+    float inCol = col * band * step(0.12, r) * mix(0.42, 0.66 + 0.2 * smoothstep(0.6, 1.0, uP) * smoothstep(0.3, 0.0, v), r);
     float outCol = band * step(0.66 - 0.2 * (1.0 - v), r) * mix(0.22, 0.38, fract(r * 17.0)) * smoothstep(1.15, 0.2, v);
     dens = max(inCol, outCol * (1.0 - col));
-    if (v < uPitch / max(uStage.w * 0.42, 1.0)) dens = max(dens, hash21(cell + 31.0) < 0.82 ? 0.3 : 0.0);   // the horizon itself
+    if (cpx.y - hy < uPitch) { dens = max(dens, hash21(cell + 31.0) < 0.9 ? 0.45 : 0.22); near = 0.7; }   // the horizon itself: one row of tiles
     warm = col * uTone * 0.95 * step(0.01, inCol);
-    near = mix(0.15, 1.0, clamp(v * 1.2, 0.0, 1.0));
+    near = max(near * step(cpx.y - hy, uPitch), mix(0.3, 1.0, clamp(v * 1.2, 0.0, 1.0)));
   }
   gl_FragColor = vec4(dens, warm, 0.0, near);
 }`;

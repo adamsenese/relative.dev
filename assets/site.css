@@ -253,12 +253,18 @@ html.im .nl li > span:first-child { font: 400 12px/1.3 var(--mono); letter-spaci
 /* portraits: two diamond tiles touching at one tip */
 html.im .duo { display: flex; margin: 0; }
 html.im .duo figure { margin: 0; width: var(--face, 132px); flex: none; }
-html.im .duo img {
-    width: 100%; aspect-ratio: 1; height: auto; object-fit: cover;
-    filter: grayscale(1) contrast(1.05);
+html.im .duo .face {
+    display: block; width: 100%; aspect-ratio: 1; overflow: hidden;
     -webkit-clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+html.im .duo img {
+    width: 100%; height: 100%; object-fit: cover;
+    filter: grayscale(1) contrast(1.05);
     transition: filter 420ms var(--settle);
 }
+/* both faces the same size, eyes on the tile's horizontal diagonal */
+html.im .duo .p-adam img { transform-origin: 59% 41%; transform: translate(-9%, 9%) scale(1.22); }
+html.im .duo .p-dom img { transform-origin: 50% 41%; transform: translate(0, 9%) scale(1.6); }
 html.im .duo figcaption { margin-top: 12px; text-align: center; }
 html.im .duo figure[tabindex] { cursor: default; }
 
@@ -294,6 +300,7 @@ html.im .words {
     padding: 0 var(--gutter); text-align: center;
     display: flex; flex-direction: column; align-items: center;
 }
+html.im .words .q { display: flex; flex-direction: column; align-items: center; max-width: 100%; }
 html.im .words .say { max-width: 22em; }
 html.im .words .sub { max-width: 34em; margin: 20px auto 0; color: var(--ink-2); font-size: 17px; line-height: 1.55; }
 html.im.js .words .sub, html.im.js .words .after { opacity: 0; transform: translateY(8px); transition: opacity 900ms var(--settle) 700ms, transform 900ms var(--settle) 700ms; }
@@ -375,7 +382,7 @@ html.im.intro-done[data-page="home"] .standin-mark path, html.im.reduced[data-pa
 @keyframes im-tile { from { opacity: 0; transform: scaleY(0); } to { opacity: 1; transform: none; } }
 
 /* screens 6 and 7: the statement sits on the water */
-html.im .words-dusk { top: 68vh; top: 68svh; }
+html.im .words-dusk { top: 72vh; top: 72svh; }
 html.im .words-end { top: 64vh; top: 64svh; }
 html.im .words-end .cta { margin-top: 28px; }
 html.im .words-end .t-small { margin-top: 14px; }
@@ -440,8 +447,10 @@ html.im #heroWeek .week-cell.back::after, html.im #heroWeek .week-cell[data-tip]
 html.im #heroWeek .week-cell[data-tip]:hover { transform: rotate3d(1, 0, 0, 180deg); }
 
 /* H2 two */
-html.im #who .duo { --face: 132px; margin-top: 40px; }
-html.im #who .t-say { margin-top: 56px; max-width: 16em; font-size: clamp(26px, 2.9vw, 42px); }
+html.im #who .duo { --face: 132px; grid-column: 1 / 7; grid-row: 1; align-self: center; }
+html.im[data-page="hire"] #who .stage { position: relative; top: auto; grid-column: 4 / 13; grid-row: 1; align-self: center; height: 300px; }
+html.im #who .copy { grid-column: 1 / 8; grid-row: 2; }
+html.im #who .t-say { margin-top: 40px; max-width: 16em; font-size: clamp(26px, 2.9vw, 42px); }
 html.im #who .t-body { margin-top: 24px; }
 html.im #who .duo figure:hover img, html.im #who .duo figure:focus-visible img { filter: grayscale(1) contrast(1.2); }
 
@@ -588,9 +597,9 @@ html.im .faq details p { margin: -4px 0 28px; max-width: 40em; color: var(--ink-
 html.im .faq details[open] p { animation: im-done 700ms var(--settle) both; }
 
 /* H10 evening */
-html.im[data-page="hire"] #end { min-height: 70vh; min-height: 70svh; margin-top: 168px; padding-top: 0; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
+html.im[data-page="hire"] #end { min-height: 86vh; min-height: 86svh; margin-top: 272px; padding-top: 0; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
 html.im #end .stage { position: absolute; left: 0; top: 0; width: 100%; height: 100%; align-self: stretch; }
-html.im #end .wrap { width: 100%; padding-top: 38vh; padding-top: 38svh; padding-bottom: 28px; text-align: center; }
+html.im #end .wrap { width: 100%; padding-top: 52vh; padding-top: 52svh; padding-bottom: 28px; text-align: center; }
 html.im #end .say { max-width: 18em; margin: 0 auto; }
 html.im .foot {
     border-top: 0; padding: 0;
@@ -612,6 +621,7 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
     html.im[data-page="hire"] .stage { position: relative; top: auto; height: 48vh; height: 48svh; width: 100%; margin: 40px 0; }
     html.im[data-page="hire"] #top { padding-top: calc(var(--bar) + 40px); min-height: 0; }
     html.im .tally { max-width: none; }
+    html.im[data-page="hire"] #who .stage { height: 200px; margin: 16px 0 0; }
     html.im #heroWeek .week-grid { --cell: min(calc((48svh - 40px) / 8), 12vw); }
     html.im .lr { margin-bottom: 40px; }
     html.im #work .rowsx { margin-top: 0; }
@@ -619,7 +629,7 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
     html.im .preview { height: 420px; }
     html.im .answers { margin-top: 40px; }
     html.im #start .formcol { margin-top: 64px; }
-    html.im[data-page="hire"] #end { margin-top: 104px; }
+    html.im[data-page="hire"] #end { margin-top: 208px; }
     html.im #end .stage { position: absolute; height: 100%; margin: 0; }
 }
 @media (max-width: 760px) {
@@ -668,6 +678,14 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
     html.im .endline a { padding: 4px 0; }
 
     html.im #who .duo { --face: 96px; }
+    html.im[data-page="hire"] #top { padding-top: calc(var(--bar) + 20px); }
+    html.im #top h1 { margin-top: 14px; }
+    html.im #top .t-body { margin-top: 14px; font-size: 16px; line-height: 1.5; }
+    html.im #top .acts { margin-top: 20px; gap: 8px 14px; }
+    html.im #top .acts .cta { padding: 0 14px; gap: 9px; font-size: 15px; }
+    html.im #top .acts .link { font-size: 15px; white-space: nowrap; }
+    html.im[data-page="hire"] #top .stage { height: 40vh; height: 40svh; margin: 20px 0 16px; }
+    html.im #heroWeek .week-grid { --cell: min(calc((40svh - 36px) / 8), 12vw); }
     html.im .wrow { grid-template-columns: 1fr; padding: 28px 0; }
     html.im .wrow .time { grid-column: 1; grid-row: auto; padding-left: 21px; }
     html.im #leadForm, html.im #done { padding: 20px; }
@@ -675,7 +693,7 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
     html.im .lr { flex-direction: column; gap: 4px; }
     html.im .lr .lab + .lab { text-align: left; }
     html.im .care { flex-direction: column; }
-    html.im #end .wrap { padding-top: 30svh; }
+    html.im #end .wrap { padding-top: 50svh; }
     html.im .foot { justify-content: center; text-align: center; }
 }
 

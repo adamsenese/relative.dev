@@ -6,7 +6,7 @@ const FRAG = /* glsl */`
 precision highp float;
 varying vec2 vUv;
 uniform vec2 uView; uniform vec4 uStage; uniform float uTime;
-uniform vec3 uA, uB; uniform vec2 uDim;
+uniform vec3 uA, uB; uniform vec2 uDim, uOrb; uniform float uPhase, uPitch;
 const vec3 L = vec3(-0.557, 0.650, 0.517);
 vec4 body(vec2 q, vec3 c, float r){                      // xyz normal, w depth (or -99)
   vec2 d = q - c.xy; float h = r * r - dot(d, d);
@@ -15,10 +15,18 @@ vec4 body(vec2 q, vec3 c, float r){                      // xyz normal, w depth 
 }
 void main(){
   vec2 px = vec2(vUv.x, 1.0 - vUv.y) * uView;
-  float unit = min(uStage.z / 4.4, uStage.w / 2.7);
+  float unit = min(uStage.z / 3.05, uStage.w / 2.25);
   vec2 q = (px - (uStage.xy + 0.5 * uStage.zw)) / unit; q.y = -q.y;
   vec4 a = body(q, uA, 0.62), b = body(q, uB, 0.56);
-  if (a.w < -90.0 && b.w < -90.0) { gl_FragColor = vec4(0.0); return; }
+  if (a.w < -90.0 && b.w < -90.0) {
+    // the orbit itself: a faint ring of single tiles, with a fading wake behind each body, so the two read as one system
+    vec2 e = q / uOrb; float ring = abs(length(e) - 1.0) * min(uOrb.x, uOrb.y);
+    float on = smoothstep(0.75, 0.3, ring * unit / uPitch);
+    float ph = atan(-e.y, e.x);
+    float wa = mod(uPhase - ph, 6.2832), wb = mod(uPhase + 3.1416 - ph, 6.2832);
+    float wake = max(smoothstep(1.9, 0.0, wa) * uDim.x, smoothstep(1.9, 0.0, wb) * uDim.y);
+    gl_FragColor = vec4(on * mix(0.26, 0.66, wake), 0.0, 0.0, 0.7 + 0.3 * wake); return;
+  }
   bool isA = a.w > b.w; vec4 s = isA ? a : b;
   float lam = max(dot(s.xyz, L), 0.0);
   float dens = mix(0.22, 1.0, smoothstep(0.02, 0.6, lam));
@@ -31,7 +39,7 @@ void main(){
 }`;
 
 export default function pair() {
-  const Q = quadScene(FRAG, { uA: { value: new THREE.Vector3() }, uB: { value: new THREE.Vector3() }, uDim: { value: new THREE.Vector2(1, 1) } });
+  const Q = quadScene(FRAG, { uA: { value: new THREE.Vector3() }, uB: { value: new THREE.Vector3() }, uDim: { value: new THREE.Vector2(1, 1) }, uOrb: { value: new THREE.Vector2(1, 1) }, uPhase: { value: 0 }, uPitch: { value: 10 } });
   const TAU = Math.PI * 2, tilt = 62 * RAD;
   let phase = Math.PI, lead = null, from = 0, to = 0, lt = 1, dimA = 1, dimB = 1;
   const self = {
@@ -42,15 +50,16 @@ export default function pair() {
       const l = params.lead === 'a' || params.lead === 'b' ? params.lead : null;
       if (l === lead) return; lead = l;
       // hold just before the nearest point, so the other body stays in view
-      if (l) { const target = (l === 'a' ? Math.PI / 2 : Math.PI * 1.5) - 0.72; from = phase; to = from + ((target - from) % TAU + TAU + Math.PI) % TAU - Math.PI; lt = 0; }
+      if (l) { const target = (l === 'a' ? Math.PI / 2 : Math.PI * 1.5) - 0.95; from = phase; to = from + ((target - from) % TAU + TAU + Math.PI) % TAU - Math.PI; lt = 0; }
     },
     draw(renderer, f) {
       if (f.still) phase = Math.PI;
       else if (lead) { lt = Math.min(1, lt + f.dt / 0.6); phase = from + (to - from) * ease.settle(lt); }
       else phase += f.dt * TAU / 16;
-      const x = 1.5 * Math.cos(phase), d = 0.9 * Math.sin(phase), y = -d * Math.cos(tilt), z = d * Math.sin(tilt);
+      const AX = 0.85, BX = 0.75, x = AX * Math.cos(phase), d = BX * Math.sin(phase), y = -d * Math.cos(tilt), z = d * Math.sin(tilt);
       dimA = damp(dimA, lead === 'b' ? 0.55 : 1, 0.15, f.dt); dimB = damp(dimB, lead === 'a' ? 0.55 : 1, 0.15, f.dt);
       Q.sync(f); Q.u.uA.value.set(x, y, z); Q.u.uB.value.set(-x, -y, -z); Q.u.uDim.value.set(dimA, dimB);
+      Q.u.uOrb.value.set(AX, BX * Math.cos(tilt)); Q.u.uPhase.value = phase; Q.u.uPitch.value = f.pitch;
       renderer.render(Q.scene, Q.cam);
     },
     dispose() { Q.dispose(); },

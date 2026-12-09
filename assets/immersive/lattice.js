@@ -9,7 +9,6 @@ uniform vec2 uCells, uView, uRate;
 uniform float uPitch, uTime, uLevel, uKOut, uKOutHi, uKIn, uSeed;
 uniform vec4 uQuiet[6]; uniform int uQuietN;
 uniform vec3 uPtr;
-uniform vec4 uPulse[4]; uniform vec2 uPulseTint[4];
 ${GLSL_HASH}${GLSL_NOISE}
 // density -> continuous step index over s = {0,.22,.38,.55,.72,.88,1}, and back
 float toIdx(float d){
@@ -47,18 +46,12 @@ void main(){
   // tide: two slow layers of simplex noise drifting along the lattice diagonal
   float n1 = snoise((px - uTime * vec2(8.49, -8.49)) / 340.0);
   float n2 = snoise((px - uTime * vec2(-3.54, 3.54)) / 150.0 + 9.7);
-  float tide = uLevel * smoothstep(0.08, 0.85, 0.68 * n1 + 0.42 * n2) * mix(0.5, 1.0, q);
+  float tide = uLevel * smoothstep(0.08, 0.85, 0.68 * n1 + 0.42 * n2) * q;        // no tide at all inside a quiet zone
   float d = max(s.r, tide);
   float warm = s.g, cool = s.b, near = s.a;
   // pointer wake
   float pw = uPtr.z * smoothstep(140.0, 24.0, distance(px, uPtr.xy)) * mix(0.35, 1.0, q);
   d += 0.18 * pw; cool = max(cool, 0.5 * pw); near = max(near, 0.6 * pw);
-  // pulses
-  for (int i = 0; i < 4; i++) {
-    vec4 p = uPulse[i];
-    float w = p.w * smoothstep(58.0, 8.0, abs(distance(px, p.xy) - p.z));
-    d += 0.6 * w; warm = max(warm, uPulseTint[i].x * min(w * 3.0, 1.0)); cool = max(cool, uPulseTint[i].y * min(w * 3.0, 1.0)); near = max(near, min(w * 2.0, 1.0));
-  }
   // seven tile sizes, with a fixed per-cell offset so contours never band
   d = fromIdx(floor(toIdx(d) + h));
   // hide cells cut by the viewport edge
@@ -78,11 +71,23 @@ uniform sampler2D tState;
 uniform vec2 uCells, uView;
 uniform float uPitch, uDpr, uFade;
 uniform vec3 uInk, uClay, uBlue;
+uniform vec4 uPulse[4]; uniform vec2 uPulseTint[4];
+float hash21(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
 void main(){
   vec2 px = vec2(gl_FragCoord.x, uView.y * uDpr - gl_FragCoord.y) / uDpr;   // CSS px, y down
   vec2 cell = floor(px / uPitch);
   vec4 s = texture2D(tState, vec2((cell.x + 0.5) / uCells.x, 1.0 - (cell.y + 0.5) / uCells.y));
-  vec2 dv = abs(px - (cell + 0.5) * uPitch);
+  // pulses are drawn here, after persistence, so the ring stays crisp: 2-3 tiles wide, steps 5-6, empty centre
+  vec2 cpx = (cell + 0.5) * uPitch;
+  for (int i = 0; i < 4; i++) {
+    vec4 p = uPulse[i];
+    if (p.w <= 0.0) continue;
+    float w = p.w * smoothstep(1.75 * uPitch, 0.85 * uPitch, abs(distance(cpx, p.xy) - p.z));
+    float rd = w * (0.88 + 0.12 * step(0.5, hash21(cell)));
+    if (rd > s.r) { s = vec4(rd, uPulseTint[i].x, uPulseTint[i].y, 1.0); }
+  }
+  s.r *= step((cell.x + 1.0) * uPitch, uView.x + 0.5) * step((cell.y + 1.0) * uPitch, uView.y + 0.5);
+  vec2 dv = abs(px - cpx);
   float r = s.r * uPitch * 0.5;
   float cov = clamp((r - dv.x - dv.y) * uDpr * 0.7071 + 0.5, 0.0, 1.0) * smoothstep(0.02, 0.1, s.r);
   vec3 col = mix(mix(uInk, uClay, s.g), uBlue, s.b);
@@ -103,17 +108,17 @@ export function createLattice(renderer) {
     tA: { value: null }, tB: { value: null }, tPrev: { value: null }, uCells: { value: V2(1, 1) }, uView: { value: V2(1, 1) }, uRate: { value: V2(1, 1) },
     uPitch: { value: 10 }, uTime: { value: 0 }, uLevel: { value: 0.25 }, uKOut: { value: 0 }, uKOutHi: { value: 2 }, uKIn: { value: 1 }, uSeed: { value: 0 },
     uQuiet: { value: [0, 1, 2, 3, 4, 5].map(V4) }, uQuietN: { value: 0 }, uPtr: { value: new THREE.Vector3() },
-    uPulse: { value: [0, 1, 2, 3].map(V4) }, uPulseTint: { value: [0, 1, 2, 3].map(() => V2()) },
   });
   const lattice = mk(LATTICE, {
     tState: { value: null }, uCells: { value: V2(1, 1) }, uView: { value: V2(1, 1) }, uPitch: { value: 10 }, uDpr: { value: 1 }, uFade: { value: 1 },
     uInk: { value: new THREE.Vector3() }, uClay: { value: new THREE.Vector3() }, uBlue: { value: new THREE.Vector3() },
+    uPulse: { value: [0, 1, 2, 3].map(V4) }, uPulseTint: { value: [0, 1, 2, 3].map(() => V2()) },
   });
   let cur = 0, cols = 1, rows = 1;
   const black = new THREE.Color(0, 0, 0);
 
   return {
-    compose: compose.uniforms, subj, get cols() { return cols; }, get rows() { return rows; },
+    compose: compose.uniforms, pulse: lattice.uniforms, subj, get cols() { return cols; }, get rows() { return rows; },
     resize(w, h, pitch, dpr) {
       cols = Math.ceil(w / pitch); rows = Math.ceil(h / pitch);
       subj.forEach((t) => t.setSize(Math.min(2 * cols, 320), Math.min(2 * rows, 220)));

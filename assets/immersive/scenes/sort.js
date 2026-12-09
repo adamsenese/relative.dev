@@ -40,7 +40,8 @@ void main(){
   float edge = smoothstep(1.15, 0.98, abs(a));
   float pick = uLane < -0.5 ? 0.0 : uLaneK;
   float mine = abs(lane - uLane) < 0.5 ? 1.0 : 0.0;
-  float dIn = mix(0.55, 0.88, aSeed.w), dOut = mix(1.0, mix(0.38, 1.0, mine), pick);
+  float thin = fract(aIdx * 0.618) < 0.27 ? smoothstep(0.0, 0.3, uP) : 1.0;       // a calmer tangle at the start
+  float dIn = mix(0.55, 0.88, aSeed.w) * thin, dOut = mix(1.0, mix(0.38, 1.0, mine), pick);
   float cool = mix(0.8 * (1.0 - smoothstep(0.45, 1.0, a)), mine, pick);
   vOut = vec4(mix(dIn, dOut, past) * edge, 0.7 * (1.0 - past), cool * past, mix(0.35 + 0.65 * aSeed.z, 1.0, past));
 }`;

@@ -114,12 +114,12 @@ export default function hourglass(ctx) {
       const k = fill / 0.78, tr = seg(p, 0.5, 0.8);
       let A, B, strm, grain = -9;
       if (p < 0.5) {
-        A = (p < 0.4 ? lerp(0.78, 0.10, ease.sand(p / 0.4)) : lerp(0.10, 0, seg(p, 0.4, 0.48))) * k;
+        A = (p < 0.4 ? lerp(0.78, 0.10, ease.sand(p / 0.4)) : lerp(0.10, 0, seg(p, 0.4, 0.48))) * k; A = Math.min(A, 0.84);   // keep a gap under the top cap
         B = fill - A + 0.03;
         strm = p < 0.4 ? 1 : 1 - seg(p, 0.4, 0.48);
       } else {
         const rest = seg(p, 0.9, 1) * (f.still ? 0 : 1);
-        B = p < 0.8 ? fill : (lerp(0.78, 0.66, seg(p, 0.8, 1)) + rest * 0.04 * Math.sin(f.time * 2 * Math.PI / 20)) * k;
+        B = p < 0.8 ? fill : (lerp(0.78, 0.66, seg(p, 0.8, 1)) + rest * 0.04 * Math.sin(f.time * 2 * Math.PI / 20)) * k; if (p >= 0.8) B = Math.min(B, 0.84);
         A = Math.max(0, fill - B) + 0.03 * seg(p, 0.78, 0.84);
         strm = seg(p, 0.8, 0.86);
       }

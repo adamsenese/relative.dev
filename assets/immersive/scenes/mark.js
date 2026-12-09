@@ -1,13 +1,13 @@
 // mark · The Twelve. The logo, extruded: twelve slabs; one is clay, the current hour.
 import * as THREE from '/assets/vendor/three.module.min.js';
-import { MARK, RAD, clamp, lerp, seg, damp, ease, slabMaterial, slabs, stageCamera } from '../util.js';
+import { MARK, RAD, clamp, lerp, seg, smooth, damp, ease, slabMaterial, slabs, stageCamera } from '../util.js';
 
 const S2 = Math.SQRT2, FOV = 24;
 
 export default function mark() {
   const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(FOV, 1, 1, 60);
-  const mat = slabMaterial(0.55); mat.uniforms.uPoint.value = 1; mat.uniforms.uGain.value = 2.3;
-  const set = slabs(12, 0.18, mat), group = new THREE.Group();
+  const mat = slabMaterial(0.47); mat.uniforms.uPoint.value = 1; mat.uniforms.uGain.value = 1.75; mat.uniforms.uAtt.value = 0.09; mat.uniforms.uSide.value = 0.36;
+  const set = slabs(12, 0.4, mat), group = new THREE.Group();
   group.add(set.mesh); scene.add(group);
   const home = MARK.map(([c, r]) => [(c - 1.5) * S2, (1.5 - r) * S2]);
   // clock rank: order of each slab by angle, clockwise from the top; dial positions follow the same order
@@ -30,7 +30,9 @@ export default function mark() {
       const t = f.t, time = f.time;
       const e = ease.turn(seg(f.p, 0.5, 0.85)), gone = 1 - seg(f.p, 0.85, 1);
       tiltY = damp(tiltY, f.pointer.nx * 8 * RAD, 0.4, f.dt); tiltX = damp(tiltX, f.pointer.ny * 5 * RAD, 0.4, f.dt);
-      group.rotation.set((-18 * (1 - e)) * RAD + tiltX, (f.still ? 6 : 10 * Math.sin(time * 2 * Math.PI / 14)) * RAD * (1 - e) + tiltY, 0);
+      // sway +-22 deg over 14s, eased in after the assembly and crossing centre at 4s so it is visibly turning early
+      const sway = f.still ? 15 : 22 * Math.sin((t - 4) * 2 * Math.PI / 14) * smooth(0.4, 2.6, t);
+      group.rotation.set((-27 * (1 - e)) * RAD + tiltX, sway * RAD * (1 - e) + tiltY, 0);
       const H = 5.657 / 0.88 / Math.min(1, f.stage.w / f.stage.h), D = H / (2 * Math.tan(FOV * RAD / 2)) * (1 + 0.2 * e);
       cam.position.set(0, 0, D); cam.lookAt(0, 0, 0); stageCamera(cam, f); cam.updateProjectionMatrix();
       mat.uniforms.uNear.value.set(D - 3, D + 9);

@@ -43,7 +43,7 @@
         <!-- H1. Hero: forty hours -->
         <section class="chapter" id="top" data-scene="week" data-progress="pass" data-tone="paper" data-params='{"admin":26,"back":16,"seed":7,"cadence":220}'>
             <div class="wrap grid">
-                <div class="copy">
+                <div class="copy" data-quiet>
                     <span class="lab">Relative Industries · Adam &amp; Dom</span>
                     <h1 class="t-display" data-say>Get your week <em data-keep>back.</em></h1>
                     <p class="t-body en">We help established small businesses hand their busywork to Claude, and give their website the care it deserves. Then we stay beside your team until it feels easy.</p>
@@ -53,7 +53,7 @@
                     </div>
                 </div>
                 <div class="stage" data-stage aria-hidden="true"><div class="week" id="heroWeek"></div></div>
-                <div class="tally en">
+                <div class="tally en" data-quiet>
                     <span class="big" id="heroCount">0</span>
                     <div>
                         <span class="lab">hours back</span>
@@ -67,17 +67,17 @@
         <!-- H2. Two -->
         <section class="chapter" id="who" data-scene="pair" data-progress="pass" data-tone="paper">
             <div class="wrap">
-                <div class="lr"><span class="lab">Who you'll work with</span></div>
+                <div class="lr" data-quiet><span class="lab">Who you'll work with</span></div>
                 <div class="grid">
-                    <div class="copy">
-                        <div class="duo en">
-                            <figure data-lead="a" tabindex="0"><img src="/images/adam.jpg" alt="Adam" width="264" height="264"><figcaption class="lab">Adam</figcaption></figure>
-                            <figure data-lead="b" tabindex="0"><img src="/images/dom.jpg" alt="Dom" width="264" height="264"><figcaption class="lab">Dom</figcaption></figure>
-                        </div>
+                    <div class="duo en" data-quiet>
+                        <figure class="p-adam" data-lead="a" tabindex="0"><span class="face"><img src="/images/adam.jpg" alt="Adam" width="264" height="264"></span><figcaption class="lab">Adam</figcaption></figure>
+                        <figure class="p-dom" data-lead="b" tabindex="0"><span class="face"><img src="/images/dom.jpg" alt="Dom" width="264" height="264"></span><figcaption class="lab">Dom</figcaption></figure>
+                    </div>
+                    <div class="stage" data-stage aria-hidden="true"></div>
+                    <div class="copy" data-quiet>
                         <h2 class="t-say" data-say>We're Adam and Dom. There are two of us, and <em data-keep>you'll work with both.</em></h2>
                         <p class="t-body en">From the first conversation to the final review session. No hand-offs, no sales team, and no jargon. We believe good technology should quietly give you time back: for your clients, your craft, and your evenings.</p>
                     </div>
-                    <div class="stage" data-stage aria-hidden="true"></div>
                 </div>
             </div>
         </section>
@@ -85,10 +85,10 @@
         <!-- H3. What leaves your desk -->
         <section class="chapter" id="work" data-scene="sort" data-progress="through" data-tone="paper">
             <div class="wrap">
-                <div class="lr"><h2 class="lab">What leaves your desk</h2><span class="lab">Typical time back</span></div>
+                <div class="lr" data-quiet><h2 class="lab">What leaves your desk</h2><span class="lab">Typical time back</span></div>
                 <div class="grid">
                     <div class="stage" data-stage aria-hidden="true"></div>
-                    <div class="rowsx">
+                    <div class="rowsx" data-quiet>
                     <article class="wrow en" data-lane="0" tabindex="0"><h3>Inbox &amp; new inquiries</h3><span class="time">~3 h / wk</span><p>Every message read, sorted, and answered in your voice. You glance, then send.</p></article>
                     <article class="wrow en" data-lane="1" tabindex="0"><h3>Quotes, proposals &amp; letters</h3><span class="time">~4 h / wk</span><p>Call notes become polished documents from your own templates, in minutes.</p></article>
                     <article class="wrow en" data-lane="2" tabindex="0"><h3>Follow-ups &amp; reminders</h3><span class="time">~2 h / wk</span><p>Nothing slips. Every quote, recall, and check-in goes out on time.</p></article>
@@ -102,7 +102,7 @@
         <!-- H4. The gift -->
         <section class="chapter" id="plan" data-scene="tide" data-tone="paper" data-params='{"level":0.5}'>
             <div class="wrap">
-                <div class="lr"><span class="lab">We start with the work</span></div>
+                <div class="lr" data-quiet><span class="lab">We start with the work</span></div>
                 <div class="grid">
                     <div class="gift" data-quiet>
                         <h2 class="t-say" data-say>Before we ask for anything, <em data-keep>we make you something.</em></h2>
@@ -126,9 +126,9 @@
         <!-- H5. Your numbers -->
         <section class="chapter" id="calc" data-scene="hourglass" data-progress="fixed:1" data-tone="paper" data-params='{"side":"returned"}'>
             <div class="wrap">
-                <div class="lr"><h2 class="lab">Your numbers</h2><span class="lab">Change the blue numbers</span></div>
+                <div class="lr" data-quiet><h2 class="lab">Your numbers</h2><span class="lab">Change the blue numbers</span></div>
                 <div class="grid">
-                    <div class="copy">
+                    <div class="copy" data-quiet>
                         <p class="t-say calc-say en">
                             We're a team of <input id="cTeam" type="number" inputmode="numeric" min="1" max="500" value="6" aria-label="Team size">.
                             Each of us spends about <input id="cHours" type="number" inputmode="numeric" min="1" max="40" value="8" aria-label="Admin hours per person per week"> hours a week on admin,
@@ -149,7 +149,7 @@
         <!-- H6. How it goes -->
         <section class="chapter" id="how" data-scene="tide" data-tone="paper" data-params='{"level":0.5}'>
             <div class="wrap">
-                <div class="lr"><h2 class="lab">How it goes</h2><span class="lab">6–10 weeks, side by side</span></div>
+                <div class="lr" data-quiet><h2 class="lab">How it goes</h2><span class="lab">6–10 weeks, side by side</span></div>
                 <div class="steps" data-quiet>
                     <div class="en"><i class="tile" aria-hidden="true"></i><span class="lab">01 · Week one</span><h3>Listen.</h3><p>We shadow how your week really goes and find the hours worth winning back.</p></div>
                     <div class="en"><i class="tile half" aria-hidden="true"></i><span class="lab">02 · Weeks two to four</span><h3>Build.</h3><p>We set Claude up for your team, build your workflows, and redesign your site if you'd like.</p></div>
@@ -161,7 +161,7 @@
         <!-- H7. Pricing -->
         <section class="chapter" id="pricing" data-scene="tide" data-tone="paper" data-params='{"level":0.25}'>
             <div class="wrap">
-                <div class="lr"><h2 class="lab">When you're ready</h2><span class="lab">One price, agreed up front</span></div>
+                <div class="lr" data-quiet><h2 class="lab">When you're ready</h2><span class="lab">One price, agreed up front</span></div>
                 <div class="prices" data-quiet>
                     <div class="price en">
                         <h3>Foundations</h3>
@@ -199,7 +199,7 @@
         <!-- H8. The form -->
         <section class="chapter" id="start" data-scene="tide" data-tone="paper" data-params='{"level":0.15}'>
             <div class="wrap">
-                <div class="lr"><span class="lab">Free, no call needed</span></div>
+                <div class="lr" data-quiet><span class="lab">Free, no call needed</span></div>
                 <div class="grid">
                     <div class="about" data-quiet>
                         <h2 class="t-say" data-say>Get your <em data-keep>free plan.</em></h2>
@@ -210,11 +210,11 @@
                             <li><span>03</span><span>The three you could have running next week</span></li>
                         </ol>
                         <div class="signed en">
-                            <span class="duo"><figure><img src="/images/adam.jpg" alt="Adam" width="80" height="80"></figure><figure><img src="/images/dom.jpg" alt="Dom" width="80" height="80"></figure></span>
+                            <span class="duo"><figure class="p-adam"><span class="face"><img src="/images/adam.jpg" alt="Adam" width="80" height="80"></span></figure><figure class="p-dom"><span class="face"><img src="/images/dom.jpg" alt="Dom" width="80" height="80"></span></figure></span>
                             <span class="t-small">Written personally by Adam or Dom. Every word you send is read by a person.</span>
                         </div>
                     </div>
-                    <div class="formcol en">
+                    <div class="formcol en" data-quiet>
                         <form id="leadForm" novalidate>
                             <div class="grid2">
                                 <div class="field"><label for="name">Your name</label><input class="input" id="name" name="name" autocomplete="name" required placeholder="Jane Smith"></div>
@@ -262,7 +262,7 @@
         <!-- H9. Good questions -->
         <section class="chapter" id="faq" data-scene="tide" data-tone="paper" data-params='{"level":0.5}'>
             <div class="wrap">
-                <div class="lr"><h2 class="lab">Good questions</h2><span class="lab">Ask us anything else</span></div>
+                <div class="lr" data-quiet><h2 class="lab">Good questions</h2><span class="lab">Ask us anything else</span></div>
                 <div class="faq en" data-quiet>
                     <details><summary>We're not very technical. Is that a problem?<i aria-hidden="true"></i></summary><p>Not at all. That's who we built this for. If your team can write an email, they can use what we set up. We handle the technical side and teach everything in plain language.</p></details>
                     <details><summary>What does Claude cost on top of this?<i aria-hidden="true"></i></summary><p>Claude plans are billed by Anthropic, not by us. For most teams it's a modest monthly amount per person, and we'll recommend the right plan during the audit so you see the full picture before you commit.</p></details>
