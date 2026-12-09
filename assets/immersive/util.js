@@ -123,8 +123,9 @@ export function slabMaterial(lo = 0.55) {
         float lam = clamp(abs(dot(n, normalize(l))) * att * uGain, 0.0, 1.0);
         float d = vTint.x * mix(uLo, 1.0, lam);
         if (vTop < 0.5) d = max(d - uSide, 0.14);
-        d *= vTint.w;
-        if (d < 0.01) discard;
+        // fading slabs thin out texel by texel, so a half-gone slab never hides the one behind it
+        if (d < 0.01 || fract(sin(dot(floor(gl_FragCoord.xy), vec2(12.9898, 78.233))) * 43758.5453) > vTint.w * 1.02) discard;
+        d *= 0.5 + 0.5 * vTint.w;
         float near = 1.0 - clamp((vZ - uNear.x) / (uNear.y - uNear.x), 0.0, 1.0);
         gl_FragColor = vec4(d, vTint.y, vTint.z, near);
       }`,

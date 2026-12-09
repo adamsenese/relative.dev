@@ -2,7 +2,9 @@
 
 Status: all seven scenes delivered against DIRECTION.md v1.0. Public API, events and DOM hooks are implemented exactly as section 6.3. Nothing outside `assets/immersive/**` and `_design/lab/` was touched (plus this file).
 
-Code size: about 62KB unminified across 10 files (budget 70KB), three.js excluded.
+**Revision 2** addresses the Director's review (`REVIEW.md`): see "Review fixes" below. Where that section and the older text disagree, the review section is current.
+
+Code size: about 65KB unminified across 10 files (budget 70KB), three.js excluded.
 
 ## Files
 
@@ -60,12 +62,38 @@ Useful states:
 | `pair` | Done | One quad, analytic spheres. `lead` param. Down-tau 700ms for the trail |
 | `sort` | Done | 900 instanced tiles, positions entirely in the vertex shader, plus the gate (2 draws). `lane` param; flow direction follows the stage aspect |
 
-## Things the Front-end should know
+## Review fixes (revision 2)
+
+| Item | What changed |
+|---|---|
+| A1 `week` | Camera is now yaw 0, pitch 70 (fov 20), so it reads as five columns by eight rows. Ordinary hours are density 0.55 at full nearness, clay 0.88, blue 1.0. Slabs are 0.9 of the lattice cell so neighbours are separate. Depth comes from the lift (1.3), hover (0.5), bob and contact shadow. Leaving: pitch 70 to 77, and fading slabs now thin out texel by texel so a rising hour never hides the one behind it. Slab size: about 7 to 8 tiles across on the /hire stage and on phones, about 6 on the home desktop stage |
+| A2 `mark` | Sway is +-22 degrees over 14s, eased in after the assembly and phased to cross centre at 4s, so 3s and 5s differ by roughly 19 degrees of yaw. Base tilt 27 degrees. Slabs 0.4 thick. Side faces 0.36 below tops. Light falloff tripled and the top range widened to 0.47 to 1.0 |
+| A3 quiet zones | `tide *= q`: no tide tile inside a quiet rect, same 48px feather |
+| A4 `pulse` | Moved out of the persistence pass into the lattice pass, so the ring is not smeared: about 2.5 tiles wide, steps 5 to 6, empty centre, 900px/s, full strength until the last third of 1.6s |
+| A5 `pair` | Orbit semi-axes 0.85 by 0.75 and a tighter fit: bodies are about 1.45 times larger and together fill the stage width. The orbit is drawn as a ring of single tiles with a fading wake behind each body |
+| A6 `dusk` | The reflection column is widest under the sun, narrows and dims toward the viewer, and is gone by 85% of the water depth. Nothing below the horizon exceeds density 0.86; the sun centre is 1.0 |
+| A7 `dusk` | The horizon is a full row of tiles (density 0.45, nearness 0.7) at any stage size, with the short reflection directly under it |
+| A8 `sort` | 27% of particles are hidden on the entry side at p = 0, fading in by p = 0.3 |
+| A9 `hourglass` | The upper level is capped at 0.84 of the bulb, so `fill: 1` leaves a gap under the top cap |
+| A10 | Not done: needs hardware |
+
+Limits of these fixes:
+
+- **A1 slab size on the home desktop stage is about 6 tiles, not 7.** Eight rows in a 450px stage allow 56px per row; the scene already overflows the stage by about 13% in height (roughly 30px above and below) to reach 6. Seven needs either a taller stage on that slide or permission to overflow further. On /hire and on phones it is 7 or more.
+- **A2 side faces** are about one tile row deep at this resolution, even at thickness 0.4 (the review asked for 0.3; I went thicker because 0.3 projected to under one tile). The solidity reads mainly from the sway and the light, less from the edges.
+- **A5 "relate to the portraits".** No new option was added. The scene cannot know which portrait is which without the page telling it, and the existing `lead` param already links a portrait to its body (that body comes forward, the other dims to 55%). With F4 aligning the stage beside the portraits this should be enough; if the Director wants the bodies to start from the portrait positions, that needs a new `set({ anchors })` and I would add it on request.
+
+## For the Front-end
 
 - **`turn` on entry.** If `hourglass` is shown with progress already at or above 0.65 (deep link to slide 4, or `#calc` at fixed 1), it emits `turn {side:'returned'}` once on its first frame, so a `data-say="turn"` statement never waits forever.
 - **`hour` restarts** each time `week` is shown again (the timeline runs from `in`). Counters should take `count` as the truth, not increment.
 - **Extra option, additive:** `createField(canvas, { adaptive: false })` turns adaptive quality off. Unknown to the contract and safe to ignore. Useful under software WebGL (headless captures at DPR 2), where the frame time would otherwise trip the quality drop and raise the pitch by 2px.
 - **Pointer wake** scales with pointer movement: full strength while moving, falling to 25% when the pointer rests, so a parked cursor does not leave a blue patch over the page.
+- **Quiet zones now remove the tide completely** (A3), so any rect passed in `quiet` is fully clear of tiles, with a 48px feather outside it. Still at most six per chapter.
+- **`pulse` is now drawn above everything in the field**, including inside quiet zones, for its 1.6s.
+- **`week` overflows its stage** by up to about 13% in height on wide stages. Leave roughly 32px clear above and below the home week stage.
+- **Reduced-motion `week` still** is now a clean 5 by 8 grid with the sixteen hours already blue (F6 can be re-judged against `?scene=week&motion=reduce&stage=hire`).
+- No API, event or option changed in revision 2.
 - `show()` with the same scene and a different stage eases the subject from the old rect to the new one over 900ms (5.4). `progress` in that case goes through the spring instead of jumping, unless `immediate`.
 - The field also pauses itself when the canvas is not intersecting the viewport (an IntersectionObserver on the canvas), in addition to `document.hidden`.
 
@@ -78,8 +106,8 @@ Useful states:
 5. **Mark size.** Fits 88% of the stage's shorter side rather than 80%; at 80% each slab was only 7 tiles across. Now about 8 to 10.
 6. **Dusk sun radius** is `min(0.22·stageH, 0.30·stageW)`. At 0.22 of height alone it would span the whole width of a phone. The 22% above / 6% below travel is scaled with it.
 7. **Dusk glitter** reseeds per tile every 480ms at staggered phases rather than everything every 120ms, which read as noise rather than water.
-8. **Week leaving.** Returned slabs rise 5.5 units and fade, not 3: at 3 units they were still in frame at p = 1.
-9. **Pair `lead`.** The orbit holds 0.72 rad before the nearest point, not at it. At the exact nearest point the two bodies overlap into one blob. The other body also dims to 55%.
+8. **Week leaving.** Returned slabs rise 5.5 units and fade, not 3: at 3 units they were still in frame at p = 1. (Camera and densities are now as the review's A1, not as 3.2.)
+9. **Pair `lead`.** The orbit holds 0.95 rad before the nearest point, not at it. At the exact nearest point the two bodies overlap into one blob. The other body also dims to 55%.
 10. **Constellation spacing** is `max(2, round(0.1·stageW / 4 / pitch))` tiles between stars, so on a phone it is a little wider than 10% of the stage, otherwise the twelve stars would touch.
 11. **Viewport-edge tiles** that would be cut by the canvas edge are not drawn (checklist: no half-drawn tiles).
 
@@ -109,9 +137,7 @@ Other behaviour: DPR capped at 2 (`dprCap`). Adaptive quality: mean frame time o
 ## Known limits
 
 - Not seen on real hardware or a real phone. Tuning (densities, light gain, glitter rate) was judged from software-rendered stills at 1440×900 and 390×844.
-- The headless captures run below 60fps at times, so intro and pulse frames in them look weaker than they will at full rate. The pulse in particular reads as a soft blue disc with a faint front; at 60fps the ring front should be stronger. Worth a look on a real machine.
-- `pair` is small on a phone (each body about 7 tiles across) because the orbit's 3:1 width sets the scale.
-- `sort` entry side is a fairly dense cloud; at p = 0 on a small stage it is busy.
+- The headless captures run below 60fps at times, so intro frames in them look weaker than they will at full rate.
 - The star count is about 40 by probability per sky tile, not exactly 40, and positions change with viewport size.
 - Context restore re-creates the buffers and continues, but was only exercised through `destroy()`'s forced loss, not a real GPU reset.
 - The state buffer uses half-float where the browser allows rendering to it and falls back to 8-bit with a snap on the tail; the 8-bit path was not exercised.

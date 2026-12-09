@@ -49,7 +49,7 @@ void main(){
     float wid = R * mix(0.95, 0.3, smoothstep(0.0, 0.8, v)), dx = abs(cpx.x - sun.x);
     float col = smoothstep(wid, wid * 0.4, dx) * smoothstep(0.85, 0.12, v);
     float r = hash21(cell + floor(uTime / 0.48 + hash21(cell + 9.0) * 4.0) * 7.3);
-    float inCol = col * band * step(0.12, r) * mix(0.42, 0.66 + 0.2 * smoothstep(0.6, 1.0, uP) * smoothstep(0.3, 0.0, v), r);
+    float inCol = col * band * step(0.12, r) * mix(0.5, 0.7 + 0.16 * smoothstep(0.6, 1.0, uP) * smoothstep(0.3, 0.0, v), r);
     float outCol = band * step(0.66 - 0.2 * (1.0 - v), r) * mix(0.22, 0.38, fract(r * 17.0)) * smoothstep(1.15, 0.2, v);
     dens = max(inCol, outCol * (1.0 - col));
     if (cpx.y - hy < uPitch) { dens = max(dens, hash21(cell + 31.0) < 0.9 ? 0.45 : 0.22); near = 0.7; }   // the horizon itself: one row of tiles
