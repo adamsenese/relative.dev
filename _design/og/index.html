@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!-- Share-image composer (unpublished: _design/ is excluded by Jekyll).
+     Renders a live Hour Field scene beside a headline at 1200×630, for
+     capture to /images/og/*.png. Usage: ?card=home | hire | plan -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200, initial-scale=1">
+<title>OG composer</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&family=Geist:wght@400..600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+    :root { --ground: #F4F0E8; --ink: #161412; --ink-2: #5C5852; --hair: rgba(22,20,18,.14); --clay: #B04F2F; --blue: #2F5BFF; }
+    html[data-tone="dusk"] { --ground: #12100E; --ink: #EFE9DF; --ink-2: #A8A198; --hair: rgba(239,233,223,.18); --clay: #E08A61; --blue: #8FA6FF; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: var(--ground); color: var(--ink); font-family: 'Geist', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    #hourfield { position: fixed; inset: 0; width: 1200px; height: 630px; display: block; }
+    .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; z-index: 2; }
+    .brand { position: absolute; left: 72px; top: 56px; display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 500; letter-spacing: -0.01em; z-index: 2; }
+    .brand svg { width: 26px; height: 26px; }
+    .brand .tile { fill: var(--ink); } .brand .tile.c { fill: var(--clay); }
+    h1 { margin: 0; font-weight: 500; font-size: 76px; line-height: 1.02; letter-spacing: -0.035em; }
+    h1 em { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 400; color: var(--blue); letter-spacing: -0.02em; }
+    p { margin: 26px 0 0; font-size: 26px; line-height: 1.35; color: var(--ink-2); max-width: 30ch; }
+    .foot { position: absolute; left: 72px; right: 72px; bottom: 52px; display: flex; justify-content: space-between; font-family: 'Geist Mono', monospace; font-size: 17px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); z-index: 2; }
+    .foot b { color: var(--ink); font-weight: 400; }
+    .stage { position: absolute; }
+</style>
+</head>
+<body>
+<canvas id="hourfield" aria-hidden="true"></canvas>
+<div class="brand">
+    <svg viewBox="0 0 256 256" aria-hidden="true"><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 0 96)"/><rect class="tile c" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 0 160)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 64 32)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 64 96)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 64 160)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 64 224)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 128 32)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 128 96)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 128 160)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 128 224)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 192 96)"/><rect class="tile" width="45.29" height="45.29" transform="matrix(0.707 -0.707 0.707 0.707 192 160)"/></svg>
+    Relative Industries
+</div>
+<div class="copy" id="copy"></div>
+<div class="stage" id="stage"></div>
+<div class="foot" id="foot"></div>
+<script type="module">
+const CARDS = {
+    home: {
+        tone: 'dusk', scene: 'dusk', progress: 1, stage: [560, 0, 640, 630],
+        h1: 'Time is <em>relative.</em>',
+        p: 'We hand your busywork to Claude and give you the hours back.',
+        foot: ['<b>relative.dev</b>', 'Adam &amp; Dom']
+    },
+    hire: {
+        tone: 'paper', scene: 'week', progress: 1, still: true, stage: [690, 80, 440, 470],
+        h1: 'Get your week <em>back.</em>',
+        p: 'Start with a free Time-Back Plan, made for your business.',
+        foot: ['<b>relative.dev/hire</b>', 'Free plan · No call needed']
+    },
+    plan: {
+        tone: 'paper', scene: 'hourglass', progress: 1, params: { fill: 0.85, side: 'returned' }, stage: [720, 70, 400, 490],
+        h1: 'A plan, made <em>for you.</em>',
+        p: 'A first sketch of your new homepage, and ten ways to get hours back.',
+        foot: ['<b>relative.dev</b>', 'Prepared by Adam &amp; Dom']
+    }
+};
+const name = new URLSearchParams(location.search).get('card') || 'home';
+const c = CARDS[name];
+document.documentElement.dataset.tone = c.tone;
+document.getElementById('copy').innerHTML = `<h1>${c.h1}</h1><p>${c.p}</p>`;
+document.getElementById('foot').innerHTML = c.foot.map(x => `<span>${x}</span>`).join('');
+const st = document.getElementById('stage');
+const [x, y, w, h] = c.stage;
+Object.assign(st.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' });
+
+await document.fonts.ready;
+const { createField } = await import('/assets/immersive/field.js');
+const field = createField(document.getElementById('hourfield'), { tone: c.tone, adaptive: false, reducedMotion: !!c.still });
+const quiet = [document.querySelector('.copy h1'), document.querySelector('.copy p'), document.querySelector('.brand'), document.getElementById('foot')];
+field.show(c.scene, { stage: st, progress: c.progress, params: c.params || {}, quiet });
+window.__ready = true;
+</script>
+</body>
+</html>
