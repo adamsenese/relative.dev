@@ -1,10 +1,10 @@
 {
   "slug": "/solutions/website-redesign-with-ai-workflows/",
   "title": "Small Business Website Redesign, Wired to Workflows",
-  "meta_description": "A small business website redesign that feeds your intake: forms that sort inquiries, drafted replies, follow-ups. Full Studio, $12,000, 10 weeks.",
+  "meta_description": "A small business website redesign that feeds your intake: forms that sort inquiries, drafted replies and follow-ups. About 10 weeks, quoted up front.",
   "h1": "A website redesign that does some of the office work",
   "eyebrow": "Website redesign · Small business",
-  "lede": "A small business website redesign usually stops at how the site looks. Ours treats the site as the front end of your intake: the form asks what your office would ask anyway, the inquiry arrives already summarised, and a reply is drafted for someone to check. It is the Full Studio package: $12,000, 10 weeks.",
+  "lede": "A small business website redesign usually stops at how the site looks. Ours treats the site as the front end of your intake: the form asks what your office would ask anyway, the inquiry arrives already summarised, and a reply is drafted for someone to check. It is the Full Studio shape: about 10 weeks, on a clear quote agreed up front.",
   "sections": [
     {
       "h2": "What a website redesign wired into your workflows does, and what it does not",
@@ -19,8 +19,8 @@
       "body": "No reply drafted from a web inquiry is sent without someone reading it.\n\nForms should ask only for what you need at this stage. Do not collect health details, card numbers or identity documents through a contact form. If you are in a regulated field, what the site may say and collect is a question for your own compliance adviser, and we build within the answer. A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements."
     },
     {
-      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nThe redesign is in Full Studio only. If you need an online shop or a custom application instead of a brochure site, that is [separate development work](/development/), scoped and quoted. We also have trade-specific versions of this page for [accounting firms](/industries/accounting/website-redesign/) and [home services contractors](/industries/home-services/website-redesign/). Larger companies with a marketing team and a content system should read the [mid-sized companies page](/solutions/mid-sized-companies/) first."
+      "h2": "How we quote, and what the engagement looks like",
+      "body": "The honest answer on cost: it depends on the number of page types, the state of your content and photos, the workflows behind the form and the size of the team using them. A small business typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built. Claude seats are billed separately by Anthropic.\n\nThe redesign is in Full Studio only. If you need an online shop or a custom application instead of a brochure site, that is [separate development work](/development/), scoped and quoted. We also have trade-specific versions of this page for [accounting firms](/industries/accounting/website-redesign/) and [home services contractors](/industries/home-services/website-redesign/). Larger companies with a marketing team and a content system should read the [mid-sized companies page](/solutions/mid-sized-companies/) first."
     }
   ],
   "workflows": [

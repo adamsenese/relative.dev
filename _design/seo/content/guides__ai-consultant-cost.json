@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "The short answer",
-      "body": "You will be quoted in one of four ways: by the hour, by monthly retainer, as a fixed-price package, or as a scoped engagement priced after discovery. Totals vary widely because the work varies widely. \"AI consulting\" covers everything from an afternoon of training to rebuilding a company's systems.\n\nOur own numbers are fixed. Foundations is $9,000 for 6 weeks. Full Studio is $12,000 for 10 weeks and includes a website redesign. Larger organisations get a scoped quote.\n\nThe rest of this guide helps you compare any quote fairly, ours included."
+      "body": "You will be quoted in one of four ways: by the hour, by monthly retainer, as a package with a clear quote agreed up front, or as a scoped engagement priced after discovery. Totals vary widely because the work varies widely. \"AI consulting\" covers everything from an afternoon of training to rebuilding a company's systems.\n\nOur own numbers are fixed. Foundations is $9,000 for 6 weeks. Full Studio is $12,000 for 10 weeks and includes a website redesign. Larger organisations get a scoped quote.\n\nThe rest of this guide helps you compare any quote fairly, ours included."
     },
     {
       "h2": "Four pricing models you will meet",
@@ -37,7 +37,7 @@
   ],
   "workflows": [
     {
-      "name": "Pricing models: hourly, retainer, fixed package, scoped",
+      "name": "Pricing models: hourly, retainer, typical package, scoped",
       "before": "Quotes that cannot be compared because each uses a different basis.",
       "after": "Each quote translated into a total, a duration and a list of deliverables.",
       "how": "Ask every provider the same eight questions."
@@ -67,9 +67,9 @@
     "note": "Illustrative example, not a client result."
   },
   "fit": {
-    "smb": "The published packages are built for you: one price, one timeline, a person reviewing everything. Start with the free plan to see whether it is worth doing at all.",
+    "smb": "The typical packages are built for you: one price, one timeline, a person reviewing everything. Start with the free plan to see whether it is worth doing at all.",
     "mid": "A package is a sound start for one team. A rollout across several teams is quoted after a call, and the eight questions apply to our quote too.",
-    "large": "No published price applies. Expect a scoped proposal beginning with a pilot team, and budget for your own reviewers' time."
+    "large": "Expect a scoped proposal beginning with a pilot team, and budget for your own reviewers' time."
   },
   "steps": [
     {
@@ -95,7 +95,7 @@
       "a": "Because the label covers very different work. One provider delivers a training afternoon, another builds custom software, a third runs a year-long programme. Pricing models differ too, so an hourly rate and a package price are hard to set side by side. Compare deliverables and total cost, not rates."
     },
     {
-      "q": "What is included in a fixed-price package?",
+      "q": "What is included in a package with a clear quote agreed up front?",
       "a": "It depends on the provider, so ask for the list. Ours is public. Foundations at $9,000 includes an audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support over 6 weeks. Full Studio at $12,000 adds a website redesign, 2 more workflows, 4 more review sessions and 30 more days of support."
     },
     {

@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "**Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nFor a small nonprofit that is a significant sum, and the FAQ addresses it directly. We set this up on Claude by default, because Projects suit a library of source documents. If you already pay for another assistant, we work with that. Development teams should also read [donor communications and reporting](/industries/nonprofits/donor-communications-and-reporting/). See [Claude Projects setup](/solutions/claude-projects-setup/), [proposal automation](/solutions/proposal-and-quote-automation/), the [nonprofits overview](/industries/nonprofits/) and, for large institutions, the [enterprise route](/solutions/enterprise/)."
+      "body": "What a development team pays depends on team size, grant and gift volume, the workflows chosen and the state of your source documents. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included).\n\nFor a small nonprofit that is a significant sum, and the FAQ addresses it directly. We set this up on Claude by default, because Projects suit a library of source documents. If you already pay for another assistant, we work with that. Development teams should also read [donor communications and reporting](/industries/nonprofits/donor-communications-and-reporting/). See [Claude Projects setup](/solutions/claude-projects-setup/), [proposal automation](/solutions/proposal-and-quote-automation/), the [nonprofits overview](/industries/nonprofits/) and, for large institutions, the [enterprise route](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -99,7 +99,7 @@
       "a": "Yes. Once the Project is built, the routine is: supply the funder's questions, read the draft, fix the argument, check the numbers. The upkeep is updating the outcomes sheet each quarter and adding each new funded application."
     },
     {
-      "q": "Is $9,000 realistic for a small nonprofit?",
+      "q": "Is a paid engagement realistic for a small nonprofit?",
       "a": "For some, no, and we would rather say so. If your budget is small, take the free plan, use the list on this page and build the Project yourself. Foundations makes sense when grants carry real income, the organisation also wants two other workflows and staff time is the binding constraint."
     }
   ],

@@ -172,14 +172,13 @@ html.pg .example .prose { margin-top: 20px; }
 html.pg .cols { display: grid; grid-template-columns: 1fr; margin-top: 32px; }
 html.pg .cols > div { padding: 24px 0; border-top: 1px solid var(--hair); }
 html.pg .cols p { margin-top: 10px; font-size: 16px; line-height: 1.55; color: var(--ink-2); }
-html.pg .cols .lab { margin-bottom: 8px; }
+html.pg .cols .lab { margin: 8px 0 0; }
 @media (min-width: 860px) {
     html.pg .cols { grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--hair); }
     html.pg .cols.two { grid-template-columns: repeat(2, 1fr); }
     html.pg .cols > div { border-top: 0; padding: 28px 32px 0 0; }
     html.pg .cols > div + div { padding-left: 32px; border-left: 1px solid var(--hair); }
 }
-html.pg .price { font: 500 clamp(26px, 2.7vw, 36px)/1.15 var(--sans); letter-spacing: -0.022em; font-variant-numeric: tabular-nums; display: block; margin-top: 6px; }
 html.pg .care { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--hair); font-size: 16px; color: var(--ink-2); max-width: none; }
 html.pg .care b { font-weight: 500; color: var(--ink); }
 

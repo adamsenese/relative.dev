@@ -1,7 +1,7 @@
 {
   "slug": "/solutions/ai-automation-agency/",
   "title": "AI Automation Agency: Workflows People Actually Use",
-  "meta_description": "An AI automation agency that starts with your week: audit, Claude setup, workflows, training and reviews. Fixed prices for small teams, pilots for large.",
+  "meta_description": "An AI automation agency that starts with your week: audit, Claude setup, workflows, training and reviews. Clear quotes agreed up front; pilots for large teams.",
   "h1": "An AI automation agency that starts with your week, not with a tool",
   "eyebrow": "AI automation agency · All sizes",
   "lede": "An AI automation agency should leave you with fewer things on your plate, not a new tool to babysit. We start with where your week goes, then set up an AI assistant, by default Anthropic's Claude, to draft the repetitive parts while your people keep the decisions.",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "What it costs",
-      "body": "For small teams, two published packages. **Foundations** is $9,000 over 6 weeks: the audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks: everything in Foundations plus a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan keeps things current at $99 a month, billed annually.\n\nMid-sized companies often start one team on a package. Large organisations are always scoped and quoted, usually beginning with [a bounded pilot](/solutions/ai-pilot-program/). Everything we offer is on the [solutions index](/solutions/), and very small firms may prefer the page for [small-business buyers](/solutions/ai-automation-agency-small-business/). The first step at any size is the free plan through [the short form](/hire/#start)."
+      "body": "For small teams, two typical shapes. What any organisation pays depends on company size, the number of teams and workflows, the systems involved and whether a website is in scope. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included).\n\nMid-sized companies often start one team on a package. Large organisations are always scoped and quoted, usually beginning with [a bounded pilot](/solutions/ai-pilot-program/). Everything we offer is on the [solutions index](/solutions/), and very small firms may prefer the page for [small-business buyers](/solutions/ai-automation-agency-small-business/). The first step at any size is the free plan through [the short form](/hire/#start)."
     }
   ],
   "workflows": [
@@ -92,7 +92,7 @@
     },
     {
       "q": "What does it cost for a small team, and how are large engagements priced?",
-      "a": "Small teams choose Foundations at $9,000 over 6 weeks or Full Studio at $12,000 over 10 weeks, with an optional Care Plan at $99 a month billed annually. Large organisations are not sold packages. We agree a pilot team, a question and a duration, then quote that scope."
+      "a": "That depends on scope: company size, the number of teams and workflows, the systems involved and whether a website is in scope. We give any organisation a clear quote, agreed up front, after the free Time-Back Plan or a short call. Large organisations are not sold packages. We agree a pilot team, a question and a duration, then quote that scope."
     },
     {
       "q": "How do we know the automations will still work in six months?",

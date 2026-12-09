@@ -20,7 +20,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "**Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nMost single-location practices fit Foundations. Claude is our default because it holds a practice's tone well. Where your practice software has its own messaging assistant, sending stays there. Groups should read the [mid-sized company route](/solutions/mid-sized-companies/). Related reading: [insurance narratives and appeals](/industries/dental-practices/insurance-narratives-and-appeals/), [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) and our overview of [AI for dental practices](/industries/dental-practices/)."
+      "body": "What a dental office pays depends on the number of locations, how many people work the desk, the workflows you choose and whether the website needs rebuilding. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included).\n\nMost single-location practices fit Foundations. Claude is our default because it holds a practice's tone well. Where your practice software has its own messaging assistant, sending stays there. Groups should read the [mid-sized company route](/solutions/mid-sized-companies/). Related reading: [insurance narratives and appeals](/industries/dental-practices/insurance-narratives-and-appeals/), [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) and our overview of [AI for dental practices](/industries/dental-practices/)."
     }
   ],
   "workflows": [
@@ -57,7 +57,7 @@
   "fit": {
     "smb": "A good fit for a single-location practice with two to six people at the desk, usually on Foundations. Not for you if your real problem is an empty schedule: this clears the list, it does not create demand.",
     "mid": "Groups with several offices should standardise first, or every location ends up with its own templates. Start with the multi-location playbook work, on a package for one team.",
-    "large": "This page is not written for you. Large groups and DSOs standardising front desks across regions need a scoped engagement that starts with a few pilot offices. No published price applies."
+    "large": "This page is not written for you. Large groups and DSOs standardising front desks across regions need a scoped engagement that starts with a few pilot offices."
   },
   "steps": [
     {

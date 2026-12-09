@@ -1,10 +1,10 @@
 {
   "slug": "/solutions/mid-sized-companies/",
   "title": "AI for Mid-Sized Companies: Team by Team | Relative",
-  "meta_description": "AI for mid-sized companies: start with one team on a fixed package, then roll out department by department with training, guardrails and weekly reviews.",
+  "meta_description": "AI for mid-sized companies: start with one team on a typical package, then roll out department by department with training, guardrails and weekly reviews.",
   "h1": "AI for mid-sized companies: start with one team, then roll out",
   "eyebrow": "Mid-sized companies · 50 to 499",
-  "lede": "AI for mid-sized companies is a sequencing problem. You are too large for everyone to learn by watching the owner, and too lean for a programme office. What works with Claude (Anthropic's AI assistant) is one team first, on a fixed package, then a planned rollout department by department.",
+  "lede": "AI for mid-sized companies is a sequencing problem. You are too large for everyone to learn by watching the owner, and too lean for a programme office. What works with Claude (Anthropic's AI assistant) is one team first, on a typical package, then a planned rollout department by department.",
   "sections": [
     {
       "h2": "What changes between 10 people and 200",
@@ -12,7 +12,7 @@
     },
     {
       "h2": "Two ways to start: one team, or a planned rollout",
-      "body": "**One team on a published package.** **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic. This suits one department of up to about 50.\n\n**A planned rollout.** Several departments, sequenced, with a seat plan and a policy, scoped and quoted after a call.\n\nMany companies do the first, then the second. Read [a Claude Team rollout](/solutions/claude-team-rollout/) for the seat order, [Claude implementation for mid-sized teams](/solutions/claude-implementation-services/) for who does what, and [rolling out to a 200-person team](/guides/roll-out-claude-200-person-team/) for the phases.\n\nWe are Claude-first, and will argue for it where teams draft and summarise all day. If parts of your company are committed to Microsoft 365 Copilot, Gemini for Google Workspace or ChatGPT Enterprise, we plan around that."
+      "body": "The honest answer on cost: it depends on the size of that team, the workflows chosen, the systems involved and how many departments follow. A first team typically takes Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website. Either way you approve one quote up front, before anything is built. Claude seats are billed separately by Anthropic. This suits one department of up to about 50.\n\n**A planned rollout.** Several departments, sequenced, with a seat plan and a policy, scoped and quoted after a call.\n\nMany companies do the first, then the second. Read [a Claude Team rollout](/solutions/claude-team-rollout/) for the seat order, [Claude implementation for mid-sized teams](/solutions/claude-implementation-services/) for who does what, and [rolling out to a 200-person team](/guides/roll-out-claude-200-person-team/) for the phases.\n\nWe are Claude-first, and will argue for it where teams draft and summarise all day. If parts of your company are committed to Microsoft 365 Copilot, Gemini for Google Workspace or ChatGPT Enterprise, we plan around that."
     },
     {
       "h2": "The buying committee, and what each person needs",
@@ -32,7 +32,7 @@
       "name": "One-team start",
       "before": "Seats for everyone, a workflow for no one.",
       "after": "One department with three working workflows and an owner.",
-      "how": "A published package."
+      "how": "A typical package, quoted up front."
     },
     {
       "name": "Department-by-department rollout",
@@ -87,7 +87,7 @@
     },
     {
       "q": "How is a multi-team rollout priced?",
-      "a": "The first team can use a published package at $9,000 or $12,000. Beyond that we send a written plan with teams, workflows, training and a fixed fee. You approve each phase separately."
+      "a": "There is no list price. For a first team the quote turns on the size of that team, the workflows chosen, the systems involved and how many departments follow, and it is agreed up front with no surprise invoices. Ask for the free Time-Back Plan or a short call to get a number. Beyond that we send a written plan with teams, workflows, training and a fixed fee. You approve each phase separately."
     },
     {
       "q": "What do IT and compliance need from us?",

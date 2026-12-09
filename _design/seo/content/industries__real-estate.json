@@ -44,9 +44,9 @@
     }
   ],
   "fit": {
-    "smb": "Solo agents and small teams: the free plan may be enough for one person. Teams of three or more fit Foundations at $9,000. Not for you if you want messages sent unread.",
+    "smb": "Solo agents and small teams: the free plan may be enough for one person. Teams of three or more fit the Foundations shape, quoted to the team. Not for you if you want messages sent unread.",
     "mid": "Brokerages with coordinators and a marketing function: a package for one team, then a rollout scoped after a call.",
-    "large": "Multi-office and franchise groups: legal, compliance and brand first, then a scoped pilot office. No published price."
+    "large": "Multi-office and franchise groups: legal, compliance and brand first, then a scoped pilot office."
   },
   "steps": [
     {
@@ -73,7 +73,7 @@
     },
     {
       "q": "What does it cost for a small brokerage, and how are larger ones priced?",
-      "a": "Small teams use published packages: Foundations at $9,000 one-time or Full Studio at $12,000 with a website redesign, plus an optional Care Plan at $99 a month billed annually. A larger brokerage puts one team on a package first; the remainder is scoped. Franchise groups are quoted."
+      "a": "It depends on the number of agents and coordinators, transaction volume, the workflows chosen and your CRM. You get one quote, agreed before work starts; the free Time-Back Plan or a short call is how to get it. A larger brokerage puts one team on a package first; the remainder is scoped. Franchise groups are quoted."
     },
     {
       "q": "Does it work with our CRM and transaction system?",

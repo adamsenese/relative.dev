@@ -36,7 +36,7 @@
     },
     {
       "h2": "Which team should go first?",
-      "body": "Pick the team that scores highest on four questions:\n\n1. Is the work repetitive and written?\n2. Does the source material already exist: templates, a knowledge base, past examples?\n3. Is there a lead who wants it and will review weekly?\n4. Is the data low-sensitivity enough to clear quickly?\n\nOne team can begin on a published package: Foundations, $9,000 over 6 weeks, or Full Studio, $12,000 over 10 weeks. Several teams are planned on a call and quoted; see [Claude for mid-sized companies](/solutions/mid-sized-companies/) and, for 500 people and up, [enterprise](/solutions/enterprise/). Smaller companies: [small business](/solutions/small-business/).\n\nOn tools: we are Claude-first because it suits writing-heavy work and shared Projects fit how departments hold knowledge. A company standardised on Microsoft 365 Copilot or ChatGPT Enterprise can run the same playbook there. Looking by sector instead? Try the [industries index](/industries/)."
+      "body": "Pick the team that scores highest on four questions:\n\n1. Is the work repetitive and written?\n2. Does the source material already exist: templates, a knowledge base, past examples?\n3. Is there a lead who wants it and will review weekly?\n4. Is the data low-sensitivity enough to clear quickly?\n\nThere is no price list. For a single team, the quote depends on the size of the team, the workflows chosen, the systems involved and the controls your reviewers ask for. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign. Several teams are planned on a call and quoted; see [Claude for mid-sized companies](/solutions/mid-sized-companies/) and, for 500 people and up, [enterprise](/solutions/enterprise/). Smaller companies: [small business](/solutions/small-business/).\n\nOn tools: we are Claude-first because it suits writing-heavy work and shared Projects fit how departments hold knowledge. A company standardised on Microsoft 365 Copilot or ChatGPT Enterprise can run the same playbook there. Looking by sector instead? Try the [industries index](/industries/)."
     }
   ],
   "workflows": [
@@ -74,7 +74,7 @@
   "fit": {
     "smb": "Under 50 people, one package usually covers the whole company. Not for you if you want a function-by-function rollout; you do not need one yet.",
     "mid": "Between 50 and 499 people, start one function on a package and extend, or plan several on a call. Not for you if no department lead will own the weekly review.",
-    "large": "At 500 and up, a department-level pilot is scoped and quoted, working with IT, security and procurement. No package price. Not a fit if central policy forbids departmental pilots."
+    "large": "At 500 and up, a department-level pilot is scoped and quoted, working with IT, security and procurement. Not a fit if central policy forbids departmental pilots."
   },
   "steps": [
     {
@@ -109,7 +109,7 @@
     },
     {
       "q": "How is a multi-team rollout priced?",
-      "a": "The first team can use a published package. Beyond that we scope by number of teams, workflows per team, training and review cadence, then give a fixed quote. For organisations of 500 or more there is no package price at all."
+      "a": "The first team can use a typical package. Beyond that we scope by number of teams, workflows per team, training and review cadence, then give a fixed quote. For organisations of 500 or more there is no standard package at all."
     }
   ],
   "cta": {

@@ -1,7 +1,7 @@
 {
   "slug": "/solutions/claude-consultant/",
   "title": "Claude Consultant for Business Teams | Relative",
-  "meta_description": "Sample page for template testing: what a Claude consultant does in weeks 1 to 6, what it costs, and when not to hire one.",
+  "meta_description": "Sample page for template testing: what a Claude consultant does in weeks 1 to 6, how it is quoted, and when not to hire one.",
   "h1": "A Claude consultant for teams that want their week back",
   "eyebrow": "Claude consulting · Sample page",
   "lede": "This sample page exercises every block of the template: long sections with lists and links, before and after workflows, a worked example, the fit section, packages, steps and questions.",
@@ -47,7 +47,7 @@
     "note": "Illustrative example, not a client result."
   },
   "fit": {
-    "smb": "Yes. Foundations at $9,000 covers the audit, setup, three workflows and training in six weeks.",
+    "smb": "Yes. Foundations covers the audit, setup, first workflows and training in about six weeks.",
     "mid": "Yes, for one team at a time. Start with a package, then talk to us about the next team.",
     "large": "Usually as a scoped pilot. See the [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/)."
   },
@@ -80,7 +80,7 @@
     },
     {
       "q": "What does it cost, and is it a one-time fee?",
-      "a": "Foundations is $9,000 and Full Studio is $12,000. Both are one-time. Claude itself is billed by Anthropic."
+      "a": "It depends on team size, the number of workflows and the systems involved. You get a clear quote agreed before work starts. Claude itself is billed by Anthropic on its current terms."
     },
     {
       "q": "Will you work with our IT person?",

@@ -264,14 +264,14 @@
                 <div class="rv">
                     <img class="illus flush" src="/assets/illus/stay.svg" alt="" width="120" height="100" style="width:110px;margin-bottom:8px;">
                     <h2 class="h2">We'll do it <em>with you.</em></h2>
-                    <p class="body" style="margin-top:20px;">We build each idea, set Claude up for your whole team, and stay beside you in weekly review sessions until it's second nature. One price, agreed up front. Everything we build is yours.</p>
+                    <p class="body" style="margin-top:20px;">We build each idea, set Claude up for your whole team, and stay beside you in weekly review sessions until it's second nature. A clear quote, agreed up front. Everything we build is yours.</p>
                     <div class="offer" style="margin-top:40px;">
-                        <div class="name"><h3 id="pkgName">Full Studio</h3><span class="price" id="pkgPrice">$12,000</span></div>
-                        <span class="mono" id="pkgMeta">One-time · 10 weeks of hands-on help</span>
+                        <div class="name"><h3 id="pkgName">Full Studio</h3></div>
+                        <span class="mono" id="pkgMeta">About 10 weeks of hands-on help</span>
                         <ul id="pkgList"></ul>
                         <label class="switch"><span>Include the new website<small>The concept above, designed and built for real</small></span><input type="checkbox" id="optSite" checked><span class="knob"></span></label>
-                        <label class="switch"><span>Add the Care Plan<small>Hosting, updates &amp; basic support · $99/mo, billed annually</small></span><input type="checkbox" id="optCare"><span class="knob"></span></label>
-                        <div class="total"><span class="mono">One-time total</span><b id="total">$12,000</b></div>
+                        <label class="switch"><span>Add the Care Plan<small>Ongoing hosting, updates &amp; basic support</small></span><input type="checkbox" id="optCare"><span class="knob"></span></label>
+                        <p class="small" style="margin:0;padding:20px 0 0;">We'll quote this for your team after a short call.</p>
                     </div>
                 </div>
 
@@ -372,8 +372,8 @@
         };
 
         var PKG = {
-            full: { name: 'Full Studio', price: 12000, meta: 'One-time · 10 weeks of hands-on help', list: ['Your new website, designed and built', 'Claude set up for your whole team', 'Your picked ideas, built with you', '8 review sessions + 60 days of support'] },
-            found: { name: 'Foundations', price: 9000, meta: 'One-time · 6 weeks of hands-on help', list: ['Claude set up for your whole team', 'Your picked ideas, built with you', 'Hands-on training for your team', '4 review sessions + 30 days of support'] }
+            full: { name: 'Full Studio', meta: 'About 10 weeks of hands-on help', list: ['Your new website, designed and built', 'Claude set up for your whole team', 'Your picked ideas, built with you', '8 review sessions + 60 days of support'] },
+            found: { name: 'Foundations', meta: 'About 6 weeks of hands-on help', list: ['Claude set up for your whole team', 'Your picked ideas, built with you', 'Hands-on training for your team', '4 review sessions + 30 days of support'] }
         };
 
         var $ = function (id) { return document.getElementById(id); };
@@ -459,10 +459,8 @@
         function price() {
             var p = $('optSite').checked ? PKG.full : PKG.found;
             $('pkgName').textContent = p.name;
-            $('pkgPrice').textContent = '$' + p.price.toLocaleString('en-US');
             $('pkgMeta').textContent = p.meta;
             $('pkgList').innerHTML = p.list.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
-            $('total').textContent = '$' + p.price.toLocaleString('en-US') + ($('optCare').checked ? ' + $1,188/yr' : '');
         }
         $('optSite').addEventListener('change', price);
         $('optCare').addEventListener('change', price);

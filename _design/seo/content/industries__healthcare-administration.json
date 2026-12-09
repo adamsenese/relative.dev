@@ -44,7 +44,7 @@
     }
   ],
   "fit": {
-    "smb": "Independent practices should not use this page. Our medical and dental pages describe published packages that fit a small office.",
+    "smb": "Independent practices should not use this page. Our medical and dental pages describe typical packages that fit a small office.",
     "mid": "One hospital or a clinic group: the same pilot, usually with fewer sign-offs. Not for you without a senior sponsor.",
     "large": "This is where large organisations start: one non-clinical team, a charter, an approvals pack and a stop rule, scoped and quoted."
   },
@@ -77,7 +77,7 @@
     },
     {
       "q": "What does it cost for a small organisation, and how are larger ones priced?",
-      "a": "Small independent practices use the published packages described on our medical practices pages. Health systems and hospitals are always scoped: the quote reflects the pilot team's size, the workflows, the approvals required and the duration, and it is fixed for the pilot."
+      "a": "Small independent practices use the typical packages described on our medical practices pages. Health systems and hospitals are always scoped: the quote reflects the pilot team's size, the workflows, the approvals required and the duration, and it is fixed for the pilot."
     },
     {
       "q": "How long from approval to a working pilot?",

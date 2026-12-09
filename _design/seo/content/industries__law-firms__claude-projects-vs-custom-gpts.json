@@ -28,7 +28,7 @@
     },
     {
       "h2": "A decision guide",
-      "body": "- **You need a clause bank shared across a group:** whichever passed Test 2 and limits access the way you need.\n- **Clients' outside counsel guidelines name permitted tools:** that list decides.\n- **The firm already has an enterprise agreement with one vendor:** start there, and test the other only if a task fails.\n\nFor the general comparison, see [Claude vs ChatGPT for business](/guides/claude-vs-chatgpt-for-business/). If you choose Claude, [Claude Projects setup](/solutions/claude-projects-setup/) describes the work. More [law firm guides](/industries/law-firms/) sit on the hub.\n\nOne practice group can start on a package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks. Several groups are planned on a call and quoted."
+      "body": "- **You need a clause bank shared across a group:** whichever passed Test 2 and limits access the way you need.\n- **Clients' outside counsel guidelines name permitted tools:** that list decides.\n- **The firm already has an enterprise agreement with one vendor:** start there, and test the other only if a task fails.\n\nFor the general comparison, see [Claude vs ChatGPT for business](/guides/claude-vs-chatgpt-for-business/). If you choose Claude, [Claude Projects setup](/solutions/claude-projects-setup/) describes the work. More [law firm guides](/industries/law-firms/) sit on the hub.\n\nEvery engagement is scoped, so there is no figure to print here. For a law firm it comes down to the number of lawyers and staff, the practice areas involved, the workflows chosen and whether the website is included. A short call or the free Time-Back Plan gets you a quote, agreed before work starts. Foundations runs about 6 weeks; Full Studio about 10, with a website. Several groups are planned on a call and quoted."
     }
   ],
   "workflows": [
@@ -65,7 +65,7 @@
   "fit": {
     "smb": "For a small firm, do not run a bake-off. Pick the tool you have, and spend the effort on good templates. Not for you if you are hoping the tool choice will fix missing precedents.",
     "mid": "The comparison is worth two weeks at 30 to 200 lawyers, because you will live with the sharing model. We can run it with one group. Not for you if IT has already standardised.",
-    "large": "At a large firm the test must sit inside security and client-guideline limits, as part of a scoped pilot. No package price applies. Not a fit if procurement has already closed the question."
+    "large": "At a large firm the test must sit inside security and client-guideline limits, as part of a scoped pilot. Not a fit if procurement has already closed the question."
   },
   "steps": [
     {

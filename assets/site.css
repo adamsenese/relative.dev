@@ -548,6 +548,8 @@ html.im .care { display: flex; flex-wrap: wrap; justify-content: space-between; 
 html.im .care b { font-weight: 500; }
 html.im .care span { color: var(--ink-2); }
 html.im .care strong { font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums; }
+html.im .quote { margin: 24px 0 0; max-width: 44em; color: var(--ink-2); }
+html.im .quote b { font-weight: 500; color: var(--ink); }
 
 /* H8 the form */
 html.im #start .about { grid-column: 2 / 7; }

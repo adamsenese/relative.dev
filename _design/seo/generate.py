@@ -48,8 +48,7 @@ OG = {
     'hire': ('/images/og/hire.jpg', 'A week of hours drawn in diamond tiles, with the hours Claude returned shown in blue.'),
     'plan': ('/images/og/plan.jpg', 'An hourglass drawn in diamond tiles, its sand turned blue: time returned.'),
 }
-# Service pages whose subject is a published package: only these carry prices in structured data (STRATEGY 4.4)
-OFFER_PAGES = {'/solutions/claude-care-plan/', '/solutions/ai-automation-agency-small-business/', '/solutions/website-redesign-with-ai-workflows/'}
+# No prices are published anywhere (STRATEGY "Pricing update"): the template never prints one and never emits an Offer.
 
 BRANDS = [('cme', 'CME', 26), ('marvin', 'Marvin Windows', 24), ('hyatt', 'Hyatt', 26), ('pg', 'P&G', 30)]
 BRANDS_HEADING = "Brands we've worked with"
@@ -344,14 +343,6 @@ def jsonld(page, c, trail, children, reviewed, og_image):
     else:
         node = {'@type': 'Service', '@id': url + '#service', 'name': c['h1'], 'description': c['meta_description'],
                 'serviceType': page['primary_keyword'], 'url': url, 'provider': ORG}
-        if page['slug'] in OFFER_PAGES and page['pricing'] == 'packages':
-            if 'care-plan' in page['slug']:
-                node['offers'] = {'@type': 'Offer', 'name': 'Care Plan', 'price': '99', 'priceCurrency': 'USD',
-                                  'description': 'Hosting, updates and basic support. Per month, billed annually.'}
-            else:
-                node['offers'] = [
-                    {'@type': 'Offer', 'name': 'Foundations', 'price': '9000', 'priceCurrency': 'USD', 'description': 'One-time. 6 weeks of hands-on help.'},
-                    {'@type': 'Offer', 'name': 'Full Studio', 'price': '12000', 'priceCurrency': 'USD', 'description': 'One-time. 10 weeks of hands-on help, including the website.'}]
         graph.append(node)
     if c.get('faq'):
         graph.append({'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
@@ -360,14 +351,15 @@ def jsonld(page, c, trail, children, reviewed, og_image):
     return data.replace('</', '<\\/')
 
 
-PACKAGES = '''<section class="block" aria-labelledby="cost-h">
-<p class="lab">One price, agreed up front</p>
-<h2 id="cost-h">The two packages</h2>
-<div class="cols two">
-<div><h3>Foundations</h3><span class="price">$9,000</span><p>One-time. 6 weeks of hands-on help: a workflow audit, Claude set up for the whole team, 3 custom workflows, training and 4 review sessions.</p></div>
-<div><h3>Full Studio</h3><span class="price">$12,000</span><p>One-time. 10 weeks of hands-on help: everything in Foundations, your website redesigned and built, 5 custom workflows and 8 review sessions.</p></div>
+SHAPES = '''<section class="block" aria-labelledby="shape-h">
+<p class="lab">Typical shapes, adjusted to you</p>
+<h2 id="shape-h">How an engagement is shaped</h2>
+<div class="cols">
+<div><h3>Foundations</h3><p class="lab">About 6 weeks</p><p>A workflow audit of your real week, your AI assistant set up for the whole team, the first workflows built with you, training, review sessions and follow-up support.</p></div>
+<div><h3>Full Studio</h3><p class="lab">About 10 weeks</p><p>Everything in Foundations, plus your website redesigned and built, wired into the same workflows.</p></div>
+<div><h3>Care Plan</h3><p class="lab">Ongoing</p><p>Hosting, updates and support after the build. Optional, with either shape.</p></div>
 </div>
-<p class="care"><b>Care Plan</b> · Hosting, updates and basic support · <b>$99/mo, billed annually</b> · optional, with either package.</p>
+<p class="care">Every engagement is quoted to your size and scope, agreed before work starts.</p>
 </section>'''
 
 
@@ -394,13 +386,15 @@ def render(page, c, by_slug, content, logo_html, opts, rep):
 
     parts = []
     # the package block follows the writer's own cost section when there is one, otherwise the fit section
-    cost_at = next((i for i, s in enumerate(c['sections']) if re.search(r'\b(costs?|pric(e|es|ing)|fees?)\b', s['h2'], re.I)), None)
-    show_packages = page['pricing'] == 'packages'
+    cost_at = next((i for i, s in enumerate(c['sections']) if re.search(r'\b(costs?|pric(e|es|ing)|fees?|quoted?|scoped?)\b', s['h2'], re.I)), None)
+    # shown to the readers these shapes are for: small and mid-sized teams starting with a plan or a team rollout
+    # (not pilots for large organisations, and not development projects, which are scoped from scratch)
+    show_packages = page['size'] in ('smb', 'mid', 'all') and page['cta'] in ('free_plan', 'team_rollout')
     for i, s in enumerate(c['sections']):
         parts.append(f'<section class="block split" aria-labelledby="s{i + 1}">\n<div class="hd"><h2 id="s{i + 1}">{inline(s["h2"].strip(), ctx)}</h2></div>\n'
                      f'<div class="prose">\n{markdown(s["body"], ctx)}\n</div>\n</section>')
         if show_packages and cost_at == i:
-            parts.append(PACKAGES)
+            parts.append(SHAPES)
 
     if hub and children:
         parts.append(f'<section class="block" aria-labelledby="kids-h">\n<p class="lab">{esc(label_for(slug))}</p>\n'
@@ -429,7 +423,7 @@ def render(page, c, by_slug, content, logo_html, opts, rep):
                  f'<div><h3>Large organisation</h3><p>{inline(fit["large"].strip(), ctx)}</p></div>\n</div>\n</section>')
 
     if show_packages and cost_at is None:
-        parts.append(PACKAGES)
+        parts.append(SHAPES)
 
     if c.get('steps'):
         lis = ''.join(f'<li><h3>{esc(s["name"].strip())}</h3><p>{inline(s["detail"].strip(), ctx)}</p></li>' for s in c['steps'])
@@ -579,8 +573,11 @@ def check(pages, by_slug, content, missing, links_by_slug, rep):
         for phrase in NEVER:
             if phrase in low:
                 rep.warn(slug, f'contains "{phrase}" (brands rule: read it in context)')
-        if page['pricing'] == 'scoped' and re.search(r'\$\s?(9,?000|12,?000|99)\b', blob):
-            rep.warn(slug, 'mentions a package price on a "scoped" page')
+        meta = ' '.join([c['title'], c['meta_description']])
+        for m in sorted(set(re.findall(r'(?:US)?\$\s?\d[\d,.]*\s?(?:k|m|/mo|/month|/hr|/hour)?', blob + ' ' + meta, re.I))):
+            rep.err(slug, f'dollar figure "{m.strip()}" (no prices are published anywhere)')
+        if re.search(r'\b(9,000|12,000|1,188)\b|\b\d[\d,.]*\s?(dollars|USD)\b', blob + ' ' + meta, re.I):
+            rep.warn(slug, 'a number that reads as a price (9,000, 12,000, 1,188, "dollars" or "USD"): read it in context')
         for href in links_by_slug.get(slug, []):
             base = href.split('#')[0]
             if re.match(r'^[a-z]+:', href) or href.startswith('//'):

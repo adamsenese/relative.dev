@@ -50,9 +50,9 @@
     }
   ],
   "fit": {
-    "smb": "One to eight doctors: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a website redesign. Not for you if the team cannot spare an hour a week for six weeks.",
+    "smb": "One to eight doctors: Foundations, about 6 weeks, or Full Studio, about 10 with a website redesign, quoted to the clinic. Not for you if the team cannot spare an hour a week for six weeks.",
     "mid": "Groups of several hospitals: start one hospital on a package and carry the templates across, or plan it on a call. Not for you if nobody can align protocols between sites.",
-    "large": "Corporate groups and teaching hospitals: a scoped, quoted pilot for one region or service with a named clinical lead. No package price. Not a fit without that lead."
+    "large": "Corporate groups and teaching hospitals: a scoped, quoted pilot for one region or service with a named clinical lead. Not a fit without that lead."
   },
   "steps": [
     {
@@ -79,7 +79,7 @@
     },
     {
       "q": "What does it cost for a small clinic, and how are larger ones priced?",
-      "a": "$9,000 for Foundations or $12,000 for Full Studio, one-time. The optional Care Plan is $99 a month, billed annually. Hospital groups are scoped and quoted after a conversation."
+      "a": "We quote it once we know the number of doctors and locations, the workflows chosen, your practice software and whether the website is redesigned. The figure is agreed before any work begins, and the free Time-Back Plan or a short call is the way to get one. Hospital groups are scoped and quoted after a conversation."
     },
     {
       "q": "How soon does the desk get relief?",

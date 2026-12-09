@@ -44,9 +44,9 @@
     }
   ],
   "fit": {
-    "smb": "A small organisation: the free plan first. Foundations at $9,000 only when grants carry real income and staff time is the constraint. Not for you if grants are an occasional job.",
+    "smb": "A small organisation: the free plan first. Foundations only when grants carry real income and staff time is the constraint; we will quote it to your size first. Not for you if grants are an occasional job.",
     "mid": "A development team of 3 to 15: a package for that team, then a conversation about other departments.",
-    "large": "Universities, health foundations and national charities: a scoped pilot team, working with advancement services and data governance. No published price."
+    "large": "Universities, health foundations and national charities: a scoped pilot team, working with advancement services and data governance."
   },
   "steps": [
     {
@@ -73,7 +73,7 @@
     },
     {
       "q": "What does it cost for a small organisation, and how are larger ones priced?",
-      "a": "Published packages: Foundations at $9,000 one-time and Full Studio at $12,000 with a website redesign, plus an optional Care Plan at $99 a month billed annually. If that is out of reach, the free plan and the lists in our guides will take you a long way. Large institutions are scoped."
+      "a": "There is no list price. For a development team the quote turns on team size, grant and gift volume, the workflows chosen and the state of your source documents, and it is agreed up front with no surprise invoices. Ask for the free Time-Back Plan or a short call to get a number. If that is out of reach, the free plan and the lists in our guides will take you a long way. Large institutions are scoped."
     },
     {
       "q": "When is the first real application drafted?",

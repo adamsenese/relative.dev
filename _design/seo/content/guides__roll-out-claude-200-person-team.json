@@ -36,7 +36,7 @@
     },
     {
       "h2": "If you would rather not run it alone",
-      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA package fits one team, and many companies use it for the pilot phase before running the waves themselves. For help across all twelve weeks, see [Claude Team rollout](/solutions/claude-team-rollout/) or book a call. That work is scoped and quoted. We lead with Claude. Where part of the company already depends on another assistant, the plan works for it too. More guides are in the [guides index](/guides/). Above 500 people, read the [enterprise page](/solutions/enterprise/)."
+      "body": "One team usually takes one of our typical package shapes. What one team pays depends on team size, the number of workflows, the systems involved and how much training and support you want. We put one figure in writing before work starts, with no surprise invoices after. Most engagements take the Foundations shape (about 6 weeks) or Full Studio (about 10 weeks, website included).\n\nA package fits one team, and many companies use it for the pilot phase before running the waves themselves. For help across all twelve weeks, see [Claude Team rollout](/solutions/claude-team-rollout/) or book a call. That work is scoped and quoted. We lead with Claude. Where part of the company already depends on another assistant, the plan works for it too. More guides are in the [guides index](/guides/). Above 500 people, read the [enterprise page](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -71,7 +71,7 @@
     "note": "Illustrative example, not a client result."
   },
   "fit": {
-    "smb": "At 50 people or fewer, compress this to six weeks: one pilot team, one wave, the same roles. Foundations at $9,000 covers a first team.",
+    "smb": "At 50 people or fewer, compress this to six weeks: one pilot team, one wave, the same roles. Foundations, about 6 weeks, covers a first team.",
     "mid": "At 200 it applies as written. Between 300 and 500, add a third wave and a second owner.",
     "large": "At 2,000, this is the plan for one business unit, wrapped in a formal security, legal and procurement process. It is scoped with a pilot, never priced as a package."
   },

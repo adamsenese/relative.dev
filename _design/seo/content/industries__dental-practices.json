@@ -44,9 +44,9 @@
     }
   ],
   "fit": {
-    "smb": "One location with a small desk team: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 if the website needs rebuilding too. Not for you if the schedule is empty: this clears a backlog, it does not create demand.",
+    "smb": "One location with a small desk team: Foundations, about 6 weeks, or Full Studio if the website needs rebuilding too. The quote is set by desk size and workflows, and agreed first. Not for you if the schedule is empty: this clears a backlog, it does not create demand.",
     "mid": "A group of several offices: one package for the operations team, then a rollout scoped after a call. Begin with the playbook.",
-    "large": "A large DSO: a scoped engagement that starts with a few pilot offices, with your compliance and IT teams involved. No published price."
+    "large": "A large DSO: a scoped engagement that starts with a few pilot offices, with your compliance and IT teams involved."
   },
   "steps": [
     {
@@ -73,7 +73,7 @@
     },
     {
       "q": "What does it cost for a small practice, and how are larger ones priced?",
-      "a": "Small practices use published packages: Foundations at $9,000 or Full Studio at $12,000, with an optional Care Plan at $99 a month billed annually. Groups start one team on a package and scope the rest. Large organisations are quoted after a scoping call."
+      "a": "That depends on scope: the number of locations, how many people work the desk, the workflows you choose and whether the website needs rebuilding. We give a dental office a clear quote, agreed up front, after the free Time-Back Plan or a short call. Groups start one team on a package and scope the rest. Large organisations are quoted after a scoping call."
     },
     {
       "q": "Does it work with our practice management system?",

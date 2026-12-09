@@ -1,7 +1,7 @@
 {
   "slug": "/solutions/enterprise/",
   "title": "Claude for Enterprise Teams: Start With A Pilot",
-  "meta_description": "Claude for enterprise teams: a scoped engagement that starts with one pilot team, real work and clear proof before you expand. No published price.",
+  "meta_description": "Claude for enterprise teams: a scoped engagement that starts with one pilot team, real work and clear proof before you expand.",
   "h1": "Claude for enterprise teams: one pilot team, real work, clear proof",
   "eyebrow": "Large organisations · 500+",
   "lede": "Claude for enterprise teams, as we do it, starts small on purpose: one pilot team of 15 to 40 people using Anthropic's Claude on real work, with agreed controls and evidence the sponsor can take to security, legal and the budget holder. There is no published price. Every engagement is scoped and quoted in writing.",
@@ -58,7 +58,7 @@
     }
   ],
   "fit": {
-    "smb": "The wrong page for a business under 50 people. The small business page has fixed prices and a six-week plan.",
+    "smb": "The wrong page for a business under 50 people. The small business page has a six-week plan and a quote agreed up front.",
     "mid": "With 50 to 499 people, borrow the charter and evidence pack but start one team on a package.",
     "large": "For sponsors in organisations of 500 or more who can name a team and bring reviewers to the table. Not for you if you need a large on-site consulting bench."
   },

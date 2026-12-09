@@ -12,7 +12,7 @@
     },
     {
       "h2": "How a project is scoped and quoted",
-      "body": "There is no package price for build work, because its size depends on things we cannot see from outside: screens or templates, roles, data, connected systems and the state of your content. So the sequence is fixed. You describe the problem. We ask questions. We write a scope with an exclusions list and attach one figure. A later change is priced before it is built. Design and build are done by the same two people."
+      "body": "There is no standard package for build work, because its size depends on things we cannot see from outside: screens or templates, roles, data, connected systems and the state of your content. So the sequence is fixed. You describe the problem. We ask questions. We write a scope with an exclusions list and attach one figure. A later change is priced before it is built. Design and build are done by the same two people."
     },
     {
       "h2": "Who you work with",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Builds wired into AI workflows",
-      "body": "A store or an app often sits next to an inbox. We also set up AI assistants, Anthropic's Claude by default, to sort messages and draft replies, reports and documents from your own data, with a person approving each one. Sometimes that replaces the need for a build, and we will say so. That side of the studio has published packages; see the [AI automation agency](/solutions/ai-automation-agency/) page. For Shopify brands, the [ecommerce hub](/industries/ecommerce/) brings both together."
+      "body": "A store or an app often sits next to an inbox. We also set up AI assistants, Anthropic's Claude by default, to sort messages and draft replies, reports and documents from your own data, with a person approving each one. Sometimes that replaces the need for a build, and we will say so. That side of the studio has typical packages; see the [AI automation agency](/solutions/ai-automation-agency/) page. For Shopify brands, the [ecommerce hub](/industries/ecommerce/) brings both together."
     }
   ],
   "workflows": [
@@ -87,7 +87,7 @@
     },
     {
       "q": "Can a build be combined with Claude workflows?",
-      "a": "Yes, and it is often the most useful combination: a store with drafted support replies behind it, or a portal alongside drafted status updates. The workflow side is offered as fixed-price packages for one team; the build is quoted separately."
+      "a": "Yes, and it is often the most useful combination: a store with drafted support replies behind it, or a portal alongside drafted status updates. The workflow side is offered as packages with a clear quote agreed up front for one team; the build is quoted separately."
     }
   ],
   "cta": {

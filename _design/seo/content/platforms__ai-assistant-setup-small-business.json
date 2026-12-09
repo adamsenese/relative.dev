@@ -4,7 +4,7 @@
   "meta_description": "AI assistant setup for small business: pick one assistant based on the tools you already pay for, set it up properly, and stop comparing.",
   "h1": "Pick one AI assistant for your small business, and set it up properly",
   "eyebrow": "AI assistant setup · Small business",
-  "lede": "AI assistant setup for small business does not need a month of comparing. Pick one assistant based on the tools you already pay for, set it up with your own documents, and move on. We set small teams up on Claude (Anthropic's AI assistant) at a fixed price, and we will tell you when the assistant already inside your office software is enough.",
+  "lede": "AI assistant setup for small business does not need a month of comparing. Pick one assistant based on the tools you already pay for, set it up with your own documents, and move on. We set small teams up on Claude (Anthropic's AI assistant) on a clear quote agreed up front, and we will tell you when the assistant already inside your office software is enough.",
   "sections": [
     {
       "h2": "The short answer for a small office",
@@ -20,15 +20,15 @@
     },
     {
       "h2": "When the assistant you already pay for is enough",
-      "body": "If your week is mostly email threads, meeting notes and spreadsheets, and your Microsoft 365 or Google Workspace plan includes an assistant, start there. It is already in the apps your staff have open.\n\nIt is also enough if you have no repeated drafting job to speak of. Being honest about that will save you $9,000. If you are set on the suite assistant and still want help, say so in the free plan form and we will tell you whether we are the right people."
+      "body": "If your week is mostly email threads, meeting notes and spreadsheets, and your Microsoft 365 or Google Workspace plan includes an assistant, start there. It is already in the apps your staff have open.\n\nIt is also enough if you have no repeated drafting job to speak of. Being honest about that will save you the cost of an engagement. If you are set on the suite assistant and still want help, say so in the free plan form and we will tell you whether we are the right people."
     },
     {
       "h2": "Setup matters more than the choice",
       "body": "Whichever you pick, the same five things separate an assistant that gets used from one that does not:\n\n- **Business accounts,** not personal ones.\n- **Your documents loaded:** price list, templates, policies, three good examples of each kind of email.\n- **Written instructions** for each repeated job.\n- **A named checker.** Claude drafts and a person decides.\n- **A weekly half-hour** to fix what is not working."
     },
     {
-      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "**Foundations** is $9,000, one-time, over 6 weeks: an audit of your week, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nThese prices are for the Claude and website offer. Before either, the free Time-Back Plan gives you a homepage concept and 10 ideas, the top 3 doable next week, within 2 business days. [Request yours](/hire/#start). Other tools we work with are on the [platforms index](/platforms/)."
+      "h2": "What it costs, and how the quote is built",
+      "body": "There is no price list. For a small business, the quote depends on how many people will use it, how many workflows you want, which tools you already pay for and whether the website is in scope. It is agreed in writing before any work starts. The usual shape is Foundations, about 6 weeks, or Full Studio, about 10 weeks with a website redesign. Claude seats are billed separately by Anthropic.\n\nThese prices are for the Claude and website offer. Before either, the free Time-Back Plan gives you a homepage concept and 10 ideas, the top 3 doable next week, within 2 business days. [Request yours](/hire/#start). Other tools we work with are on the [platforms index](/platforms/)."
     }
   ],
   "workflows": [
@@ -92,7 +92,7 @@
   "faq": [
     {
       "q": "Which AI assistant is best for a small business?",
-      "a": "The one you set up properly. For offices whose busywork is drafting from their own documents, we recommend Claude and set it up at a fixed price."
+      "a": "The one you set up properly. For offices whose busywork is drafting from their own documents, we recommend Claude and set it up on a clear quote agreed up front."
     },
     {
       "q": "We already pay for Microsoft 365 or Google Workspace. Is that enough?",
@@ -104,7 +104,7 @@
     },
     {
       "q": "Do your packages work if we do not want Claude?",
-      "a": "The published packages are built around Claude, and their prices apply to the Claude and website offer. If you are committed to another assistant, tell us in the free plan form. We will say honestly whether we can help, and quote that work separately."
+      "a": "The typical packages are built around Claude and the website offer. If you are committed to another assistant, tell us in the free plan form. We will say honestly whether we can help, and quote that work separately."
     },
     {
       "q": "How fast can we be set up?",

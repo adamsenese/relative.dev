@@ -44,9 +44,9 @@
     }
   ],
   "fit": {
-    "smb": "Two to fifty lawyers: Foundations at $9,000 over 6 weeks or Full Studio at $12,000 over 10 weeks. Not for you if you want research or briefs written without a lawyer.",
+    "smb": "Two to fifty lawyers: Foundations, about 6 weeks, or Full Studio, about 10, quoted by headcount and practice areas. Not for you if you want research or briefs written without a lawyer.",
     "mid": "Fifty to 200: write the policy, then start one practice group on a package or plan several on a call. Not for you if partners have not agreed a data rule.",
-    "large": "Large firms: a scoped, quoted pilot with one practice group, working with your general counsel, security and KM teams. No package price. Not a fit if you need a large vendor bench."
+    "large": "Large firms: a scoped, quoted pilot with one practice group, working with your general counsel, security and KM teams. Not a fit if you need a large vendor bench."
   },
   "steps": [
     {
@@ -73,7 +73,7 @@
     },
     {
       "q": "What does it cost for a small firm, and how are larger ones priced?",
-      "a": "Small firms pay $9,000 or $12,000, one-time, with an optional $99 a month Care Plan billed annually. Large firms receive a fixed quote for a scoped pilot. We publish no price for that."
+      "a": "We quote it once we know the number of lawyers and staff, the practice areas involved, the workflows chosen and whether the website is included. The figure is agreed before any work begins, and the free Time-Back Plan or a short call is the way to get one. Large firms receive a fixed quote for a scoped pilot. We publish no price for that."
     },
     {
       "q": "How long before attorneys get time back?",

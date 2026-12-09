@@ -30,7 +30,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400&family=Geist:wght@400..600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
     <link rel="modulepreload" href="/assets/vendor/three.module.min.js">
     <link rel="stylesheet" href="/assets/relative.css?v=5">
-    <link rel="stylesheet" href="/assets/site.css?v=3">
+    <link rel="stylesheet" href="/assets/site.css?v=4">
     <script>(function(d,q){d.classList.add('js');if(/[?&]motion=reduce/.test(q)||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))d.classList.add('reduced');if(/[?&]field=off/.test(q))d.classList.add('no-field');})(document.documentElement,location.search);</script>
 </head>
 <body>
@@ -157,7 +157,7 @@
                         <div class="answers en" aria-live="polite">
                             <div><b id="rHours">16</b><span class="lab">Hours back each week</span></div>
                             <div><b id="rYear">$34,560</b><span class="lab">Of time, every year</span></div>
-                            <div><b id="rPay">13 wks</b><span class="lab">To pay back Foundations</span></div>
+                            <div><b id="rPay">96</b><span class="lab">Workdays back each year</span></div>
                         </div>
                         <p class="t-small fine en">We assume Claude takes on about a third of admin time once your team is comfortable, which is a conservative target for us. We'll measure the real number together. <a class="link" href="#start" id="useCalc">Send these with my free plan request →</a></p>
                     </div>
@@ -181,12 +181,12 @@
         <!-- H7. Pricing -->
         <section class="chapter" id="pricing" data-scene="tide" data-tone="paper" data-params='{"level":0.25}'>
             <div class="wrap">
-                <div class="lr" data-quiet><h2 class="lab">When you're ready</h2><span class="lab">One price, agreed up front</span></div>
+                <div class="lr" data-quiet><h2 class="lab">When you're ready</h2><span class="lab">A clear quote, agreed up front</span></div>
                 <div class="prices" data-quiet>
                     <div class="price en">
                         <h3>Foundations</h3>
-                        <span class="amt">$9,000</span>
-                        <span class="lab">One-time · 6 weeks of hands-on help</span>
+                        <span class="amt">About 6 weeks</span>
+                        <span class="lab">One-time engagement · hands-on help</span>
                         <p>For teams who like their website and want the busywork gone.</p>
                         <ul class="dl">
                             <li>Workflow audit of your real week</li>
@@ -199,8 +199,8 @@
                     </div>
                     <div class="price en">
                         <h3><i aria-hidden="true"></i>Full Studio</h3>
-                        <span class="amt">$12,000</span>
-                        <span class="lab">One-time · 10 weeks of hands-on help</span>
+                        <span class="amt">About 10 weeks</span>
+                        <span class="lab">One-time engagement · including your website</span>
                         <p>A new first impression and a smoother back office, together.</p>
                         <ul class="dl">
                             <li>Everything in Foundations</li>
@@ -212,7 +212,8 @@
                         <a class="cta cta-ink" href="#start" data-pkg="Full Studio"><i class="dm" aria-hidden="true"></i>Start with a free plan <span class="arr" aria-hidden="true">→</span></a>
                     </div>
                 </div>
-                <div class="care en" data-quiet><b>Care Plan</b><span>Hosting, updates &amp; basic support · <strong>$99/mo, billed annually</strong> · optional, with either package</span></div>
+                <div class="care en" data-quiet><b>Care Plan</b><span>Ongoing hosting, updates &amp; basic support · optional, with either package</span></div>
+                <p class="quote en" data-quiet><b>What shapes your quote:</b> the size of your team, the number of workflows, the systems they touch, and how much website there is to build. You get one clear quote, agreed before any work starts.</p>
             </div>
         </section>
 
@@ -288,7 +289,7 @@
                     <details><summary>What does Claude cost on top of this?<i aria-hidden="true"></i></summary><p>Claude plans are billed by Anthropic, not by us. For most teams it's a modest monthly amount per person, and we'll recommend the right plan during the audit so you see the full picture before you commit.</p></details>
                     <details><summary>Is our client data safe?<i aria-hidden="true"></i></summary><p>Every workflow keeps a person reviewing before anything goes out. We set up business-grade Claude plans where your data isn't used for model training, and we keep sensitive records where they already live. If you're in a regulated field, we work within your compliance requirements.</p></details>
                     <details><summary>Do you only use Claude?<i aria-hidden="true"></i></summary><p>No. We're Claude-first: it's our default for most writing, analysis and team work, and we're opinionated about why. But we choose by the job. If your company already runs on Microsoft 365 Copilot, Gemini for Google Workspace or ChatGPT Enterprise, or needs a private open-weight model, we'll build on that and tell you plainly where we think another tool would serve you better.</p></details>
-                    <details><summary>What happens when the package ends?<i aria-hidden="true"></i></summary><p>Everything we build is yours, and it's documented. Your support window covers questions. After that, the optional Care Plan ($99/mo, billed annually) keeps hosting, updates, and basic support in good hands. There's no lock-in.</p></details>
+                    <details><summary>What happens when the package ends?<i aria-hidden="true"></i></summary><p>Everything we build is yours, and it's documented. Your support window covers questions. After that, the optional Care Plan keeps hosting, updates, and basic support in good hands. There's no lock-in.</p></details>
                 </div>
             </div>
         </section>
@@ -330,10 +331,10 @@
             function update() {
                 [team, hours, rate].forEach(fit);
                 var t = Math.max(1, +team.value || 1), h = Math.max(0, +hours.value || 0), r = Math.max(0, +rate.value || 0);
-                var weekly = t * h / 3, yearly = weekly * 48 * r, pay = 9000 / Math.max(1, weekly * r);
+                var weekly = t * h / 3, yearly = weekly * 48 * r, days = weekly * 48 / 8;
                 $('rHours').textContent = Math.round(weekly);
                 $('rYear').textContent = fmt(yearly);
-                $('rPay').textContent = pay < 1 ? '< 1 wk' : Math.ceil(pay) + (Math.ceil(pay) === 1 ? ' wk' : ' wks');
+                $('rPay').textContent = Math.round(days).toLocaleString('en-US');
                 calc = { team: t, hours: h, rate: r, weekly: Math.round(weekly), yearly: Math.round(yearly) };
             }
             [team, hours, rate].forEach(function (el) { el.addEventListener('input', update); });

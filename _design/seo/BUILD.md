@@ -61,6 +61,7 @@ The same `--out` trick previews the real content without touching the site root.
 - A content file that is not valid JSON, has a slug that is not in `pages.json`, has the wrong file name, or is missing a required field. The file is skipped and the rest of the build carries on.
 - Duplicate titles or meta descriptions.
 - External links, and internal links to a slug that does not exist in `pages.json`.
+- Any dollar figure in a content file (`$` followed by a number). No prices are published, ours or anyone else's.
 
 **Warnings** (the page is built; a person should look):
 
@@ -70,7 +71,7 @@ The same `--out` trick previews the real content without touching the site root.
 - A page without a worked example, or a worked-example note that does not say "Illustrative".
 - A link, related page or hub that has no page yet. Such links are rendered as plain text and related entries are left out, so a partial launch never ships a 404. They become links on the next run once the target exists.
 - Raw HTML, image or table markdown in a text field.
-- A package price mentioned on a `pricing: "scoped"` page.
+- A number that reads as a price without a dollar sign (9,000, 12,000, 1,188, "dollars", "USD").
 - Phrases the brands rule forbids ("trusted by", "our clients include" and similar).
 - The twenty most similar pairs of pages, if they share 20% or more of their five-word phrases.
 
@@ -78,15 +79,15 @@ The same `--out` trick previews the real content without touching the site root.
 
 ## The template
 
-Order on every page: bar, breadcrumb, eyebrow / H1 / lede with the primary button, the writer's sections, (hubs: the list of child pages), workflows as before and after, the worked example with its note, "Is this a fit?" by size, the package block, steps, questions, related pages, the brands row, the AI row, the closing call to action, footer.
+Order on every page: bar, breadcrumb, eyebrow / H1 / lede with the primary button, the writer's sections, (hubs: the list of child pages), workflows as before and after, the worked example with its note, "Is this a fit?" by size, the engagement-shapes block, steps, questions, related pages, the brands row, the AI row, the closing call to action, footer.
 
 - **One H1**; every block is an H2; workflows, sizes, steps and questions are H3s.
 - **Buttons** come from `cta` in the brief: `free_plan` "Get your free Time-Back Plan", `team_rollout` "Plan your team rollout", `pilot` "Talk to us about a pilot team", `project_quote` "Tell us about your project". All go to the brief's `cta_href`.
-- **Prices** appear only where the brief says `pricing: "packages"`. The block sits straight after the writer's own cost section if there is one, otherwise after the fit section. `scoped` pages show no price anywhere in the template.
+- **No prices, anywhere.** The template never prints a dollar figure and never emits an `Offer`. A block titled "How an engagement is shaped" describes Foundations (about 6 weeks), Full Studio (about 10 weeks, including a website) and the Care Plan (ongoing), and ends "Every engagement is quoted to your size and scope, agreed before work starts." It appears on pages for small and mid-sized readers whose button is the free plan or a team rollout (`size` smb, mid or all, and `cta` free_plan or team_rollout), straight after the writer's own cost section if there is one, otherwise after the fit section. Pilot pages for large organisations and development-project pages do not carry it.
 - **Brands row**: heading, four inline mono marks, and the caption, exactly as in the strategy. The same block is on `/hire/` (under the two portraits) and `/for/` (above its footer). It is not on the homepage.
 - **AI row**: directly under the brands row, the heading "AI we build with", six typeset names (Claude, ChatGPT, Grok, Gemini, Microsoft 365 Copilot, open-weight models) and the independence caption. Text only: no AI-company logos, per the strategy's naming rules. Each name links to its `/platforms/` page when that page exists. The same row is on `/hire/`; it is not on the homepage or `/for/`.
 - **Breadcrumb and related links** come from `hub` and `related` in the brief. Labels are made from the slug.
-- **Structured data**: one `@graph` with `BreadcrumbList`, `FAQPage`, and `Service`, `Article` or `CollectionPage` (with an `ItemList` of children) by `schema_type`. Provider and publisher point to `https://relative.dev/#org`. Prices are marked up only on the three package pages listed in `OFFER_PAGES`.
+- **Structured data**: one `@graph` with `BreadcrumbList`, `FAQPage`, and `Service`, `Article` or `CollectionPage` (with an `ItemList` of children) by `schema_type`. Provider and publisher point to `https://relative.dev/#org`. No `Offer` or price is ever emitted.
 - **Open Graph image**: `plan.jpg` (the hourglass) on `free_plan` pages, `hire.jpg` (the week) on the rest.
 - **Each page carries its own small week of forty tiles** beside the H1, drawn from its slug, and a dusk panel for the closing call to action. Both are inline SVG.
 

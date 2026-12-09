@@ -19,8 +19,8 @@
       "body": "Claude drafts replies to routine questions, summaries of long threads and the daily list. A person sends every reply.\n\n**Never drafted for sending without a careful human read:** anything about prices, refunds or money; complaints; deadlines and commitments; legal, medical or financial advice; bad news; and any message where the sender is upset. For these the workflow flags and summarises only.\n\nOther limits. It reads what is in the email, so it cannot know about the phone call you had yesterday. And a shared inbox with several people answering needs rules about who owns which pile, which is covered under [shared inbox triage for operations teams](/teams/operations/shared-inbox-triage/)."
     },
     {
-      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "Inbox triage is normally one of the three workflows in Foundations. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nAll our services are listed on the [solutions page](/solutions/). If you manage inboxes across a large organisation, begin at [Claude for enterprise teams](/solutions/enterprise/)."
+      "h2": "What it costs, and how the quote is built",
+      "body": "Inbox triage is normally one of the three workflows in Foundations. We quote each engagement. What moves the number for a small office is the number of inboxes and people, message volume, the other workflows you want alongside triage and whether the website is in scope. Typical shapes are Foundations (about 6 weeks) and Full Studio (about 10 weeks, with a website redesign), and the quote is settled before we begin. Claude seats are billed separately by Anthropic.\n\nAll our services are listed on the [solutions page](/solutions/). If you manage inboxes across a large organisation, begin at [Claude for enterprise teams](/solutions/enterprise/)."
     }
   ],
   "workflows": [

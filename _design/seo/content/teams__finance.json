@@ -20,7 +20,7 @@
     },
     {
       "h2": "Starting, and what it costs",
-      "body": "One team starts on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a website redesign. Multi-entity or shared services work is scoped and quoted. People processes are covered in [Claude for HR and people teams](/teams/hr/), and all functions in the [teams index](/teams/)."
+      "body": "Every engagement is scoped, so there is no figure to print here. For a finance team it comes down to team size, the number of entities, the workflows chosen and what your accounting system can export. A short call or the free Time-Back Plan gets you a quote, agreed before work starts. Foundations runs about 6 weeks; Full Studio about 10, with a website. Multi-entity or shared services work is scoped and quoted. People processes are covered in [Claude for HR and people teams](/teams/hr/), and all functions in the [teams index](/teams/)."
     }
   ],
   "workflows": [
@@ -46,7 +46,7 @@
   "fit": {
     "smb": "Useful for an owner or bookkeeper chasing invoices and answering suppliers. Foundations covers it.",
     "mid": "The main reader: two to ten people in finance, close under pressure, correspondence crowding it. Start with one package.",
-    "large": "A scoped pilot in one AP, AR or reporting team, with internal audit informed from the start. No package price applies."
+    "large": "A scoped pilot in one AP, AR or reporting team, with internal audit informed from the start."
   },
   "steps": [
     {
@@ -77,7 +77,7 @@
     },
     {
       "q": "How does a finance team start, and what about shared services?",
-      "a": "A single finance team starts with a published package and usually three workflows. Shared services, several entities or a large AP function are scoped individually after a call, beginning with one pilot team. The free Time-Back Plan is a no-cost first look."
+      "a": "A single finance team starts with a typical package and usually three workflows. Shared services, several entities or a large AP function are scoped individually after a call, beginning with one pilot team. The free Time-Back Plan is a no-cost first look."
     }
   ],
   "cta": {
