@@ -97,11 +97,11 @@ $('quietOn').onchange = (e) => { document.body.classList.toggle('quiet', e.targe
 $('again').onclick = () => { field.show('tide'); setTimeout(() => show(), 700); };
 $('kill').onclick = boot;
 $('bench').onclick = () => {
-  // synchronous still frames on a reduced-motion field, finished with gl.finish(): CPU + GPU per frame
+  // synchronous still frames on a reduced-motion field, each forced to completion with readPixels: CPU + GPU per frame
   const c = document.createElement('canvas'); c.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;visibility:hidden'; document.body.appendChild(c);
   const f = createField(c, { reducedMotion: true, pitch: st.pitch || undefined }), gl = c.getContext('webgl2');
   f.show(st.scene, { stage: st.scene === 'tide' ? null : stage, progress: st.p, params: parseParams() });
-  const n = 60, t0 = performance.now(); for (let i = 0; i < n; i++) { f.resize(); } gl && gl.finish();
+  const n = 60, t0 = performance.now(); const px = new Uint8Array(4); for (let i = 0; i < n; i++) { f.resize(); gl && gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); }
   const ms = (performance.now() - t0) / n; f.destroy(); c.remove(); log(`bench ${st.scene}: ${ms.toFixed(2)} ms/frame`); window.benchResult = ms;
 };
 addEventListener('pointerdown', (e) => { if ($('pulse').checked && !e.target.closest('#panel')) field.pulse({ x: e.clientX, y: e.clientY, tint: e.shiftKey ? 'clay' : 'blue' }); });

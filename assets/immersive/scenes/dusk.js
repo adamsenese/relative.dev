@@ -1,5 +1,6 @@
 // dusk · Evening. One quad: a clay sun lowering to a horizon, glitter on water, and the mark in the stars.
-import { MARK, clamp, lerp, ease, quadScene, GLSL_HASH } from '../util.js';
+import * as THREE from '/assets/vendor/three.module.min.js';
+import { MARK, clamp, ease, quadScene, GLSL_HASH } from '../util.js';
 
 const FRAG = /* glsl */`
 precision highp float;
@@ -60,8 +61,7 @@ void main(){
 export default function dusk() {
   const order = new Array(16).fill(-1); MARK.forEach(([c, r], i) => { order[r * 4 + c] = i; });
   const Q = quadScene(FRAG, { uP: { value: 0 }, uTone: { value: 0 }, uStar: { value: 0 }, uPitch: { value: 10 }, uStep: { value: 4 }, uSky: { value: 0.005 },
-    uMark: { value: null }, uOrder: { value: order } });
-  Q.u.uMark.value = Q.u.uView.value.clone();
+    uMark: { value: new THREE.Vector2() }, uOrder: { value: order } });
   let star = 0;
   return {
     stops: [0, 1],
