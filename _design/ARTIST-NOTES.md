@@ -81,7 +81,7 @@ Limits of these fixes:
 
 - **A1 slab size on the home desktop stage is about 6 tiles, not 7.** Eight rows in a 450px stage allow 56px per row; the scene already overflows the stage by about 13% in height (roughly 30px above and below) to reach 6. Seven needs either a taller stage on that slide or permission to overflow further. On /hire and on phones it is 7 or more.
 - **A2 side faces** are about one tile row deep at this resolution, even at thickness 0.4 (the review asked for 0.3; I went thicker because 0.3 projected to under one tile). The solidity reads mainly from the sway and the light, less from the edges.
-- **A5 "relate to the portraits".** No new option was added. The scene cannot know which portrait is which without the page telling it, and the existing `lead` param already links a portrait to its body (that body comes forward, the other dims to 55%). With F4 aligning the stage beside the portraits this should be enough; if the Director wants the bodies to start from the portrait positions, that needs a new `set({ anchors })` and I would add it on request.
+- **A5 "relate to the portraits"** is now covered by the additive `anchors` param (see "For the Front-end").
 
 ## For the Front-end
 
@@ -89,6 +89,23 @@ Limits of these fixes:
 - **`hour` restarts** each time `week` is shown again (the timeline runs from `in`). Counters should take `count` as the truth, not increment.
 - **Extra option, additive:** `createField(canvas, { adaptive: false })` turns adaptive quality off. Unknown to the contract and safe to ignore. Useful under software WebGL (headless captures at DPR 2), where the frame time would otherwise trip the quality drop and raise the pitch by 2px.
 - **Pointer wake** scales with pointer movement: full strength while moving, falling to 25% when the pointer rests, so a parked cursor does not leave a blue patch over the page.
+- **`pair` anchors (new, additive).** Ties each body to its portrait:
+
+  ```js
+  field.set({ anchors: { a: adamEl, b: domEl } });   // while `pair` is the active scene
+  field.set({ anchors: null });                      // back to the free orbit in the stage
+  // or at show time: field.show('pair', { stage, params: { anchors: { a: adamEl, b: domEl } } })
+  ```
+
+  - `a` is Adam's body (clay terminator), `b` is Dom's (blue), matching `data-lead`.
+  - Each value may be an **Element** (preferred), a rect (`{left, top, width, height}` or `{x, y, width, height}`, e.g. a `DOMRect`), a centre `{x, y}`, or `[x, y]`. All in viewport CSS px.
+  - Elements are re-measured every frame, so scroll and resize need no further calls. Plain rects and points are static: call `set` again when they move.
+  - Each body is centred on its anchor and circles it on a small orbit (up to about 0.16 of the portrait size from its centre), opposite its partner. Body radius is about 0.55 of the larger anchor's width, so a body shows around the corners of a diamond-clipped portrait that sits above the canvas. With centre-only anchors the size comes from the distance between them.
+  - `lead` works as before: that body comes forward and the other dims to 55%.
+  - The stage is still required by `show()`, but is only used when there are no anchors. The orbit ring is not drawn while anchored.
+  - Both `a` and `b` must be given; anything else clears the anchors. They are cleared on every `show()`, so pass them in `params` or call `set` after each show. Without anchors, behaviour is exactly as before.
+  - Reduced motion: a still frame with each body slightly off its anchor; it re-renders on `set`, but not on scroll, so on a reduced-motion page prefer no anchors (the free still in the stage) unless the portraits do not scroll relative to the viewport.
+  - Lab: `?scene=pair&stage=hire&anchors=1` (two fake diamond portraits; add `&lead=a` or `&lead=b`).
 - **Quiet zones now remove the tide completely** (A3), so any rect passed in `quiet` is fully clear of tiles, with a 48px feather outside it. Still at most six per chapter.
 - **`pulse` is now drawn above everything in the field**, including inside quiet zones, for its 1.6s.
 - **`week` overflows its stage** by up to about 13% in height on wide stages. Leave roughly 32px clear above and below the home week stage.

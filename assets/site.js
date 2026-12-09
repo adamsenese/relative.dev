@@ -206,7 +206,7 @@ const draw = {
 
 function standin(ch, state) {
     const st = ch.stage;
-    if (!st || !draw[ch.scene] || st.querySelector('#heroWeek')) return;
+    if (!st || !draw[ch.scene] || st.querySelector('#heroWeek') || ch.anchors) return;   // anchored pair: the portraits are the two tiles
     if (!html.classList.contains('no-field') && !html.classList.contains('field-wait')) return;
     const w = st.clientWidth, h = st.clientHeight;
     if (!w || !h) return;
@@ -262,6 +262,10 @@ const chapters = [...document.querySelectorAll('.chapter')].map((el) => {
         stage: el.querySelector('[data-stage]'),
         quiet: [...el.querySelectorAll('[data-quiet]'), ...chromeQuiet].slice(0, 6),
         slides: [...el.querySelectorAll('[data-slide]')],
+        anchors: (() => {
+            const a = el.querySelector('[data-lead="a"] .face'), b = el.querySelector('[data-lead="b"] .face');
+            return a && b ? { a, b } : null;
+        })(),
     };
 });
 const markCh = chapters.find((c) => c.id === 'ch-mark');
@@ -285,6 +289,7 @@ function calcFill() {
 function showChapter(ch, p, extra) {
     const params = Object.assign({}, ch.params, extra);
     if (ch.id === 'calc') params.fill = calcFill();
+    if (ch.anchors) params.anchors = ch.anchors;   // pair: the two bodies sit on the two portraits (elements are re-read by the field every frame)
     if (field) field.show(ch.scene, { stage: ch.stage || null, progress: p, params, quiet: ch.quiet });
     standin(ch, standinState(ch, p));
     if (ch.scene === 'week' && field && REDUCED) setCount(ch.params.back || 16);   // the still frame shows them all returned

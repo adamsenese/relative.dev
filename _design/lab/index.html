@@ -22,11 +22,16 @@
   #log { height: 84px; overflow: auto; border-top: 1px solid rgba(0,0,0,.2); margin-top: 6px; padding-top: 4px; white-space: pre; }
   #stat { font-weight: 600; }
   button { font: inherit; }
+  #anch { position: fixed; left: 50%; top: 42vh; transform: translateX(-50%); display: flex; z-index: 2; }
+  #anch[hidden] { display: none; }
+  #anch i { width: 132px; height: 132px; background: #9a948a; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+  @media (max-width: 600px) { #anch i { width: 96px; height: 96px; } }
 </style>
 </head>
 <body>
 <div id="holder"></div>
 <div id="stage" data-stage></div>
+<div id="anch" hidden><i id="anA"></i><i id="anB"></i></div>
 <p id="quiet">Time is relative. An hour of paperwork is long. An evening is short.</p>
 <div id="panel">
   <div id="stat">…</div>
@@ -120,6 +125,9 @@ boot();
 if (q.get('to') != null) setTimeout(() => { st.p = +q.get('to'); $('prog').value = st.p; field && field.setProgress(st.p); }, +(q.get('at') || 1200));
 if (q.get('totone')) setTimeout(() => { st.tone = q.get('totone'); document.documentElement.dataset.tone = st.tone; field && field.setTone(st.tone); }, +(q.get('at') || 1200));
 if (q.get('next')) setTimeout(() => { st.scene = q.get('next'); show(); }, +(q.get('at') || 1200));
+// &anchors=1: two fake diamond portraits, handed to pair as anchors after 1s (&lead=a|b then leads one at 2s)
+if (q.get('anchors') === '1') { $('anch').hidden = false; setTimeout(() => field && field.set({ anchors: { a: $('anA'), b: $('anB') } }), 1000); }
+if (q.get('lead')) setTimeout(() => field && field.set({ lead: q.get('lead') }), 2000);
 if (q.get('pulse') === '1') setTimeout(() => field && field.pulse({ x: innerWidth / 2, y: innerHeight / 2 }), 2600);
 </script>
 </body>
