@@ -1,0 +1,114 @@
+{
+  "slug": "/solutions/claude-consultant/",
+  "title": "Claude Consultant for Business Teams | Relative",
+  "meta_description": "Hire a Claude consultant who audits your week, sets up Claude for your team and builds the first workflows with you. Start with a free Time-Back Plan.",
+  "h1": "A Claude consultant for teams that want their week back",
+  "eyebrow": "Claude consulting · All team sizes",
+  "lede": "A Claude consultant looks at how your team's week really goes, sets Claude up around your own documents, and builds the first few workflows with the people who will run them. This page says what that looks like from week 1 to week 6, what you have to supply, what it costs, and when you should not hire one at all.",
+  "sections": [
+    {
+      "h2": "What a Claude consultant does, and what it does not",
+      "body": "Most teams that call us already have Claude. Usually it is one shared login, a handful of prompts saved in someone's notes, and two keen people doing all the experimenting. The tool is fine. What is missing is the unglamorous part: deciding which tasks to hand over, loading the firm's own templates and rules, and agreeing who checks the output.\n\nThat is the job. A consultant does four things, in order: audits a real week, sets up accounts and Projects, builds a small number of workflows, and comes back weekly to fix what did not stick. Everything else we do sits under those four, and the full list is on the [services index](/solutions/).\n\nWhat a consultant does not do: replace your judgement, run your client relationships, or give legal, tax or medical advice. Claude drafts. Your people decide.\n\nWe are Claude-first, not Claude-only. If another model suits a task, your existing tools or your data policy better, we will say so and build with that."
+    },
+    {
+      "h2": "The busywork this takes off your team",
+      "body": "The first hours usually come from the same handful of places, whatever the trade:\n\n- The inbox: reading, sorting and answering routine messages. See [AI email triage](/solutions/email-inbox-triage/).\n- Quotes, proposals and letters that start from a blank page when a template exists.\n- Follow-ups that depend on someone remembering.\n- Questions only one person can answer, because the answer lives in their head.\n- A weekly report rebuilt by hand from the same two exports.\n\nIf none of those sounds like your week, a consultant may not be worth the fee. More on that below."
+    },
+    {
+      "h2": "What you supply, and when not to hire one",
+      "body": "We need three things from you: a sponsor who can make decisions, about two hours a week from each person whose work is changing, and your real documents. That means templates, price lists, policies and a few examples of work you were proud of.\n\nDo not hire a Claude consultant if:\n\n- You cannot spare those two hours. The workflows will be built around guesses.\n- Your processes change every month. Settle them first.\n- You want software that runs with nobody checking it. We do not build that.\n- One curious person and a free weekend would cover it. For a team of two or three, that is sometimes true, and we will say so."
+    },
+    {
+      "h2": "Guardrails: a person reviews before anything goes out",
+      "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training, keep sensitive records where they already live, and work within your compliance requirements. In practice each workflow has a named reviewer and a short written rule for what may be pasted into Claude and what may not. Larger teams turn that into a formal policy; our page on [AI governance and guardrails](/solutions/ai-governance-guardrails/) shows how."
+    },
+    {
+      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic. The reasoning behind those numbers, and how they compare with hourly consultants, is in our guide to [what an AI consultant costs](/guides/ai-consultant-cost/). Organisations of 500 or more are scoped and quoted instead, starting with one pilot team: see [Claude for enterprise teams](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Workflow audit",
+      "before": "Everyone has a feeling about where the week goes. Nobody has a list.",
+      "after": "One week of real tasks is written down, timed and ranked by hours returned and by risk.",
+      "how": "We interview each role and review a week of sent mail and documents. Claude helps sort and summarise the notes; we do the ranking with you."
+    },
+    {
+      "name": "Claude setup",
+      "before": "One shared login. Prompts live in personal notes and vary by person.",
+      "after": "Each person has their own seat. Shared Projects hold your templates, price list and tone, so everyone starts from the same place.",
+      "how": "We create the accounts and Projects, load your documents and write the instructions. Details are on the [Claude Projects setup](/solutions/claude-projects-setup/) page."
+    },
+    {
+      "name": "Three first workflows",
+      "before": "People try Claude on whatever is in front of them and stop when a result disappoints.",
+      "after": "Three named workflows, each with a trigger, a draft, a reviewer and a place the output is saved.",
+      "how": "Built in working sessions with the people who will run them, on live work, not sample data."
+    },
+    {
+      "name": "Weekly review sessions",
+      "before": "Problems are discovered when someone quietly goes back to the old way.",
+      "after": "A standing 45 minutes each week to look at real drafts, fix instructions and retire what is not earning its place.",
+      "how": "We bring the list of what was used and what was not. The team brings examples that went wrong."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: a 12-person firm, six weeks",
+    "body": "Picture a 12-person professional firm. Today it has one shared Claude login and prompts scattered across three people's notes.\n\n**Week 1.** We interview nine people for 30 minutes each and log the recurring tasks. Three rise to the top: answering new inquiries, drafting engagement letters and writing the Monday status email to clients.\n\n**Week 2.** Everyone gets their own seat. Three Projects are created and loaded with the letter template, the fee schedule, the service descriptions and a dozen past replies the partners liked.\n\n**Weeks 3 and 4.** Each workflow is built with its owner. The office manager runs inquiry replies; a senior associate checks every engagement letter against the fee schedule before it is sent.\n\n**Week 5.** Two training sessions by role. The Monday email instruction is rewritten because drafts were too long.\n\n**Week 6.** A review session shows the letter workflow is used daily, the inquiry workflow most days, and the status email by half the team. The firm keeps a one-page guide for each.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "A good fit if you have 5 to 49 people and an owner or office manager who can give two hours a week. Start with Foundations. This is not for you if you are a team of one or two with simple needs: set it up yourself and spend the money elsewhere.",
+    "mid": "A good fit as the start for one department on a published package, with a call about the wider rollout. Not for you if nobody has been named to own Claude internally; appoint that person first.",
+    "large": "A fit when one business unit wants to move ahead of the central programme. The work is scoped and quoted, and begins with a pilot team. Not for you if you need a firm with hundreds of staff on site; the two people who scope the work are the two who do it."
+  },
+  "steps": [
+    {
+      "name": "Before week 1: the free plan",
+      "detail": "You fill in a short form. Within 2 business days we send a homepage concept and 10 ideas, with the top 3 you could run next week."
+    },
+    {
+      "name": "Week 1: listen",
+      "detail": "Interviews by role and a review of a real week. You supply calendars, templates and a list of the tools you use."
+    },
+    {
+      "name": "Week 2: set up",
+      "detail": "Accounts, Projects, documents and guardrails. You decide who reviews what."
+    },
+    {
+      "name": "Weeks 3 and 4: build",
+      "detail": "Three workflows built in working sessions with their owners, on live work."
+    },
+    {
+      "name": "Weeks 5 and 6: train and review",
+      "detail": "Training by role, then weekly reviews. You leave with a written guide to each workflow and 30 days of support."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does a Claude consultant actually do in the first two weeks?",
+      "a": "In week 1 we talk to each role for about half an hour and build a list of recurring tasks with rough times beside them. You see that list, ranked, by Friday. In week 2 we set up accounts and shared Projects and load your templates and reference documents. No workflow is built until you have agreed which three come first."
+    },
+    {
+      "q": "Do we need Claude accounts before we talk to you?",
+      "a": "No. If you already have seats, we work with them. If you do not, we recommend a plan during the audit so the cost is known before you commit. Plans are billed by Anthropic directly to you, and you own the workspace from the first day."
+    },
+    {
+      "q": "How is this different from buying a prompt course for the team?",
+      "a": "A course teaches people to ask better questions in general. It does not load your fee schedule, decide who checks a letter, or come back in week four when half the team has stopped. Courses suit individuals who are curious. Teams need the setup and the follow-up more than the lesson."
+    },
+    {
+      "q": "What does it cost, and is it a one-time fee?",
+      "a": "Foundations is $9,000 and Full Studio is $12,000. Both are one-time fees agreed up front, not retainers. The only recurring items are your Claude seats, billed by Anthropic, and the optional Care Plan at $99 a month, billed annually. Large organisations receive a scoped quote instead."
+    },
+    {
+      "q": "Will you work with our IT person or managed service provider?",
+      "a": "Yes, and we would like to meet them in week 1. They usually handle sign-in, user management and any device rules; we handle Projects, workflows and training. If they have a security questionnaire or a list of approved software, send it early so nothing is built that they later have to block."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Tell us a little about your week. Within 2 business days you will have a homepage concept and 10 ideas, with the top 3 you could run next week."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/property-management/maintenance-request-triage/",
+  "title": "Maintenance Request Triage for Property Managers",
+  "meta_description": "Maintenance request triage with Claude: each request read, rated for urgency, matched to a vendor type, with tenant and vendor messages drafted.",
+  "h1": "Maintenance request triage that sorts the urgent from the routine",
+  "eyebrow": "Property management · Small portfolios",
+  "lede": "Maintenance request triage is deciding, for each request, how fast it needs a person and which person. For a manager with a few hundred doors, that decision gets made forty times a week from a text that says \"sink broken\". Claude can rate each request against your rubric, ask for the missing photo and draft the work order. Emergencies always go to a human and a phone.",
+  "sections": [
+    {
+      "h2": "Where the hours go on maintenance requests",
+      "body": "Requests arrive through the portal, by email, by text to a manager's mobile and by voicemail. Most are vague. Before anyone can dispatch, someone has to work out which unit, what exactly is wrong, how urgent it is, whether there is access, and whether the owner must approve the spend.\n\nThat back-and-forth is the cost. A leak described as \"water under the sink\" could be a loose trap or a failing supply line, and the difference is a routine visit or a ceiling. Good triage asks the right second question straight away."
+    },
+    {
+      "h2": "An urgency rubric you can adopt as is",
+      "body": "Four levels. Adjust the examples to your climate, leases and local law.\n\n- **Emergency: a person, by phone, now.** Gas smell, fire, carbon monoxide alarm (tenant calls emergency services first). Active flooding or burst pipe. Sewage backing up. No heat in freezing weather. Sparking or burning electrical smell. An exterior door that will not secure.\n- **24-hour.** No hot water. The only toilet blocked. Refrigerator failed. Air conditioning out in a heat warning. A contained leak.\n- **Routine: within your standard window.** Dripping tap, running toilet, a failed burner, sticking door, minor appliance faults, pest sightings.\n- **Possibly tenant responsibility: a person decides.** Light bulbs, smoke alarm batteries, lockouts, damage, blockages the lease assigns to the tenant.\n\nTwo rules sit above the rubric. Anything uncertain is rated up, never down. And an emergency rating does one thing only: it alerts your on-call person. No drafted message stands in for that call."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "The emergency call. The decision on who pays. Vendor choice when the job is unusual. Spend approval above each owner's limit. Entry notices, which follow your lease and local rules. Claude rates and drafts; a coordinator confirms the rating before anything is dispatched."
+    },
+    {
+      "h2": "Tenant data, fair housing wording and owner approvals",
+      "body": "Requests include names, units and sometimes details about a household. We use a business-grade plan where data is not used for model training, and keep the ledger and lease files in your management software. Replies use the same wording and the same response standards for every resident, which is both good service and a fair housing safeguard. Owner approval limits are loaded per property so a draft never commits an owner's money. Claude is the default; we choose another model where your existing tools make it the better fit."
+    },
+    {
+      "h2": "What it costs",
+      "body": "Triage is one of the 3 workflows in Foundations: $9,000, one-time, 6 weeks. Full Studio is $12,000 over 10 weeks, with a website redesign and 5 workflows. Optional Care Plan: $99 a month, billed annually.\n\nIt pairs naturally with [leasing inquiry replies](/industries/property-management/leasing-inquiries/) and, as a portfolio grows, with [resident communications](/industries/property-management/resident-communications/). The [property management hub](/industries/property-management/) lists everything. Companies with several offices should see [mid-sized companies](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Rating each request against the rubric",
+      "before": "The coordinator reads every message in arrival order and judges urgency from experience.",
+      "after": "Each request arrives with a suggested level, the rubric line it matched and what is missing.",
+      "how": "Your rubric is the instruction set. Uncertain cases are rated up and marked for a person."
+    },
+    {
+      "name": "Asking for the missing detail or photo",
+      "before": "Two or three messages go back and forth before the problem is clear.",
+      "after": "One reply asks the specific questions for that fault type: where is the water coming from, is it still running, please send a photo.",
+      "how": "A short question list per fault category, written with your maintenance lead."
+    },
+    {
+      "name": "Drafting the work order and tenant update",
+      "before": "The coordinator retypes the problem for the vendor, then again for the tenant.",
+      "after": "A work order with unit, access notes, description and photos, plus a tenant message saying who is coming and when.",
+      "how": "Drafted from the request and your vendor sheet. The coordinator picks the slot and sends both."
+    },
+    {
+      "name": "A morning summary by property",
+      "before": "The owner of the company finds out about a recurring leak from an angry owner.",
+      "after": "A one-page list each morning: open requests by property, anything over its window, repeat faults in the same unit.",
+      "how": "Summarised from the request log export. It reports; it does not close tickets."
+    }
+  ],
+  "worked_example": {
+    "title": "Eleven overnight requests, sorted by 7:30",
+    "body": "Picture, for example, a manager with 240 doors opening the queue on a January morning. Eleven requests came in overnight.\n\n- **One emergency.** At 2:14am a tenant wrote \"heat not working, it's 9 degrees out\". The rating matched \"no heat in freezing weather\" and alerted the on-call manager, who phoned the tenant and the heating contractor before 2:30. That part involved no drafting at all.\n- **Six routine.** A dripping bath tap, two running toilets, a loose stair rail, a dishwasher not draining, a bedroom door off its hinge. Each has a drafted work order with the listed vendor and a tenant message offering the standard window.\n- **Four needing more.** \"Sink broken.\" \"Water on floor.\" \"Outlet.\" \"Smell in hallway.\" Each got a drafted reply with two or three specific questions and a photo request. \"Water on floor\" and \"smell\" are rated up to 24-hour until answered.\n\nThe coordinator reads the summary, upgrades the stair rail because the tenant is elderly, approves the rest and sends. The no-heat unit appears again on the morning summary with a note: second heating call this winter.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "A fit from about 100 doors, or fewer if you self-perform maintenance. Foundations covers it. Not for you if you get five requests a week; a shared inbox and this rubric on the wall will do.",
+    "mid": "Useful at 500 to 5,000 doors where several coordinators rate differently. Start one office on a package. Not for you if your software's built-in triage already asks follow-up questions well.",
+    "large": "A large operator or institutional owner has a call centre and a service platform. We would scope a pilot on the rubric and wording for one region, quoted after discussion. Not a fit as a replacement for that platform."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We read two weeks of requests with your coordinator. You supply the request export, vendor list and each owner's approval limit."
+    },
+    {
+      "name": "Week 2: Rubric and set-up",
+      "detail": "You adjust the rubric and name the on-call route. Accounts and a Project are set up."
+    },
+    {
+      "name": "Weeks 3 to 4: Build",
+      "detail": "Rating, follow-up questions and work order drafts are tested against the two weeks of past requests."
+    },
+    {
+      "name": "Week 5 on: Train and review",
+      "detail": "Coordinator training, then review sessions on every request where the person changed the rating."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What happens with a real emergency after hours?",
+      "a": "Your emergency line and on-call person stay exactly as they are. If an emergency arrives in writing, the rating triggers an alert to that person by the route you choose. The tenant-facing instructions still say: for gas, fire or danger, call emergency services first."
+    },
+    {
+      "q": "Does this work with our property management software?",
+      "a": "It works beside it. Requests are read from an export or a forwarded inbox, connected where your system allows, and work orders are entered in your software as now. We will tell you early if your set-up means too much copying to be worth it."
+    },
+    {
+      "q": "Can it decide what is the tenant's responsibility?",
+      "a": "No. It can note that the lease assigns an item to the tenant and quote the clause. A person decides, because the facts matter: a blocked drain may be hair or a collapsed pipe."
+    },
+    {
+      "q": "How does it know which vendor to use?",
+      "a": "From a vendor sheet you maintain: trade, properties covered, hours, contact, and any owner preference. The draft suggests the listed vendor. For anything outside the sheet it says so and leaves the choice blank."
+    },
+    {
+      "q": "How many requests a week make this worth setting up?",
+      "a": "Roughly thirty or more, or fewer if they arrive at awkward hours and one person carries them all. Below that, the rubric alone is most of the value, and it is on this page for free."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Tell us your door count and how requests reach you. A homepage concept and 10 ideas arrive in 2 business days, the top 3 doable next week."
+  }
+}

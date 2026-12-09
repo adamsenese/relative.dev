@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/professional-services/client-portal-development/",
+  "title": "Client Portal Development for Professional Firms",
+  "meta_description": "Client portal development for professional firms: one place for clients to see status, documents and next steps. A custom web app, scoped and quoted.",
+  "h1": "A client portal your clients will use without being asked twice",
+  "eyebrow": "Professional services · Client portals",
+  "lede": "Client portal development is worth considering when your clients keep emailing the same three questions: where are we, where is that document, and what do you need from me? Off-the-shelf portals answer those for many firms. This page compares the options honestly, then shows how a custom first version is scoped when the standard products do not fit.",
+  "sections": [
+    {
+      "h2": "Do you need a client portal at all? An honest test",
+      "body": "Start with what you already license. Practice management, document management and file-sharing products often include a client area. Judge it against three questions.\n\n1. **Can clients see the status of their engagement** in terms they understand, without your staff updating a second system?\n2. **Can documents move both ways** with a record of what was sent, received and still outstanding?\n3. **Would your clients use it?** Log in as a client. If it feels like a filing cabinet, they will go back to email.\n\nThree yeses: use it. If the built-in portal handles documents but not status or requests, a custom layer may be justified. If the underlying trouble is that status is not recorded anywhere, no portal will help until it is. And if clients mainly want a regular update, a drafted weekly email reviewed by the engagement manager is cheaper than software."
+    },
+    {
+      "h2": "What we build, and what we leave out of a first version",
+      "body": "A first version shows three things per engagement: where it stands, the documents exchanged, and the open requests on each side with due dates. Clients sign in and see only their own matters.\n\nDeliberately left out: billing and payments, messaging threads that duplicate email, e-signature, and deep integration with every internal system. Status can begin as a field your team updates in one place. Integration follows when usage proves the portal is worth it."
+    },
+    {
+      "h2": "Who you work with, and what we need from you",
+      "body": "Adam and Dom do the scoping, design and build themselves. We ask for a list of your standard engagement stages, examples of the document requests you send most often, access to whoever manages your current systems, six clients willing to test, and a named internal owner. We also need your risk or compliance lead early, since they will have views on where client documents may be stored."
+    },
+    {
+      "h2": "How the project is scoped and quoted",
+      "body": "Build work is quoted per project. The quote reflects the number of screens, the sign-in and permission model, document storage requirements, any connection to existing systems, and the support you want during client rollout. Regulated firms should expect their own compliance requirements to shape the scope, and we work within them.\n\nSee [custom web app development](/development/custom-web-app-development/) for the general method and [internal tools](/development/internal-tools/) if the users are staff, not clients. If proposals are the larger drain, read about [proposal automation](/industries/professional-services/proposals-and-rfps/). The sector overview is on the [professional services hub](/industries/professional-services/). To start, [tell us about your clients' questions](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Deciding between off-the-shelf and custom",
+      "before": "The firm assumes it needs a custom build because the current portal is unloved.",
+      "after": "A side-by-side of what the licensed product can do when configured properly, against what clients actually ask for.",
+      "how": "We log in as a client, run the three-question test and write up the gap."
+    },
+    {
+      "name": "Scoping a first version around client questions",
+      "before": "A wish list from every partner, including features no client has requested.",
+      "after": "Three views: status, documents, open requests. Everything else parked with a reason.",
+      "how": "Each item is checked against emails clients really send."
+    },
+    {
+      "name": "Design and build with a small client test group",
+      "before": "A portal is launched to all clients after internal testing only.",
+      "after": "Six clients using early versions and telling you where they got lost.",
+      "how": "Short build cycles, with a client session after each."
+    },
+    {
+      "name": "Rollout, support and upkeep",
+      "before": "Clients receive a login and no reason to use it.",
+      "after": "Introduction at engagement kickoff, a one-page guide, and staff who update status as part of their routine.",
+      "how": "We help write the kickoff script and train engagement managers."
+    }
+  ],
+  "worked_example": {
+    "title": "A 70-person advisory firm scopes a first version",
+    "body": "Here is how scoping would go for, for example, a 70-person advisory firm running about 150 active engagements. The figures are illustrative.\n\n**The evidence.** Engagement managers forward a fortnight of client emails. Three types dominate: \"Where are we?\", \"Did you receive what I sent?\" and \"What do you still need from us?\"\n\n**The existing tool.** The firm's file-sharing product has client folders. Clients can upload, but there is no status view and no list of outstanding items, so the questions continue.\n\n**View one: engagement status.** Each engagement shows its current stage out of the firm's five standard stages, the next milestone and its date, and the name of the engagement manager. Updated by the manager in one field.\n\n**View two: documents.** Files exchanged, newest first, each marked as received or delivered with a date. Stored where the firm's compliance lead specifies.\n\n**View three: open requests.** A list of what the firm is waiting for from the client, and what the client is waiting for from the firm, each with a due date and an owner.\n\n**Parked.** Invoices, messaging and signatures.\n\n**Test group.** Six clients across two service lines use it for a month. The firm then compares the volume of the three question types with the earlier fortnight.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Rarely needed. A small firm should configure the client area in software it already pays for. Not for you if you have fewer than a few dozen active clients at a time.",
+    "mid": "The reader this is for: a firm of 50 to 300 whose existing portal handles files but not status or requests. A three-view first version, scoped and quoted. Not for you if engagement status is not tracked anywhere yet.",
+    "large": "A fit for one practice or office as a first release, with IT, security and risk defining storage and sign-in, quoted after discovery. Not for you if a firm-wide client platform is already in procurement."
+  },
+  "steps": [
+    {
+      "name": "Test what you have",
+      "detail": "We log in as a client to your current tools and write up the gap."
+    },
+    {
+      "name": "Scope and quote",
+      "detail": "Views, permissions, storage and exclusions agreed with your compliance lead."
+    },
+    {
+      "name": "Design",
+      "detail": "Screens designed on real engagements and shown to two clients."
+    },
+    {
+      "name": "Build and test",
+      "detail": "Short cycles with the six-client group."
+    },
+    {
+      "name": "Rollout",
+      "detail": "Introduced at kickoff for new engagements first, then existing ones."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a custom portal worth it compared with off-the-shelf software?",
+      "a": "Only when the off-the-shelf option, properly configured, still leaves your clients emailing the same questions. Bought software is cheaper and someone else maintains it. Custom makes sense when your engagement stages are particular to you, the portal must span more than one internal system, or the client experience is part of what you sell."
+    },
+    {
+      "q": "How is it quoted?",
+      "a": "Against a written scope that lists the views, who can see what, where documents are stored, any connections to your systems and the rollout help required. You receive one figure with the exclusions stated. We quote after the test of your existing tools, because that test sometimes ends the project."
+    },
+    {
+      "q": "How is client data secured?",
+      "a": "Clients sign in individually and see only their own engagements, and document storage follows the requirements your risk or compliance lead sets. We do not hold certifications to offer you; we build to your firm's standards and complete your security review. Regulated firms should confirm the arrangement with their own advisers."
+    },
+    {
+      "q": "How long does a first version take?",
+      "a": "The quote states the timeline. Three views with status updated by hand is a matter of weeks to build. Allow as long again for the client test group, since a portal that six clients have shaped will be used, and one that none have seen may not be."
+    },
+    {
+      "q": "Can it connect to the systems we already use?",
+      "a": "Often, to a degree that depends on those systems. We start with the simplest arrangement that works, such as a status field maintained by the engagement manager and documents stored in your existing repository. Deeper connections are assessed during discovery and usually belong to a second phase."
+    }
+  ],
+  "cta": {
+    "heading": "Tell us what your clients ask",
+    "body": "Share the three questions clients email most and the tools you use today. We reply with questions, then a scoped quote."
+  }
+}

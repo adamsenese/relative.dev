@@ -1,0 +1,110 @@
+{
+  "slug": "/teams/finance/accounts-payable/",
+  "title": "AI for Accounts Payable Teams | Relative",
+  "meta_description": "AI for accounts payable: vendor emails sorted, invoice queries answered from your records, exceptions summarised and approvals chased, with AP in control.",
+  "h1": "AI for the accounts payable work around the invoice",
+  "eyebrow": "Finance teams · Large organisations",
+  "lede": "AI for accounts payable is usually sold as invoice capture. This page is about the other half of the job: the vendor emails, payment status questions, exception write-ups and approval chasing that sit around your AP system. Claude drafts that correspondence from your own exports. AP specialists check it, and nothing about who approves or pays changes.",
+  "sections": [
+    {
+      "h2": "Where finance teams lose hours to accounts payable",
+      "body": "Your AP system captures, matches and posts. It does not answer the vendor asking \"when will invoice 44817 be paid?\" for the third time.\n\nIn a large AP function that correspondence is a job in itself. The ap@ mailbox mixes invoices, statements, remittance queries, bank detail changes and sales pitches. Each status question means a lookup. Approvers sit on invoices until a discount lapses. At month-end it all peaks in the week of the close.\n\nThis is one of two finance guides here. The parent page is [Claude for finance teams](/teams/finance/)."
+    },
+    {
+      "h2": "An exception summary your controller can read in a minute",
+      "body": "Use this layout for every exception, whoever writes it:\n\n- **Vendor and invoice:** name, number, amount, date received.\n- **Type:** missing PO, price mismatch, quantity mismatch, possible duplicate, or missing receipt.\n- **Evidence:** the two figures or documents that disagree, quoted.\n- **Who must act:** buyer, receiver, budget holder or vendor.\n- **Days open** and whether a discount or late fee is at stake.\n- **Suggested next step:** one line, for AP to accept or change."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "Claude has no access to approve, release or post anything, and it does not change vendor master data. It reads what AP gives it: the mailbox, an aged payables export, an exceptions report. Your approval matrix and segregation of duties stay exactly as audited. We default to Claude and will recommend a different model where your approved-vendor list or existing tools point elsewhere.\n\nTwo rules are fixed. Any request to change bank details is flagged for your call-back verification, never drafted. And every status reply is checked against the system by its sender. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "Coding decisions, approval, payment release, vendor onboarding and fraud judgement stay with your team. Claude can point out that an invoice resembles one paid last month. Whether it is a duplicate is for AP to determine.\n\nIt is only as current as the export: Thursday's replies need Thursday's file. Related: [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/) and, for receivables, [collections emails](/teams/finance/accounts-receivable-collections/)."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "There is no package price for this. We quote once we know the size of the AP team, the entities and mailboxes involved, what your system can export, and what security and audit must review. The quote covers a pilot with one team or entity, a written question it must answer and a rule for stopping.\n\nWhy two people? The two who scope the pilot are the two who do the work. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A smaller finance team can start with a published package instead: see [mid-sized companies](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Sorting the AP inbox by request type",
+      "before": "A specialist reads every message in ap@ to find the invoices among statements, queries and marketing.",
+      "after": "Messages arrive labelled: invoice, statement, status query, bank detail change, dispute, other. Bank detail changes sit on top, flagged.",
+      "how": "Claude classifies against your categories and pulls out vendor name and invoice number where present."
+    },
+    {
+      "name": "Payment status replies from the aged payables export",
+      "before": "Each query means a lookup, then a reply typed from scratch.",
+      "after": "A draft reply states the invoice status and expected payment run. The specialist confirms it in the system and sends.",
+      "how": "Claude matches the query to the export line and drafts from approved wording. No match means no draft, only a note."
+    },
+    {
+      "name": "Exception summaries",
+      "before": "Exceptions sit in a queue with a code and no explanation.",
+      "after": "Each one has a six-line summary naming what disagrees and who must act.",
+      "how": "Built from the exceptions report plus the related PO and receipt details that AP supplies."
+    },
+    {
+      "name": "Approval reminders to budget holders",
+      "before": "AP chases approvers by hand, usually after the due date.",
+      "after": "Twice a week each approver gets one message listing what waits on them, oldest first, with any discount date.",
+      "how": "Drafted from the pending approvals export. The AP lead reviews the batch before it goes."
+    }
+  ],
+  "worked_example": {
+    "title": "Month-end week in a shared services AP team",
+    "body": "Here is how this would run, for example, in a nine-person AP team serving four entities.\n\n**Monday, the input.** The mailbox holds 60 vendor emails from the weekend. AP exports aged payables and the open exceptions report.\n\n**The sort.** Claude labels the 60: twenty-two invoices, eighteen status queries, eight statements, three disputes, two bank detail changes, seven other. The two bank detail messages go straight to the lead for call-back verification.\n\n**The drafts.** Eighteen status replies are drafted from the export. Specialists check each against the system. Three have changed since the export and are corrected. All eighteen go out by late morning.\n\n**The exceptions.** Nine open exceptions are summarised in the six-line layout: four missing POs, three price mismatches, two possible duplicates. The controller reads them before the 2pm close meeting and reassigns two.\n\n**The check.** Nothing was approved, posted or paid by Claude.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Rarely the right first project. A bookkeeper handling a few dozen invoices a month is better served by general inbox help under Foundations. Not for you if AP is one person's part-time task.",
+    "mid": "A fit where two to five people handle payables and vendor email is crowding out the close. One of the published packages can cover it as a single team.",
+    "large": "Built for this: shared services or multi-entity AP with a busy mailbox. Scoped and quoted, starting with one team as a pilot. Not for you if the real problem is capture and matching, which is your AP software's job."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 2: Scope and approvals",
+      "detail": "You name a sponsor and the pilot team. We document data flows for security, audit and the controller to review."
+    },
+    {
+      "name": "Week 3: Baseline",
+      "detail": "We sample two weeks of the mailbox and count by type. You confirm which exports AP can produce, and how often."
+    },
+    {
+      "name": "Weeks 4 to 5: Sort and status replies",
+      "detail": "The first two workflows run with every draft checked. Wording is approved by the AP lead."
+    },
+    {
+      "name": "Weeks 6 to 7: Exceptions and reminders",
+      "detail": "Summaries and approver reminders are added once the first two are trusted."
+    },
+    {
+      "name": "Week 8: Review against the question",
+      "detail": "The sponsor decides: extend to other entities, adjust or stop."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does this replace our AP automation software?",
+      "a": "No. Capture, matching, coding rules, approval routing and payment stay in the system you have. This work sits beside it and handles the correspondence and explanation that system leaves to people. If you have no AP software at all, that is a separate decision, and probably the first to make."
+    },
+    {
+      "q": "Can Claude approve or pay invoices?",
+      "a": "No, and we would not build it that way. It has no credentials for your finance system and no place in the approval matrix. It prepares text for people who already hold those authorities, which also keeps the audit conversation short."
+    },
+    {
+      "q": "How does it get payment status information?",
+      "a": "From an aged payables or payment run export that AP produces, typically a spreadsheet. Claude looks up the invoice in that file. Because an export ages, the specialist confirms each status in the live system before sending. A more direct read would be scoped separately."
+    },
+    {
+      "q": "What size of AP team benefits?",
+      "a": "The clearest gains are where vendor correspondence is someone's whole day: roughly five or more people, several entities, or a mailbox receiving hundreds of messages a week. Below that the same ideas apply, but a general shared-inbox setup is the more sensible start."
+    }
+  ],
+  "cta": {
+    "heading": "Start with one AP team",
+    "body": "Use the short form to tell us the team, the mailbox volume and the question a pilot should answer. We reply with questions, then a scoped proposal."
+  }
+}

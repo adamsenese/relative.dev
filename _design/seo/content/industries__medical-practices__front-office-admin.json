@@ -1,0 +1,114 @@
+{
+  "slug": "/industries/medical-practices/front-office-admin/",
+  "title": "AI for Medical Office Administration | Relative",
+  "meta_description": "AI for medical office administration: staff policies, patient-facing templates, vendor email and schedules, with records kept where they live.",
+  "h1": "AI for the administrative side of a medical practice",
+  "eyebrow": "Medical practices · Administration",
+  "lede": "AI for medical office administration is safest, and most useful, when it starts on the work that involves no patient at all. This page is for the practice manager or physician owner of a small private practice. It lists twelve administrative tasks that need no patient health information, and names what you must settle with your own compliance adviser before going further.",
+  "sections": [
+    {
+      "h2": "Where the hours go in front office administration",
+      "body": "A practice manager's job is half people and half paper. The paper half is larger than it looks: the staff manual nobody can search, the holiday hours notice, the supplier who shipped the wrong item, the payer representative who needs a third email, next month's schedule.\n\nIt also has seasons. January brings new insurance cards and deductible questions. Late summer brings school and sports forms. Autumn brings open enrolment notices and flu clinic logistics. Each wave means new notices and scripts, written by the person who is also covering the desk."
+    },
+    {
+      "h2": "Twelve tasks that involve no patient information",
+      "body": "A list you can take to your next staff meeting:\n\n1. Answers from the office manual and employee handbook.\n2. New hire onboarding checklists.\n3. Staff schedule drafts and time-off summaries.\n4. Staff meeting agendas, minutes and action lists.\n5. Job postings and interview question sets.\n6. New patient welcome packet wording.\n7. Office notices: hours, closures, policy changes.\n8. Blank form templates and plain-language instructions.\n9. Supplier and vendor emails.\n10. General payer correspondence about contracts, credentialing and enrolment.\n11. Front desk scripts for common, non-clinical phone questions.\n12. Summaries of equipment, lease and service agreements for you to check.\n\nNone of these needs a name, a diagnosis or a date of service."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Clinical judgement, triage and anything said to a patient about their own care. Staff decisions: hiring, discipline, pay. The practice manager reads every draft before it is used, and a physician approves anything that states practice policy on care."
+    },
+    {
+      "h2": "Patient information: what stays out, and what your compliance adviser decides",
+      "body": "The starting rule is simple: no patient health information goes into Claude, and the twelve tasks above are chosen so none is needed. Records stay in your EHR and billing system.\n\nThree things are yours to decide with your compliance adviser, not ours: whether you ever extend AI use to work involving patient information; what agreements with a vendor that would require, and whether they are available on your plan (confirm with Anthropic's current documentation); and how the rule is written into your own policies and training. We build to your answers and give no legal or regulatory advice."
+    },
+    {
+      "h2": "What it costs, and whether it fits",
+      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA small practice usually starts with Foundations. We default to Claude and choose another model only where it fits a task or your existing tools better. See also the [website redesign](/industries/medical-practices/website-redesign/) if phones are the bigger problem, [prior authorization letters](/industries/medical-practices/prior-authorization-letters/), the [medical practices overview](/industries/medical-practices/) and, for hospital departments, the [enterprise route](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Staff policy and procedure answers from the office manual",
+      "before": "The manual lives in a binder. Staff ask the manager instead, several times a day.",
+      "after": "Staff ask in plain words and get the answer with the manual section it came from.",
+      "how": "The manual and handbook go into a shared Claude Project. Unanswerable questions become a list of gaps to write up."
+    },
+    {
+      "name": "Patient-facing templates: welcome packets, forms, notices",
+      "before": "Each notice is written from scratch, and the welcome packet still mentions the old address.",
+      "after": "Clear templates in one voice, refreshed when a policy changes, each approved before use.",
+      "how": "Claude drafts from your policies and examples you like. Templates carry no individual's details."
+    },
+    {
+      "name": "Vendor, payer and supplier correspondence",
+      "before": "Chasing a credit or a credentialing update takes four emails.",
+      "after": "A firm, polite draft is ready in a minute, with the history summarised from the thread.",
+      "how": "The manager pastes the business thread and says what outcome she wants. Claude drafts and she sends."
+    },
+    {
+      "name": "Staff scheduling and meeting notes",
+      "before": "Schedules are rebuilt monthly by hand. Meeting decisions live in memory.",
+      "after": "A draft schedule from stated rules and requests, and minutes with owners and dates the same day.",
+      "how": "Claude works from the rules you write down and your rough notes. The manager checks coverage and fairness."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: a practice manager's Monday",
+    "body": "Here is how a Monday could run, for example, at a six-provider family practice.\n\n**8:10. Vendor email.** A supplier has invoiced for a delivery that arrived short. The manager pastes the email thread and types: ask for a credit, keep the relationship. Claude drafts four sentences with the order reference from the thread. She checks the dates against the packing slip and sends it.\n\n**10:30. Policy update.** The physicians have agreed a new late-arrival policy. She gives Claude the decision in two lines and the current manual section. It returns a revised section, a short staff announcement and a front desk script. One physician reads the script and changes \"must\" to \"may need to\". The manual section is replaced the same afternoon.\n\n**2:00. Welcome packet.** The new patient packet is three years old. Claude redrafts it from the current policies: parking, what to bring, how billing works, how to reach the office. It is a template, so it holds no patient details. She corrects the portal instructions and sends it to print.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "A fit for a practice of 3 to 40 staff where one manager carries the admin. Foundations covers it. Not for you if you want AI to chart, code or talk to patients about care: we do not start there.",
+    "mid": "Multi-site groups get more from a shared policy library and consistent templates. Start one admin team on a package, then plan the other sites.",
+    "large": "Hospital and health system departments need approvals from compliance, privacy and IT, and a scoped pilot. See the non-clinical pilot page. No published price applies."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We go through the manager's week and your manual. You pick three tasks from the twelve."
+    },
+    {
+      "name": "Week 2: Set the rule",
+      "detail": "You and your adviser confirm the no-patient-information rule in writing. We set up accounts and a Project around it."
+    },
+    {
+      "name": "Weeks 3 to 4: Build",
+      "detail": "The three workflows go live one at a time, using your real documents."
+    },
+    {
+      "name": "Week 5: Train",
+      "detail": "A short session for all staff: what to use it for, what never to paste, who to ask."
+    },
+    {
+      "name": "Week 6 and after: Review",
+      "detail": "Weekly reviews of real drafts, then 30 days of support."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a medical practice use Claude without violating privacy rules?",
+      "a": "A practice can use it for work that contains no patient information, which is where we start. Whether and how to go beyond that depends on your obligations, your vendor agreements and your own policies. That is a decision for you and your compliance adviser. We design the workflows to fit whatever they conclude."
+    },
+    {
+      "q": "Which admin tasks involve no patient information at all?",
+      "a": "More than most managers expect: manual and handbook answers, onboarding, schedules, meeting minutes, job postings, notices, blank templates, vendor email and general payer correspondence. The twelve-item list on this page is the working set. If a task needs a name or a date of service, it is not on the list."
+    },
+    {
+      "q": "Is Relative HIPAA certified?",
+      "a": "No. We hold no healthcare compliance certification and do not claim one. We are two people who set up administrative workflows that keep patient information out, and who work within the requirements your practice and its advisers set."
+    },
+    {
+      "q": "Does it connect to our EHR?",
+      "a": "No, and for this work it should not. The EHR stays the system of record for everything about patients. The workflows here run on documents such as your manual, templates and business email. Keeping the two apart is the design."
+    },
+    {
+      "q": "Where should a small practice start?",
+      "a": "With the office manual. Load it, let staff ask it questions for two weeks, and keep a list of what it could not answer. You get fewer interruptions immediately, and the gap list tells you which policies to write next."
+    }
+  ],
+  "cta": {
+    "heading": "Start with the work that involves no patients",
+    "body": "Tell us about the practice and we will send a free Time-Back Plan within 2 business days: a homepage concept and 10 ideas, the top 3 doable next week."
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "/teams/customer-support/reply-drafting/",
+  "title": "AI Customer Support Reply Drafts, Agent Approved",
+  "meta_description": "AI customer support reply drafts: Claude reads the ticket, finds the answer in your help content and past replies, and the agent edits and sends.",
+  "h1": "Support replies drafted from your own answers, sent by your own people",
+  "eyebrow": "Customer support · Mid-sized",
+  "lede": "AI customer support reply drafts put a suggested answer in front of the agent, written from your help articles and your best past replies. The agent edits and sends. It is not a chatbot talking to your customers, and for most support teams of five to forty people that is the safer and quicker place to begin.",
+  "sections": [
+    {
+      "h2": "Where customer support teams lose hours to support replies",
+      "body": "Look at a week of tickets and roughly the same thirty questions make up most of the queue. Agents know the answers. They still hunt for the right macro, find it is out of date, rewrite half of it and paste in an article link.\n\nThe macro library is usually the root of it: three hundred saved replies, a third of them duplicates, some describing a billing page redesigned last year. New agents cannot tell which to trust, so they write from scratch. This page belongs to [Claude for customer support teams](/teams/customer-support/)."
+    },
+    {
+      "h2": "First, clean the macro library",
+      "body": "Drafts are only as good as what they draw on, so this comes before any drafting. For each saved reply, decide one of four things:\n\n- **Keep:** accurate, used in the last 90 days, one clear purpose\n- **Merge:** duplicates the intent of another. Keep the better wording\n- **Rewrite:** right intent, wrong details or tone\n- **Retire:** product changed, or unused for a year\n\nClaude can do the first pass, grouping macros by intent and marking likely duplicates and stale references. A senior agent makes the calls. The result is a smaller library where every entry has an owner and a last-checked date."
+    },
+    {
+      "h2": "Drafting with approval, or a customer-facing chatbot?",
+      "body": "A chatbot answers the customer directly, so its mistakes reach them unreviewed. A draft is read by someone who knows the product before it goes anywhere. Start with drafts when answers depend on account details, when a wrong answer costs money or trust, or when your help content has gaps. A bot can come later, for the narrow set of questions your drafts already answer without edits."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "Agents send every reply from the helpdesk as they do today. How drafts reach the agent depends on your helpdesk and plan, which we confirm with you before building. Claude is our default model. If your helpdesk's built-in assistant already drafts well from clean content, we will say so.\n\nRefunds, credits, account changes and anything legal are never offered in a draft unless your policy text says so, and such tickets are tagged for a lead. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "Judgement about an upset customer, policy exceptions and escalation remain the agent's. So does checking the account: only a person looking at the order knows whether this customer qualifies for a refund.\n\nWhen drafts keep failing on a topic, the fix is usually in the content, covered in [help centre upkeep](/teams/customer-support/knowledge-base-upkeep/)."
+    },
+    {
+      "h2": "What it costs: packages for one team, a scoped quote for several",
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nThe macro clean-up and reply drafting are typically two of the workflows. If support arrives in a shared mailbox instead of a helpdesk, see [shared inbox triage](/teams/operations/shared-inbox-triage/). Several queues or regions are quoted after a call. Contact centres with hundreds of agents should start from [the enterprise page](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Drafts from help content and past good replies",
+      "before": "Agents search for a macro, distrust it and rewrite.",
+      "after": "A draft arrives with the ticket, in your tone, naming the article it drew on.",
+      "how": "Cleaned macros, help articles and a set of exemplary replies sit in a shared Project. Claude says when it found no source."
+    },
+    {
+      "name": "Tagging tickets by topic and urgency",
+      "before": "Tags are applied by hand, inconsistently, or skipped.",
+      "after": "Each ticket carries a topic from your list and an urgency level with a one-line reason.",
+      "how": "Claude classifies against your tag definitions. Agents correct wrong tags, which improves the definitions."
+    },
+    {
+      "name": "Escalation summaries for tier two",
+      "before": "Tier two rereads a twelve-message thread to learn what was tried.",
+      "after": "A five-line handover: the problem, what was tried, what the customer wants, account facts, the open question.",
+      "how": "Drafted from the thread when the agent escalates. The agent confirms before it is passed on."
+    },
+    {
+      "name": "A weekly sample review for quality",
+      "before": "Quality is checked when a customer complains.",
+      "after": "Each week a lead reviews 20 sent replies against a short rubric and notes which drafts needed heavy edits.",
+      "how": "Claude prepares the sample with draft and sent versions side by side. The lead scores."
+    }
+  ],
+  "worked_example": {
+    "title": "A morning queue of 90 tickets",
+    "body": "Here is how this would run, for example, for a twelve-agent team at a software company.\n\n**The input.** At 8:00 the queue holds 90 new tickets.\n\n**The sort.** Each is tagged. 55 can be answered from help content alone: password resets, export steps, plan differences. 20 need an account lookup: billing dates, a missing invoice, a disputed charge. 15 are bugs or angry customers and go to tier two with a summary.\n\n**The drafts.** For the 55, a full draft is attached. For the 20, the draft explains the policy and leaves a marked gap where the account detail belongs.\n\n**The check.** Agents work the 55 first. Most go out with light edits. Four are rewritten because the article behind them is wrong, and those are flagged for the content owner. Agents then look up the 20 accounts and complete those replies.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Useful once two or three people answer customers most of the day. Foundations covers it. Not for you at ten tickets a week.",
+    "mid": "The best fit: five to forty agents, a real macro library and a helpdesk. One package covers one team.",
+    "large": "Scoped as a pilot on one queue or product line. Not for you if a platform-level assistant is already contracted and your content is the actual problem."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Read the queue",
+      "detail": "We sample 200 recent tickets with you and list the top topics. You name a senior agent as content owner."
+    },
+    {
+      "name": "Week 2: Clean the macros",
+      "detail": "Keep, merge, rewrite, retire. The owner decides and we do the legwork."
+    },
+    {
+      "name": "Week 3: Drafts for three agents",
+      "detail": "A small group uses drafts and marks every edit."
+    },
+    {
+      "name": "Week 4: Whole team and weekly sample",
+      "detail": "Drafts go to everyone. The first quality review runs."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a chatbot?",
+      "a": "No. Nothing here talks to your customers, by chat or by email. Claude prepares a reply and a trained agent decides whether to send it, change it or discard it. A knowledgeable person stays between the model and the customer on every ticket."
+    },
+    {
+      "q": "Does it work inside our helpdesk?",
+      "a": "It works alongside it. Whether drafts appear inside the ticket view or beside it depends on what your helpdesk and plan allow, and we check that before committing to a design. Agents always send from the helpdesk, so your ticket history, reporting and assignment rules stay as they are."
+    },
+    {
+      "q": "How do we keep answers accurate when the product changes?",
+      "a": "Tie the content to your release process. When a feature changes, the content owner updates the affected articles and macros before or on release day. Drafts cite their source, so a wrong draft points straight to the entry that needs fixing."
+    },
+    {
+      "q": "What about customer personal data?",
+      "a": "Tickets contain it, so decide with your privacy lead what may be processed and under which terms. We set this up on business-grade plans where data is not used for model training, keep account records in your own systems, and leave payment details out of scope entirely."
+    },
+    {
+      "q": "How does it affect response time and quality measures?",
+      "a": "We will not promise a figure. Take a baseline first: first response time, handle time on the top topics, and your quality score. Then compare after four weeks. The weekly sample also tracks how many drafts went out unedited, an honest sign of content quality."
+    }
+  ],
+  "cta": {
+    "heading": "See what drafting would look like on your queue",
+    "body": "Request the free Time-Back Plan and get 10 ideas for your support team within 2 business days, the top 3 doable next week. Several queues or regions? Note it in the form and we will arrange a call."
+  }
+}

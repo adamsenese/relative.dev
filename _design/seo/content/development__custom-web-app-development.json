@@ -1,0 +1,110 @@
+{
+  "slug": "/development/custom-web-app-development/",
+  "title": "Custom Web App Development for Operations Teams",
+  "meta_description": "Custom web app development for operations teams: replace the spreadsheet everyone fears with a simple, well-designed app. Scoped and quoted per project.",
+  "h1": "Custom web apps for the process your spreadsheet can no longer hold",
+  "eyebrow": "Custom web apps · Operations teams",
+  "lede": "Custom web app development makes sense when one process has outgrown the spreadsheet that runs it and no off-the-shelf product fits how your team works. It is also the most expensive of four possible answers. This page helps an operations lead choose between them, then shows how a small first version is scoped and quoted.",
+  "sections": [
+    {
+      "h2": "Do you need a custom web app at all? An honest test",
+      "body": "Work down this list and stop at the first row that describes you.\n\n- **Keep the spreadsheet** if fewer than five people edit it, nobody outside the team needs access, and mistakes are caught within a day. Tidy it, lock the formulas and move on.\n- **Buy software** if the process is one every company in your sector runs the same way. Someone has built it, and their product will be maintained longer than yours.\n- **Use an AI workflow** if the pain is reading and writing: emails to sort, documents to draft, a weekly summary to assemble. An assistant such as Claude drafting from your own files, with a person approving, often removes the need for an app. Our [solutions pages](/solutions/ai-automation-agency/) cover that route.\n- **Build a custom app** if several people must update the same records at once, permissions matter, the steps are particular to you, and errors cost real money.\n\nMost enquiries we receive fall into the first three rows. We will tell you which."
+    },
+    {
+      "h2": "What we build, and what we leave out of a first version",
+      "body": "A first version handles one process end to end for the people who do it daily. Typically that means a list, a detail view, a form, sign-in and roles, and an export so nothing is trapped.\n\nLeft out on purpose: reporting dashboards beyond one summary screen, integrations that can be a nightly file to begin with, customer-facing access, and a mobile app. If staff need it on a phone, a web app designed for small screens usually does the job; the [mobile app page](/development/mobile-app-development/) explains when it does not. Larger organisations with an IT backlog should read about [internal tools](/development/internal-tools/)."
+    },
+    {
+      "h2": "Who you work with, and what we need from you",
+      "body": "Adam and Dom scope, design and build the app themselves. There is no account layer between you and the people writing the code.\n\nFrom you: the current spreadsheet with real data, an hour with two or three people who use it daily, one person who can settle arguments about how the process should work, and a decision on who will own the tool once it is live. Hosting and account ownership are agreed during discovery and written into the scope."
+    },
+    {
+      "h2": "How a project is scoped and quoted",
+      "body": "No package price exists for build work. A quote is built from the number of screens, the number of roles, the rules the app must enforce, the data to import, and any connection to other systems. We write those down as a scope with an exclusions list, then put one figure on that document.\n\nIf the conversation shows a spreadsheet fix or a workflow would do, the reply says so. Other build services are on the [development index](/development/). To start, [send us the process](/hire/#start) and a screenshot of the spreadsheet."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Deciding: spreadsheet, off-the-shelf, Claude workflow or custom app",
+      "before": "A team is sure it needs software and has collected three vendor demos and a developer's estimate.",
+      "after": "A one-page recommendation naming the cheapest option that solves the problem, with the reasoning shown.",
+      "how": "We read the spreadsheet, watch the process once and apply the four-row test above."
+    },
+    {
+      "name": "Scoping a first version around one process",
+      "before": "The requirements list covers four departments and every idea raised in a workshop.",
+      "after": "A scope for one process: its screens, its roles, its rules, and a written list of what waits.",
+      "how": "Each requested feature is marked now, later or never, with the team in the room."
+    },
+    {
+      "name": "Design and build in short reviewed steps",
+      "before": "Software arrives after months of silence and does not match how the work is done.",
+      "after": "A working screen to click through every week or two, corrected while change is cheap.",
+      "how": "Design first on real data, then build one screen at a time with your users reviewing each."
+    },
+    {
+      "name": "Handover, hosting and support",
+      "before": "The app works, but only its builder knows how to change a dropdown.",
+      "after": "Documentation, admin settings for routine changes, and a clear owner for hosting and accounts.",
+      "how": "Agreed in discovery and delivered as written notes plus a walkthrough."
+    }
+  ],
+  "worked_example": {
+    "title": "A 14-tab job tracker becomes three screens",
+    "body": "Here is how scoping would go for, for example, a 120-person installation company whose jobs live in a spreadsheet with 14 tabs. The details are illustrative.\n\n**The input.** One file, edited by nine coordinators. Tabs for each region, a tab of colour codes nobody fully remembers, and a \"DO NOT SORT\" warning in the header. Last month two jobs were scheduled twice.\n\n**What discovery finds.** Eleven of the 14 tabs are views of the same list filtered by region or status. Two are reference data. One is abandoned.\n\n**The first version.** Three screens. A job list with filters for region, status and coordinator. A job page showing customer, address, dates, crew and notes, with a history of who changed what. A weekly board by crew that flags double bookings as they are made. Two roles: coordinator and manager.\n\n**Left for later, in writing.** Customer notifications, invoicing links, a crew phone view.\n\n**The check.** Coordinators run the new app beside the spreadsheet for two weeks. The spreadsheet is then frozen as read-only, not deleted.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Sometimes a fit, more often not. A small business is usually better served by a tidy spreadsheet, bought software or a Foundations engagement. Not for you if only one person uses the process.",
+    "mid": "The core reader: an operations team of several people sharing one fragile file. Expect a first version around a single process. Not for you if a mainstream product already matches your steps.",
+    "large": "A fit for one department's process, scoped with central IT involved from the start and quoted after discovery. Not for you if the need is a platform replacement spanning many business units."
+  },
+  "steps": [
+    {
+      "name": "Discovery",
+      "detail": "We read the spreadsheet, meet the users and write the scope. You confirm the one process and the owner."
+    },
+    {
+      "name": "Design",
+      "detail": "Screens drawn with your real records. Users react; you approve."
+    },
+    {
+      "name": "Build",
+      "detail": "One screen at a time, reviewed every week or two. Data imported and checked."
+    },
+    {
+      "name": "Launch",
+      "detail": "A parallel run beside the old file, then the switch."
+    },
+    {
+      "name": "Handover",
+      "detail": "Notes, admin training and the support arrangement."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do we know we need a custom app?",
+      "a": "When several people edit the same records at once, mistakes are expensive, the steps are particular to your company and you have looked at bought software without finding a match. If any one of those is missing, a cheaper answer probably exists, and the four-row test on this page will point to it."
+    },
+    {
+      "q": "How is a web app project quoted?",
+      "a": "From a written scope listing screens, roles, rules, data to import and connections to other systems, with exclusions spelled out. You get a single figure for that document. Changes requested later are priced before they are built, so the total never moves without your agreement."
+    },
+    {
+      "q": "How long does a first version take?",
+      "a": "The quote states the duration. A first version limited to one process is planned in weeks, and the usual cause of delay is on the client side: decisions about how the process should work that nobody had needed to make while the spreadsheet tolerated ambiguity."
+    },
+    {
+      "q": "Who owns the code?",
+      "a": "Ownership is written into the agreement before work begins, with accounts and hosting set up in your organisation's name. Raise this with any developer before signing, and ask what you would need in order to move the app to someone else. Discovering the answer at the end of a project is a poor position to negotiate from."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "A settling-in period for fixes is part of the project. After that, routine changes such as adding a status or a user are done by your own admin from the settings. Larger additions are scoped as separate small projects, drawn from the list of items deliberately left for later."
+    }
+  ],
+  "cta": {
+    "heading": "Tell us about the process",
+    "body": "Describe the spreadsheet and who uses it in the short form. We reply with questions, then a scoped quote, or a cheaper suggestion."
+  }
+}

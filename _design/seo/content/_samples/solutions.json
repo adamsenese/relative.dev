@@ -1,0 +1,79 @@
+{
+  "slug": "/solutions/",
+  "title": "Claude Consulting Services and AI Workflows | Relative",
+  "meta_description": "Sample hub for template testing: what Relative sets up with Claude, who it suits, and where to read more about each service.",
+  "h1": "What we do: hand your busywork to Claude, and stay until it sticks",
+  "eyebrow": "Solutions · Sample hub",
+  "lede": "This is a sample hub written by the builder to test the template. It introduces the section, routes the reader to the right page, and shows how the list of child pages is added automatically.",
+  "sections": [
+    {
+      "h2": "Where the hours go",
+      "body": "Most teams lose the same hours in the same places: the inbox, quotes and letters, follow-ups, and questions only one person can answer. **None of it is hard.** All of it is slow.\n\nWe start by watching a real week. Then we set Claude up around your own documents and build a small number of workflows with the people who will run them.\n\n### Three places to start\n\n- If you want one person to own the setup, read about hiring a [Claude consultant](/solutions/claude-consultant/).\n- If several departments are waiting, read the [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/).\n- If you would rather see something first, ask for the [free plan](/hire/#start)."
+    },
+    {
+      "h2": "How to choose",
+      "body": "A short rule works for most readers:\n\n1. Under twenty people: start with a package and one workflow that hurts.\n2. Twenty to two hundred: start with one team, write the policy as you go.\n3. Larger than that: run a pilot with a named owner and a review date.\n\nA person reviews everything before it goes out. *That part does not change with size.*"
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Inbox triage",
+      "before": "Every message is read twice, once to sort it and once to answer it.",
+      "after": "Messages arrive sorted with a draft reply in your voice. You glance, then send.",
+      "how": "A Claude Project holds your tone, your policies and examples of good replies."
+    },
+    {
+      "name": "Quotes and proposals",
+      "before": "Each quote starts from a blank page or last month's file.",
+      "after": "Call notes become a draft from your own template in minutes.",
+      "how": "Templates and pricing rules live in the Project; a person checks every number."
+    },
+    {
+      "name": "Follow-ups",
+      "before": "Follow-ups depend on someone remembering.",
+      "after": "Every open quote and check-in has a drafted nudge on the right day.",
+      "how": "A weekly pass over the open list, reviewed by the owner before sending."
+    }
+  ],
+  "fit": {
+    "smb": "Yes. Start with Foundations and three workflows.",
+    "mid": "Yes, one team first. Either package can be the start.",
+    "large": "Yes, as a scoped pilot with one team and a review date."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We shadow a real week and rank tasks by hours returned."
+    },
+    {
+      "name": "Weeks 2 to 4: Build",
+      "detail": "Accounts, Projects, your documents, then the first workflows."
+    },
+    {
+      "name": "From then on: Stay",
+      "detail": "Weekly review sessions until it is second nature."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this page real?",
+      "a": "No. It is a sample written by the builder to test the template. The real hub is written by the content team."
+    },
+    {
+      "q": "Do we need Claude accounts first?",
+      "a": "No. We recommend the right plan during the audit, so you see the whole cost before you commit."
+    },
+    {
+      "q": "Who reviews the output?",
+      "a": "A person on your team, every time. Claude drafts and your people decide."
+    },
+    {
+      "q": "What if we are not technical?",
+      "a": "That is who this is for. If your team can write an email, they can use what we set up."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a gift",
+    "body": "Tell us a little about your week. We will send a free Time-Back Plan within two business days."
+  }
+}

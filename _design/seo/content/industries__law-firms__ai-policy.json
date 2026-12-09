@@ -1,0 +1,122 @@
+{
+  "slug": "/industries/law-firms/ai-policy/",
+  "title": "Law Firm AI Policy: What to Include and Why",
+  "meta_description": "A law firm AI policy outline: approved tools, client data rules, attorney review, disclosure, billing and training. Use it to draft or pressure-test yours.",
+  "h1": "A law firm AI policy your attorneys will follow",
+  "eyebrow": "Law firms · Policy",
+  "lede": "A law firm AI policy works when attorneys can remember it. Six clauses, one page, each with a reason. This outline gives you the clauses, the decisions only your partnership can make, and the places where you must check your own bar's guidance. It is a working draft to adapt, not legal advice.",
+  "sections": [
+    {
+      "h2": "Why a one-page policy beats a twelve-page one",
+      "body": "Long policies are written to protect the firm and are read by nobody. Then an associate, at 9pm, makes a guess. A single page that answers \"which tool, which information, who checks\" will be followed, because it can be recalled without opening it.\n\nKeep the detail in an appendix that IT maintains. For a non-legal starting draft, see our [AI policy template](/guides/ai-policy-template/). What follows is the law-firm version."
+    },
+    {
+      "h2": "Clause 1: approved tools and accounts",
+      "body": "Name the tools and the plan: \"Firm-provided accounts on [tool, business plan] only.\" Personal and free accounts are not approved for firm work. Say who approves a new tool and how to ask.\n\n*Why:* data terms differ by plan, not just by vendor. If you are still choosing, our comparison of [Claude Projects and custom GPTs](/industries/law-firms/claude-projects-vs-custom-gpts/) may help."
+    },
+    {
+      "h2": "Clause 2: client information and confidentiality",
+      "body": "Three lists, in plain words:\n\n- **May be entered:** firm templates, public documents, de-identified facts.\n- **May be entered in approved tools only:** client documents and matter details, where no client instruction forbids it.\n- **Never:** material a client or protective order restricts, and anything under outside counsel guidelines that prohibit AI use.\n\n*Why:* confidentiality is the rule attorneys worry about most, and vagueness here stops all use."
+    },
+    {
+      "h2": "Clause 3: attorney review and verification",
+      "body": "\"Every output used in client work is reviewed by a lawyer who takes responsibility for it. Every citation, quotation and factual statement is verified against the source.\"\n\n*Why:* tools can state false things fluently. The duty of competence does not transfer to software."
+    },
+    {
+      "h2": "Clause 4: disclosure to clients and courts",
+      "body": "State the firm's position on telling clients, and require compliance with any court order or standing rule on AI-assisted filings.\n\n*Why:* expectations vary by client, court and state. A lawyer should never have to guess the firm's stance."
+    },
+    {
+      "h2": "Clause 5: billing for AI-assisted work",
+      "body": "State how time is recorded when a tool shortens a task, and whether tool costs are overhead or passed on.\n\n*Why:* fee rules still apply. Bar guidance has addressed this directly, and your billing partner should read it."
+    },
+    {
+      "h2": "Clause 6: training, supervision and enforcement",
+      "body": "Nobody gets an account before a one-hour session. Supervising attorneys are responsible for staff use. Name one partner who owns the policy, and say what happens after a breach: report, fix, learn; repeated or concealed breaches are a conduct matter.\n\nOnce the page exists, it has to become settings and habits. That is our [guardrails work](/solutions/ai-governance-guardrails/). One practice group can start on a package: Foundations at $9,000 over 6 weeks or Full Studio at $12,000 over 10 weeks. Firm-wide work is planned on a call and quoted; the largest firms should read about a [practice group pilot](/industries/law-firms/practice-group-pilot/), and smaller ones can start from [small business](/solutions/small-business/). More on our [law firm hub](/industries/law-firms/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Approved tools and accounts",
+      "before": "Lawyers use whatever they signed up for personally, on unknown terms.",
+      "after": "One named tool and plan, firm accounts only, and a route to request another.",
+      "how": "We set up the accounts and write the appendix IT keeps current. Claude is our default; the policy works for any provider the firm approves."
+    },
+    {
+      "name": "Client information: what may be entered",
+      "before": "The unwritten rule is 'be careful', so cautious lawyers do nothing and bold ones do anything.",
+      "after": "Three lists every fee earner can recite, plus a matter-level flag for restricted clients.",
+      "how": "Drafted with your general counsel or risk partner; restricted matters are marked where your systems allow."
+    },
+    {
+      "name": "Attorney review and verification",
+      "before": "Review happens, but nobody has said what it must cover.",
+      "after": "A stated standard: a responsible lawyer, and source-checking of every citation and fact.",
+      "how": "Built into each workflow as a named step, and into training with examples of plausible errors."
+    },
+    {
+      "name": "Disclosure and billing practices",
+      "before": "Each partner answers client questions about AI differently.",
+      "after": "One firm position, reflected in engagement letter language your partners approve.",
+      "how": "We supply the questions; the partnership and its ethics adviser supply the answers."
+    }
+  ],
+  "worked_example": {
+    "title": "Five decisions one partnership has to make",
+    "body": "Take, for example, a 40-attorney firm drafting its policy. The drafting takes a day. These five decisions take the meetings:\n\n1. **Personal accounts.** Ban them outright, or allow for non-client work? The partners choose a ban, because the line is easier to hold.\n2. **Client documents.** Permitted in the approved tool by default, or only with client consent? They choose default-permitted, with a restricted-matter flag for clients whose guidelines say otherwise.\n3. **Disclosure.** A general paragraph in new engagement letters, plus specific notice where a client asks.\n4. **Billing.** Time recorded as spent; no tool surcharge. The billing partner reads the bar guidance before the vote.\n5. **Ownership.** The risk partner owns the policy. Practice group leaders handle first-line questions.\n\nEach choice could reasonably have gone the other way. What matters is that the firm made it once, wrote it down, and can tell an associate the answer in a sentence.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "A firm of five still needs the page, though it may take an afternoon. Foundations includes it as part of set-up. Not for you if you want a template to sign unread.",
+    "mid": "The main reader: 20 to 200 lawyers, where practice groups will otherwise diverge. Not for you if the partnership wants the policy to substitute for training. It will not.",
+    "large": "A large firm's policy must reconcile client guidelines, insurers and several jurisdictions, led by the general counsel. We help turn it into practice within a scoped practice group pilot. No package price."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Gather",
+      "detail": "Collect existing confidentiality, IT and billing policies, bar guidance for each state you practise in, and any client guidelines that mention AI."
+    },
+    {
+      "name": "Week 2: Decide",
+      "detail": "One partners' meeting on the five decisions in the example below. Circulate options in advance."
+    },
+    {
+      "name": "Week 3: Draft and test",
+      "detail": "Write the page. Give it to three associates and ask them five scenario questions. Rewrite what they got wrong."
+    },
+    {
+      "name": "Week 4: Adopt",
+      "detail": "Partnership approval, a one-hour training session, accounts issued afterwards."
+    },
+    {
+      "name": "Every 6 months: Revisit",
+      "detail": "The owning partner reviews against new guidance, tools and incidents."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does a law firm need a written AI policy?",
+      "a": "If anyone at the firm uses these tools, yes. Without one, each lawyer improvises on confidentiality and verification. A written page also shows clients and insurers that the firm supervises the practice. Whether your bar requires one is for you to check."
+    },
+    {
+      "q": "Should we tell clients we use AI?",
+      "a": "That is the partnership's decision under your rules of professional conduct and each client's instructions. Some firms add a general engagement letter paragraph; others disclose per matter. What the policy must do is state one position so nobody answers differently."
+    },
+    {
+      "q": "How should AI-assisted work be billed?",
+      "a": "We cannot advise on fee rules. The questions for your billing partner: is time recorded as actually spent, are tool costs treated as overhead, and do fixed-fee matters need any change? Write the answers into clause 5 after reading your bar's guidance."
+    },
+    {
+      "q": "Who enforces the policy?",
+      "a": "One named partner owns it, and supervising attorneys enforce it day to day, since they are already responsible for the work. IT supports with account controls. A committee with no single owner tends to mean nobody."
+    },
+    {
+      "q": "How often should it be updated?",
+      "a": "Review every six months, and at once when your bar issues guidance, a court you appear in adopts a rule, or the firm changes tools. Date the page and keep old versions."
+    }
+  ],
+  "cta": {
+    "heading": "Turn the page into working guardrails",
+    "body": "Get a free Time-Back Plan in 2 business days, or say in the form that you are planning a firm-wide rollout and we will set up a call."
+  }
+}

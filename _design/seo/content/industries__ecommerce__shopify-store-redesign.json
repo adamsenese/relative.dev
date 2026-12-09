@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/ecommerce/shopify-store-redesign/",
+  "title": "Shopify Store Redesign for Small Brands | Relative",
+  "meta_description": "A Shopify store redesign for small brands: clearer product pages, a calmer design and a store you can update yourself. Scoped and quoted for your shop.",
+  "h1": "A Shopify store redesign for a small brand that deserves better than its theme",
+  "eyebrow": "Ecommerce · Small brands",
+  "lede": "A Shopify store redesign for a small brand does not have to touch everything. Five page types do nearly all the selling, and they matter in a particular order. This page gives owner-run shops that order, a list of what to prepare before asking anyone for a quote, and a plan for editing the store yourself afterwards.",
+  "sections": [
+    {
+      "h2": "Do you need a redesign at all? An honest test",
+      "body": "Open your store on your phone and pretend you have never seen it. Then answer three questions.\n\n1. Within five seconds of landing on a product, can you tell what it is, what it costs and why it is better than the alternative?\n2. Are the photos doing the product justice?\n3. Does anything look broken, cramped or out of date?\n\nIf the only \"no\" is the photos, spend the money on photography. If the answers are mostly yes and sales are slow, the problem is probably traffic, and a redesign will not fix that. A redesign is the right spend when the product is good, the photos are decent, and the pages are failing to explain it."
+    },
+    {
+      "h2": "The order that matters: five page types",
+      "body": "- **Product page.** Where the decision happens. Title, price, photos, the two or three reasons to buy, delivery and returns in plain sight.\n- **Home page.** One screen that says what you sell and for whom, then routes people to products.\n- **Collection page.** Easy to scan, with sensible filters once you pass a few dozen items.\n- **Cart.** Clear totals, delivery cost visible early, no surprises.\n- **About page.** For a small brand this is a selling page. People buy from people.\n\nWe work in that sequence. Blog layouts, lookbooks and anything decorative wait until those five are right. Larger brands with heavy app stacks have different problems, covered in [Shopify development for DTC brands](/industries/ecommerce/shopify-development-dtc-brands/)."
+    },
+    {
+      "h2": "What to prepare before asking for a quote",
+      "body": "- Your ten best-selling products, and the questions customers ask about them.\n- Every photo you have, including the ones you think are not good enough.\n- Three stores you admire, with a sentence on why.\n- Your logo files and any colours or fonts you already use.\n- The list of apps installed and what you believe each does.\n- A date you would like to be finished by, and whether it is fixed.\n\nArriving with this makes any quote faster and more accurate, whoever you ask."
+    },
+    {
+      "h2": "Who does the work, and how it is quoted",
+      "body": "Adam and Dom design and build the pages themselves, and you deal with both directly. A redesign is quoted as a project: no package price applies to build work. The figure depends on how many of the five page types are in scope, whether your current theme can be kept, and how much help you need with copy and photo selection.\n\nIf you also want the inbox and order questions taken off your plate, that is a different kind of work, sold as fixed-price packages. See [customer service and operations](/industries/ecommerce/customer-support-and-operations/) and our [ecommerce overview](/industries/ecommerce/). For a redesign quote, [tell us about your shop](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Product page redesign first",
+      "before": "A default template: a photo, a paragraph, a button. Customers email to ask what should have been on the page.",
+      "after": "A page that answers the common questions itself: materials, sizing, delivery, returns, and why this product.",
+      "how": "Designed on your three best sellers, then applied across the catalogue."
+    },
+    {
+      "name": "Home and collection pages",
+      "before": "A home page of rotating banners and a collection grid with inconsistent photos.",
+      "after": "A calm home page with one message, and collections that are easy to scan.",
+      "how": "Built from editable sections so you can change a feature product in a minute."
+    },
+    {
+      "name": "Photography and copy guidance from what you have",
+      "before": "Good products shown in mismatched photos with descriptions written in a hurry.",
+      "after": "Your existing photos cropped and ordered consistently, a short shot list for gaps, and a description pattern to follow.",
+      "how": "We work with the material you own. An AI assistant can draft descriptions from your notes for you to edit."
+    },
+    {
+      "name": "Owner training to edit the store",
+      "before": "Every small change means a message to a freelancer and a wait.",
+      "after": "You can add products, swap sections and update the home page on your own.",
+      "how": "A recorded walkthrough and a short written guide specific to your theme."
+    }
+  ],
+  "worked_example": {
+    "title": "An owner-run shop with 60 products",
+    "body": "Here is how a redesign would run for, say, a ceramics studio selling 60 products, where the owner does everything. The details are an example.\n\n**Product page.** The current page has one photo and a paragraph. The new one leads with three photos in a fixed order (whole piece, in use, detail), then dimensions, care instructions and delivery time in a short block. The owner's most frequent customer question, \"is it dishwasher safe?\", is answered on every product.\n\n**Home page.** Four rotating banners become one image and one line: what she makes and where. Below it, six pieces she chooses each month.\n\n**Collection page.** Sixty products are grouped into five collections by use. Photos are re-cropped to one ratio so the grid sits still.\n\n**Cart.** Delivery cost appears before checkout. A note explains that each piece is packed by hand and when it ships.\n\n**About page.** A photo of the studio, three paragraphs in her own words, and a link to the best sellers.\n\n**Afterwards.** In a one-hour session she adds a product, swaps the six featured pieces and edits the delivery note herself. She keeps a two-page guide for the things she does only a few times a year.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Written for you: an owner-run shop with a few dozen to a few hundred products and a theme that undersells them. Not for you if you are still finding your first customers; spend on product and photos first.",
+    "mid": "Partly relevant. A mid-sized brand usually needs the audit and phased rebuild on our DTC page. Not for you if several people and many apps touch the theme.",
+    "large": "Not the right page. A large organisation's store involves central teams, security review and a scoped engagement; see the enterprise solutions hub."
+  },
+  "steps": [
+    {
+      "name": "Prepare",
+      "detail": "You gather the six items above. We have one call and send a written scope and quote."
+    },
+    {
+      "name": "Product page",
+      "detail": "Designed, reviewed with you and built first."
+    },
+    {
+      "name": "Home, collection, cart, about",
+      "detail": "In that order, each shown to you before the next begins."
+    },
+    {
+      "name": "Launch",
+      "detail": "Built on a copy of your theme and published on a quiet day. The store stays open throughout."
+    },
+    {
+      "name": "Training",
+      "detail": "One session and a short guide so you can run it yourself."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does a redesign include?",
+      "a": "The page types agreed in the scope, usually some or all of product, home, collection, cart and about, designed and built as editable sections. It also includes tidying your existing photos into a consistent format, a description pattern to follow, and a training session. New photography and writing every product description are not included unless we agree them."
+    },
+    {
+      "q": "Can I keep my current theme?",
+      "a": "Often, yes. If the theme is reasonably recent and has not been heavily edited, we redesign within it and you keep everything you already know. If it is old or tangled with leftover code, moving to a clean base may be less work. We look before recommending either."
+    },
+    {
+      "q": "How is it quoted?",
+      "a": "As a single figure for a written scope: which page types, whether the theme is kept, and how much content help is needed. There is no set price for a redesign because a shop with twelve products and one with four hundred are different jobs. You see the exclusions before agreeing."
+    },
+    {
+      "q": "Will I be able to update it myself?",
+      "a": "Yes. That is a design requirement, not an extra. Pages are built from sections you can add, remove and reorder in the theme editor, and product details come from fields you fill in. The handover session covers the tasks you will do monthly, and the written guide covers the rare ones."
+    },
+    {
+      "q": "How long will my store be disrupted?",
+      "a": "It should not be disrupted at all. The work is done on an unpublished copy of your theme while the live store carries on selling. Publishing the new version takes moments, and we choose a quiet day so that any small fix can be made before many customers see it."
+    }
+  ],
+  "cta": {
+    "heading": "Tell us about your shop",
+    "body": "Share your store address and your ten best sellers in the short form. We reply with questions, then a scoped quote."
+  }
+}

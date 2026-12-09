@@ -1,0 +1,114 @@
+{
+  "slug": "/industries/dental-practices/insurance-narratives-and-appeals/",
+  "title": "Dental Insurance Narrative Letters and Appeals",
+  "meta_description": "Dental insurance narrative letters and appeal drafts from your templates and the clinical facts your team supplies, reviewed by your biller and dentist.",
+  "h1": "Insurance narratives and appeals, drafted from the facts you supply",
+  "eyebrow": "Dental practices · Billing",
+  "lede": "Dental insurance narrative letters and appeals take a biller's best hours, because each one starts from a blank page and a denial code. This page is for the biller, office manager or owner of a small practice. It sets out a template-and-facts method: the biller supplies a short list of facts, Claude structures the letter to your template, and the dentist confirms every clinical statement.",
+  "sections": [
+    {
+      "h2": "Where the hours go on narratives and appeals",
+      "body": "Narratives are short but rarely quick. The biller reads the clinical note, works out which facts the payer wants, writes four sentences, then finds the attachment. Appeals are worse: the letter has to answer the stated denial reason and not some other question.\n\nThe work arrives unevenly too. January brings new plan years. The last quarter brings patients using remaining benefits, more major work and more claims needing supporting detail."
+    },
+    {
+      "h2": "The five facts: a method you can lift",
+      "body": "Most narratives are built from the same few facts. Write them down once per procedure type and the letter becomes assembly.\n\n1. **What was done**, with the procedure code and tooth or area.\n2. **Why it was needed**, in the dentist's clinical terms.\n3. **What the evidence is**: radiograph, photo, charting, date taken.\n4. **History that matters**: age of any existing restoration, earlier treatment tried.\n5. **Why a lesser option would not do**, where the payer is likely to ask.\n\nThe biller fills these in from the chart. Claude turns them into the practice's template wording. No name, date of birth or member number is needed to write the paragraph: those are added when the letter is finalised in your own system."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "The dentist decides what is clinically true and signs for it. The biller decides whether a claim is worth appealing, which attachments go with it and when to pick up the phone to the payer. Coding decisions stay with whoever is responsible for them now. A fluent draft that says something the chart does not support is worse than no draft, so confirmation is not optional."
+    },
+    {
+      "h2": "Patient information: what stays in your practice system",
+      "body": "The method is designed for de-identified facts. The chart, radiographs, member details and claim history stay in your practice and billing systems. What goes into Claude is a procedure, a clinical reason and the supporting detail, with nothing that identifies the patient.\n\nWhether those facts count as de-identified under the rules that apply to you is a question for your compliance adviser. We set the workflow up around their answer."
+    },
+    {
+      "h2": "What it costs, and whether it fits",
+      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nNarratives rarely justify a package alone. They usually sit beside the [front desk workflows](/industries/dental-practices/front-desk/) as one of the three in Foundations. We build on Claude by default and will recommend a different model where your billing tools or policies point that way. See also [prior authorization letters](/industries/medical-practices/prior-authorization-letters/) for medical offices, [document drafting](/solutions/document-drafting/), the [dental practices overview](/industries/dental-practices/) and the [enterprise route](/solutions/enterprise/) for larger organisations."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Narratives for common procedures from practice templates",
+      "before": "The biller rewrites a similar paragraph for every crown, build-up or scaling claim.",
+      "after": "Five facts go in, and a narrative in the practice's template comes out for the dentist to confirm.",
+      "how": "We build a template set for your most frequent procedures and load it into a Project with examples the dentist has approved."
+    },
+    {
+      "name": "Appeal letters structured around the denial reason",
+      "before": "Appeals restate the original claim and hope. They are slow, so they are batched and sometimes late.",
+      "after": "Each appeal opens with the stated denial reason, answers it point by point and lists the attachments.",
+      "how": "The biller gives the denial reason and the relevant facts. Claude follows an appeal structure agreed with the dentist."
+    },
+    {
+      "name": "A denial log summarised weekly",
+      "before": "Denials are handled one at a time and patterns go unnoticed.",
+      "after": "A weekly note groups denials by reason, payer and procedure, with the two or three worth acting on.",
+      "how": "The log is a simple spreadsheet without patient identifiers. Claude summarises it and flags repeats."
+    },
+    {
+      "name": "Plain-language benefit explanations for patients",
+      "before": "Patients phone about a statement they cannot read, and the explanation is improvised each time.",
+      "after": "Staff have clear, reusable explanations of terms such as downgrade, frequency limit and waiting period.",
+      "how": "Claude drafts general explanations for one review. They describe terms, not a patient's own benefits."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: a denied crown claim, appealed from five facts",
+    "body": "For example, picture a two-dentist practice with one biller. A crown claim comes back denied, the reason given as insufficient documentation of need.\n\n**The input.** The biller opens the chart and types five facts into the practice's Project, with no patient details: full-coverage crown on a lower molar; a fractured cusp with an existing large restoration; a radiograph and intraoral photo taken on the day of diagnosis; the existing filling was placed many years earlier; remaining tooth structure would not support another direct restoration.\n\n**The draft.** Claude returns an appeal in the practice template. It names the denial reason, sets out the clinical need, then lists the enclosed radiograph and photo and what each shows. Placeholders mark where patient and claim details go.\n\n**The check.** The dentist reads it against the chart and changes one phrase to match her note exactly. The biller confirms the attachments are the right dates.\n\n**The result.** The biller completes the placeholders in the billing system, attaches the images and submits the appeal the same day.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "A fit if one person handles billing among other duties and appeals are slipping. It usually forms one of the three Foundations workflows. Not for you if you send fewer than a handful of narratives a month.",
+    "mid": "Groups with a central billing team get the most from shared templates and one denial log across offices. Start one team on a package, or ask about a rollout.",
+    "large": "Revenue cycle departments in large organisations need a scoped engagement with compliance and IT involved from the start, usually beginning with one pilot team. No published price."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Collect",
+      "detail": "You supply ten past letters with identifiers removed and your top denial reasons."
+    },
+    {
+      "name": "Week 2: Build the templates",
+      "detail": "We draft fact lists and templates for your commonest procedures. Your adviser confirms what detail may be used."
+    },
+    {
+      "name": "Week 3: Test on real cases",
+      "detail": "The biller runs live claims through the method. The dentist marks any sentence that overstates."
+    },
+    {
+      "name": "Week 4: Add the log",
+      "detail": "The denial log and its weekly summary start. Patient explanations are reviewed and filed."
+    },
+    {
+      "name": "Weeks 5 to 6: Review",
+      "detail": "Weekly sessions adjust templates against what payers actually returned."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can narratives be drafted without sharing patient identifiers?",
+      "a": "Yes. A narrative paragraph is about a tooth and a clinical reason, not about who the patient is. The biller supplies facts without name, birth date or member number, and adds those in your own system when the claim is finalised. Your compliance adviser should confirm that approach meets your obligations."
+    },
+    {
+      "q": "Who signs off on clinical statements?",
+      "a": "The treating dentist, every time. The draft is built only from facts the biller supplied, and the dentist confirms each one against the chart before it goes. A statement nobody supplied is removed, and the review step is built in so it cannot be skipped quietly."
+    },
+    {
+      "q": "Will insurers reject AI-drafted letters?",
+      "a": "Payers assess whether the documentation supports the claim. A clear letter that answers the denial reason with accurate facts and the right attachments is what they ask for, however it was typed. We cannot promise an outcome on any claim. Check a payer's stated requirements if unsure."
+    },
+    {
+      "q": "Does it work with our billing service?",
+      "a": "Usually, with a clear split. If an outside service submits claims, the practice can still produce the narrative and the clinical facts, which is often the part the service is waiting on. We agree who drafts, confirms and submits first."
+    },
+    {
+      "q": "How much biller time does this return?",
+      "a": "We do not quote a figure: it depends on volume and payer mix. The saving comes from three places: no blank page, appeals that address the actual reason first time, and a log that removes repeat denials at the source."
+    }
+  ],
+  "cta": {
+    "heading": "Find out if your claims volume justifies it",
+    "body": "Send us a few details and we will reply with a free Time-Back Plan in 2 business days: a homepage concept and 10 ideas, with the top 3 doable next week."
+  }
+}

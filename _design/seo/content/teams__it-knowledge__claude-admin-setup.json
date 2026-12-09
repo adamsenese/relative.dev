@@ -1,0 +1,118 @@
+{
+  "slug": "/teams/it-knowledge/claude-admin-setup/",
+  "title": "Claude Enterprise Admin Setup: A Checklist for IT",
+  "meta_description": "A Claude Enterprise admin setup checklist for IT: identity, roles, Project ownership, usage review and offboarding, with points to confirm with Anthropic.",
+  "h1": "Claude Enterprise admin setup: a checklist for IT",
+  "eyebrow": "IT administrators · Large organisations",
+  "lede": "This Claude Enterprise admin setup checklist is organised by the decisions IT has to make, not by the menus in the admin console. Menus change. The decisions stay the same: who gets in, who can share what, who owns it, what is retained and what happens when someone leaves. Wherever a point depends on a plan feature, it says confirm with Anthropic.",
+  "sections": [
+    {
+      "h2": "Who this checklist is for",
+      "body": "The IT lead or identity administrator who has been told \"we have bought Claude, please set it up\", ahead of a first group of users. It assumes an Enterprise plan and a few hundred seats, though most of it applies to a Team plan as well.\n\nIt tells you what to decide and what to verify. It does not restate Anthropic's documentation, which is the authority on what each plan includes. If part of your organisation runs a different assistant, the same five decisions apply there. Related reading sits under [Claude for IT and knowledge management teams](/teams/it-knowledge/)."
+    },
+    {
+      "h2": "Decision 1: identity, sign-on and provisioning",
+      "body": "- Will users sign in through your identity provider? Decide before anyone is invited. Retrofitting sign-on is the most avoidable mess in a rollout.\n- Will accounts be provisioned and removed automatically from directory groups, or by hand? Confirm with Anthropic which provisioning methods your plan supports.\n- Which directory group defines \"has a seat\"? Create it now.\n- What happens to personal accounts staff already opened with a work email? Confirm with Anthropic how existing accounts on your domain are handled."
+    },
+    {
+      "h2": "Decision 2: roles and who may create shared Projects",
+      "body": "- Name at least two administrators, and no more than a handful. One is a single point of failure.\n- Separate billing administration from user administration if your plan's roles allow it. Confirm the current role names and permissions with Anthropic.\n- Decide whether any member may create a Project shared with others, or only designated owners. Open creation spreads untidily. For a first wave, restricted is usually right."
+    },
+    {
+      "h2": "Decision 3: Project naming, ownership and archiving",
+      "body": "- A naming convention: department, purpose, and a status word. For example \"Finance · AP vendor replies · Live\".\n- Every shared Project has a named business owner and a backup. IT owns neither.\n- A register, even a spreadsheet: Project, owner, what documents it holds, the highest data tier allowed, review date.\n- An archiving rule: no owner or no use for a set period means it is archived after notice."
+    },
+    {
+      "h2": "Decision 4: data, retention and connector settings to confirm with Anthropic",
+      "body": "These depend on your contract and current product behaviour. Ask Anthropic, in writing where it matters:\n\n- How customer data is used, and the terms on model training for your plan\n- Retention periods and whether you can configure them\n- Where data is processed and stored\n- What audit logging and export are available to administrators\n- Which connectors to other systems exist, who can enable them and with what permissions\n- How legal hold or deletion requests are handled\n\nYour security, privacy and legal teams judge whether the answers meet your requirements. Our approach to the policy side is on the [AI governance and guardrails](/solutions/ai-governance-guardrails/) page."
+    },
+    {
+      "h2": "Decision 5: usage review, seat reallocation and offboarding",
+      "body": "- A monthly look at whatever usage reporting your plan provides. Seats unused for 60 days are offered to the waiting list.\n- A leaver process: account removed through the directory, shared Projects reassigned to the backup owner before removal.\n- A mover process: someone changing department loses access to the old department's Projects."
+    },
+    {
+      "h2": "Where IT hands over to the business",
+      "body": "IT's job ends at a secure, well-governed workspace. Workflows, documents, training and quality checks are business matters. Leave them unowned and you have a tidy tenant nobody uses. Name an adoption owner before the first invitations go out. The wider sequence is in our [enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/) and the [Claude Enterprise rollout](/solutions/claude-enterprise-rollout/) page.\n\nWhen we help, it is a scoped engagement starting with a pilot team, quoted from the number of teams and the reviews required. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. Under 50 seats? The [small-business page](/solutions/small-business/) describes a simpler path."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Identity and access",
+      "before": "People sign up with work email and a password. Leavers keep access until someone remembers.",
+      "after": "Access follows a directory group. Joining and leaving the group is the only way in or out.",
+      "how": "Configured in your identity provider and the admin console, using the methods your plan supports."
+    },
+    {
+      "name": "Roles and Project ownership conventions",
+      "before": "Forty shared Projects called 'Test' and 'New project 2', owners unknown.",
+      "after": "Named owners, a naming convention and a register of what each Project holds.",
+      "how": "A one-page convention, enforced at creation by limiting who may share."
+    },
+    {
+      "name": "Data and retention settings",
+      "before": "Assumptions about retention and training, taken from a sales call.",
+      "after": "Written answers from Anthropic to six questions, reviewed by security and legal.",
+      "how": "IT gathers the answers. The risk owners decide."
+    },
+    {
+      "name": "Usage review and seat reallocation",
+      "before": "Seats are bought once and never looked at again.",
+      "after": "A monthly review moves idle seats to people who are waiting.",
+      "how": "From the plan's usage reporting, with the business owner in the conversation."
+    }
+  ],
+  "worked_example": {
+    "title": "Preparing a 300-seat workspace: twelve decisions in order",
+    "body": "Here is how an IT lead would work through it, for example, at a 2,500-person organisation licensing 300 seats.\n\n1. Sign-on through the identity provider: yes, before any invitation.\n2. Provisioning: automatic from one directory group, confirmed with Anthropic.\n3. Existing personal accounts on the domain: ask Anthropic, then tell those users.\n4. Administrators: two in IT, one deputy.\n5. Billing role: held by procurement.\n6. Shared Project creation: restricted to nine named owners at first.\n7. Naming convention: department, purpose, status.\n8. Project register: a spreadsheet owned by knowledge management.\n9. The six data questions: sent to Anthropic, answers passed to security and legal.\n10. Connectors: none enabled until security approves each one.\n11. Usage review: first Tuesday monthly, with a 60-day idle rule.\n12. Leaver and mover process: added to the existing HR-to-IT checklist.\n\nInvitations go out only after item 9 comes back and is accepted.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "More than you need. With a dozen seats on a Team plan, decide who the two admins are and who owns shared Projects, and you are done.",
+    "mid": "Use decisions 1 to 3 and 5 as written for 50 to 500 seats. A package covers setup for a first team, and plan choice is covered in our Team versus Enterprise guide.",
+    "large": "Written for you. Not for you if no business owner exists for adoption: fix that before configuring anything."
+  },
+  "steps": [
+    {
+      "name": "Days 1 to 3: Identity",
+      "detail": "Create the directory group, configure sign-on and test with two accounts."
+    },
+    {
+      "name": "Days 3 to 5: Roles and conventions",
+      "detail": "Name administrators and owners. Publish the naming convention and register."
+    },
+    {
+      "name": "Week 2: The six questions",
+      "detail": "Send to Anthropic. Brief security, privacy and legal on the answers."
+    },
+    {
+      "name": "Week 3: First users",
+      "detail": "Invite the pilot team once the answers are accepted."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What should IT decide before the first users are invited?",
+      "a": "How people sign in, which directory group grants a seat, who the administrators are, and who may create shared Projects. Add written answers on data use and retention, accepted by your security and legal teams. Those are painful to change afterwards."
+    },
+    {
+      "q": "Who should own shared Projects?",
+      "a": "A named person in the business who is responsible for the documents inside and the instructions given, with a named backup. IT should not be the owner, because IT cannot judge whether the finance team's templates are current. IT keeps the register."
+    },
+    {
+      "q": "How do we handle leavers?",
+      "a": "Tie removal to your directory so that a leaver loses access with their other accounts. Before removal, reassign any shared Projects they own to the backup owner. Confirm with Anthropic what happens to a removed user's content on your plan."
+    },
+    {
+      "q": "Which settings should we confirm with Anthropic directly?",
+      "a": "Anything about data: use for training, retention, processing location, audit logs and export. Also the current behaviour of sign-on, provisioning, roles and connectors on your plan. These change over time and may differ by contract, so use current documentation and your account contact."
+    },
+    {
+      "q": "Where does IT's job end and the business's begin?",
+      "a": "IT provides a secure workspace, access control, the register and a usage view. The business decides which workflows to build, supplies and maintains the documents, trains people and checks quality. The handover is a named adoption owner, agreed before launch, who attends the monthly usage review."
+    }
+  ],
+  "cta": {
+    "heading": "Want a second pair of eyes on the setup?",
+    "body": "Tell us how many seats, which teams go first and what the pilot should answer. Use the short form and we will reply with questions."
+  }
+}

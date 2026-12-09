@@ -1,0 +1,114 @@
+{
+  "slug": "/industries/healthcare-administration/policy-and-procedure-search/",
+  "title": "Hospital Policy and Procedure Search With Claude",
+  "meta_description": "Hospital policy and procedure search: staff ask a question and get the answer with the source policy cited. Scoped as a pilot on non-patient documents.",
+  "h1": "Policy and procedure search for staff who have ninety seconds",
+  "eyebrow": "Health systems · Policy search",
+  "lede": "Hospital policy and procedure search fails staff at the moment they need it: a keyword box, forty results and a PDF last revised at an unknown date. This page is for operations, quality and knowledge leaders in hospitals and health systems. It describes a pilot built only on non-patient documents, where every answer cites the governing policy and its revision date.",
+  "sections": [
+    {
+      "h2": "Where the hours go looking for policy",
+      "body": "A unit coordinator has a visitor at the desk and ninety seconds. The policy library has thousands of documents, titled by committee convention and searchable only by exact words. She asks a colleague, who answers from memory of the previous version.\n\nMultiply that across facilities, HR, supply chain, environmental services and security. Policy owners field the same questions by email. Survey readiness means weeks of finding out which documents contradict each other. Mergers add a second library with overlapping titles. The policies exist. Reaching the right clause in time is the problem."
+    },
+    {
+      "h2": "A test set before a tool",
+      "body": "The artefact that makes or breaks a pilot is a list of fifty real questions, collected before anything is built.\n\n- Gather them from staff, in their own words, from one department.\n- For each, a policy owner records the correct clause, policy number and revision date.\n- Include ten questions the library cannot answer, so you can see whether the system says so.\n- Score every answer three ways: right clause, right citation, honest about gaps.\n\nThe same fifty questions are re-run after every change. It gives your policy committee evidence, not a demonstration."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Policy owners and the committee still write, approve and retire policy. Claude finds and quotes; it does not interpret beyond the text or grant exceptions. Staff remain responsible for following the cited policy and for escalating where it is silent. Clinical protocols and order sets are out of scope for this pilot."
+    },
+    {
+      "h2": "Protected health information stays out: scoping non-clinical work",
+      "body": "The pilot library is limited to administrative documents: HR, facilities, visitor management, supply chain, finance, safety. These contain no patient records, and staff are trained not to type patient details into a question. Your privacy and compliance teams define that boundary and approve the document list before loading.\n\nWe work within your requirements and hold no healthcare certification. Claude is our default model. If your organisation has already approved a different platform, the same method, test set and citation rule apply there."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "There is no published price for this work. A quote is built from four things: the size of the pilot team, the number of documents or workflows in scope, the approvals your organisation requires, and the length of the pilot. You get a fixed figure for the pilot after a scoping call, with a written stop rule: what result ends it, and what result justifies a second team.\n\nThe first objection is usually \"why a two-person studio?\". The two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nRelated reading: the [non-clinical pilot](/industries/healthcare-administration/non-clinical-pilot/) for choosing a first team, our [AI pilot programme](/solutions/ai-pilot-program/), [governance and guardrails](/solutions/ai-governance-guardrails/), and the [health systems overview](/industries/healthcare-administration/). Small practices should start at the [small business route](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Loading one department's administrative policies",
+      "before": "Policies sit in a document system organised by committee, with duplicates and superseded versions alongside current ones.",
+      "after": "One department's current, approved administrative policies form a clean pilot library with owners and revision dates recorded.",
+      "how": "The policy owner confirms the list. Documents are loaded with their metadata, and superseded versions are excluded."
+    },
+    {
+      "name": "Answers that cite policy number and revision date",
+      "before": "Staff search by keyword, open several PDFs and often give up and ask a colleague.",
+      "after": "A plain question returns the relevant clause, quoted, with policy number, title and revision date.",
+      "how": "Claude is instructed to answer only from the library, to quote, to cite, and to say when no policy covers the question."
+    },
+    {
+      "name": "Finding contradictions and out-of-date policies",
+      "before": "Conflicts between policies surface during a survey or after an incident.",
+      "after": "A list of overlapping, conflicting and overdue policies goes to owners for review.",
+      "how": "Claude compares documents on the same topic and flags differences. Owners decide which stands."
+    },
+    {
+      "name": "A feedback loop to policy owners",
+      "before": "Owners never learn which policies confuse people or what staff cannot find.",
+      "after": "A monthly report: most-asked questions, unanswered questions, answers marked unhelpful.",
+      "how": "Questions are logged without personal details and summarised by topic for each owner."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: a visitor policy exception, answered with its source",
+    "body": "For example, imagine the pilot running in patient access and security at a mid-sized hospital, on administrative policies only.\n\n**The question.** A unit coordinator types: can a second overnight visitor stay if the first is the designated support person?\n\n**The answer.** Claude returns two sentences drawn from the visitor management policy. It quotes the clause on overnight visitors and the clause listing who may approve an exception. Beneath, it shows the policy number, the title and the revision date.\n\n**The gap.** It adds that the policy does not say how the exception is recorded, and suggests asking the house supervisor named in the clause.\n\n**The check.** The coordinator opens the cited section to read the clause in context, then calls the supervisor.\n\n**The loop.** At month end, the policy owner sees that exception recording was asked about eleven times and had no answer. She drafts an amendment for the committee.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "A small practice does not need a pilot charter. Load the office manual into a shared Project instead, as described on our medical practices pages.",
+    "mid": "A single hospital or a group of clinics can run this as a team project for one department. Not for you if policies are not centrally approved yet: fix ownership first.",
+    "large": "This is written for you. One department, administrative policies only, a test set, a stop rule and the approvals pack your committees need. Scoped and quoted."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 2: Scope and approvals",
+      "detail": "You name a sponsor, a department and policy owners. We prepare the document list and data boundary for compliance, privacy and IT."
+    },
+    {
+      "name": "Weeks 3 to 4: Test set and library",
+      "detail": "Fifty real questions with verified answers. The approved policies are loaded."
+    },
+    {
+      "name": "Weeks 5 to 6: Tune against the test set",
+      "detail": "Answers are scored, instructions adjusted and scoring repeated until the citation rule holds."
+    },
+    {
+      "name": "Weeks 7 to 10: Staff use",
+      "detail": "A named group of staff use it at work. Feedback goes to owners weekly."
+    },
+    {
+      "name": "Week 11 to 12: Decision",
+      "detail": "Results against the stop rule, the contradictions list, and a recommendation on a second department."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does this involve protected health information?",
+      "a": "No. The pilot is built on administrative policies only, which are documents about how the organisation runs. No patient records are loaded, and staff guidance says not to include patient details in questions. Your privacy office sets and approves that boundary before the pilot starts."
+    },
+    {
+      "q": "How do staff know an answer is current?",
+      "a": "Every answer shows the policy number and revision date beside the quoted clause, so a reader can see at a glance how old it is. Only approved, current versions are in the library. When a policy is revised, the owner replaces it, and the test set is re-run."
+    },
+    {
+      "q": "Which policies are suitable for a first pilot?",
+      "a": "Administrative ones with clear owners and frequent questions: visitor management, HR and leave, facilities and safety, purchasing and supply chain. Avoid clinical protocols, anything under active revision and anything where a wrong answer has immediate patient consequences."
+    },
+    {
+      "q": "Who needs to approve this: compliance, IT, the policy committee?",
+      "a": "Typically all three, plus privacy and security review. Compliance and privacy confirm the document boundary. IT and security review the platform and access. The policy committee agrees the citation rule and who maintains the library. We prepare one pack that answers their standard questions together."
+    },
+    {
+      "q": "How is a pilot scoped?",
+      "a": "By the department, the number of policies, the number of staff using it and the approvals required. We agree a question the pilot must answer, a test set, a duration and a stop rule, then give a fixed quote. There is no published price for this work."
+    }
+  ],
+  "cta": {
+    "heading": "Bring us one department and fifty questions",
+    "body": "Use the short form to tell us the department and the question the pilot should answer. We reply with questions of our own, then a scoped proposal."
+  }
+}

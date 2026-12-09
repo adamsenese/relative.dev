@@ -1,0 +1,126 @@
+{
+  "slug": "/guides/roll-out-claude-200-person-team/",
+  "title": "How to Roll Out Claude to a 200-Person Team",
+  "meta_description": "How to roll out Claude to a 200-person team: a 12-week plan covering sponsors, seats, guardrails, pilot teams, training and what to measure.",
+  "h1": "How to roll out Claude to a 200-person team",
+  "eyebrow": "Guide · Mid-sized companies",
+  "lede": "Here is how to roll out Claude to a 200-person team in twelve weeks: name a sponsor and an owner, write two pages of guardrails, run two pilot teams, then bring in departments in waves with training built on their own work. The plan is specific enough to run without a consultant.",
+  "sections": [
+    {
+      "h2": "The short version: twelve weeks, three waves",
+      "body": "- **Weeks 1 to 2:** people and rules. A sponsor, an owner, a policy, a plan choice.\n- **Weeks 3 to 6:** two pilot teams, three workflows each, reviewed weekly.\n- **Weeks 7 to 10:** departments join in two waves, each with role-based training.\n- **Weeks 11 to 12:** measure, fix, and decide what happens next.\n\nThe common mistake is to reverse the order: buy 200 seats, send an announcement, and wait. Three months on, thirty people use it daily and the rest tried it once. The sequence below costs less in licences and ends with more people using it."
+    },
+    {
+      "h2": "Weeks 1 to 2: sponsor, owner, guardrails",
+      "body": "**Sponsor.** A senior leader who will say in public why this matters and remove obstacles. Two hours a month.\n\n**Owner.** One person who runs the rollout. Usually an operations lead, not IT. Plan on about a day a week for twelve weeks.\n\n**IT lead.** Sets up accounts, sign-on and offboarding. Which plan to buy is covered in [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/).\n\n**Champions.** One volunteer per team, chosen for curiosity, not seniority.\n\n**Guardrails.** Two pages covering approved tools, what data may go in and who reviews outputs. Use our [AI policy template](/guides/ai-policy-template/). Publish before the first seat is assigned."
+    },
+    {
+      "h2": "Weeks 3 to 6: two pilot teams and their first workflows",
+      "body": "Choose two teams of eight to fifteen with different work, for example client services and finance. Pick teams whose managers want this.\n\nIn week 3, each team lists its recurring tasks and picks three by a simple rule: happens at least weekly, produces text, and a person already checks the result. Set up one shared Project per workflow, holding the team's templates, examples and instructions.\n\nWeeks 4 to 6 are use and review. A 30-minute session each week: what worked, what was wrong, what to change in the instructions. Write down a baseline for each workflow before you start, even a rough one such as \"proposal first drafts take about half a day\"."
+    },
+    {
+      "h2": "Weeks 7 to 10: department waves and role-based training",
+      "body": "Wave one in week 7 and wave two in week 9, each covering three or four departments. Every department starts with a 90-minute session on its own tasks, led by the owner with a pilot-team champion beside them. Generic prompt training does not stick. \"Here is how we draft a client update\" does.\n\nEach department leaves with one shared Project in use and one champion. Weekly reviews continue for three weeks, then move to monthly. Our page on [AI change management](/solutions/ai-change-management/) goes further on the people side."
+    },
+    {
+      "h2": "Weeks 11 to 12: measure, fix, decide what is next",
+      "body": "Measure three things. Usage: how many seat holders used it in the past fortnight. Workflow results against the baselines from week 3. And a five-question staff survey, including \"what stopped you using it?\".\n\nThen decide. Reassign idle seats. Retire workflows nobody uses. Pick the next three per department. Confirm the owner's time continues at a lower level, because a rollout with no owner in month four slides backwards."
+    },
+    {
+      "h2": "Seat phasing: who gets access when",
+      "body": "- **Week 2:** about 8 seats. Sponsor, owner, IT lead, champions.\n- **Week 3:** about 30. Two pilot teams.\n- **Week 7:** about 90. Wave one departments.\n- **Week 9:** about 150. Wave two.\n- **Week 12:** 150 to 200, according to usage and demand.\n\nBuying in steps means you pay for seats as they are used, and it gives later groups a waiting list, which helps adoption more than any announcement. Confirm minimums and billing terms with Anthropic before planning the numbers."
+    },
+    {
+      "h2": "The four meetings that matter, and what goes wrong between them",
+      "body": "1. **Kickoff, week 1:** sponsor, owner, IT and department heads agree scope and guardrails. *What goes wrong:* no owner is named, so the work belongs to everyone.\n2. **Pilot review, week 6:** pilot teams show real work. *What goes wrong:* a demo is shown instead, and problems stay hidden.\n3. **Wave readiness, week 8:** is wave two ready? *What goes wrong:* training is cut to save time.\n4. **Decision, week 12:** results, seats and what comes next. *What goes wrong:* nobody collected the baselines."
+    },
+    {
+      "h2": "If you would rather not run it alone",
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA package fits one team, and many companies use it for the pilot phase before running the waves themselves. For help across all twelve weeks, see [Claude for Teams rollout](/solutions/claude-for-teams-rollout/) or book a call. That work is scoped and quoted. We lead with Claude. Where part of the company already depends on another assistant, the plan works for it too. More guides are in the [guides index](/guides/). Above 500 people, read the [enterprise page](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Sponsor, owner and champions named",
+      "before": "The rollout is 'an IT project', announced by email.",
+      "after": "Four roles with names beside them and time set aside.",
+      "how": "Agreed at kickoff and published with the policy."
+    },
+    {
+      "name": "Guardrails and acceptable use written",
+      "before": "Staff guess what they may paste in, or use personal accounts.",
+      "after": "Two pages everyone has read, and one approved way to use the tool.",
+      "how": "Adapted from a template in a single leadership meeting."
+    },
+    {
+      "name": "Two pilot teams, then waves by department",
+      "before": "200 seats on day one, with usage thin and uneven.",
+      "after": "Each group starts with working examples made by the group before it.",
+      "how": "Pilot Projects become the starting material for wave training."
+    },
+    {
+      "name": "Training and weekly reviews",
+      "before": "One all-hands demo, then silence.",
+      "after": "A session per department on its own tasks, with short weekly reviews for three weeks.",
+      "how": "Run by the owner and a champion, using the team's real documents."
+    }
+  ],
+  "worked_example": {
+    "title": "Twelve weeks at a 200-person professional services company",
+    "body": "Here is how the plan would look, for example, at a 200-person consultancy with six departments.\n\n**Weeks 1 to 2.** The COO sponsors and the head of operations owns. The policy is adapted in one meeting. Eight seats.\n\n**Weeks 3 to 6.** Client delivery (14 people) and finance (9) pilot. Delivery picks status reports, meeting summaries and proposal sections. Finance picks collections emails, expense queries and month-end commentary. At the week 6 review, one workflow is dropped because nobody trusted it.\n\n**Weeks 7 to 10.** Sales, HR and marketing join in week 7. Operations and the remaining delivery teams follow in week 9. Each has a 90-minute session.\n\n**Weeks 11 to 12.** For example, 118 of 150 seat holders used it in the last fortnight. Thirty-two idle seats are reassigned. The company settles at 170 seats and a monthly review.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "At 50 people or fewer, compress this to six weeks: one pilot team, one wave, the same roles. Foundations at $9,000 covers a first team.",
+    "mid": "At 200 it applies as written. Between 300 and 500, add a third wave and a second owner.",
+    "large": "At 2,000, this is the plan for one business unit, wrapped in a formal security, legal and procurement process. It is scoped with a pilot, never priced as a package."
+  },
+  "steps": [
+    {
+      "name": "Before week 1",
+      "detail": "Secure the sponsor and the owner's time. Without both, wait."
+    },
+    {
+      "name": "Weeks 1 to 2",
+      "detail": "Roles, policy, plan choice, first seats."
+    },
+    {
+      "name": "Weeks 3 to 6",
+      "detail": "Two pilots, six workflows, weekly reviews, baselines."
+    },
+    {
+      "name": "Weeks 7 to 10",
+      "detail": "Two waves, department training, champions."
+    },
+    {
+      "name": "Weeks 11 to 12",
+      "detail": "Measure, reassign seats, decide the next quarter."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should all 200 people get access on day one?",
+      "a": "We would not. People given a tool with no examples from their own work try it once and form an opinion. Phasing means each group starts with workflows already built by colleagues, and lets you buy seats as demand appears. If leadership wants everyone included early, give everyone the policy and a date."
+    },
+    {
+      "q": "Who should lead the rollout?",
+      "a": "Someone in operations or a similar role who knows how work gets done across departments and has standing with their heads. IT is essential for accounts and security but is rarely best placed to decide which finance workflow to build. The owner needs protected time, about a day a week at first."
+    },
+    {
+      "q": "How much does it cost in licences and time?",
+      "a": "Licences are charged per seat. Check Anthropic's current pricing, since we do not quote it here. The larger cost is time: the owner's day a week, a 90-minute session per department, and half an hour a week per team for reviews in the first weeks. Budget both, or the licences are wasted."
+    },
+    {
+      "q": "What goes wrong most often?",
+      "a": "Nobody owns it after launch. Next come training that is generic instead of built on each team's tasks, and a policy so vague that cautious people do nothing while confident people do anything. All three are cheap to prevent in the first two weeks and expensive to repair in month four."
+    },
+    {
+      "q": "When should we bring in outside help?",
+      "a": "When the owner cannot get a day a week, when the pilot teams stall on building their first workflows, or when leadership wants a result by a date. Outside help is least useful for choosing the plan and most useful for building the first shared Projects and running reviews until the habit holds."
+    }
+  ],
+  "cta": {
+    "heading": "Start with one team, or talk through all twelve weeks",
+    "body": "The free Time-Back Plan arrives within 2 business days with 10 ideas, the top 3 doable next week. Planning several teams? Say so in the form and we will set up a call."
+  }
+}

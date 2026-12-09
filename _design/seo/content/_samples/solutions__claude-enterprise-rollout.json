@@ -1,0 +1,79 @@
+{
+  "slug": "/solutions/claude-enterprise-rollout/",
+  "title": "Claude Enterprise Rollout Plan: Pilot to Department",
+  "meta_description": "Sample scoped page for template testing: a Claude Enterprise rollout that starts with one pilot team. No prices are shown on this page.",
+  "h1": "A Claude Enterprise rollout plan that starts with one team",
+  "eyebrow": "Enterprise · Sample scoped page",
+  "lede": "This sample tests a scoped page: the pilot call to action, no package prices anywhere, and no worked example panel when a file leaves it out.",
+  "sections": [
+    {
+      "h2": "Start with one team, not the whole company",
+      "body": "A rollout that starts everywhere finishes nowhere. Pick one team with a patient manager, a clear set of repeated tasks and data that is allowed to leave a spreadsheet.\n\nThe pilot answers three questions: which tasks return hours, what the policy must say, and who owns it after we leave. For smaller teams, the [Claude consultant](/solutions/claude-consultant/) page is the better start."
+    },
+    {
+      "h2": "What the pilot produces",
+      "body": "- A one-page policy written from real use, not from a template.\n- Three to five workflows the pilot team runs every week.\n- A seat plan for the next two departments.\n- A short report for whoever signs off the next phase."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Policy from practice",
+      "before": "A draft policy nobody has tested against real work.",
+      "after": "A one-page policy shaped by eight weeks of use.",
+      "how": "We log every question the pilot team asks and turn the answers into the policy."
+    },
+    {
+      "name": "Admin setup",
+      "before": "Seats handed out by request, with no shared Projects.",
+      "after": "Groups, Projects and permissions that mirror how the department works.",
+      "how": "Set up with your IT lead on Claude Enterprise."
+    },
+    {
+      "name": "Review cadence",
+      "before": "Usage is measured in logins.",
+      "after": "Usage is measured in tasks handed over and hours returned.",
+      "how": "A fortnightly review with the team's manager."
+    }
+  ],
+  "fit": {
+    "smb": "Probably not. A package is faster and cheaper for a small team.",
+    "mid": "Sometimes. If three or more departments are waiting, a pilot keeps the order sensible.",
+    "large": "Yes. A scoped engagement with one pilot team, a named owner and a review date."
+  },
+  "steps": [
+    {
+      "name": "Scope",
+      "detail": "One team, one owner, one review date."
+    },
+    {
+      "name": "Pilot",
+      "detail": "Eight weeks of real work with weekly reviews."
+    },
+    {
+      "name": "Report",
+      "detail": "What returned hours, what the policy says, what comes next."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long is a pilot?",
+      "a": "Usually eight weeks. Long enough to see habits form and short enough to keep attention."
+    },
+    {
+      "q": "Who needs to be involved?",
+      "a": "The team's manager, one person from IT and whoever owns the policy."
+    },
+    {
+      "q": "Do you publish a price for this?",
+      "a": "No. Pilots are scoped to the team and agreed up front."
+    },
+    {
+      "q": "Can this start during a busy season?",
+      "a": "It can, but the audit week is more honest in an ordinary week."
+    }
+  ],
+  "cta": {
+    "heading": "Talk to us about a pilot team",
+    "body": "Tell us which team you have in mind and what a good first quarter would look like."
+  }
+}

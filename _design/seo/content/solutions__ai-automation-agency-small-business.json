@@ -1,0 +1,114 @@
+{
+  "slug": "/solutions/ai-automation-agency-small-business/",
+  "title": "AI Automation Agency for Small Business | Relative",
+  "meta_description": "An AI automation agency for small business: audit, Claude setup, three workflows, training and 30 days of support for $9,000. Start with a free plan.",
+  "h1": "An AI automation agency sized for a small business",
+  "eyebrow": "AI automation · Small business",
+  "lede": "An AI automation agency for small business should do three things: find the hours in your week worth handing over, set the tools up around your own documents, and stay until your team uses them without thinking. We do that in six weeks for a published price. This page compares it with the alternatives you are probably weighing, and shows what your own week looks like during it.",
+  "sections": [
+    {
+      "h2": "What working with an AI automation agency does, and what it does not",
+      "body": "It takes repeatable written work off desks: replies, quotes, letters, reminders, the same question answered for the fortieth time. It does not run your business on autopilot. Nothing we build sends anything without a person reading it first.\n\nWe are Claude-first: Claude is the assistant we set up for most firms. We are not Claude-only. If you already pay for Microsoft 365 with Copilot or a ChatGPT plan, or a task simply suits another model better, we choose by the job, the cost and your data rules, and tell you why.\n\nThere is a larger-company version of this service on the [AI automation agency page](/solutions/ai-automation-agency/). This one is written for owners."
+    },
+    {
+      "h2": "Four ways to get this done, compared",
+      "body": "**Do it yourself.** Costs a subscription and your evenings. Works if you enjoy this and have the time. Tends to stall at \"I use it, nobody else does\".\n\n**A freelancer.** Often good value for one defined task, such as a single automation. Check who trains the team and who you call in three months.\n\n**A software subscription with AI built in.** Sensible if it does the whole job in a tool you already use. Less so if you end up with five products that each know a fifth of your business.\n\n**A studio engagement.** A fixed fee, a fixed length, and people who audit first, build with your staff and come back weekly. Costs more than the others up front. Worth it when the bottleneck is the owner's time, not the technology.\n\nOur [guide to AI consultant costs](/guides/ai-consultant-cost/) puts rough numbers beside each."
+    },
+    {
+      "h2": "Guardrails: a person reviews before anything goes out",
+      "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training, keep sensitive records where they already live, and work within your compliance requirements. For a small business this comes down to one page: what may be pasted in, what may not, and who checks each kind of draft."
+    },
+    {
+      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nChoose Foundations if you like your website and want the busywork gone. Choose Full Studio if the site is part of the problem; the [website redesign page](/solutions/website-redesign-with-ai-workflows/) explains what that adds. Everything on this page belongs to our [small business offer](/solutions/small-business/). If you are reading on behalf of a company of several hundred, go to [Claude for enterprise teams](/solutions/enterprise/) instead."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Inbox and inquiry triage",
+      "before": "The owner opens 50 emails at 7am and answers the easy ones to feel some progress.",
+      "after": "Mail arrives sorted, with replies drafted for the routine ones. The owner starts with the three that need thought.",
+      "how": "Built from your past replies and standard answers. See [AI email triage](/solutions/email-inbox-triage/)."
+    },
+    {
+      "name": "Proposals, quotes and letters",
+      "before": "A quote takes an hour and waits until the evening.",
+      "after": "Call notes become a draft from your template and price list in minutes. You check scope and price, then send.",
+      "how": "A Project loaded with your templates, current prices and a few winning examples."
+    },
+    {
+      "name": "Scheduling and follow-ups",
+      "before": "Follow-ups happen when someone remembers. Some quotes are never chased.",
+      "after": "A short list each morning of who is due a nudge, with the message already written.",
+      "how": "A simple tracker plus drafted messages in each sender's voice."
+    },
+    {
+      "name": "A searchable playbook",
+      "before": "Staff interrupt the one person who knows. That person is usually you.",
+      "after": "People ask the playbook first and get an answer with the source document named.",
+      "how": "Your procedures and checklists gathered into one Project, tested against real staff questions."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: six weeks at an eight-person office",
+    "body": "Here is how it would run for an eight-person office, and what the owner does each week.\n\n**Week 1.** We interview everyone for half an hour. *Owner:* one hour with us, plus sending templates and a price list.\n\n**Week 2.** Accounts and Projects are set up; documents loaded. *Owner:* 30 minutes to decide who reviews what and what must never be pasted in.\n\n**Week 3.** The inbox workflow is built with the office manager. *Owner:* reads ten drafted replies and marks what sounds wrong.\n\n**Week 4.** Quotes and follow-ups are built. *Owner:* 45 minutes checking that draft quotes price correctly from the list.\n\n**Week 5.** Two training sessions. *Owner:* attends one, and says out loud that this is how the office now works.\n\n**Week 6.** First review session. One workflow is adjusted; the playbook gets four missing procedures. *Owner:* 45 minutes.\n\nThat is roughly an hour a week from the owner and two from the office manager. Then 30 days of support.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "Written for you, if you have roughly 5 to 49 people and at least one person besides the owner doing office work. Not for you if you are a sole operator with a light inbox: the fee will not earn itself back.",
+    "mid": "The same package suits one team of a larger company as a first step, but you will also need seat planning and a policy. Not for you if you expect one six-week engagement to cover every department.",
+    "large": "This is the wrong door. Large organisations get a scoped engagement that starts with a pilot team, with no published price. Not for you if you need procurement-ready paperwork from a fixed-price package."
+  },
+  "steps": [
+    {
+      "name": "Before: the free plan",
+      "detail": "A short form. Within 2 business days you receive a homepage concept and 10 ideas, the top 3 doable next week."
+    },
+    {
+      "name": "Week 1: audit",
+      "detail": "Interviews and a ranked list. You choose the three workflows."
+    },
+    {
+      "name": "Week 2: setup",
+      "detail": "Accounts, Projects, your documents, the one-page rules."
+    },
+    {
+      "name": "Weeks 3 and 4: build",
+      "detail": "Three workflows, each built with the person who will run it."
+    },
+    {
+      "name": "Weeks 5 and 6: train and review",
+      "detail": "Training by role, then the first of 4 review sessions."
+    },
+    {
+      "name": "After: support",
+      "detail": "30 days of follow-up support, then the optional Care Plan."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does an AI automation agency do for a business with under 20 people?",
+      "a": "At that size, mostly four things: gets the inbox drafted, turns quotes and letters into a ten-minute job, makes sure follow-ups go out, and writes down what only one person knows. The technology is the smaller half. Deciding what to hand over and getting the team comfortable is the rest."
+    },
+    {
+      "q": "How much of my own time does the six weeks take?",
+      "a": "About an hour a week for the owner, a little more in week 1. Your office manager or lead coordinator gives around two hours a week because they are building the workflows with us. If you cannot find that hour, wait for a quieter season. It will not work without you."
+    },
+    {
+      "q": "Do we need new software, or does this work with what we have?",
+      "a": "You will need AI assistant seats for the people using it, billed by the provider. Beyond that we work with what you have: your email, documents and spreadsheets, connected where your systems allow it. We do not ask you to change your accounting, booking or practice software."
+    },
+    {
+      "q": "What does it cost and what is included?",
+      "a": "Foundations is $9,000 for 6 weeks: audit, setup, 3 workflows, training, 4 review sessions and 30 days of support. Full Studio is $12,000 for 10 weeks and adds a website redesign and two more workflows. Both are one-time fees. Seats are extra and billed by the provider."
+    },
+    {
+      "q": "What if my team does not use it after you leave?",
+      "a": "That is the risk the review sessions exist to catch. Each week we look at what was used and fix or drop what was not. By the end, each workflow has an owner and a written guide. If habits still slip, the support window and the Care Plan are there."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "A homepage concept and 10 ideas for your business, within 2 business days. No call needed."
+  }
+}

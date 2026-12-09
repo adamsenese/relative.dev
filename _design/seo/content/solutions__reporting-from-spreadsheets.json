@@ -1,0 +1,110 @@
+{
+  "slug": "/solutions/reporting-from-spreadsheets/",
+  "title": "AI Reporting From Spreadsheets You Already Keep",
+  "meta_description": "AI reporting from spreadsheets: Claude turns the exports you already keep into a weekly report with plain-language notes, checked against the numbers.",
+  "h1": "AI reporting from the spreadsheets you already keep",
+  "eyebrow": "Reporting · Mid-sized teams",
+  "lede": "AI reporting from spreadsheets suits the weekly or monthly report someone rebuilds by hand from the same exports: copy, paste, pivot, write three sentences, send. Claude can turn those exports into the standard report with plain-language notes on what changed. A person reconciles the totals to the source before it goes anywhere. Here is how, and what should stay with an analyst.",
+  "sections": [
+    {
+      "h2": "What reporting from spreadsheets looks like in most teams today",
+      "body": "Every Friday an operations analyst downloads two CSV files, pastes them into last week's workbook, fixes the formulas that broke, updates four charts and writes a paragraph beginning \"Overall, performance was broadly in line\". It takes two hours. The paragraph is the part readers want and the part she has least time for.\n\nNobody decided this should be manual. It grew. In companies of 50 to 500 there are usually a dozen reports like it, and no BI team to absorb them. This workflow is one of those listed on our [solutions page](/solutions/)."
+    },
+    {
+      "h2": "How the workflow runs with Claude",
+      "body": "1. **Exports in.** The same files as now, from the same systems, in the same layout each time.\n2. **Standard report out.** Claude fills your existing report format: the figures you always show, with this period, last period and the difference.\n3. **Notes.** Three to five plain sentences on what moved most, with the rows that explain it.\n4. **Reconciliation.** Control totals are checked against the source, by a person, every time.\n5. **Review and send.** The report owner reads it, edits the notes and sends it under their own name.\n\n**The reconciliation checks to copy:**\n\n- Row count in the export equals row count used.\n- The grand total in the report equals the total in the source system's own summary screen.\n- Each subtotal sums to the grand total.\n- Period dates in the file match the period on the report.\n- Any figure that moved by more than an agreed threshold has been looked at in the source.\n\nIf a check fails, the report does not go out. That rule matters more than anything else here."
+    },
+    {
+      "h2": "What Claude drafts and what your people decide",
+      "body": "Claude assembles, compares and describes. It can also answer follow-up questions from the same files, such as \"which three customers account for most of the drop?\".\n\nIt should not be asked for conclusions it cannot support. Stay with an analyst for: forecasts, cause-and-effect claims, statistical tests, anything feeding statutory accounts or regulatory returns, and decisions about what the business should do. The notes say what changed and where to look. People say why and what next.\n\nLimits. Language models can make arithmetic slips, especially on large files, so calculations are either done in the spreadsheet and described by Claude, or verified by the checks above. Messy exports with merged cells and shifting columns cause errors. And financial data rules come first: agree with your finance lead what may be loaded.\n\nClaude is the default for this work. If your reporting lives in a suite with its own assistant built in, we will say when that is the simpler route.\n\nSector versions: [owner reports for property managers](/industries/property-management/owner-reports/) and [client reporting for agencies](/industries/marketing-agencies/client-reporting/)."
+    },
+    {
+      "h2": "What it costs: packages for one team, a scoped quote for several",
+      "body": "One team's recurring reports fit inside a package as one or two workflows. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nReporting across several departments, each with its own sources and definitions, is quoted after a call; the [mid-sized companies page](/solutions/mid-sized-companies/) sets out how. For a small firm with one monthly report, the [small business page](/solutions/small-business/) is the place to start."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Weekly exports to a standard report",
+      "before": "Two hours of copying and pasting into last week's file. Formulas break silently.",
+      "after": "Exports are dropped in and the report comes back in the usual layout in minutes, ready to check.",
+      "how": "A Reporting Project holding the report template, a definition for every figure and one past report as a model."
+    },
+    {
+      "name": "Plain-language notes on what changed",
+      "before": "A sentence of commentary written last, in a hurry.",
+      "after": "A short draft naming the largest movements and the rows behind them. The owner edits it into their own view.",
+      "how": "Instructions set a threshold for what counts as a change worth mentioning and forbid guessing at causes."
+    },
+    {
+      "name": "Ad hoc questions from the same data",
+      "before": "A manager's question on Monday means reopening the workbook and building a new pivot.",
+      "after": "The question is asked against the same files and answered with the figures shown, so they can be checked.",
+      "how": "The same Project. Answers must cite the rows or totals they rely on."
+    },
+    {
+      "name": "Reconciling to source",
+      "before": "Totals are assumed right because the spreadsheet produced them.",
+      "after": "Five control checks are run and initialled before sending.",
+      "how": "A checklist at the foot of every report. See also [accounts payable workflows](/teams/finance/accounts-payable/) for a finance example."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: the Friday report",
+    "body": "Take a 120-person distribution company. The operations analyst produces a weekly service report for the leadership team.\n\n**Two exports in.** Orders shipped, from the warehouse system: 2,140 rows. Support tickets, from the helpdesk: 312 rows.\n\n**The draft.** One page in the usual layout: orders shipped, on-time rate, tickets opened, tickets per hundred orders, average first-response time, each beside last week's figure.\n\n**Three flagged changes.**\n1. On-time rate fell from 96% to 91%. Most late orders shipped from one of the three warehouses on Tuesday and Wednesday.\n2. Tickets about damaged goods roughly doubled, from 14 to 29, concentrated in one product line.\n3. First-response time improved from 5.2 hours to 3.8.\n\n**The check.** The analyst confirms 2,140 rows were used, and that total orders match the warehouse system's own weekly summary. She opens the late orders in the source and sees the Tuesday dip coincided with a carrier collection that was missed. Claude did not know that. She adds it.\n\n**Sent** at 11am under her name, with the cause stated as hers. Preparation took about half an hour.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "Suitable if you have one or two reports rebuilt by hand each week or month. Not for you if the report is a five-minute job already; the setup would cost more than it returns.",
+    "mid": "The intended reader. It fits where exports are consistent and one person owns each report. Not for you if definitions of key figures are still disputed between departments; settle those first.",
+    "large": "Fits as a pilot workflow for one team's recurring reports, scoped and quoted, with data classification agreed by your finance and IT functions. Not for you as a replacement for a governed BI platform."
+  },
+  "steps": [
+    {
+      "name": "Week 1: pick the report",
+      "detail": "Choose one recurring report. You supply three past editions, the exports behind them and the definitions."
+    },
+    {
+      "name": "Week 2: build",
+      "detail": "Template, definitions and instructions loaded. Thresholds for flagged changes agreed."
+    },
+    {
+      "name": "Week 3: backtest",
+      "detail": "We regenerate the last three editions and compare every figure with what was sent."
+    },
+    {
+      "name": "Week 4: run in parallel",
+      "detail": "The old method and the new one both run. The owner compares."
+    },
+    {
+      "name": "Week 5 onward: live",
+      "detail": "The new method only, with the reconciliation checklist every time."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do we know the numbers in the report are right?",
+      "a": "Because a person reconciles them to the source every time, using fixed control checks: row counts, grand total, subtotals, dates. We also backtest against three past reports before going live. If you would not send a colleague's spreadsheet unchecked, do not send this one unchecked either."
+    },
+    {
+      "q": "Does our data need to be cleaned up first?",
+      "a": "It needs to be consistent more than clean. The same columns, in the same order, with the same names each period. Exports straight from a system are usually fine. Hand-maintained sheets with merged cells, notes in data columns and colours carrying meaning need tidying first, and we will tell you where."
+    },
+    {
+      "q": "Can this replace our dashboard or BI tool?",
+      "a": "No, and it should not try. A dashboard is the right tool for live figures many people look at. This workflow is for the written report and the commentary around the numbers, and for teams that have exports but no dashboard. The two sit together comfortably."
+    },
+    {
+      "q": "What spreadsheet formats work?",
+      "a": "Standard exports such as CSV and Excel files work well, as do tables copied from Google Sheets. Size matters more than format: very large files are better summarised in the spreadsheet first. Check Anthropic's current documentation for file types and limits, since those change."
+    },
+    {
+      "q": "Is it safe to use financial data this way?",
+      "a": "That is a decision for your finance lead and, where relevant, your auditors. We use business-grade plans where your data is not used for model training, and we keep account numbers, payroll detail and similar records out unless you have explicitly approved them. Many teams start with operational data and add financial reports later."
+    }
+  ],
+  "cta": {
+    "heading": "Get a free Time-Back Plan, or talk to us about a rollout",
+    "body": "Use the same short form. Several teams with recurring reports? Say so and we will set up a call."
+  }
+}

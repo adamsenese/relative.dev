@@ -1,0 +1,114 @@
+{
+  "slug": "/solutions/claude-implementation-partner/",
+  "title": "Claude Implementation Partner for Mid-Sized Teams",
+  "meta_description": "A Claude implementation partner for 50 to 500 person teams: audit, setup, workflows by department, training and weekly reviews.",
+  "h1": "A Claude implementation partner for mid-sized teams",
+  "eyebrow": "Claude implementation · 50 to 500 people",
+  "lede": "You have approval to bring Claude into the company and no spare headcount to do it. A Claude implementation partner supplies the missing hands for ten weeks or so: the audit, the setup, the workflows for each department, the training and the reviews. This page sets out who does what on each side, and the decisions you need to make before kickoff.",
+  "sections": [
+    {
+      "h2": "What a Claude implementation partner does, and what it does not",
+      "body": "At 80 or 200 people, the problem is rarely the licence. It is that operations, finance and client service each need different documents loaded, different review rules and different training, and nobody's job description includes working that out.\n\nAn implementation partner does that work alongside your leads. It does not take over identity management, device policy or procurement. Those stay with IT or your managed service provider. It also does not decide your risk appetite. You do, and we build to it.\n\nClaude is our default, not a rule. If part of the company is already committed to another assistant, through Microsoft 365 or ChatGPT Enterprise for example, we plan around that and recommend it where it is the better fit for the task."
+    },
+    {
+      "h2": "Who does what",
+      "body": "A split that works for most mid-sized teams:\n\n- **Your sponsor** (often the COO or head of operations): picks the first departments, settles disputes, attends a 30-minute check-in each week.\n- **Your IT lead or MSP**: sign-in, user provisioning, the security questionnaire, the list of systems Claude may and may not touch.\n- **Each department lead**: names two or three people to build with us, supplies templates and examples, approves the review rule.\n- **Relative**: interviews, the workflow shortlist, Project structure and instructions, workflow builds, training, weekly reviews, written documentation.\n\nIf you want the sequencing in more depth, our guide to [rolling out Claude to a 200-person team](/guides/roll-out-claude-200-person-team/) walks through it phase by phase."
+    },
+    {
+      "h2": "Five decisions to make before kickoff",
+      "body": "Projects stall when these are left open. Settle them in the first fortnight:\n\n1. Which plan. Team or Enterprise depends on your sign-in and admin needs; our [comparison of the two](/guides/claude-team-vs-enterprise/) lists what to confirm with Anthropic.\n2. Which department goes first, and which waits.\n3. What must never be pasted into Claude.\n4. Who reviews output in each workflow, by name.\n5. Where finished drafts are saved, so they do not live only in a chat history."
+    },
+    {
+      "h2": "Guardrails: a person reviews before anything goes out",
+      "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training, keep sensitive records where they already live, and work within your compliance requirements. For a mid-sized team we write this down as a one-page acceptable-use guide per department, agreed with whoever holds the compliance or finance voice in your company."
+    },
+    {
+      "h2": "What it costs: packages for one team, a scoped quote for several",
+      "body": "One team can start on a published package. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nA rollout across several departments is scoped and quoted after a call, because the number of teams, workflows and training sessions varies too much for one price. Many companies do both: a package for the first team, then a quote for the rest once they have seen it work. Other routes for companies your size are on the [mid-sized companies page](/solutions/mid-sized-companies/). Smaller than 50 people? The [small business page](/solutions/small-business/) is the better starting point."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Department audit and shortlist",
+      "before": "Each department lead has a wish list. Nobody has compared them or estimated the hours involved.",
+      "after": "Each department has a ranked shortlist of three to five workflows, with the time they take now and the risk of each.",
+      "how": "Role interviews plus a sample of real work from each team. Claude helps cluster the notes; the ranking is agreed in a session with the lead."
+    },
+    {
+      "name": "Shared Projects per team",
+      "before": "The finance analyst and the client service coordinator use the same blank chat window and get generic answers.",
+      "after": "Finance opens a Project that already knows the chart of accounts and report format. Client service opens one with the service catalogue and tone guide.",
+      "how": "We design the Project structure, load each team's documents and write the instructions with a named owner for upkeep."
+    },
+    {
+      "name": "Guardrails",
+      "before": "Rules exist as a line in an all-staff email that nobody can find.",
+      "after": "Each department has one page: what may go in, who reviews, where output is saved, who to ask when unsure.",
+      "how": "Drafted with your IT and compliance leads, then tested against real cases from the audit."
+    },
+    {
+      "name": "Training and reviews by department",
+      "before": "A single company-wide webinar. Attendance is good; use the following week is not.",
+      "after": "Short sessions by role on that team's own tasks, followed by a weekly review per department.",
+      "how": "See how we structure [Claude training for teams](/solutions/claude-training-for-teams/)."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: an 80-person firm, three departments, ten weeks",
+    "body": "Suppose an 80-person services firm wants operations, finance and client service using Claude by the end of the quarter.\n\n**Weeks 1 and 2.** We interview 18 people across the three departments. The IT lead sends the security questionnaire and confirms single sign-on requirements. The sponsor picks operations to go first.\n\n**Weeks 3 to 5.** Operations gets four Projects and three workflows: shared inbox replies, vendor onboarding letters and the weekly ops summary. Eleven people are trained in two sessions.\n\n**Weeks 6 to 8.** Finance follows with two workflows, month-end commentary and collections emails, under a stricter review rule: the controller signs off anything containing a figure. Client service starts its audit in parallel.\n\n**Weeks 9 and 10.** Client service goes live with reply drafting. Each department now has a weekly review on the calendar, a one-page guide and a named Project owner. The sponsor receives a short memo listing what is in use, what was dropped and why.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "Probably more structure than you need. Under 50 people, one package covers the whole company and the department-by-department sequencing here is overkill. Not for you if you have no IT function at all; start simpler.",
+    "mid": "This page is written for you. It fits best when one person has the authority to pick the first department and IT is willing to join in week 1. Not for you if leadership has not yet agreed that staff may use AI on client work.",
+    "large": "The same division of labour applies, but the engagement is scoped and begins with a single pilot team and a formal approvals pack. Not for you if you need a partner to run a company-wide programme office."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 and 2: audit and decisions",
+      "detail": "Interviews by role, the security questionnaire, and the five kickoff decisions. You supply an org chart, templates and a named lead per department."
+    },
+    {
+      "name": "Weeks 3 to 5: first department",
+      "detail": "Projects, guardrails, three workflows and training for the team that goes first."
+    },
+    {
+      "name": "Weeks 6 to 8: second department",
+      "detail": "The same sequence, faster, using what the first team taught us. Weekly reviews begin for department one."
+    },
+    {
+      "name": "Weeks 9 and 10: third department and handover",
+      "detail": "Final builds, documentation, and a named internal owner for each Project and each review session."
+    },
+    {
+      "name": "After: support window",
+      "detail": "Follow-up support for questions, then the optional Care Plan or a further scoped phase."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does an implementation partner do that our IT team cannot?",
+      "a": "Your IT team can provision seats in an afternoon. What they rarely have time for is sitting with the finance analyst to learn how month-end commentary is written, then building and testing a workflow for it. Implementation is mostly operational work inside each department. IT stays essential for access and security; we cover the rest."
+    },
+    {
+      "q": "How many of our people need to be involved, and for how many hours a week?",
+      "a": "Plan for a sponsor at 30 minutes a week, an IT contact at about an hour a week in the first fortnight, and two or three people per department at roughly two hours a week while their team is being built. Everyone else attends training only, usually two sessions of an hour."
+    },
+    {
+      "q": "Can you start with one department and expand?",
+      "a": "Yes, and we recommend it. One department on a published package is the lowest-risk way to begin. The second department is quicker because the plan, sign-in and core guardrails already exist. We quote the expansion once the first team has been running for a few weeks."
+    },
+    {
+      "q": "How do you handle our security questionnaire?",
+      "a": "We answer the parts about our own practices plainly, and we do not claim certifications we do not hold. Questions about Claude itself are answered from Anthropic's published documentation, and where a point matters to you we ask you to confirm it with Anthropic directly. Send the questionnaire in week 1."
+    },
+    {
+      "q": "What happens after the engagement ends?",
+      "a": "Everything built is yours and documented: Project instructions, workflow guides, the acceptable-use pages. Each department has a named owner and a recurring review. The support window covers questions. After that, some teams take the Care Plan and others commission a further phase for new departments."
+    }
+  ],
+  "cta": {
+    "heading": "Get a free Time-Back Plan, or talk to us about a rollout",
+    "body": "Use the same short form. If several teams are involved, say so and we will set up a call."
+  }
+}

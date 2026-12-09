@@ -1,0 +1,110 @@
+{
+  "slug": "/teams/finance/accounts-receivable-collections/",
+  "title": "AR Collections Email Automation With Claude",
+  "meta_description": "AR collections email automation: reminders drafted from the aged receivables report, tone matched to the customer and history, approved by your AR lead.",
+  "h1": "Collections emails that are firm, polite and on time",
+  "eyebrow": "Finance teams · Mid-sized",
+  "lede": "AR collections email automation means the weekly reminder run is drafted for you from the aged receivables report, with the tone set by how late the invoice is and who the customer is. Your AR lead approves every message. The accounts that need a phone call come out as a separate, short list.",
+  "sections": [
+    {
+      "h2": "Where finance teams lose hours to collections",
+      "body": "In a finance team of four, collections is nobody's only task. Reminders go out in bursts: a push when cash is tight, silence during the close.\n\nWriting is the slow part. A good reminder lists the right invoices, acknowledges last week's partial payment, and sounds different to a ten-year customer than to a new account 60 days late. Doing that 80 times is a day's work, so most teams send one template to everyone. More finance work is mapped on [Claude for finance teams](/teams/finance/)."
+    },
+    {
+      "h2": "The reminder ladder",
+      "body": "Adapt the days to your terms.\n\n1. **3 days before due:** a courtesy note with the invoice attached. *\"A quick reminder that invoice 2207 falls due on Friday.\"*\n2. **7 days overdue:** assume an oversight. *\"This one may have slipped through. Could you confirm the payment date?\"*\n3. **21 days overdue:** specific and direct. State the total, list the invoices, ask for a date.\n4. **45 days overdue:** firm, copied to the account manager, naming the next step in your credit policy.\n\nTwo modifiers: key accounts move one rung gentler and always include a named contact. Repeat late payers start at rung 2. Anything past rung 4, or above a value you set, leaves email and goes on the call list."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "Nothing sends itself. The AR lead reviews the batch, edits where they know something the report does not, and sends from the usual address.\n\nThe draft is only as fresh as the export. The rule we set: pull the aged receivables report and the latest bank receipts on the morning of the run, never the night before. Customer contact details and balances stay in your accounting system. Claude is where we start. If your company has standardised on another AI system, the ladder and the review step carry over unchanged. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "Disputes, payment plans, credit holds, write-offs and anything heading towards a collections agency or legal action are decisions for your finance lead and, where relevant, your own counsel. Rules on pursuing debt differ by place and customer type. Confirm yours before changing the firmer wording."
+    },
+    {
+      "h2": "What it costs: packages for one team, a scoped quote for several",
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nCollections sits well beside [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/) and the payables work in [AI for accounts payable](/teams/finance/accounts-payable/). Multi-entity credit control is quoted after a call. An owner chasing their own invoices should use [the small-business page](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Reminder drafts from the aged receivables export",
+      "before": "One template goes to everyone over 30 days, when someone finds the time.",
+      "after": "Every overdue account has a draft that lists its own invoices and amounts, ready on the morning of the run.",
+      "how": "Claude reads the export line by line and drafts against the ladder. It skips any account marked as disputed or on a payment plan."
+    },
+    {
+      "name": "Tone by customer tier and payment history",
+      "before": "A long-standing customer who is late once gets the same wording as a serial late payer.",
+      "after": "The rung, the tier and the last three months of history set the tone. Key accounts get a named contact and a softer opening.",
+      "how": "Tiers are a column you maintain in the export. Sample wording for each rung lives in the shared Project."
+    },
+    {
+      "name": "A weekly call list",
+      "before": "Large or old balances get more emails, because calling takes planning.",
+      "after": "A list of accounts for a person to ring, each with the balance, the history and a suggested opening line.",
+      "how": "Selected by your thresholds: age, value, broken promises to pay."
+    },
+    {
+      "name": "Dispute summaries for the account manager",
+      "before": "The account manager hears about a dispute from the customer, mid-meeting.",
+      "after": "A half-page summary: what is disputed, what the customer said, which documents exist, what AR needs.",
+      "how": "Claude condenses the email thread and invoice details. The AR lead checks it before it is shared."
+    }
+  ],
+  "worked_example": {
+    "title": "A Tuesday collections run",
+    "body": "Here is how this would run, for example, at a 150-person wholesaler with three people in finance.\n\n**The input, 8:30.** The AR lead exports aged receivables and yesterday's bank receipts. 85 accounts are overdue.\n\n**The draft.** Claude removes six accounts whose payments arrived yesterday from the reminder set and notes them. It drafts 70 reminders: 31 at rung 2, 24 at rung 3, 15 at rung 4. Eight key accounts get the gentler variant.\n\n**The call list.** 15 accounts are flagged for a call instead: nine past rung 4, four above the value threshold, and two that promised a date and missed it.\n\n**The check, 9:15.** The AR lead reads the batch. She holds two reminders because she knows a credit note is pending, and softens one. 68 go out by 10:00.\n\n**The result.** The afternoon goes on calls to the 15, each with its history on one page.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "A fit if you invoice on terms and have more than about 30 open accounts. Foundations covers it. Not for you if customers pay at the point of sale.",
+    "mid": "The strongest case: a small finance team, hundreds of open invoices and no dedicated credit controller. Start with one package for the team.",
+    "large": "Works for one business unit's credit control as a scoped pilot. Not for you if your ERP's dunning module already does tiered reminders well, in which case only the call list and dispute summaries add much."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Agree the ladder",
+      "detail": "You bring your credit terms and current templates. We agree rungs, tiers and the thresholds for a call."
+    },
+    {
+      "name": "Week 2: Prepare the export",
+      "detail": "We settle the columns needed, including a tier and a 'do not chase' marker. You decide who maintains them."
+    },
+    {
+      "name": "Week 3: First run, side by side",
+      "detail": "A drafted batch is compared with what the team would have sent. Wording is corrected."
+    },
+    {
+      "name": "Week 4: Weekly rhythm",
+      "detail": "The run moves to a fixed morning. Call list and dispute summaries are added."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will reminders damage customer relationships?",
+      "a": "Badly timed, generic ones do. A reminder that names the right invoices, acknowledges what has been paid and arrives on a predictable day reads as professional. Tiers keep your most valued customers on gentler wording, and the account manager is copied before anything firm goes out."
+    },
+    {
+      "q": "Does it send automatically?",
+      "a": "No. The batch is drafted and a person sends it. That review is where your AR lead applies what the ledger cannot show: a pending credit note, a conversation on Friday, a customer in the middle of a system change."
+    },
+    {
+      "q": "How does it know an invoice was paid yesterday?",
+      "a": "Only if you tell it. That is why the run starts with a same-morning export and the latest bank receipts. Claude compares the two and removes accounts where a matching payment has arrived. Anything paid after the export is the reason a person scans the batch before sending."
+    },
+    {
+      "q": "Can it handle disputes?",
+      "a": "It can recognise a reply that raises one, stop further reminders on that account, and summarise the thread for the account manager. Resolving it is a person's job: whether the customer is right about a short delivery is not for a draft to decide."
+    },
+    {
+      "q": "Does it work with our accounting system?",
+      "a": "If the system can export aged receivables to a spreadsheet, yes, and nearly all can. That export is the starting point. A closer connection depends on what your system and IT policy allow, and is worth considering only once the weekly run has proved itself."
+    }
+  ],
+  "cta": {
+    "heading": "Put next Tuesday's run on a ladder",
+    "body": "The free Time-Back Plan arrives within 2 business days: 10 ideas for your finance team, the top 3 doable next week. If several teams or entities are involved, say so in the form and we will set up a call."
+  }
+}

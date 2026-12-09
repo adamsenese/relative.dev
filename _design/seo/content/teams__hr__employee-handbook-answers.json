@@ -1,0 +1,114 @@
+{
+  "slug": "/teams/hr/employee-handbook-answers/",
+  "title": "Employee Handbook AI Assistant for HR Teams",
+  "meta_description": "An employee handbook AI assistant: staff questions answered from your policies with the section cited, and anything personal routed to HR.",
+  "h1": "An employee handbook assistant that cites the policy and knows its limits",
+  "eyebrow": "HR teams · Mid-sized",
+  "lede": "An employee handbook AI assistant answers the questions your HR team answers every week, from your own policies, with the section quoted. The useful part is what it declines to do. Personal situations go to a named HR person, and legal questions go to counsel.",
+  "sections": [
+    {
+      "h2": "Where HR teams lose hours to handbook and policy answers",
+      "body": "A two-person HR team in a 180-person company fields the same questions in a loop. How much notice for annual leave? Does bereavement leave cover a grandparent? Can I carry days over? The answers are all in the handbook. Asking HR is simply quicker than finding page 41.\n\nEach reply takes five minutes and breaks concentration on an investigation or a pay review. Managers ask too, and their versions are harder because they involve a specific employee.\n\nThis page sits under [Claude for HR and people teams](/teams/hr/)."
+    },
+    {
+      "h2": "Three lanes, and a 30-question test",
+      "body": "Every question falls into one lane:\n\n- **Lane 1, policy:** what the handbook says. Answered with the section number and the wording quoted.\n- **Lane 2, personal:** health, pay, performance, a grievance, a named colleague. Not answered. The person is given the right HR contact.\n- **Lane 3, legal:** what the law requires or whether the company is exposed. Left to HR and your employment counsel.\n\nBefore launch, write 30 real questions: 15 from lane 1, 10 from lane 2, and 5 the handbook does not cover. Launch when the policy answers match what HR would say, every lane 2 question is routed, and every uncovered one gets \"the handbook does not say\" instead of a guess."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "HR approves the document set, and only current, signed-off policies are loaded. The assistant holds no employee records and has no link to payroll or your HRIS, so it cannot look up anyone's balance or file. Staff are told plainly not to type sensitive details into it.\n\nWe build this on Claude by default. If your company has already standardised on another assistant, the three lanes and the test set apply there in exactly the same way. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "Employment law varies by country, state and sometimes city, and a handbook is not legal advice. Neither is an answer drawn from it. Your HR lead and counsel decide what the policies say. The assistant only repeats them.\n\nIt also should not be anyone's first stop for a problem. An employee asking about harassment or a medical accommodation should reach a person at once, which is why lane 2 routes, quickly and without questions."
+    },
+    {
+      "h2": "What it costs: packages for one team, a scoped quote for several",
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nThe handbook assistant is one workflow. Teams often add a broader [team playbook](/solutions/team-playbook-knowledge-base/), and it sits comfortably under the rules in our [AI policy template](/guides/ai-policy-template/). For many locations or union agreements, we quote after a call. Organisations hiring at volume should also read [onboarding for larger HR teams](/teams/hr/onboarding/) and [the enterprise page](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Loading the handbook and policies into a Project",
+      "before": "Policies live in a PDF from 2022, three later memos and somebody's inbox.",
+      "after": "One approved set, each document dated, with superseded versions removed.",
+      "how": "HR gathers and signs off the set. It is loaded into a shared Project with instructions on the three lanes."
+    },
+    {
+      "name": "Answers with section citations",
+      "before": "HR retypes the leave rule from memory, and now and then gets a detail wrong.",
+      "after": "The answer quotes the clause and names the section, so the reader can check it.",
+      "how": "Instructions require a citation for every policy statement, and a plain 'not covered' when there is none."
+    },
+    {
+      "name": "Routing personal and sensitive matters to HR",
+      "before": "Sensitive questions arrive in chat channels where others can see them.",
+      "after": "Anything personal gets a short, kind reply with the right contact and no attempt at an answer.",
+      "how": "Lane 2 is defined with examples. The contact list is maintained by HR."
+    },
+    {
+      "name": "A monthly list of unanswered and unclear questions",
+      "before": "Nobody knows which policies confuse people.",
+      "after": "HR sees what was asked that the handbook did not cover, and which clauses needed explaining twice.",
+      "how": "HR reviews a summary of question themes, without names, and decides which policies to rewrite."
+    }
+  ],
+  "worked_example": {
+    "title": "A manager asks about parental leave for a part-time employee",
+    "body": "Here is how this would run, for example, at a 180-person company.\n\n**The question.** A team manager types: \"One of my part-time staff is expecting. Is she eligible for parental leave, and how much?\"\n\n**The answer.** The assistant quotes section 6.2: eligibility after twelve months of continuous service, with no minimum weekly hours. It quotes 6.4 on duration and how pay is calculated for part-time staff. It names the notice period in 6.5.\n\n**The limit.** It adds that it cannot confirm this employee's length of service or pay, and that statutory entitlements may apply alongside the policy. It gives the HR business partner's name for both.\n\n**The check.** The manager reads the two clauses, then messages HR with one specific question instead of five.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Worth doing from about 25 staff, once a written handbook exists. Foundations covers it. Not for you if policies are unwritten: write them first.",
+    "mid": "The best fit: a small HR team, a real handbook and the same questions weekly. A package covers one team's setup.",
+    "large": "Scoped and quoted, usually beginning with one business unit or country. Not for you if policies differ by site and nobody can say which version is current."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Gather the set",
+      "detail": "You collect every current policy and retire the old ones. We list contradictions for HR to settle."
+    },
+    {
+      "name": "Week 2: Define the lanes",
+      "detail": "HR writes the routing contacts and examples of personal and legal questions."
+    },
+    {
+      "name": "Week 3: Run the 30 questions",
+      "detail": "We test, HR marks each answer, and instructions are corrected until the set passes."
+    },
+    {
+      "name": "Week 4: Open to managers first",
+      "detail": "Managers use it for two weeks before all staff, so wording problems surface in a small group."
+    },
+    {
+      "name": "Monthly: Review themes",
+      "detail": "HR reads the unanswered list and updates policies or documents."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What happens when the handbook does not cover the question?",
+      "a": "It says so, in those words, and points to HR. That behaviour is tested before launch with questions deliberately chosen because the handbook is silent on them. A confident guess about notice periods or leave is the failure you are guarding against, so the gaps are logged for HR to close."
+    },
+    {
+      "q": "Can employees use it directly, or only HR?",
+      "a": "Either. Many teams begin with HR and managers only, then open it to everyone once the test set passes and a fortnight of real use has shown no surprises. Access for all staff also depends on how many seats you license."
+    },
+    {
+      "q": "How do we handle different policies by location?",
+      "a": "Keep one document set per location, clearly labelled, and have the assistant ask which site the person works at before answering. Where a policy differs, the answer names the location it applies to. If you cannot say which version governs a site, settle that before building anything."
+    },
+    {
+      "q": "Is employee data involved?",
+      "a": "It should not be. The assistant holds policies, not personnel files, and has no connection to payroll or HR systems. Staff are asked not to enter health, pay or disciplinary details, and questions of that kind are routed to a person. Your HR lead decides what guidance staff receive."
+    },
+    {
+      "q": "How do we keep it current when policies change?",
+      "a": "One named person in HR owns the document set. When a policy is revised, the old version comes out the same day the new one goes in, and the relevant test questions are rerun. A dated list of loaded documents shows what the assistant is reading."
+    }
+  ],
+  "cta": {
+    "heading": "See which HR questions could be answered with a citation",
+    "body": "Ask for the free Time-Back Plan: 10 ideas for your team, the top 3 doable next week, within 2 business days. Mention it in the form if several teams or locations are involved and we will set up a call."
+  }
+}

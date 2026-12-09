@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/professional-services/proposals-and-rfps/",
+  "title": "Consulting Proposal Automation With Claude",
+  "meta_description": "Consulting proposal automation: discovery notes become a proposal and statement of work from your past wins and rate card, reviewed by the partner.",
+  "h1": "Consulting proposals built from your past wins, not from scratch",
+  "eyebrow": "Professional services · Proposals",
+  "lede": "Consulting proposal automation starts from an asset most firms already own and rarely organise: years of winning proposals, bios and case descriptions. With that library in order, Claude can turn discovery notes into a first draft with scope, team and fees laid out, so the partner spends the evening editing instead of starting from a blank page.",
+  "sections": [
+    {
+      "h2": "Where the hours go on proposals",
+      "body": "In a firm of 50 to 300, proposals are written by the most expensive people at the worst time of day. A partner finishes client work, opens the last proposal that looks similar, and starts replacing names. Bios are pasted from a document that was current two years ago. The fee table is rebuilt in a spreadsheet. Somebody junior formats it at midnight.\n\nThe result is slow and inconsistent, and occasionally it carries a previous client's name in a footer. The thinking in a proposal, what the client really needs and how the firm would approach it, takes perhaps a fifth of the time. The rest is assembly. Our [professional services overview](/industries/professional-services/) sets this alongside the firm's other admin load."
+    },
+    {
+      "h2": "The library: what goes in, and who owns it",
+      "body": "- **Past proposals that won**, with client names and identifying details removed or tagged.\n- **Case descriptions** in a standard shape: situation, what the firm did, outcome as the client allowed it to be described.\n- **Bios** in short and long forms, with sector and method tags.\n- **Methodology and approach text** by service line.\n- **The rate card** and standard assumptions, exclusions and terms.\n\nOne person owns it. In most firms that is a marketing or operations lead, not a partner. Their job is to add each new win within a week and retire anything out of date. A library without an owner decays within a quarter."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "The diagnosis of the client's problem, the shape of the engagement, the fee and every discount. Partners decide who is proposed on the team and whether those people are available. The draft is a starting structure; the argument and the relationship are the partner's. Nothing goes to a client without a partner having read every page."
+    },
+    {
+      "h2": "Client confidentiality and engagement terms",
+      "body": "Engagement letters and NDAs often restrict how client names, data and deliverables may be reused. Before building the library, have your general counsel or risk partner confirm which past materials may be included and in what form. We set the library up with anonymised case descriptions by default, and with a clear tag on any named reference that has client permission.\n\nThe firm works on a business-grade plan where content is not used to train models. Claude is our default; firms standardised on another approved assistant can have the same workflow built there."
+    },
+    {
+      "h2": "What it costs, and whether this fits your firm",
+      "body": "One practice or the central proposals team begins with a package: Foundations, $9,000 over 6 weeks, covers 3 workflows, training, 4 review sessions and 30 days of support. Full Studio, $12,000 over 10 weeks, adds a website redesign and two more workflows. The Care Plan is $99 a month, billed annually. A firm-wide rollout is planned on a call.\n\nRelated reading: [proposals and RFPs for sales teams](/teams/sales/proposals-and-rfps/), and the equivalent for [architecture and engineering pursuits](/industries/architecture-engineering/rfp-responses/). To begin, [request your free Time-Back Plan](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "A proposal library from past wins",
+      "before": "Past proposals sit in partners' own folders under names like \"Final v7 USE THIS\".",
+      "after": "One organised library: anonymised cases, tagged bios, approach text by service, current terms.",
+      "how": "Claude helps strip identifying details and sort material into the standard shapes. The library owner approves each entry."
+    },
+    {
+      "name": "First drafts from discovery notes",
+      "before": "A partner rebuilds a proposal from the nearest old one, late, from memory of the call.",
+      "after": "A structured draft by the next morning: the client's situation, objectives, approach, phases, team and fee table.",
+      "how": "Drafted from the partner's notes and the library, following your house outline. Gaps are marked as questions, not filled with guesses."
+    },
+    {
+      "name": "Team bios and credentials tailored to the bid",
+      "before": "The same long bios go into every proposal regardless of sector.",
+      "after": "Bios trimmed to the experience relevant to this client, with matching case descriptions selected.",
+      "how": "Selected and shortened from the tagged library. Each consultant's facts are not altered."
+    },
+    {
+      "name": "Statements of work from the agreed proposal",
+      "before": "After the win, someone retypes scope, deliverables and fees into the SOW template.",
+      "after": "A draft SOW carrying the agreed scope, assumptions and fees into your contract template.",
+      "how": "Drafted from the final proposal and your template. Legal or the engagement partner reviews it."
+    }
+  ],
+  "worked_example": {
+    "title": "Discovery call Monday, proposal in review by Tuesday noon",
+    "body": "Here is how this would run at, for example, a 120-person operations consultancy. Treat the details as a scenario.\n\n**Monday, 15:00.** A partner finishes a discovery call with a regional distributor about warehouse productivity. She dictates ten minutes of notes: the client's situation, three objectives, a rough shape of two phases over twelve weeks, and the names of two colleagues she wants on the team.\n\n**Monday, 16:00.** A proposals coordinator runs the notes through the drafting workflow. The draft follows the firm's outline. It selects three anonymised cases tagged distribution or warehousing, shortens the two named bios to relevant experience, and builds a fee table from the rate card: roles, days per phase, totals. Two items are flagged as questions: whether travel is billed separately, and who the third team member should be.\n\n**Tuesday, 09:00.** The partner reads it. She rewrites the opening section in her own words, swaps one case for a closer one she remembers, adjusts days in phase two and answers the two questions.\n\n**Tuesday, 11:30.** A second partner reviews fees, as firm policy requires above a certain value.\n\n**Tuesday, 12:00.** The proposal is ready to send. After the win, the SOW draft is generated from the final version.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "A fit for a boutique where two or three founders write everything. Foundations builds the library and the drafting workflow. Not for you if you send only a few proposals a year.",
+    "mid": "The intended reader: a firm of 50 to 300 with regular proposals and partners writing at night. Start with one practice or the proposals team. Not for you if no one will own the library.",
+    "large": "A fit as a pilot in one practice or region, scoped with risk, legal and knowledge management and quoted. Not for you if past proposals cannot be reused under your engagement terms."
+  },
+  "steps": [
+    {
+      "name": "Week 1: audit",
+      "detail": "We read ten recent proposals and interview two partners. You name the library owner."
+    },
+    {
+      "name": "Weeks 2 to 3: library",
+      "detail": "Material collected, anonymised and tagged. Counsel confirms the reuse rules."
+    },
+    {
+      "name": "Weeks 4 to 5: drafting, bios and SOW",
+      "detail": "Tested on live opportunities with partner review."
+    },
+    {
+      "name": "Week 6: training",
+      "detail": "Sessions for partners and coordinators, and a library upkeep routine."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do we keep confidential client details out of reused text?",
+      "a": "By cleaning material on the way into the library, not on the way out. Case descriptions are rewritten in anonymised form and reviewed by the library owner, and any named reference carries a tag showing the client's permission. Drafting draws only from the library, never from raw past proposals, and a partner reads everything before it leaves."
+    },
+    {
+      "q": "Can it price from our rate card?",
+      "a": "It can build the fee table: roles, rates, days and totals from the rate card and the phases in the partner's notes. It does not decide the price. Discounts, fixed-fee conversions and value-based adjustments are the partner's, and firms that require a second approval on fees keep that step unchanged."
+    },
+    {
+      "q": "Will proposals lose their partner's voice?",
+      "a": "Not if the partner edits the parts that carry it. The draft handles structure, credentials and tables. The opening, the reading of the client's problem and the reasoning behind the approach should be rewritten or written fresh by the partner. Most find they now have the energy to do that well."
+    },
+    {
+      "q": "Who should own the proposal library?",
+      "a": "A named person in marketing, operations or knowledge management, with a partner sponsor. They add new wins promptly, keep bios current and retire stale material. Without that role the library goes out of date and partners quietly return to their own folders, which is the usual way these projects fail."
+    },
+    {
+      "q": "How does a firm-wide rollout work?",
+      "a": "One practice first, using a package. Once its partners trust the drafts, other practices are added in turn, each contributing its own cases and approach text to the shared library. The pace, training and governance for that wider rollout are agreed on a call and quoted separately."
+    }
+  ],
+  "cta": {
+    "heading": "Get a free Time-Back Plan",
+    "body": "Tell us how many proposals your firm sends in a month. Planning to involve several practices? Say so in the form and we will arrange a call."
+  }
+}

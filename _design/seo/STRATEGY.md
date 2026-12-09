@@ -460,3 +460,25 @@ How to write it:
 - **General pages are model-agnostic:** "AI automation", "AI workflow audit", "AI agency" and industry pages. Recommending the right model for each job is a selling point: you choose models by task, cost, data policy and the client's existing tools (e.g. a company already on Microsoft 365 / Copilot or ChatGPT Enterprise). Don't make it a vendor comparison.
 - **Accuracy:** never invent features, benchmarks, pricing or certifications for any provider (Anthropic, OpenAI, xAI or others). Keep descriptions general and true.
 - **No disparaging** other providers.
+
+## Naming other companies' AI products (verified against their guidelines, Dec 2026)
+Sources: Anthropic Trademark Guidelines (anthropic.com/legal/trademark-guidelines) and OpenAI Brand Guidelines (openai.com/brand). xAI's guidelines couldn't be retrieved, so the most conservative usage applies.
+
+**No AI-company logos** anywhere on the site. Anthropic requires prior approval for any use of its marks, and both companies forbid altered logos. Name products in plain text only.
+
+How to refer to them:
+- **Claude, by Anthropic.** Use "Claude"; on first mention per page, "Claude (Anthropic's AI assistant)" or "Anthropic's Claude". Plans as Anthropic names them: Claude Team, Claude Enterprise; also Claude Code and the Claude API. No ™ or ® symbols with Anthropic marks.
+- **OpenAI.** Use "OpenAI" for the company and "ChatGPT" for the assistant: ChatGPT Enterprise, the OpenAI API. Name a specific model only if precise and current; otherwise "OpenAI's models". Never use "GPT" in the name of anything of ours (no "GPT audit", no "Relative GPT"). Never write "GPTs" loosely to mean models: GPTs are custom versions of ChatGPT.
+- **Grok, by xAI.** Use "Grok (from xAI)" on first mention. No product tiers or features unless verified.
+- **Others,** where relevant: Google's Gemini (including Gemini for Google Workspace), Microsoft 365 Copilot, Meta's Llama, and Mistral AI's models. "Open-weight models" is the accurate generic term for models like Llama and Mistral's.
+
+Never use any of these:
+- "partner", "certified", "official", "authorized", "approved by" or "in partnership with", for any AI company. Relative has no such status.
+- anything implying sponsorship, endorsement or affiliation
+- a provider's name more prominent than Relative's own
+- invented features, benchmarks, prices, context lengths, model versions, compliance attestations, or comparisons stated as fact
+
+Allowed and encouraged: describing what Relative does with these tools, accurately, as an independent studio ("we set up and roll out Claude", "we implement ChatGPT Enterprise for teams", "we build on the OpenAI API, Anthropic's API, or open-weight models, depending on the job").
+
+## Voice: flexible but opinionated
+The founders use many models and pick by purpose. They are **Claude-first and opinionated about it**, but flexible. Pages should state a clear point of view: what we'd use by default, when we'd choose differently, and why (task, data policy, existing stack such as Microsoft 365 or Google Workspace, cost, latency, on-premise needs). Give real reasoning, not vendor hype and not a neutral comparison table.

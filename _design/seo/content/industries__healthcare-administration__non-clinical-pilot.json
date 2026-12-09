@@ -1,0 +1,114 @@
+{
+  "slug": "/industries/healthcare-administration/non-clinical-pilot/",
+  "title": "AI for Healthcare Administration: A Non-Clinical Pilot",
+  "meta_description": "AI for healthcare administration, started safely: a pilot in one non-clinical team such as HR or supply chain, with compliance involved.",
+  "h1": "A first AI pilot for healthcare administration, kept away from patient data",
+  "eyebrow": "Health systems · First pilot",
+  "lede": "AI for healthcare administration is easiest to approve, and to prove, in a team that never touches a patient record. This page is for the administrative or operations leader who wants to move before a system-wide programme exists. It ranks ten teams by suitability for a first pilot and sets out the approvals a health system typically needs.",
+  "sections": [
+    {
+      "h2": "Where the hours go in the back office",
+      "body": "Health systems run on correspondence and committees. Supply chain writes to hundreds of vendors. HR answers the same benefits and leave questions every open enrolment. Facilities documents projects for capital committees. Every department produces minutes, action logs, briefing papers and status reports.\n\nA central AI programme, where one exists, is usually and rightly focused on clinical risk. That leaves administrative teams waiting. A bounded pilot in one of them needs less approval, shows results sooner and gives the central programme evidence it can use."
+    },
+    {
+      "h2": "Ten teams, ranked for a first pilot",
+      "body": "Ranked on three tests: low data sensitivity, high volume of writing, and capacity to review drafts.\n\n1. Supply chain and procurement\n2. Facilities and capital projects\n3. Communications and internal newsletters\n4. Learning and development\n5. HR policy and general employee queries\n6. Finance and accounts payable correspondence\n7. IT service desk knowledge\n8. Volunteer services and the foundation\n9. Medical staff office administration\n10. Revenue cycle correspondence\n\nThe top of the list sees no patient information in daily work. The bottom two sit close to it, so they come later, with tighter rules. Your ranking may differ. Keep the three tests."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Every draft is read by the person who would have written it. Contract terms are decided by procurement and legal, not by a summary. The pilot lead owns the data rule day to day, and the sponsor owns the decision to continue or stop."
+    },
+    {
+      "h2": "Protected health information stays out: scoping non-clinical work",
+      "body": "Keeping patient data out is done three ways at once. The team is chosen because its work does not contain it. A written rule lists what may and may not be entered, with examples from that team's real documents. Training covers the rule before anyone gets access, and the pilot lead spot-checks use.\n\nYour compliance and privacy functions approve that design. We hold no healthcare compliance certification and work within your requirements. We build on Claude by default, and on another approved platform where your organisation has already made that choice."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "There is no published price for this work. A quote is built from four things: the size of the pilot team, the number of documents or workflows in scope, the approvals your organisation requires, and the length of the pilot. You get a fixed figure for the pilot after a scoping call, with a written stop rule: what result ends it, and what result justifies a second team.\n\nWhy two people? Because the pair who scope the pilot do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nIf search is the bigger need, read [policy and procedure search](/industries/healthcare-administration/policy-and-procedure-search/). See also the [AI pilot programme](/solutions/ai-pilot-program/), the [enterprise rollout checklist](/guides/enterprise-ai-rollout-checklist/), the [health systems overview](/industries/healthcare-administration/) and, for independent practices, the [small business route](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Choosing the first non-clinical team",
+      "before": "The team that volunteers loudest goes first, whatever its data looks like.",
+      "after": "A team is chosen on sensitivity, writing volume and review capacity, with the reasoning written down.",
+      "how": "We score candidate teams with the sponsor and document the choice for the approvals pack."
+    },
+    {
+      "name": "Vendor and internal correspondence drafts",
+      "before": "Buyers and coordinators write similar emails all day: backorders, renewals, quote requests, reminders.",
+      "after": "A draft in the team's tone is ready from a line of instruction and the thread. The sender edits and sends.",
+      "how": "A shared Project holds the team's templates, vendor communication standards and examples."
+    },
+    {
+      "name": "Meeting, committee and project documentation",
+      "before": "Minutes arrive a week late and action items are rediscovered at the next meeting.",
+      "after": "Minutes, action logs and briefing notes are drafted the same day from the note-taker's notes.",
+      "how": "Notes go in, the committee's standard format comes out, and the chair approves before circulation."
+    },
+    {
+      "name": "An approvals pack for compliance, privacy and IT",
+      "before": "Each reviewer asks different questions at different times, and the pilot waits months.",
+      "after": "One document answers them together: scope, data rule, access, training, review, stop rule.",
+      "how": "We draft it with the sponsor from your organisation's own review templates where they exist."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: a supply chain team pilots for eight weeks",
+    "body": "Here is how this could run, for example, in the supply chain department of a regional health system.\n\n**The charter.** The sponsor writes one question: can routine vendor correspondence and contract summary preparation be drafted to our standard, with review, and does the team want to keep it?\n\n**The data rule.** Vendor names, products, prices and contract text are in scope. Anything about a patient, and anything about an individual employee, is out. The approvals pack states this with examples.\n\n**The workflows.** A buyer pastes a backorder notice and asks for a reply requesting a delivery date and a substitute. Claude drafts it in the team's tone, and she edits one line and sends it. A coordinator supplies a renewal contract. Claude prepares a summary for the contract manager: term, renewal mechanism, notice period, price change clause, each with a section reference. The manager checks each point against the contract before using it.\n\n**The review.** Each week the team brings three drafts that worked and three that did not.\n\n**The decision.** At week eight the sponsor receives a two-page report against the charter and decides whether facilities goes next.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "An independent practice does not need this structure. Start with front office administration and a published package.",
+    "mid": "A single hospital or clinic group can run the same pilot with a lighter approvals pack. Not for you if nobody senior will sponsor it: pilots without a sponsor do not survive their first objection.",
+    "large": "This is written for you: one administrative team, eight to twelve weeks, the approvals your organisation requires, and an explicit stop rule. Scoped and quoted."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 2: Choose and charter",
+      "detail": "Rank the teams, name the sponsor and pilot lead, write the question the pilot must answer."
+    },
+    {
+      "name": "Weeks 2 to 5: Approvals",
+      "detail": "The pack goes to compliance, privacy, IT and security. Timing here is set by your review calendar, not ours."
+    },
+    {
+      "name": "Week 6: Set up and train",
+      "detail": "Accounts, a shared Project, the data rule and a training session using the team's own documents."
+    },
+    {
+      "name": "Weeks 7 to 14: Run",
+      "detail": "Two or three workflows in daily use, with a weekly review of real drafts."
+    },
+    {
+      "name": "Week 15: Report and decide",
+      "detail": "A short report against the charter, and a recommendation: stop, extend or add a second team."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which healthcare teams can pilot AI with the least risk?",
+      "a": "Teams whose daily work contains no patient information and plenty of routine writing: supply chain, facilities, internal communications, learning and development. They also tend to have clear managers who can review drafts. Teams close to patient accounts or clinical records are better as a second or third step."
+    },
+    {
+      "q": "How do you keep patient data out of the pilot?",
+      "a": "By design first and rules second. The pilot team is one that does not handle patient data in its normal work. A written rule with concrete examples says what must never be entered. Everyone is trained before access, and the pilot lead reviews use during the pilot."
+    },
+    {
+      "q": "Does Relative hold healthcare compliance certifications?",
+      "a": "No, and we do not claim any. We are a two-person studio that designs and runs bounded pilots in non-clinical teams, inside the requirements your compliance, privacy and security functions set. Platform-level assurances are the vendor's to give, and you should confirm them in the vendor's current documentation."
+    },
+    {
+      "q": "What approvals do we need internally?",
+      "a": "It varies, but commonly: a sponsor's sign-off, compliance and privacy review of the data rule, IT and security review of the platform and access, and procurement for the engagement itself. Some systems add a governance committee. We build one pack to serve all of them."
+    },
+    {
+      "q": "How do we move from pilot to a second team?",
+      "a": "Use the pilot report. It records what worked, what the reviewers asked and how the data rule held. The second team reuses the approvals pack with changes, picks its own workflows and starts faster, because the reviewers have already seen the design once."
+    }
+  ],
+  "cta": {
+    "heading": "Name the team and the question",
+    "body": "Use the short form to tell us which administrative team you have in mind and what the pilot should prove. We will reply with questions, then a scoped proposal."
+  }
+}

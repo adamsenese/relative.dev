@@ -1,0 +1,114 @@
+{
+  "slug": "/solutions/claude-projects-setup/",
+  "title": "Claude Projects Setup for Your Business | Relative",
+  "meta_description": "Claude Projects setup done properly: which Projects to create, what documents to load, how to write instructions, and who keeps them current.",
+  "h1": "Claude Projects, set up around how your business works",
+  "eyebrow": "Claude Projects · Small firms",
+  "lede": "Claude Projects setup is the difference between a team that gets generic answers and one that gets drafts in its own voice with its own prices. A Project holds your documents and standing instructions so nobody starts from a blank chat. For a firm of about ten, five Projects are enough. Here is which five, what goes in each, and how to keep them accurate.",
+  "sections": [
+    {
+      "h2": "What Claude Projects setup looks like in most teams today",
+      "body": "One Project called \"Work\" with forty files in it: three versions of the price list, a brochure from two years ago and somebody's holiday rota. Or no Projects at all, and a long prompt pasted from a notes app at the start of every chat.\n\nEither way, the drafts come out inconsistent and people blame the tool. The cause is nearly always what was loaded and what was left unsaid. Setup is one of the core services on our [solutions page](/solutions/)."
+    },
+    {
+      "h2": "A Project architecture for a small firm",
+      "body": "Create one Project per task, not per person or per client:\n\n1. **Inbox.** Past good replies, service descriptions, opening hours, standard answers.\n2. **Proposals.** Proposal template, current price list, two or three proposals that won.\n3. **Client Letters.** Letter templates, letterhead wording, a tone note.\n4. **Playbook.** Procedures, checklists, the staff handbook.\n5. **Reporting.** Report template, definitions of each figure, last month's report.\n\nA sample instruction block, to adapt:\n\n- *Role:* \"You draft replies for a ten-person bookkeeping firm. Plain, warm, brief.\"\n- *Always:* \"Use prices only from the file named Price List. Sign off with the sender's first name.\"\n- *Never:* \"Never promise a date. Never quote a price that is not in the list. If unsure, say what is missing.\"\n- *Format:* \"Under 150 words unless asked.\"\n- *Owner:* \"Maintained by Priya. Last updated 3 March.\"\n\nShort, specific and dated. Longer is rarely better."
+    },
+    {
+      "h2": "What Claude drafts and what your people decide",
+      "body": "With a Project in place, Claude drafts from your documents and follows your standing rules. People still decide what is sent, what is priced and what is promised.\n\nLimits to plan around. A Project only knows what is in it: an old price list produces old prices, confidently. Very large or badly scanned files work less well than clean text. And how Projects are shared, how much they hold and who can edit are product details set by Anthropic; confirm with Anthropic before designing around a specific limit.\n\nIf you are weighing Projects against another vendor's equivalent, our [comparison written for law firms](/industries/law-firms/claude-projects-vs-custom-gpts/) covers the practical differences. We set up Claude by default and will recommend another tool if it fits your firm better."
+    },
+    {
+      "h2": "Monthly upkeep checklist",
+      "body": "Fifteen minutes on the first working day of the month, by each Project's owner:\n\n- Has any price, fee or policy changed? Replace the file; do not add a second one.\n- Remove anything superseded.\n- Read three recent drafts. Is the tone still right?\n- Update the \"last updated\" line.\n- Ask the team: what did it get wrong this month?\n\nIf nobody wants this job, the [Care Plan](/solutions/claude-care-plan/) exists for exactly that reason."
+    },
+    {
+      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
+      "body": "Projects setup is part of week 2 in both packages. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nRunning a larger company? Projects are organised by team as well as task; see the [mid-sized companies page](/solutions/mid-sized-companies/) and our [Claude for Teams rollout](/solutions/claude-for-teams-rollout/) sequence."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Choosing and naming Projects",
+      "before": "One catch-all Project, or one per staff member that nobody else can use.",
+      "after": "Five Projects named for tasks. Anyone can tell from the name which to open.",
+      "how": "We map Projects to the workflows chosen in the audit. No workflow, no Project."
+    },
+    {
+      "name": "Loading documents",
+      "before": "Everything from the shared drive is uploaded in case it helps.",
+      "after": "A short, current set per Project: the template, the price list, the policy, and a few examples of work done well.",
+      "how": "We sort your files with you, convert awkward formats to clean text and remove duplicates and old versions."
+    },
+    {
+      "name": "Writing instructions",
+      "before": "Each person types their own preamble. Tone varies by who is at the desk.",
+      "after": "A standing instruction block covers role, rules, format and limits, so every draft starts from the same footing.",
+      "how": "Written from your best past examples, then tested on twenty real inputs and tightened."
+    },
+    {
+      "name": "Monthly upkeep",
+      "before": "Prices change in April. The Project still quotes March.",
+      "after": "Each Project has a named owner and a fifteen-minute monthly check.",
+      "how": "We write the checklist and put the first three checks on the calendar."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: five Projects for a ten-person office",
+    "body": "Imagine a ten-person bookkeeping and payroll office.\n\n**Inbox** gets 30 past replies the owner approved, the service list and the standard answer about turnaround times. First test: a new inquiry about catch-up bookkeeping. The draft names the right service and asks for the two documents the firm always asks for.\n\n**Proposals** gets the template, the current fee schedule and three winning proposals. Test: call notes for a restaurant with two locations. The draft prices from the schedule. The owner still checks the figure.\n\n**Client Letters** gets six templates. Test: a year-end reminder letter. The first draft is too formal, so the tone line is changed from \"professional\" to \"plain and friendly, as if writing to someone you have met\".\n\n**Playbook** gets 14 procedures. Test: \"How do we set up a new payroll client?\" The answer cites the procedure it came from.\n\n**Reporting** gets the monthly report format and definitions. Test: last month's export. The draft flags one figure it cannot reconcile, which is the behaviour the instructions ask for.\n\nEach Project has one owner and a line saying when it was last checked.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "The intended reader. Five Projects and one afternoon of sorting documents will change what your team gets back. Not for you if your templates and price list do not exist yet; write those first.",
+    "mid": "The principles hold, but you need a naming scheme by team, owners per department and a rule about who may edit. Start with one team. Not for you as a do-it-in-an-afternoon job.",
+    "large": "Projects are designed inside a pilot, under your data classification and retention rules, and scoped accordingly. Not for you if regulated records would need to be uploaded without compliance approval."
+  },
+  "steps": [
+    {
+      "name": "Day 1: pick the Projects",
+      "detail": "From the audit's chosen workflows. You decide the owners."
+    },
+    {
+      "name": "Days 2 and 3: gather documents",
+      "detail": "You supply templates, the price list, policies and five to ten good examples per Project. We sort and clean."
+    },
+    {
+      "name": "Day 4: write instructions",
+      "detail": "One block per Project, drafted from your examples."
+    },
+    {
+      "name": "Day 5: test",
+      "detail": "Twenty real inputs per Project. Instructions are adjusted until the owner would send the drafts with light edits."
+    },
+    {
+      "name": "Monthly: upkeep",
+      "detail": "Fifteen minutes per owner, using the checklist above."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many Projects does a small business need?",
+      "a": "Usually four to six. One per recurring task that involves writing or looking something up. If you find yourself creating a Project per client or per employee, stop: you will end up maintaining the same price list in a dozen places and one of them will be wrong."
+    },
+    {
+      "q": "What documents should we upload, and what should we leave out?",
+      "a": "Upload current templates, the price list, policies and a few examples of your best work. Leave out old versions, anything you would not want every staff member to read, and sensitive client records such as bank details or health information. If a file has not been opened in a year, it probably does not belong."
+    },
+    {
+      "q": "Can everyone on the team share the same Projects?",
+      "a": "On Claude's team plans, Projects can be shared so colleagues work from the same documents and instructions, which is the point of setting them up. Exactly how sharing and edit rights work is set by Anthropic and changes, so confirm the current behaviour with Anthropic. We recommend one person with edit rights per Project."
+    },
+    {
+      "q": "How often do Projects need updating?",
+      "a": "Whenever a price, policy or template changes, and a quick check monthly regardless. Most Projects need a real edit a few times a year. The risk is not the effort; it is forgetting, and discovering in June that proposals have been quoting last year's rate."
+    },
+    {
+      "q": "What is the difference between a Project and just saving a long prompt?",
+      "a": "A saved prompt lives with one person and carries no documents. A Project holds the reference files and the instructions together, and the whole team opens the same one. When the price list changes you replace one file, once, and every later draft uses it."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Ten ideas for your business, the top 3 doable next week, and a homepage concept. Free, within 2 business days."
+  }
+}

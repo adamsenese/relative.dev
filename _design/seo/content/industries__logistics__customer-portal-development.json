@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/logistics/customer-portal-development/",
+  "title": "Logistics Customer Portal Development | Relative",
+  "meta_description": "Logistics customer portal development: a clean web app where customers see shipments, documents and invoices without emailing your team. Scoped and quoted.",
+  "h1": "A customer portal that answers \"where is my shipment?\" before they ask",
+  "eyebrow": "Logistics · Customer portals",
+  "lede": "Logistics customer portal development should start in your inbox, not in a feature workshop. Count what customers email to ask, build a portal that answers the top three, and feed it from data you already export. This page shows how to run that count, when a vendor's portal is enough, and how a first version is scoped and quoted.",
+  "sections": [
+    {
+      "h2": "Do you need a customer portal at all? An honest test",
+      "body": "Spend one week tagging every inbound customer email by the question it asks. A shared mailbox and a tally sheet will do. At the end you will have a ranked list, typically led by shipment status, proof of delivery and invoice copies.\n\nThen check three things:\n\n- **Does your TMS or WMS vendor offer a customer portal?** If it covers your top three questions and looks acceptable, switch it on. That is the cheapest answer.\n- **Are the questions really lookups?** If most emails are exceptions, disputes or quote requests, a portal will not absorb them. [Quote email automation](/industries/logistics/quote-and-tender-emails/) may help more.\n- **Will customers use it?** Ask five of them. Some prefer a scheduled status email, which an AI workflow can draft for a coordinator to send.\n\nBuild your own when the vendor portal does not exist or does not fit, and lookups dominate the tally."
+    },
+    {
+      "h2": "What we build, and what we leave out of a first version",
+      "body": "The first version answers the top three questions and nothing else. Customers sign in, see only their own shipments and download their own documents. Data arrives from exports your systems already produce, on a schedule.\n\nLeft out at the start: online booking, rate quotes, live map tracking, claims filing, and two-way integration with your TMS. Each is a reasonable second phase once customers are signing in. Trying to launch with all of them is how portal projects run a year late."
+    },
+    {
+      "h2": "Who you work with, and what we need from you",
+      "body": "Adam and Dom design and build the portal and stay on it through rollout. From you we need the one-week tally, sample exports of shipment, document and invoice data, an introduction to whoever manages your TMS or WMS, five friendly customers for testing, and a decision on who will add and remove customer users after launch."
+    },
+    {
+      "h2": "How the project is scoped and quoted",
+      "body": "There is no fixed price list for build work. The quote follows from the number of screens, the data sources and how clean their exports are, the document types, sign-in requirements and the rollout support you want. Scope and exclusions are written down first, and the figure belongs to that document.\n\nFor the general approach to scoping, see [custom web app development](/development/custom-web-app-development/). Firms outside freight face a similar decision, described under [client portals for professional firms](/industries/professional-services/client-portal-development/). More on the sector is on our [logistics hub](/industries/logistics/). Ready with your tally? [Send it to us](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Counting what customers ask about today",
+      "before": "Everyone agrees customers email too much. Nobody knows about what.",
+      "after": "A one-week tally by question type, by customer, with the share that are simple lookups.",
+      "how": "Your team tags; an AI assistant can help classify a mailbox export; we review the result with you."
+    },
+    {
+      "name": "Scoping a first version around the top three questions",
+      "before": "A requirements document listing everything a competitor's portal has.",
+      "after": "Three screens, each answering one counted question, and a parked list.",
+      "how": "Every feature must trace to a line in the tally."
+    },
+    {
+      "name": "Design and build from existing data exports",
+      "before": "A project waits months for a full TMS integration before anything is visible.",
+      "after": "A working portal fed by scheduled files, with integration deepened later if warranted.",
+      "how": "We design on your real exports, so data gaps show up in week one."
+    },
+    {
+      "name": "Customer rollout and support",
+      "before": "Logins are emailed to every customer at once and most are never used.",
+      "after": "A staged rollout from five friendly accounts outward, with a short guide and a named contact.",
+      "how": "We watch the first customers use it and fix what confuses them."
+    }
+  ],
+  "worked_example": {
+    "title": "Three questions become three screens",
+    "body": "Here is how this would be scoped for, for example, a 3PL with 90 staff and two warehouses. The numbers are illustrative.\n\n**The tally.** In one week the customer service team logs 620 inbound emails. Status of an order or shipment: 260. Request for proof of delivery: 110. Copy of an invoice: 85. The remainder are exceptions, new requests and conversations.\n\n**Screen one: shipments.** A list of the customer's open and recent shipments with status, dates and reference numbers, searchable by their own purchase order number. Fed by an export from the warehouse system every hour.\n\n**Screen two: documents.** Proof of delivery and bills of lading attached to each shipment, downloadable as files. Fed by the folder where scanned documents are already saved, matched by reference number.\n\n**Screen three: invoices.** Open and paid invoices with a download link. Fed by a nightly export from accounting.\n\n**Sign-in.** Each customer has named users. A customer administrator can add colleagues.\n\n**Parked.** Inventory by item, online order entry and returns.\n\n**Rollout.** Five customers who send the most status emails go first. After four weeks the team reruns the tally to see what moved, before inviting anyone else.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Usually not yet. A small carrier or broker is better served by its software vendor's portal or scheduled status emails. Not for you if you have fewer than a few dozen active customers.",
+    "mid": "The reader this is for: a 3PL, carrier or broker with a customer service team answering lookups all day. A three-screen first version, scoped and quoted. Not for you if the vendor portal already fits.",
+    "large": "A fit for one division or region as a first release, with IT and security setting the sign-in and hosting rules and the work quoted after discovery. Not for you if a global customer platform is already planned."
+  },
+  "steps": [
+    {
+      "name": "Count",
+      "detail": "One week of tagged emails. You supply sample exports."
+    },
+    {
+      "name": "Scope and quote",
+      "detail": "Three screens, data sources, sign-in and exclusions in writing."
+    },
+    {
+      "name": "Design",
+      "detail": "Screens designed on your real data and shown to two customers."
+    },
+    {
+      "name": "Build",
+      "detail": "Screen by screen, with scheduled data feeds tested daily."
+    },
+    {
+      "name": "Rollout",
+      "detail": "Five customers first, then a recount before the rest."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How does a portal get data from our TMS or WMS?",
+      "a": "At first, from scheduled exports: files your system already produces or can be set to produce. That avoids waiting on a full integration and exposes data-quality problems early. If your system offers a supported way to connect directly, we assess it during discovery and may use it in a later phase."
+    },
+    {
+      "q": "How is the project quoted?",
+      "a": "On a written scope: the screens, each data source, document handling, sign-in rules and rollout support. One figure covers that scope, with exclusions stated. Messy or inconsistent exports add work, which is why we ask for samples before quoting, not after."
+    },
+    {
+      "q": "How long does a first version take?",
+      "a": "The duration appears in the quote. Three screens fed by existing exports is a project of weeks. The rollout to customers is paced separately and on purpose, because adoption comes from walking a few accounts through it properly, not from sending everybody a login on the same day."
+    },
+    {
+      "q": "Can customers log in securely?",
+      "a": "Yes. Each user has their own sign-in and sees only their company's shipments and documents, and your staff or the customer's administrator control who has access. The specific sign-in method is agreed with your IT lead during scoping. If large customers require single sign-on, tell us at the start."
+    },
+    {
+      "q": "Would our software vendor's portal do instead?",
+      "a": "Quite possibly, and you should check before talking to us. If it answers your top three questions and your customers find it usable, it will cost less and be maintained for you. A custom portal is worth it when the vendor's is missing, cannot show what your customers ask for, or spans several systems."
+    }
+  ],
+  "cta": {
+    "heading": "Send us your tally",
+    "body": "Use the short form to share your top customer questions and the systems the answers live in. We reply with questions, then a scoped quote."
+  }
+}

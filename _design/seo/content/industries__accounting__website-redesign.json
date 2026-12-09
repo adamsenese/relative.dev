@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/accounting/website-redesign/",
+  "title": "Website Redesign for Accounting Firms | Relative",
+  "meta_description": "Website redesign for accounting firms that sorts new inquiries by service and fit, then feeds a drafted reply to your inbox. Part of Full Studio.",
+  "h1": "A website redesign for accounting firms that screens inquiries",
+  "eyebrow": "Accounting firms · Website",
+  "lede": "A website redesign for accounting firms should do more than look current. It should tell the right prospects they are in the right place, tell the wrong ones kindly, and hand the partner an inquiry that already says entity type, service and deadline. That is what we build, with Claude summarising each inquiry and drafting the reply for a person to send.",
+  "sections": [
+    {
+      "h2": "Where the hours go on an accounting firm's website",
+      "body": "Most firm sites list services as nouns: Tax, Bookkeeping, Advisory. Then the contact form asks for a name and a message. So the partner gets \"Need help with taxes, please call\" and spends two emails and a call learning it is an individual, three years unfiled, who wants it done by Friday.\n\nThe site worked as a brochure and not as a screen. Good inquiries wait in the same queue as poor fits."
+    },
+    {
+      "h2": "How accounting clients choose, and what the site should say",
+      "body": "People pick an accountant on three questions: do you work with someone like me, can you take me on now, and what happens next. Build the pages around them.\n\n- **Fit pages, not service lists.** \"Bookkeeping and tax for restaurants with one to three locations\" beats \"Small business services\". Say who you do not serve.\n- **Answers from real questions.** Your inbox already holds the twenty questions prospects ask. Each gets a short, plain answer.\n- **A form that asks what you need to decide.** Use this field list: entity type (individual, sole proprietor, partnership, S-corp, C-corp, nonprofit, trust), services wanted, years or periods involved, the next deadline they know of, current software, how they found you.\n- **A capacity notice.** A dated line that changes with the season: taking new business clients, individual returns full until May.\n\nThis sits within our wider work on [websites wired into AI workflows](/solutions/website-redesign-with-ai-workflows/)."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Deciding to take a client. Quoting a fee. Anything that sounds like tax advice: the site and the drafted replies explain your process, not a prospect's position. A partner or senior reads every reply before it goes. You approve every word about credentials and services; you answer to your state board for them."
+    },
+    {
+      "h2": "Client financial data: what goes into Claude and what stays put",
+      "body": "The form asks for facts about the engagement, not documents. No tax IDs, no uploads from strangers. Documents come later, through your portal, once someone is a client. Inquiry summaries run on a business-grade plan where data is not used for model training. Claude is the default; we choose the model by the job and by what your firm already uses."
+    },
+    {
+      "h2": "What it costs",
+      "body": "The redesign is part of Full Studio: $12,000, one-time, 10 weeks, with everything in Foundations plus the site, 5 workflows, 8 review sessions and 60 days of support. Foundations alone is $9,000 over 6 weeks if you like your site and only want the workflows. The Care Plan, $99 a month billed annually, covers hosting, updates and basic support.\n\nIf intake is the real pain, read [tax season intake](/industries/accounting/tax-season-intake/) alongside this. Other [pages for accounting firms](/industries/accounting/) cover close and rollout. Firms above fifty people may prefer our [mid-sized company](/solutions/mid-sized-companies/) route."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Service pages written from real client questions",
+      "before": "Pages describe the firm in its own vocabulary, and prospects cannot tell whether they qualify.",
+      "after": "Each page names a client type, the work included, what it does not include and the usual next step.",
+      "how": "Claude drafts from your sent emails and engagement letters. A partner edits for accuracy and tone."
+    },
+    {
+      "name": "An intake form that captures entity, services and deadlines",
+      "before": "A message box. The first reply is always a list of questions.",
+      "after": "Seven structured fields arrive with every inquiry, so the first reply can be a decision.",
+      "how": "The form posts into the inbox workflow. Fields map to your screening criteria."
+    },
+    {
+      "name": "Inquiry summaries and drafted replies",
+      "before": "Inquiries are read in arrival order, between client calls.",
+      "after": "Each arrives with a three-line summary, a fit rating against your criteria and a drafted reply: welcome, decline with a referral, or ask one question.",
+      "how": "Your criteria and reply templates live in a Project. Claude drafts; the partner sends or rewrites."
+    },
+    {
+      "name": "A seasonal notice system",
+      "before": "The site says the same thing in March as in August, and the firm declines by email one at a time.",
+      "after": "A dated capacity line and a deadline banner change on a calendar you approve once a year.",
+      "how": "A simple schedule of notices, drafted in advance and published by a person."
+    }
+  ],
+  "worked_example": {
+    "title": "A late S-corp return arrives through the form",
+    "body": "Suppose, for example, a prospect finds a six-person firm in early April.\n\n1. **The input.** She completes the form. Entity type: S-corp. Services: business return, payroll questions. Periods: last year. Deadline: \"March 15, I think we missed it\". Software: a spreadsheet. Found you: a search.\n2. **The summary.** Within a minute the partner's inbox shows: \"Single-owner S-corp, return past due, no extension mentioned, books in a spreadsheet. Fit: yes on entity and size. Check: capacity before April 15, clean-up work likely.\"\n3. **The draft.** The reply thanks her, says the firm does take late S-corp returns, explains that the first step is a 20-minute call and a look at the books, and offers two times next week. It makes no comment on penalties. That sentence is left for the partner.\n4. **The check.** The partner adds a line about bringing the prior-year return, changes one time slot, and sends.\n5. **The result.** A first reply that moves the engagement forward, sent the same morning, with no back-and-forth to learn the basics.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "The natural fit: a firm of two to thirty people whose partners answer inquiries themselves. Full Studio covers it. Not for you if nearly all your work comes by referral and you are not taking clients.",
+    "mid": "Useful where several partners or offices each handle web inquiries differently. Start with the site and one intake team. Not for you if a rebrand is under way; finish that first.",
+    "large": "A large firm's site belongs to a marketing team with its own agency and approvals. We would scope the intake and routing layer as a pilot and quote it. Not a fit for a brand-led redesign."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We read fifty past inquiries with a partner and mark which you wanted. You supply those, your service list and your portal's sign-in link."
+    },
+    {
+      "name": "Weeks 2 to 4: Structure and workflows",
+      "detail": "Page plan, form fields, screening criteria and the inbox workflow. You decide who you will turn away."
+    },
+    {
+      "name": "Weeks 5 to 8: Design and build",
+      "detail": "Design, copy and build, with two rounds of partner review."
+    },
+    {
+      "name": "Weeks 9 to 10: Launch and review",
+      "detail": "Go live, train whoever handles inquiries, and tune the replies in review sessions."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What should an accounting firm website do besides look professional?",
+      "a": "Three jobs. Help a prospect work out in a minute whether you serve people like them. Collect the facts you need to decide. Tell everyone what happens next and when. Professional design is the entry fee; those three are what save partner time."
+    },
+    {
+      "q": "Can the site turn away work we do not want, politely?",
+      "a": "Yes, twice. The pages say plainly what you do not take, so some people never write. For those who do, the workflow drafts a warm decline, with a referral where you have one. A person still sends it."
+    },
+    {
+      "q": "Will it work with our client portal?",
+      "a": "The site links to your portal's sign-in and explains it to new clients. It does not replace it or hold client documents. Existing clients find the door quickly; prospects use the form."
+    },
+    {
+      "q": "How long does the redesign take, and can it avoid tax season?",
+      "a": "Ten weeks. Plan it so partner reviews fall outside February to mid-April: a May or a September start both work. If you start in January, we do the listening early and hold the review rounds until after the deadline."
+    },
+    {
+      "q": "What does Full Studio cost?",
+      "a": "$12,000, one-time, agreed up front. It covers the redesign, 5 workflows, training, 8 review sessions and 60 days of support. Your AI plan is billed separately by the provider. The optional Care Plan is $99 a month, billed annually."
+    }
+  ],
+  "cta": {
+    "heading": "See your homepage, reimagined",
+    "body": "The free Time-Back Plan includes a homepage concept for your firm and 10 ideas, the top 3 doable next week. It arrives within 2 business days."
+  }
+}

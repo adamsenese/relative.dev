@@ -1,0 +1,110 @@
+{
+  "slug": "/solutions/team-playbook-knowledge-base/",
+  "title": "AI Knowledge Base for Teams: A Searchable Playbook",
+  "meta_description": "Build an AI knowledge base for your team: a searchable playbook in Claude that answers how-do-we questions from your own documents, with sources.",
+  "h1": "An AI knowledge base built from how your team already works",
+  "eyebrow": "Team playbook · Mid-sized teams",
+  "lede": "An AI knowledge base is only as good as the documents behind it. Building one is mostly unglamorous work: finding the procedures scattered across drives and inboxes, settling where two of them disagree, giving each topic an owner, and testing the answers against questions your staff really ask. This page covers that work in order.",
+  "sections": [
+    {
+      "h2": "What a searchable team playbook looks like in most teams today",
+      "body": "The answer to \"how do we set up a new vendor?\" exists in four places: a PDF from 2021, a newer checklist in someone's personal folder, a chat thread, and Karen's head. New starters ask Karen. So does everyone else. When Karen is on holiday, people guess.\n\nCompanies of 50 to 500 feel this most. They are too big for everyone to know everything and often too small for a knowledge management team. It is one of the workflows indexed on our [solutions page](/solutions/)."
+    },
+    {
+      "h2": "How the workflow runs with Claude",
+      "body": "A staff member opens the playbook Project and asks a question in plain words. Claude answers from the loaded documents and names the document the answer came from. If the documents do not cover it, the instruction is to say so and name the topic owner, not to improvise.\n\nGetting there takes four pieces of work, described under the workflows below: gather, reconcile, test, maintain.\n\n**The 25-question launch test.** Before anyone relies on it:\n\n1. Collect 25 real questions from staff, not from managers. Recent starters are the best source.\n2. Have the topic owner write the correct answer to each, with the source.\n3. Ask the playbook all 25.\n4. Mark each: correct with the right source; correct but wrong source; incomplete; wrong; or correctly says it does not know.\n5. Fix the documents, not the question, and rerun.\n\nLaunch when wrong answers are at zero and every gap has an owner."
+    },
+    {
+      "h2": "What Claude drafts and what your people decide",
+      "body": "Claude finds and summarises what your documents say. Topic owners decide what the documents say.\n\nLimits. The playbook cannot settle a contradiction between two procedures; a person must choose. It does not know about a change agreed in a meeting last week until the document is updated. It can still misread a poorly written procedure, which is why answers name their source and staff are taught to open it for anything consequential. And it is not the place for HR casework, legal advice or anything about a named individual.\n\nHow sharing and access work in Projects is defined by Anthropic and can change; confirm with Anthropic before relying on a particular permission model. Claude is our default here, and we will recommend another tool if your documents already live in a suite with its own assistant.\n\nRelated pages: [turning tribal knowledge into SOPs](/teams/operations/sop-documentation/) if little is written down, and [internal knowledge search for IT and knowledge teams](/teams/it-knowledge/internal-knowledge-search/) for larger estates."
+    },
+    {
+      "h2": "What it costs: packages for one team, a scoped quote for several",
+      "body": "A playbook for one team is typically one of the workflows in a package. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nSeveral departments, each with its own content and owners, is a scoped quote after a call. The [mid-sized companies page](/solutions/mid-sized-companies/) explains both routes. A firm of under 50 usually needs one playbook Project and an afternoon of sorting; see [Claude Projects setup](/solutions/claude-projects-setup/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Gathering",
+      "before": "Procedures live in shared drives, personal folders, email and memory.",
+      "after": "One inventory listing every document by topic, with its date and author, and every topic that has no document.",
+      "how": "We collect from each team lead and interview the two or three people everyone asks. Claude drafts first-pass procedures from interview notes for the owner to correct."
+    },
+    {
+      "name": "Resolving contradictions and naming owners",
+      "before": "Two versions of the expense policy are both in circulation.",
+      "after": "One current version per topic. The other is archived. Each topic has a named owner.",
+      "how": "Claude compares documents on the same topic and lists where they differ. The owner decides which is right."
+    },
+    {
+      "name": "Testing with real questions",
+      "before": "The knowledge base is launched and trust is lost at the first wrong answer.",
+      "after": "Twenty-five real questions are answered correctly, or honestly declined, before launch.",
+      "how": "The launch test above, rerun after each round of fixes."
+    },
+    {
+      "name": "Monthly upkeep",
+      "before": "Content is accurate on launch day and drifts from there.",
+      "after": "Each owner spends fifteen minutes a month on their topics. Unanswered questions from the month become the to-do list.",
+      "how": "A short checklist and a shared log of questions the playbook could not answer."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: a new coordinator's first week",
+    "body": "Imagine a 70-person company where a new operations coordinator starts on Monday. The playbook holds 48 documents across onboarding, purchasing, travel, client setup and IT basics.\n\nOver five days she asks it 12 how-do-we questions. Among them: how to raise a purchase order under the approval limit, which form a new client needs, how to book travel, who signs off overtime, and what to do when a delivery arrives damaged.\n\n**Eleven get sourced answers.** Each names its document. For the purchase order, the answer gives the steps and cites \"Purchasing procedure, section 2\". She opens it once to confirm the approval limit, then stops checking routine ones.\n\n**One does not.** \"How do we handle a client who wants to pay by cheque?\" The playbook replies that the documents do not cover it and that finance owns payments. She asks the finance lead, who answers in two lines.\n\n**Friday.** That question is in the unanswered log. The finance lead adds a paragraph to the payments procedure. The next person to ask gets an answer.\n\nHer manager was interrupted once, not twelve times.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "A lighter version suits you: one Project, a dozen procedures, one owner. Not for you if nothing is written down and nobody has time to be interviewed.",
+    "mid": "The intended reader. It fits when each department can name topic owners and give them an hour a month. Not for you if procedures are changing wholesale this quarter; wait until they settle.",
+    "large": "Fits as a pilot for one department or one body of policy, scoped and quoted, alongside your records and access rules. Not for you as a replacement for an enterprise search platform."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 and 2: gather",
+      "detail": "Inventory and interviews. You supply access to existing documents and name the people everyone asks."
+    },
+    {
+      "name": "Weeks 2 and 3: reconcile",
+      "detail": "Contradictions listed and decided. Owners named per topic. Gaps drafted."
+    },
+    {
+      "name": "Week 4: build and test",
+      "detail": "Documents loaded, instructions written, the 25-question test run and rerun."
+    },
+    {
+      "name": "Week 5: launch",
+      "detail": "A short session showing staff how to ask, how to check a source and how to report a miss."
+    },
+    {
+      "name": "Monthly: upkeep",
+      "detail": "Owners review their topics and clear the unanswered log."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What documents do we need before we can build a playbook?",
+      "a": "Whatever you have: procedures, checklists, policy documents, onboarding packs, the long emails where someone once explained how a thing is done. They do not need to be tidy or complete. The inventory will show what is missing, and we draft the gaps from interviews."
+    },
+    {
+      "q": "What if our processes are not written down anywhere?",
+      "a": "Then writing them down is the first half of the project, and often the more valuable half. We interview the people who do the work, Claude drafts the procedure from the notes, and the person corrects it. A usable first version of a procedure takes about an hour of someone's time."
+    },
+    {
+      "q": "How do we know the answers are right?",
+      "a": "Three ways. The launch test checks 25 real questions against answers written by the topic owners. Every answer names its source so staff can verify it. And the instructions tell Claude to say when the documents do not cover a question. For anything with consequences, people open the source."
+    },
+    {
+      "q": "Who keeps the playbook up to date?",
+      "a": "Topic owners, not IT and not us. The person responsible for purchasing owns the purchasing documents. An operations lead usually coordinates and chases. Without named owners a playbook is out of date within a quarter, so we do not launch until each topic has one."
+    },
+    {
+      "q": "Can different teams see different content?",
+      "a": "Yes, by organising content into separate Projects per team or topic and sharing each with the people who should have it. General procedures go in one that everyone can use. The exact sharing controls depend on your plan, so confirm the current options with Anthropic before deciding what goes where."
+    }
+  ],
+  "cta": {
+    "heading": "Get a free Time-Back Plan, or talk to us about a rollout",
+    "body": "Use the same short form. Building playbooks for several teams? Say so and we will set up a call."
+  }
+}

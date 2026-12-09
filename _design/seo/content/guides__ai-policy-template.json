@@ -1,0 +1,122 @@
+{
+  "slug": "/guides/ai-policy-template/",
+  "title": "AI Policy Template for a Mid-Sized Firm",
+  "meta_description": "An AI policy template for a mid-sized firm: approved tools, data tiers, review rules and responsibilities on two pages, with notes on adapting each clause.",
+  "h1": "An AI policy template for a mid-sized firm",
+  "eyebrow": "Guide · Template",
+  "lede": "This is an AI policy template for a mid-sized firm, short enough that people will read it: two pages, seven clauses, plain language. Copy it, adapt the bracketed parts using the notes below, and have your own counsel review it before you publish. A template is a starting point and not legal advice.",
+  "sections": [
+    {
+      "h2": "What a workable AI policy does",
+      "body": "It answers three questions for someone in the middle of a task. Which tool may I use? What may I put into it? Who checks the result before it leaves the building?\n\nA policy that cannot answer those in under a minute will be ignored. Careful people then avoid AI entirely, and less careful people use whatever is on their phone. Twenty pages of principles do not fix that. Two pages of rules do."
+    },
+    {
+      "h2": "The template, clause by clause",
+      "body": "**1. Purpose.** [Firm] encourages the use of approved AI tools to draft, summarise and analyse. This policy sets out how to do so safely. It applies to all staff and contractors.\n\n**2. Approved tools.** Use only the tools listed in Appendix A, signed in with your firm account. Do not use personal AI accounts for firm work. To request a new tool, contact [owner].\n\n**3. Data tiers.**\n- *Green:* public information and your own general drafting. May be used freely.\n- *Amber:* internal and client information. May be used only in approved tools, and only as far as the task requires.\n- *Red:* [list, for example: passwords, payment card data, health records, material non-public information, anything under a client restriction]. Must never be entered.\n\n**4. Review.** AI output is a draft. A named person reviews anything sent to a client, published or relied on for a decision, and is responsible for it as if they had written it.\n\n**5. Accuracy and disclosure.** Check facts, figures, citations and quotations against the source. Follow any client or regulatory requirement to disclose AI use. [Add firm position.]\n\n**6. Responsibilities.** [Owner] maintains this policy and Appendix A. Managers make sure their teams are trained. Everyone reports mistakes and near misses to [owner] without blame.\n\n**7. Review date.** This policy is reviewed every six months, next on [date]."
+    },
+    {
+      "h2": "Clause notes: approved tools and accounts",
+      "body": "*Why it exists:* the main real-world risk is firm data in personal, consumer accounts whose terms you never agreed to. Naming the approved tools and insisting on firm accounts closes that off.\n\n*How to adapt:* list tools by name and plan in an appendix, so the list can change without reissuing the policy. Most firms name one primary assistant. We set clients up on Claude by default and add or substitute others where a firm's existing tools make that the better choice. Give a real route for requests, or people will go round you."
+    },
+    {
+      "h2": "Clause notes: the three data tiers",
+      "body": "*Why it exists:* \"do not enter confidential information\" is too vague to follow. Nearly everything at a firm is confidential in some sense, so the rule ends up either ignored or paralysing.\n\n*How to adapt:* the red list is where you earn your fee. Write it with your compliance lead and counsel, from your contracts, professional rules and regulators. Keep it to items people can recognise on sight. Amber rests on your vendor's terms. Confirm those in writing. Law firms face particular duties, covered in our [law firm AI policy](/industries/law-firms/ai-policy/) page, and advisers in [a compliance-friendly rollout](/industries/financial-advisors/compliance-friendly-rollout/)."
+    },
+    {
+      "h2": "Clause notes: review before anything goes out",
+      "body": "*Why it exists:* it puts responsibility on a person. The reviewer owns the output. This clause matters more than any other.\n\n*How to adapt:* decide whether some outputs need a second reviewer, such as advice, filings or anything with figures. Say what review means in practice: read it all, check every number and source, confirm it says what you intend."
+    },
+    {
+      "h2": "Clause notes: ownership, training and review date",
+      "body": "*Why it exists:* a policy with no owner goes stale within months, because tools and terms change.\n\n*How to adapt:* name a person, not a committee. Require a short training session before anyone gets an account, and keep a record of who attended. Six months is the right interval for now. The no-blame reporting line matters: you want to hear about the near miss."
+    },
+    {
+      "h2": "Turning the policy into daily practice",
+      "body": "A policy changes behaviour only when the approved route is also the easy one: accounts ready, shared Projects built, examples from people's real tasks. That is what a rollout does. See [how to roll out Claude to a 200-person team](/guides/roll-out-claude-200-person-team/) and [AI governance and guardrails](/solutions/ai-governance-guardrails/).\n\nIf you want help, for one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually. Guardrails are part of setup in both. Multi-team rollouts are quoted after a call. Other guides are listed in the [guides index](/guides/). Fifteen people? Start at the [small-business page](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Approved tools and accounts",
+      "before": "Staff use whichever assistant they like, on personal logins.",
+      "after": "One short list of tools, firm accounts only, and a way to ask for more.",
+      "how": "An appendix kept by the policy owner and checked against vendor terms."
+    },
+    {
+      "name": "Three data tiers",
+      "before": "'Be careful with confidential data', which means something different to everyone.",
+      "after": "Green, amber and red, with a red list people can recognise on sight.",
+      "how": "The red list is written with compliance and counsel from your real obligations."
+    },
+    {
+      "name": "Review before anything goes out",
+      "before": "Nobody is sure who is accountable for an AI-assisted document.",
+      "after": "A named reviewer owns every output that leaves the firm.",
+      "how": "Built into each workflow, so the review step is part of the task."
+    },
+    {
+      "name": "Owner, training and review date",
+      "before": "A policy written once and filed.",
+      "after": "A named owner, training before access and a six-month review.",
+      "how": "The owner keeps the training record and the near-miss log."
+    }
+  ],
+  "worked_example": {
+    "title": "Adapting it at a 90-person firm in one leadership meeting",
+    "body": "Here is how this would run, for example, at a 90-person engineering consultancy, in a 75-minute meeting.\n\n**Before.** The operations director circulates the template with three questions: which tools, what is red, who owns it.\n\n**Minutes 0 to 20, tools.** They approve one assistant on a business plan. The IT lead confirms the vendor's data terms in writing that week.\n\n**Minutes 20 to 50, the red list.** The managing partner and the quality manager go through client contracts. Red becomes: client-designated restricted project data, personal data of members of the public, tender pricing before submission, and credentials. Two government clients prohibit AI use on their projects, so those project codes are named.\n\n**Minutes 50 to 65, review.** Any deliverable needs its usual checker. Calculations are never taken from AI output.\n\n**Minutes 65 to 75, ownership.** The operations director owns it, with the review in six months.\n\n**After.** Their solicitor reviews the draft. It is published with a 30-minute training session.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "At 15 people, keep clauses 2, 3 and 4 on a single page and have the owner be the policy owner. Published packages include guardrails as part of setup.",
+    "mid": "Written for 50 to 500 people. Adapt it in one meeting, have counsel review it, and publish it before seats are assigned.",
+    "large": "At 2,000 people this is a seed, not the policy. You will need alignment with existing information security, records and procurement policies, and a formal governance group. That work is scoped."
+  },
+  "steps": [
+    {
+      "name": "Day 1: Circulate",
+      "detail": "Send the template and the three questions to leadership."
+    },
+    {
+      "name": "Week 1: Decide",
+      "detail": "One meeting: tools, red list, review rule, owner."
+    },
+    {
+      "name": "Week 2: Legal review",
+      "detail": "Your own counsel reviews. Confirm vendor terms in writing."
+    },
+    {
+      "name": "Week 3: Publish and train",
+      "detail": "A 30-minute session before accounts are issued. Record attendance."
+    },
+    {
+      "name": "Month 6: Review",
+      "detail": "The owner checks tools, terms, the red list and the near-miss log."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does a mid-sized firm really need an AI policy?",
+      "a": "Yes, because your staff are already using AI, with or without one. A short policy tells them which tool is safe and makes clear who is responsible for the output. Clients and insurers may ask to see one. The alternative is not zero use. It is unmanaged use."
+    },
+    {
+      "q": "How long should it be?",
+      "a": "Two pages plus an appendix listing tools. Long enough to answer which tool, what data and who reviews. Short enough to read in five minutes and remember. Detailed procedures for particular teams can sit in their own documents and refer back to it."
+    },
+    {
+      "q": "Who should write and own it?",
+      "a": "One named senior person, often the operations or compliance lead, with input from IT and whoever understands your client contracts. Avoid a committee as owner. Committees are good at reviewing a policy and poor at answering the question someone has on a Tuesday afternoon about a new tool."
+    },
+    {
+      "q": "How do we get staff to follow it?",
+      "a": "Make the approved route the easy route. Issue firm accounts, build shared Projects for common tasks, and train people on their own work. Keep the policy short. Treat reported mistakes as useful information. People bypass policies that block their work, and follow ones that help them do it."
+    },
+    {
+      "q": "Should we have a lawyer review it?",
+      "a": "Yes. Your obligations depend on your jurisdiction, sector, client contracts and professional rules, and no template knows those. Ask your own counsel to review the adapted policy, especially the red list, disclosure and anything touching personal data. We help firms put policies into practice, and we do not give legal advice."
+    }
+  ],
+  "cta": {
+    "heading": "Put the policy to work",
+    "body": "Ask for the free Time-Back Plan: 10 ideas for your firm within 2 business days, the top 3 doable next week. For a rollout across several teams, mention it in the form and we will arrange a call."
+  }
+}

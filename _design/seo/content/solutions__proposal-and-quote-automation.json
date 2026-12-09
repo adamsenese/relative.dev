@@ -1,0 +1,110 @@
+{
+  "slug": "/solutions/proposal-and-quote-automation/",
+  "title": "AI Proposal Writing and Quotes From Your Templates",
+  "meta_description": "AI proposal writing with Claude: turn call notes into a proposal or quote from your own templates and price list, checked by a person before it goes out.",
+  "h1": "AI proposal writing from your own templates and prices",
+  "eyebrow": "Proposals and quotes · Small business",
+  "lede": "AI proposal writing works when it starts from three things you already have: your notes from the call, your template and your current price list. Claude assembles the draft; you check the scope, the price and the terms. The result is a proposal sent the same afternoon instead of the following week. This page walks through it, including the checks that stay with you.",
+  "sections": [
+    {
+      "h2": "What proposals and quotes look like in most teams today",
+      "body": "The call goes well. You promise a proposal \"by tomorrow\". Tomorrow has a site visit and two staff questions in it, so the proposal is written at 9pm on Thursday by opening the last one, saving a copy and changing the names. On Monday you notice it still mentions the previous client's start date.\n\nThe delay costs more than the hour of writing. A prospect who waits five days has usually spoken to someone else. Quoting is one of the most common first workflows for the firms on our [small business page](/solutions/small-business/)."
+    },
+    {
+      "h2": "How the workflow runs with Claude",
+      "body": "1. **Notes in.** Typed notes, a dictated summary or the client's own email. Rough is fine.\n2. **Scoped draft.** Claude writes the summary of need, the scope and what is excluded, in your template's structure.\n3. **Line items.** Prices are pulled from the current price list only. Anything not on the list is left blank and marked for you.\n4. **Tone.** Two or three past proposals that won give it your phrasing.\n5. **Checklist.** You run the pre-send check below.\n6. **Send.** From your own email or quoting tool, as now.\n\n**The pre-send checklist.** Lift this:\n\n- Scope: does it match what was said on the call, and say what is not included?\n- Price: does every line come from the current list? Do the totals add up? Check with a calculator, not by eye.\n- Dates: start, duration, how long the quote is valid.\n- Terms: payment schedule, deposit, your standard conditions attached.\n- Names: client, company, address. No leftovers from another job.\n\nFor lighter everyday documents, see [AI document drafting](/solutions/document-drafting/)."
+    },
+    {
+      "h2": "What Claude drafts and what your people decide",
+      "body": "Claude drafts the words and lays out the line items. It does not decide what to charge.\n\nPricing judgement stays with you: discounts, difficult access, a client you suspect will be demanding, a job you want for strategic reasons. So does anything unusual in scope. And arithmetic must be checked. Language models can make calculation errors, which is why totals are verified by a person or produced by your quoting tool.\n\nOne more limit: a proposal is a commitment. If your industry has rules about what an estimate must contain, or your contracts were drafted by a lawyer, the template is the authority and Claude works inside it.\n\nWe have trade-specific versions of this workflow for [contractors' estimates](/industries/home-services/estimates-and-quotes/) and for [sales teams answering RFPs](/teams/sales/proposals-and-rfps/)."
+    },
+    {
+      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nProposals and quotes are usually one of the first three workflows. The other services are on our [solutions page](/solutions/). If you run bids for a large organisation with a formal approval chain, start from [the enterprise page](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Call notes to scoped draft",
+      "before": "Notes sit in a notebook until there is a free evening.",
+      "after": "Notes are pasted or dictated straight after the call and a structured draft exists ten minutes later.",
+      "how": "A Proposals Project holding your template and instructions on what every scope section must contain."
+    },
+    {
+      "name": "Line items from the current price list",
+      "before": "Prices are copied from the last similar job, which may predate the last increase.",
+      "after": "Every line is taken from one dated price list. Items not on it are marked for a person to price.",
+      "how": "A single price file in the Project, replaced, never added to, when rates change."
+    },
+    {
+      "name": "Matching past winning proposals",
+      "before": "Each proposal is written fresh, in whatever mood the evening allows.",
+      "after": "Drafts follow the structure and phrasing of proposals that won, adapted to this client's situation.",
+      "how": "Two or three good examples loaded as reference, with a note on what made them work."
+    },
+    {
+      "name": "Pre-send checklist",
+      "before": "A quick skim before sending, usually late.",
+      "after": "Five checks, the same every time, by the person who took the call.",
+      "how": "The checklist sits at the end of every draft so it cannot be skipped unseen."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: call notes at 2pm, proposal by 4pm",
+    "body": "Suppose a five-person IT support firm takes a call from a 20-person architecture practice.\n\n**2:00pm, the notes.** \"20 staff, 2 offices. Server old, want cloud files. 3 Macs rest Windows. Worried about backups. Want fixed monthly. Start after 1 June. Talked to Maria, office mgr.\"\n\n**2:10pm, the draft.** Claude produces a three-page proposal in the firm's template: summary of need, a migration project, a monthly support plan, exclusions and next steps. Line items come from the price list: per-user monthly support for 20 users, a fixed migration fee, backup per user. Hardware replacement is not on the list, so that line reads \"to be priced\".\n\n**2:30pm, the check.** The owner works down the checklist. He adds the second office to the scope, which the notes mentioned and the draft underplayed. He prices the hardware line himself and recalculates the total. He corrects the validity date to 30 days.\n\n**3:50pm, sent.** From his own email, with the standard terms attached. A follow-up is set for three days later; see [follow-ups](/solutions/scheduling-and-follow-ups/).",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "Written for you, if you send several proposals or quotes a month from a reasonably standard template. Not for you if every job is priced from scratch after a long site survey; the drafting is not your bottleneck.",
+    "mid": "Fits a sales or estimating team with a shared template and price book, with an approval step added. Not for you until the price book is one agreed document.",
+    "large": "Fits a bid team as one pilot workflow, scoped and quoted, with your content library and approval rules. Not for you if proposals must be assembled inside a mandated procurement system we cannot touch."
+  },
+  "steps": [
+    {
+      "name": "Week 1: collect",
+      "detail": "You supply the template, the current price list, three winning proposals and one that lost."
+    },
+    {
+      "name": "Week 2: build the Project",
+      "detail": "Template, prices and instructions loaded. Missing price items are listed for you to fill."
+    },
+    {
+      "name": "Week 3: test on old jobs",
+      "detail": "We rerun five past calls from their notes and compare drafts with what you sent."
+    },
+    {
+      "name": "Week 4: live",
+      "detail": "Used on real calls, with the checklist. The owner reviews every one."
+    },
+    {
+      "name": "Ongoing: price list upkeep",
+      "detail": "One person owns the price file and replaces it when rates change."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can Claude price a job correctly from our price list?",
+      "a": "It can pull the right line items and quantities from a clear list and will mark what it cannot find. It should not be trusted with the final arithmetic or with judgement calls such as discounts. A person checks every figure before a quote leaves. That check takes a couple of minutes and is not optional."
+    },
+    {
+      "q": "Will proposals all sound the same?",
+      "a": "They will share a structure, which clients find reassuring. The opening summary is written from that client's own words in your notes, so it reads as specific to them. If drafts start to feel formulaic, we vary the examples in the Project. You can always rewrite a paragraph yourself."
+    },
+    {
+      "q": "How do we keep old prices from slipping into new quotes?",
+      "a": "By keeping exactly one price file in the Project, dated, and removing old proposals that contain superseded figures. The instructions tell Claude to price only from that file. When rates change, the owner of the file replaces it the same day. Most stale-price mistakes come from copying last month's proposal."
+    },
+    {
+      "q": "Does this work with our proposal or quoting software?",
+      "a": "Usually alongside it. Claude drafts the narrative and proposed line items; you paste or enter them into your quoting tool, which does the totals and sends the document. Where your software allows a closer connection we will look at it, but we do not ask you to change tools."
+    },
+    {
+      "q": "Who should review a proposal before it goes out?",
+      "a": "The person who took the call, because only they know what was really said. In a small firm that is usually the owner. If someone else prepares drafts, the owner or the person accountable for the price still does the final check on scope, price and terms."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Tell us how quotes get written now. You will get 10 ideas for your week and a homepage concept, within 2 business days."
+  }
+}

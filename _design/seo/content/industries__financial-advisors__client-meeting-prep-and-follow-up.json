@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/financial-advisors/client-meeting-prep-and-follow-up/",
+  "title": "AI for Financial Advisors: Meeting Prep and Follow-Up",
+  "meta_description": "AI for financial advisors: meeting agendas, recap emails and task lists drafted from your notes, with the advisor reviewing and records kept your way.",
+  "h1": "AI for financial advisors: the hour before and after every client meeting",
+  "eyebrow": "Financial advisors · Client meetings",
+  "lede": "AI for financial advisors is most useful, and least risky, on the administrative hour either side of a client meeting: the agenda, the recap email, the task list and the CRM note. This page is for advisors and client service staff at small firms. Nothing here generates advice, and every workflow is meant to sit inside your own compliance and recordkeeping procedures.",
+  "sections": [
+    {
+      "h2": "Where the hours go around a client meeting",
+      "body": "The meeting is the valuable part. The work around it is larger. Before: reading last year's notes, finding the open items, checking what paperwork is outstanding, writing an agenda. After: a recap to the client, tasks for the service team, a note in the CRM, and the follow-ups that keep a transfer or a beneficiary form moving.\n\nAn advisor with a hundred households and annual or semi-annual reviews lives in this loop. It bunches up after tax season and again before year-end deadlines. When time is short, the recap goes late and the CRM note shrinks to two lines."
+    },
+    {
+      "h2": "A standard meeting note format you can adopt",
+      "body": "Consistency is what makes notes useful later, to you and to anyone reviewing the file. A format worth using with or without AI:\n\n1. **Date, attendees, meeting type.**\n2. **Client updates:** life, work, health, family, in their words.\n3. **Topics discussed**, in order.\n4. **Decisions made**, and by whom.\n5. **Recommendations given**, recorded exactly as the advisor gave them.\n6. **Action items:** owner, due date.\n7. **Documents requested or provided.**\n8. **Next meeting.**\n\nClaude can arrange your notes into this structure. It must not fill a heading you left empty, and line five is only ever a record of what you said."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Advice. Recommendations, suitability, planning judgement and anything about a specific security or strategy come from the advisor and are recorded, not generated. The advisor reads every recap before it is sent. Explanations of general planning topics are drafts for the advisor to approve, under whatever review your firm applies to client communications."
+    },
+    {
+      "h2": "Compliance review, recordkeeping and client data",
+      "body": "Three questions belong to your firm and its compliance officer or counsel, not to us. Which client information may be entered into which tools. How AI-assisted communications are reviewed and retained. Whether drafts, prompts or meeting recordings count as records you must keep, and where.\n\nWe fit the workflow to your answers. Client information is handled on a business plan where data is not used for model training, and account numbers and identity documents stay out. We default to Claude. If your custodian or CRM provides an approved assistant, that may be the right home for some steps. We do not provide regulatory advice."
+    },
+    {
+      "h2": "What it costs, and whether it fits",
+      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA firm of two to ten people typically fits Foundations. Firms with a compliance function should read about a [compliance-friendly rollout](/industries/financial-advisors/compliance-friendly-rollout/) first. Related: [client document requests for accountants](/industries/accounting/client-document-requests/), [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) and the [wealth management overview](/industries/financial-advisors/). Larger firms should start from the [mid-sized company route](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Meeting agendas from prior notes and open items",
+      "before": "The advisor skims last year's notes ten minutes before the client arrives.",
+      "after": "A one-page agenda the day before: what was agreed last time, what is still open, what has changed.",
+      "how": "Prior notes and the open task list are supplied. Claude drafts the agenda and the advisor edits it."
+    },
+    {
+      "name": "Recap emails and task lists after each meeting",
+      "before": "Recaps go out days later, and tasks are relayed to the service team in passing.",
+      "after": "A recap in the advisor's voice and a task list with owners, drafted within minutes for review.",
+      "how": "The advisor's notes or approved transcript go in. Recommendations are quoted from the notes, never added."
+    },
+    {
+      "name": "CRM-ready notes in a standard format",
+      "before": "Notes vary by advisor and by how tired the advisor was.",
+      "after": "Every meeting produces the same eight-part note, ready to paste into the CRM.",
+      "how": "Claude restructures the notes into the firm's format and leaves empty headings empty."
+    },
+    {
+      "name": "Client-friendly explanations of planning topics for advisor review",
+      "before": "The advisor rewrites the same explanation of a general concept for different clients.",
+      "after": "A reviewed library of plain-language explanations, adapted to the question and approved before use.",
+      "how": "Drafted as general education, then checked by the advisor and passed through your communications review."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: an annual review, before and after",
+    "body": "Here is how this would run, for example, at a four-person advisory firm.\n\n**The day before.** The associate supplies last year's review note and the household's open task list. Claude drafts an agenda: three items carried over, including a beneficiary update never returned; two changes the client mentioned by email, a new job and a house move; and the standing review topics. The advisor adds one item and removes another.\n\n**The meeting.** The advisor takes notes as usual.\n\n**Fifteen minutes after.** The advisor pastes the notes. Claude returns three things.\n\n- A CRM note in the firm's eight-part format. The recommendations line repeats, word for word, the two things the advisor wrote that she recommended.\n- A recap email to the client in her voice: what was discussed, what was decided, what each side will do.\n- Five tasks with owners and dates, such as resend the beneficiary form and request the new employer's plan documents.\n\n**The check.** She reads the recap, corrects a date and softens one sentence. The associate takes the task list. The recap is sent and archived through the firm's normal email, and the note is saved to the CRM.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "A fit for a solo advisor with support staff or a firm of up to ten. Foundations covers it. Not for you if you want AI to produce recommendations or portfolio commentary. We do not build that.",
+    "mid": "Firms of 20 to 100 should write the policy and supervision procedures before advisors start. See the compliance-friendly rollout, and begin with operations.",
+    "large": "Large wealth managers and broker-dealers have supervisory and technology review that must lead. That is a scoped engagement with a pilot team and no published price."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We follow two meetings from preparation to CRM note. Your compliance contact joins the first call."
+    },
+    {
+      "name": "Week 2: Rules and setup",
+      "detail": "You confirm data and retention rules. We set up accounts and a Project with your note format and tone."
+    },
+    {
+      "name": "Weeks 3 to 4: Build",
+      "detail": "Agendas and CRM notes first, then recap emails on real meetings."
+    },
+    {
+      "name": "Weeks 5 to 6: Train and review",
+      "detail": "Weekly review of real drafts with the advisor and service staff."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I use Claude with client information as an advisor?",
+      "a": "That depends on your firm's policies, your regulatory obligations and the terms of the plan you use, and it is a decision for your compliance officer. Many firms permit meeting notes and exclude account numbers and identity documents. We set the workflow to the rule you give us, and write it down for staff."
+    },
+    {
+      "q": "Does it give investment advice?",
+      "a": "No. The workflows arrange what was said and agreed, and they draft general explanations for you to review. They are instructed not to recommend, and the note format has a place only for recommendations the advisor actually gave."
+    },
+    {
+      "q": "How does this fit with recordkeeping obligations?",
+      "a": "The outputs you keep, such as the sent recap and the CRM note, go where those records already go. Whether drafts, prompts or recordings must also be retained is a question for your compliance officer or counsel. We ask in week one and build the answer in."
+    },
+    {
+      "q": "Does it work with my CRM and note-taker?",
+      "a": "It works with what they export. If your firm has approved a note-taker, its transcript or summary can be the input. Finished notes are pasted or imported into the CRM as your system allows. If your CRM has a capable built-in assistant, we may recommend using that for the final step."
+    },
+    {
+      "q": "Is this for solo advisors or larger teams?",
+      "a": "Both, at different depths. A solo advisor benefits from agendas and recaps straight away. A team benefits more, because the standard note format makes every file readable by anyone and service tasks stop getting lost between people."
+    }
+  ],
+  "cta": {
+    "heading": "Take back the hour around each meeting",
+    "body": "Tell us about your firm and we will send a free Time-Back Plan in 2 business days: a homepage concept and 10 ideas, the top 3 doable next week."
+  }
+}

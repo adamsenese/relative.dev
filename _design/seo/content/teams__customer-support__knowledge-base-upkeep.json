@@ -1,0 +1,114 @@
+{
+  "slug": "/teams/customer-support/knowledge-base-upkeep/",
+  "title": "AI Help Center Maintenance for Support Operations",
+  "meta_description": "AI help center maintenance: gaps found from real tickets, articles drafted and updated, contradictions flagged, with content owners approving each change.",
+  "h1": "A help centre that keeps up with the product",
+  "eyebrow": "Support operations · Large organisations",
+  "lede": "AI help center maintenance closes the loop between what customers ask and what the help centre says. Claude reads ticket themes and release notes, finds missing and stale articles, and drafts the changes. Content owners approve every one. In a large organisation, begin with a single product line.",
+  "sections": [
+    {
+      "h2": "Where customer support teams lose hours to help centre upkeep",
+      "body": "A help centre with 1,500 articles and four product lines drifts out of date every release. No one decides that. The release ships, the screenshots age, and the writer who knew that area moved teams.\n\nSupport operations sees the result in the queue. Customers open tickets about things the help centre covers wrongly, or not at all. Agents write the correct answer forty times in replies and nobody turns it into an article, because doing so means finding the owner, opening a request and waiting.\n\nFor the wider support picture, see [Claude for customer support teams](/teams/customer-support/)."
+    },
+    {
+      "h2": "A stale-content audit you can run on one product line",
+      "body": "Score every article on five signals. Two or more means it goes to its owner.\n\n1. **Age:** not reviewed since before the last major release\n2. **References:** names a screen, menu, plan or price that no longer exists\n3. **Contradiction:** disagrees with another article or with current macros\n4. **Tickets:** customers who viewed it still contacted support on that topic\n5. **Orphan:** no listed owner, or the owner has left\n\nSignals 2 and 3 are where Claude does the reading. Signal 4 needs data from your help centre and helpdesk, where they can report it."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "Nothing is published by Claude. Each proposed change goes to the article's owner as a draft with the reason attached: the ticket theme, the release note or the conflicting passage. The owner approves, edits or rejects, and the decision is recorded. Regulated wording, such as pricing terms or safety guidance, passes through whatever legal or compliance review you already require.\n\nYour help centre platform, its permissions and its publishing workflow are untouched. We build on Claude by default and will use a different model where your approved tooling requires it. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "Owners decide what is true about the product. Product managers decide what is announced and when. Claude can notice that a release note and an article disagree. It cannot know which is right without someone telling it.\n\nInformation architecture is a human job as well: what deserves an article, what belongs in the product, and what should not be documented at all. For the agent-side use of this content, see [reply drafting](/teams/customer-support/reply-drafting/)."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "There is no published price. A quote reflects the number of articles and owners in the pilot line, how ticket and release data can be shared, your content governance, and the reviews security and legal ask for. We describe the general approach on our [AI pilot programme](/solutions/ai-pilot-program/) page.\n\nWhy two people for a large help centre? Because the two who scope it do it, and Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A help centre of under 150 articles is package-sized work: see [mid-sized companies](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Finding content gaps from ticket themes",
+      "before": "Gaps are found when an agent complains loudly enough.",
+      "after": "A monthly list of topics customers ask about that no article answers, ranked by ticket count, with sample tickets.",
+      "how": "Claude groups a ticket export by theme and compares each theme with the article index."
+    },
+    {
+      "name": "Drafting and updating articles for owner approval",
+      "before": "A request sits in the documentation backlog for a quarter.",
+      "after": "The owner receives a ready draft in house style, built from the best agent replies on the topic.",
+      "how": "Drafts follow your style guide and template. The owner's edits are kept as examples for the next draft."
+    },
+    {
+      "name": "A stale and contradictory content audit",
+      "before": "Nobody has read all 400 articles in a product line since launch.",
+      "after": "Every article is scored on the five signals, with the conflicting passages quoted.",
+      "how": "Claude reads the line's full set together. Owners confirm before anything is changed or archived."
+    },
+    {
+      "name": "Release note to help article updates",
+      "before": "Articles are corrected weeks after release, if at all.",
+      "after": "For each release, a list of affected articles with proposed edits, ready before launch day.",
+      "how": "Release notes are compared with the article set. Product and content owners review together."
+    }
+  ],
+  "worked_example": {
+    "title": "One product line, first audit",
+    "body": "Here is how this would run, for example, on a billing product line with 220 articles and nine owners.\n\n**The input.** Support operations provides the article export, 90 days of tickets tagged to the line, and the last three sets of release notes.\n\n**The audit.** Claude scores all 220. Forty carry two or more signals: 23 mention a settings page that was renamed, eleven contradict a newer article, six have no owner.\n\n**The gaps.** Ticket themes show twelve topics with steady volume and no article, including \"change invoice recipient\" and \"proration after downgrade\".\n\n**The drafts.** Fifty-two drafts go out: forty updates and twelve new articles, each with its evidence attached. Owners get them in batches of five.\n\n**The check.** In the first fortnight owners approve 31, edit 14 and reject seven, four of them because the feature is being withdrawn. That information goes back into the audit notes.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Too heavy for a help page of thirty articles. Tidy it by hand, or as one workflow in Foundations.",
+    "mid": "Sensible from about 150 articles and a support team that tags tickets. A package can cover the audit and a first round of drafts.",
+    "large": "Built for support operations with many owners and frequent releases. Scoped, on one product line first. Not for you if no one owns content at all, which is the first thing to fix."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 2: Charter",
+      "detail": "Sponsor, pilot line and measure of success agreed. Security reviews what ticket data may be used."
+    },
+    {
+      "name": "Week 3: Owner map",
+      "detail": "Every article in the line gets a named owner. You supply exports and the style guide."
+    },
+    {
+      "name": "Weeks 4 to 5: Audit and gap list",
+      "detail": "Scores and gaps are produced and walked through with owners."
+    },
+    {
+      "name": "Weeks 6 to 9: Draft and approve",
+      "detail": "Drafts flow in small batches. One release cycle is covered end to end."
+    },
+    {
+      "name": "Week 10: Decide",
+      "detail": "Results against the baseline. Extend to another line, adjust or stop."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How does it know an article is out of date?",
+      "a": "It does not know. It finds evidence. An article that names a menu absent from recent release notes, contradicts a newer article, or keeps appearing before tickets on its own topic is marked with that evidence. The owner then confirms."
+    },
+    {
+      "q": "Who approves changes?",
+      "a": "The named owner of each article, followed by whatever review your organisation already applies to public content. If an article has no owner, assigning one is the first action. We would not recommend any route where a drafted change reaches customers without a person accountable for its accuracy."
+    },
+    {
+      "q": "Does it work with our help centre platform?",
+      "a": "The work happens beside the platform, from exports of articles and tickets, and approved text is published through your normal workflow by your own people. That makes it largely independent of which platform you run. Tighter connections are discussed with IT during scoping, never assumed."
+    },
+    {
+      "q": "How do we pilot on one product line?",
+      "a": "Choose a line with a few hundred articles, regular releases, owners who will engage and tickets that are tagged to it. Take a baseline, run the audit and one full release cycle, then compare. Ten weeks is typical. Avoid a line in the middle of a migration or rebrand."
+    },
+    {
+      "q": "What is the measure of success?",
+      "a": "Set it in the charter. Useful measures include the share of articles with a named owner and a review inside your chosen period, the count of open stale items, and contact volume on topics where articles were fixed, compared with the baseline. We do not promise a deflection number in advance."
+    }
+  ],
+  "cta": {
+    "heading": "Start with one product line",
+    "body": "Tell us the line, roughly how many articles and owners it has, and what a pilot should prove. Use the same short form and we will reply with questions."
+  }
+}

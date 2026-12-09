@@ -464,6 +464,15 @@ html.im #who .t-say { max-width: 16em; font-size: clamp(26px, 2.9vw, 42px); }
 html.im #who .t-body { margin-top: 24px; }
 html.im #who .duo figure:hover img, html.im #who .duo figure:focus-visible img { filter: grayscale(1) contrast(1.2); }
 
+/* brands row (under the two portraits) */
+html.im .brands { margin-top: 104px; padding-top: 40px; border-top: 1px solid var(--hair); text-align: center; }
+html.im .brands ul { list-style: none; margin: 32px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px clamp(36px, 6vw, 80px); color: var(--ink); }
+html.im .brands svg { display: block; width: auto; height: var(--h, 26px); }
+html.im .brands .t-small { margin-top: 28px; }
+html.im .sections { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; flex-basis: 100%; }
+html.im .endline .sections { order: -1; margin-bottom: 2px; }
+html.im .foot .sections { margin-top: 8px; }
+
 /* H3 what leaves your desk (mirrored) */
 html.im #work .stage { grid-column: 1 / 6; grid-row: 1; }
 html.im #work .rowsx { grid-column: 7 / 13; grid-row: 1; }
@@ -690,6 +699,10 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
     html.im .endline a { padding: 4px 0; }
 
     html.im #who .grid { --face: 96px; }
+    html.im .brands { margin-top: 64px; }
+    html.im .brands svg { height: calc(var(--h, 26px) * 0.85); }
+    html.im .sections { gap: 0 10px; flex-wrap: nowrap; font-size: 10px; letter-spacing: 0.04em; }
+    html.im .endline .sections a { padding: 2px 0; }
     html.im[data-page="hire"] #top { padding-top: calc(var(--bar) + 20px); }
     html.im #top h1 { margin-top: 14px; }
     html.im #top .t-body { margin-top: 14px; font-size: 16px; line-height: 1.5; }
@@ -712,7 +725,7 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
 /* short screens: keep every slide inside 100svh */
 @media (max-height: 700px) {
     html.im .words .say { font-size: clamp(22px, 3.3vw, 40px); }
-    html.im .words-end { top: 61vh; top: 61svh; }
+    html.im .words-end { top: 57vh; top: 57svh; }
 }
 
 @media (max-height: 560px) {

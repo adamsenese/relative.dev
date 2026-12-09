@@ -1,0 +1,110 @@
+{
+  "slug": "/teams/legal-ops/nda-and-template-drafting/",
+  "title": "AI NDA Review for Small Legal Teams | Relative",
+  "meta_description": "AI NDA review for small legal teams: incoming NDAs compared with your standard, differences listed, and a redline suggestion prepared for counsel.",
+  "h1": "NDA review that takes counsel ten minutes instead of forty",
+  "eyebrow": "Legal teams · Mid-sized",
+  "lede": "AI NDA review, for a legal team of one to five, means a counterparty's NDA arrives on counsel's desk already compared with your standard: each difference listed, your fallback position beside it and a suggested redline. Counsel reads, decides and signs off. The decision does not move. The preparation does.",
+  "sections": [
+    {
+      "h2": "Where legal ops teams lose hours to NDAs and templates",
+      "body": "A sole general counsel at a 300-person company might see fifteen NDAs a month. None is hard. Each still needs a full read, because the one with a non-solicit tucked into the definitions is the one that matters.\n\nSo NDAs interrupt real work, or they wait. When they wait, a sales lead signs the counterparty's version to keep a deal moving and tells legal afterwards.\n\nTemplates have a parallel problem: last year's consulting agreement, edited by hand, with another client's name still in clause 9. More on [Claude for legal operations](/teams/legal-ops/)."
+    },
+    {
+      "h2": "The NDA playbook: what goes in",
+      "body": "One page, eight rows. For each, write your standard position, an acceptable fallback and what requires counsel's sign-off:\n\n1. Mutual or one-way\n2. Definition of confidential information, and whether marking is required\n3. Term and survival period\n4. Permitted disclosures: affiliates, advisers, compelled disclosure\n5. Return or destruction, and backup copies\n6. Residuals clause\n7. Non-solicitation or non-compete language (normally: remove)\n8. Governing law, venue and remedies\n\nThe \"ten minutes instead of forty\" in the heading is an example of what changes when the reading is organised for you. It is not a measured result."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "Counsel approves every NDA before signature, and the deviations table is kept with the signed copy as a record of what was accepted and why. The playbook and templates sit in a Project restricted to the legal team.\n\nA counterparty's draft is confidential, so counsel decides in advance what may be processed and under which terms. We default to Claude, and if your legal tools already include a comparison feature you trust, we will build round that. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "Whether to accept a deviation is a legal and commercial judgement, and it is counsel's. The comparison can miss an issue that arises from how two clauses interact, or from something the playbook never anticipated, which is why a person still reads the document. Relative does not give legal advice, and nothing here replaces review by a qualified lawyer.\n\nNot appropriate at all: NDAs tied to M&A, anything involving regulated data or export controls, and agreements in a language your counsel does not read."
+    },
+    {
+      "h2": "What it costs: packages for one team, a scoped quote for several",
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nFor a small legal team, NDA comparison, template drafting and the request path are a natural three. It should sit inside a written policy, and our [AI policy template](/guides/ai-policy-template/) is a starting point. A department with a real intake queue should read [contract intake triage](/teams/legal-ops/contract-review-intake/) and [the enterprise page](/solutions/enterprise/). General drafting outside legal is on the [document drafting](/solutions/document-drafting/) page."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Comparing counterparty paper with the company standard",
+      "before": "Counsel reads all six pages, checking each clause against memory.",
+      "after": "A clause-by-clause comparison is ready when counsel opens the request.",
+      "how": "Claude reads both documents and aligns clauses by subject, since counterparties rarely use your order or headings."
+    },
+    {
+      "name": "A deviations table with playbook fallbacks",
+      "before": "Differences are spotted, or not, and fallback positions live in counsel's head.",
+      "after": "Each deviation is listed with their text, your standard, the playbook fallback, a suggested redline and whether sign-off is needed.",
+      "how": "Fallbacks come only from the written playbook. Where it is silent, the row says so."
+    },
+    {
+      "name": "Standard template drafts from a term sheet",
+      "before": "Last year's agreement is edited by hand, leftovers included.",
+      "after": "A clean draft from the current template with the deal's terms filled in and optional clauses chosen by rule.",
+      "how": "Templates carry instructions for each variable and option. Counsel reviews the output as a draft."
+    },
+    {
+      "name": "A self-service request path for the business",
+      "before": "Requests arrive by chat with no context.",
+      "after": "A short form. The company's own NDA, unchanged, is issued at once under rules counsel has set. Everything else is queued with the facts attached.",
+      "how": "Counsel defines what qualifies for self-service. The log shows every NDA issued."
+    }
+  ],
+  "worked_example": {
+    "title": "A counterparty NDA with seven deviations",
+    "body": "Here is how this would run, for example, for a sole general counsel at a 300-person manufacturer.\n\n**The input.** A sales manager submits a prospective supplier's NDA through the form: six pages, one-way in the supplier's favour.\n\n**The comparison.** Claude returns a table of seven deviations. Among them: obligations run one way (playbook: mutual); term is five years (standard three, fallback five for technical information only); no carve-out for compelled disclosure; a residuals clause (sign-off required); venue in the supplier's home state (fallback: defendant's venue).\n\n**The draft.** A suggested redline applies the standard or fallback wording to five rows and marks two for counsel.\n\n**The check.** Counsel reads the table, then the document. She accepts the five-year term because the information is technical, strikes the residuals clause and changes one suggested phrase. About ten minutes.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Without in-house counsel, this is not your page. Your outside lawyer should review NDAs. Foundations can still tidy your own templates for their approval.",
+    "mid": "The intended reader: one to five lawyers, steady NDA volume, a business that wants speed. One package covers the team.",
+    "large": "A large department will want this inside a wider intake design, scoped as a pilot. Not for you if NDAs already run through an automated CLM workflow."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Write the playbook",
+      "detail": "Counsel fills in the eight rows. We turn past NDAs into examples. Two to three hours of counsel's time."
+    },
+    {
+      "name": "Week 2: Test on old NDAs",
+      "detail": "Ten past NDAs are compared. Counsel marks misses and false alarms."
+    },
+    {
+      "name": "Week 3: Live, legal only",
+      "detail": "Counsel uses it on incoming NDAs before the business sees anything change."
+    },
+    {
+      "name": "Week 4: Request form and templates",
+      "detail": "The self-service path opens under counsel's rules. One or two templates are added."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can the business sign NDAs without legal seeing them?",
+      "a": "Only where counsel has said so in advance, and typically only for the company's own NDA with no changes, below a set sensitivity, with a signatory who has authority. Every such NDA is logged. Anything on counterparty paper, or with any edit, goes to counsel. That rule is counsel's to set."
+    },
+    {
+      "q": "How accurate is the comparison?",
+      "a": "Good at finding differences in wording and missing clauses, which is most of what an NDA review looks for. Less reliable where the issue comes from how clauses interact. Testing on ten of your own past NDAs before going live shows you its misses on your documents, which matters more than any general claim."
+    },
+    {
+      "q": "What goes into the playbook?",
+      "a": "Your position on about eight recurring points: the standard, an acceptable fallback, and what needs counsel's approval. Most small teams hold these in one person's head. Writing them down takes a couple of hours and is useful even if you never use AI, since it lets a colleague cover during leave."
+    },
+    {
+      "q": "Is confidential counterparty information safe?",
+      "a": "A draft NDA is confidential but rarely contains the secrets it protects. Even so, counsel should decide what is processed. We use business-grade plans where data is not used for model training, restrict the Project to the legal team, and exclude any category of document your counsel names."
+    },
+    {
+      "q": "When is this not appropriate?",
+      "a": "For NDAs connected to acquisitions, financings or disputes. For anything involving regulated data, export controls or government counterparties. For documents in a language counsel cannot read. And for the first agreement with a strategically important counterparty, where the relationship deserves a careful human read from the start."
+    }
+  ],
+  "cta": {
+    "heading": "See what your NDA queue would look like prepared",
+    "body": "The free Time-Back Plan gives your team 10 ideas within 2 business days, the top 3 doable next week. If more than one team is involved, say so in the form and we will set up a call."
+  }
+}

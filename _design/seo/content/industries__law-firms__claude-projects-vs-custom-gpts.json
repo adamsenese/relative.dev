@@ -1,0 +1,114 @@
+{
+  "slug": "/industries/law-firms/claude-projects-vs-custom-gpts/",
+  "title": "Claude Projects vs Custom GPTs for Law Firms",
+  "meta_description": "Claude Projects vs custom GPTs for law firms: how each handles firm documents, sharing, long files and confidentiality, and how to choose.",
+  "h1": "Claude Projects vs custom GPTs for law firms",
+  "eyebrow": "Law firms · Tool comparison",
+  "lede": "Claude Projects vs custom GPTs for law firms comes down to how your lawyers work, not which vendor has the longer feature list. Both let a firm load its own documents and instructions into an assistant. This page compares them on three legal tasks and shows how to run the test yourself. We set up Claude first and work with other models too, so weigh our view accordingly.",
+  "sections": [
+    {
+      "h2": "The short answer, by firm size",
+      "body": "- **Solo and small firms:** pick one and learn it properly. If the firm already pays for one, that is usually the answer.\n- **Mid-sized firms:** choose on sharing and admin controls, because your problem is consistency across practice groups.\n- **Large firms:** security, client guidelines and existing enterprise agreements decide it. Test within what is approved.\n\nOur own default is Claude Projects for long documents and drafting in a set style. That is a working preference, not a benchmark, so run the tests below."
+    },
+    {
+      "h2": "What each one is",
+      "body": "A **Claude Project** is a workspace inside Claude. You add reference documents and written instructions, and every chat in that Project draws on them. On team plans a Project can be shared with colleagues.\n\nA **custom GPT** is a configured version of ChatGPT. You give it instructions and knowledge files, and it can be shared with others in your workspace.\n\nChatGPT also has a feature named Projects; we compare with custom GPTs because that is the choice firms raise. Both products change often, so check each vendor's current documentation."
+    },
+    {
+      "h2": "Test 1: a 90-page lease against your checklist",
+      "body": "Load a long commercial lease and your abstraction checklist, and ask for each item with its section reference.\n\nScore what matters: did it find the clause, is the section reference right, did it say \"not found\" when the lease is silent, and did it catch the amendment at the back that changes the term? Count errors per tool on the same document. A result may not hold after either product updates, so date it."
+    },
+    {
+      "h2": "Test 2: drafting in the firm's style from a clause bank",
+      "body": "Load your style guide and clause bank. Ask for an indemnity clause for a described deal, using only bank language.\n\nThree checks: does it use your clause or write its own, does it follow your defined-terms convention, and does it say when nothing in the bank fits? Inventing plausible language without saying so is a fail."
+    },
+    {
+      "h2": "Sharing, permissions and data terms",
+      "body": "For each vendor, on the plan you would actually buy, get written answers to:\n\n- Who can see a shared assistant, and can that be limited to a practice group?\n- Can members see each other's chats?\n- Is our content used to train models? What does the contract say?\n- How long is data retained, and can we set that?\n- Is there single sign-on, and an audit log?\n\nRead each vendor's current business terms with your general counsel or IT lead. Your [AI policy](/industries/law-firms/ai-policy/) should name the approved plan, not only the product."
+    },
+    {
+      "h2": "A decision guide",
+      "body": "- **You need one assistant for three people:** either. Choose the one you already hold seats for.\n- **You need a clause bank shared across a group:** whichever passed Test 2 and limits access the way you need.\n- **Clients' outside counsel guidelines name permitted tools:** that list decides.\n- **The firm already has an enterprise agreement with one vendor:** start there, and test the other only if a task fails.\n\nFor the general comparison, see [Claude vs ChatGPT for business](/guides/claude-vs-chatgpt-for-business/). If you choose Claude, [Claude Projects setup](/solutions/claude-projects-setup/) describes the work. More [law firm guides](/industries/law-firms/) sit on the hub.\n\nOne practice group can start on a package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks. Several groups are planned on a call and quoted."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Loading a clause bank and style guide",
+      "before": "Precedents sit in a document system; each lawyer copies from the last deal.",
+      "after": "The bank and guide are the assistant's reference, and drafts cite which clause they used.",
+      "how": "In either tool: upload the bank as clean, titled documents and write instructions that forbid inventing clauses."
+    },
+    {
+      "name": "Summarising long documents against a checklist",
+      "before": "An associate reads ninety pages and fills in a form.",
+      "after": "A first-pass abstract with section references, which the associate verifies line by line.",
+      "how": "The checklist goes in the instructions; the lease is added per matter. Verification stays mandatory."
+    },
+    {
+      "name": "Sharing an assistant across a practice group",
+      "before": "Everyone builds a private version, each slightly different.",
+      "after": "One maintained assistant with a named owner and a change log.",
+      "how": "Use the plan's sharing controls. Confirm with the vendor how access is limited."
+    },
+    {
+      "name": "Verifying admin controls and data terms",
+      "before": "The firm relies on a sales page.",
+      "after": "IT holds written answers on training, retention, access and logging for the chosen plan.",
+      "how": "Use the question list above, answered from current contract terms."
+    }
+  ],
+  "worked_example": {
+    "title": "One task, both tools: a 90-page lease",
+    "body": "Here is how the comparison might look, for example, at a 45-lawyer firm with a real estate group.\n\n1. **The set-up.** A senior associate takes a signed retail lease from a closed matter, with two amendments. She loads the firm's 28-item checklist into a Claude Project and a custom GPT, with identical instructions: quote the language, cite the section, write \"not found\" where silent.\n2. **The run.** She asks each for the abstract, then asks three follow-ups: the renewal notice window, who pays for roof repairs, and whether assignment needs consent.\n3. **The scoring.** A second associate, who abstracted this lease by hand last year, marks each of the 28 items: correct, wrong, or missed. He notes separately whether the second amendment's change to the term was caught.\n4. **The record.** For each tool: errors out of 28, time to verify, and any confident wrong answer. The last weighs most.\n\nWe have left the scores out. They would be invented, and someone else's lease should not decide your choice.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "For a small firm, do not run a bake-off. Pick the tool you have, and spend the effort on good templates. Not for you if you are hoping the tool choice will fix missing precedents.",
+    "mid": "The comparison is worth two weeks at 30 to 200 lawyers, because you will live with the sharing model. We can run it with one group. Not for you if IT has already standardised.",
+    "large": "At a large firm the test must sit inside security and client-guideline limits, as part of a scoped pilot. No package price applies. Not a fit if procurement has already closed the question."
+  },
+  "steps": [
+    {
+      "name": "Days 1 to 2: Choose the tasks",
+      "detail": "Pick three real, closed-matter tasks. Write the scoring sheet before anyone opens a tool."
+    },
+    {
+      "name": "Days 3 to 4: Build both",
+      "detail": "Same documents, same instructions, in each tool. You supply the checklist, style guide and clause bank."
+    },
+    {
+      "name": "Days 5 to 9: Run and score",
+      "detail": "Three lawyers run each task in both tools and score blind where they can."
+    },
+    {
+      "name": "Day 10: Decide",
+      "detail": "Compare error counts, review time and the admin answers. Write down the decision and why."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which is better for long documents?",
+      "a": "We lean on Claude for long documents in our own work, but we will not quote a benchmark, and results shift with each release. Run Test 1 on your own lease and count missed clauses and wrong references. Your result on your documents is the one that matters."
+    },
+    {
+      "q": "Can both be shared across the firm with permissions?",
+      "a": "Both offer sharing on their team and enterprise plans. What differs is the detail: group-level access, who can edit, whether chats are visible to others. Those specifics change, so confirm them in current vendor documentation for the exact plan."
+    },
+    {
+      "q": "How do the business plans treat our data?",
+      "a": "Both vendors publish commitments about not training on business customers' content by default. Do not rely on our summary. Read the current terms, including retention, with your general counsel, and record the plan name in your policy."
+    },
+    {
+      "q": "Can we use both?",
+      "a": "Yes, with one as the approved default and the other for named tasks. The cost is two sets of rules and training. Below about fifty lawyers, one tool used well usually beats two used unevenly."
+    },
+    {
+      "q": "What should we test before deciding?",
+      "a": "Accuracy on your longest document type, faithfulness to your clause bank, behaviour when the answer is not in the documents, and the sharing model."
+    }
+  ],
+  "cta": {
+    "heading": "Want help setting up the one you choose?",
+    "body": "Get a free Time-Back Plan in 2 business days. Rolling out to several groups? Say so in the form and we will set up a call."
+  }
+}

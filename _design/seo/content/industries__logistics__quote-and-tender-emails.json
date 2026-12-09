@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/logistics/quote-and-tender-emails/",
+  "title": "Freight Quote Email Automation for Brokers and 3PLs",
+  "meta_description": "Freight quote email automation: quote requests read, lane and load details extracted, replies and status updates drafted for your operations team to send.",
+  "h1": "Freight quote requests answered while the load is still available",
+  "eyebrow": "Logistics · Brokers and 3PLs",
+  "lede": "Freight quote email automation does one narrow thing well: it reads the messy request, pulls out the lane, equipment, weight and dates, and puts a reply in front of the rep with everything filled in except the rate. The rep prices, checks and sends. On a spot market where the first credible answer often wins, the minutes saved per email are the point.",
+  "sections": [
+    {
+      "h2": "Where the hours go on a brokerage or 3PL desk",
+      "body": "A quote request rarely arrives in a usable shape. It is a forwarded chain, a spreadsheet of twelve lanes pasted into the body, or one line: \"need a truck Thursday, Dallas to Atlanta, 2 pallets\". Before pricing, the rep works out origin and destination, pickup and delivery dates, equipment, weight, commodity and accessorials, then keys them into the TMS or a rate tool.\n\nThen come the other emails: tenders to accept, customers asking where a load is, carriers who have not sent insurance documents. A desk can spend most of a morning retyping before any judgement is applied. See the [logistics overview](/industries/logistics/) for the rest of the week."
+    },
+    {
+      "h2": "The standard sheet: eleven fields",
+      "body": "Agree one extraction format before automating anything. This one works for most truckload and LTL desks:\n\n- Customer and contact\n- Origin city, state, postcode\n- Destination city, state, postcode\n- Pickup date and window\n- Delivery date and window\n- Equipment type\n- Weight and piece count\n- Commodity\n- Accessorials (liftgate, appointment, hazmat, team)\n- Reference numbers\n- **Missing or ambiguous**, stated plainly\n\nThat last field keeps the workflow honest. An assistant told to mark what it cannot find will leave a postcode blank; one that has no such instruction may guess."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "The rate. Carrier selection. Whether to take a load at all. Credit decisions. Anything said to a customer about a late or damaged shipment. Claude drafts the reply around a blank or a suggested structure; the rep enters the price from their own tools and experience, and sends from their own mailbox. Tender acceptance stays a human click."
+    },
+    {
+      "h2": "Customer rates, carrier data and the system of record",
+      "body": "Contract rates and carrier costs are the most sensitive numbers in the building. Workflows are set up so rate tables are not needed for extraction or drafting; the rep supplies the figure. The TMS stays the system of record, read through exports and reports where it allows, with nothing written back automatically.\n\nTeams work on business-grade plans where data is not used for model training. Claude is the default. If your company already runs another approved assistant, we will build on it."
+    },
+    {
+      "h2": "What it costs, and whether this fits your company",
+      "body": "A single desk starts on a package: Foundations at $9,000 over 6 weeks (3 workflows, training, 4 review sessions, 30 days of support) or Full Studio at $12,000 over 10 weeks, which adds a website redesign and brings the total to 5 workflows. Care Plan: $99 a month, billed annually. Several offices are scoped on a call.\n\nIf status emails are the bigger load, a [customer portal](/industries/logistics/customer-portal-development/) may remove them at the source. The same triage pattern for other operations teams is under [shared inbox triage](/teams/operations/shared-inbox-triage/). Start with [a free Time-Back Plan](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Extracting lane, equipment and dates from quote emails",
+      "before": "A rep reads each email twice and keys eleven fields by hand, including the ones buried in a forwarded chain.",
+      "after": "A filled sheet per request, with gaps flagged, ready to check in seconds.",
+      "how": "Claude reads the email and any pasted table against your field list. Reps correct errors, and corrections refine the instructions."
+    },
+    {
+      "name": "Drafted quote replies for rep pricing and approval",
+      "before": "Replies are typed from scratch, in each rep's own format, when there is time.",
+      "after": "A reply in the house format restating the lane and dates, with a blank for the rate and your standard terms.",
+      "how": "Drafted from the extracted sheet and your template. The rep adds the price and sends."
+    },
+    {
+      "name": "Customer status updates from tracking exports",
+      "before": "Customers email for updates and a coordinator looks each load up.",
+      "after": "A morning batch of status notes per customer, drafted from the tracking export, exceptions on top.",
+      "how": "Built from the report your TMS or tracking tool already produces. A coordinator reviews before sending."
+    },
+    {
+      "name": "Carrier onboarding document chasers",
+      "before": "Missing insurance certificates and forms are found when a load is ready to tender.",
+      "after": "A weekly list of incomplete carrier files with a polite chaser drafted for each.",
+      "how": "Driven by your onboarding checklist. Compliance staff decide what is acceptable."
+    }
+  ],
+  "worked_example": {
+    "title": "A morning of 70 quote requests",
+    "body": "Here is how a morning would run on, for example, a six-rep spot desk. The figures are an illustration.\n\n**07:30.** Seventy quote emails have arrived since the previous evening. Each has been read and turned into a row on the standard sheet.\n\n**The breakdown.** Fifty rows are complete. Fourteen are missing something: six have no weight, five no delivery date, three name a city with no state. Six are not quotes at all (two tenders, three tracking questions, one invoice dispute) and have been routed elsewhere.\n\n**07:45.** Reps open the fifty complete requests. Each has a drafted reply restating lane, dates and equipment, with the rate left blank. A rep checks the row against the original email, prices from the usual tools, types the figure and sends. Two rows are corrected first: one pickup date was read from an older message in the chain.\n\n**08:30.** For the fourteen incomplete requests, drafted one-line questions go to the customer: \"Can you confirm weight and piece count for Thursday's Dallas to Atlanta load?\"\n\n**End of morning.** The desk lead looks at the sheet: which customers sent the most requests, and which lanes came up repeatedly. That list goes to the pricing conversation, which remains a human one.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "A fit for a small brokerage where the owner still quotes. Foundations covers extraction, drafted replies and one more workflow. Not for you if you see fewer than a dozen quote emails a day.",
+    "mid": "The intended reader: a broker, carrier sales desk or 3PL with several reps and a shared quote inbox. Start with one desk. Not for you if nearly all your freight moves on portals and EDI.",
+    "large": "A fit as a pilot on one desk or region, scoped with IT and security and quoted. Not for you if you want automated pricing; that is a different project with different risks."
+  },
+  "steps": [
+    {
+      "name": "Week 1: audit",
+      "detail": "We read a week of real quote emails with your reps. You agree the field list and reply format."
+    },
+    {
+      "name": "Week 2: setup",
+      "detail": "Accounts, templates and the rule on what data is excluded."
+    },
+    {
+      "name": "Weeks 3 to 5: workflows on live email",
+      "detail": "Extraction first, then replies, then status notes or carrier chasers. Reps log every correction."
+    },
+    {
+      "name": "Week 6: training",
+      "detail": "Rep and coordinator sessions, plus a review of the misses."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does Claude set the price?",
+      "a": "No. The workflow extracts the shipment details and drafts the reply around them. The rate comes from your rep, using the rate tools, history and market feel they already rely on. We deliberately keep rate tables out of the setup, both for confidentiality and because pricing freight is a judgement that should stay with an accountable person."
+    },
+    {
+      "q": "Does it work with our TMS?",
+      "a": "It works alongside it. The extracted sheet can be reviewed and keyed or imported as your TMS permits, and status notes are built from reports it already exports. We do not claim a ready-made connection to any particular TMS. The audit establishes what yours can send and receive, and the design follows from that."
+    },
+    {
+      "q": "How accurate is the extraction from messy emails?",
+      "a": "Good on clear requests, and imperfect on long forwarded chains or vague wording, which is why every row is checked by a rep against the original. The more useful measure is whether gaps are flagged instead of guessed. We test on your own past emails before going live and show you the misses."
+    },
+    {
+      "q": "What about customer rate confidentiality?",
+      "a": "Extraction and drafting do not need your rate tables, so they are left out. Customer emails are processed on a business-grade plan where data is not used for model training, with access limited to the desk. If particular customers prohibit the use of AI tools in their contracts, those accounts are excluded by rule."
+    },
+    {
+      "q": "What volume makes this worthwhile?",
+      "a": "As a rough guide, a desk that handles dozens of quote emails a day will feel the difference; one that handles five will not. Count a normal week before deciding. If the number is low but status-update emails are high, start with that workflow instead."
+    }
+  ],
+  "cta": {
+    "heading": "Get a free Time-Back Plan",
+    "body": "Tell us how many quote emails a normal morning brings. Several desks or offices? Say so in the form and we will set up a call."
+  }
+}

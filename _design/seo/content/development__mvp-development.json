@@ -1,0 +1,110 @@
+{
+  "slug": "/development/mvp-development/",
+  "title": "MVP App Development: A First Version, Done Well",
+  "meta_description": "MVP app development with a small studio: one core job, a clean design and a build you can put in front of real users. Scoped and quoted per project.",
+  "h1": "A first version of your app that does one thing properly",
+  "eyebrow": "MVP development · Founders",
+  "lede": "MVP app development goes wrong in one predictable way: the first version tries to be the whole product. This page gives founders a scoping method you can apply on your own this week, with or without us, and explains what a quote for a first version covers.",
+  "sections": [
+    {
+      "h2": "Do you need to build a first version at all? An honest test",
+      "body": "Before paying anyone to write code, try to make the app's promise true by hand. If your idea matches dog owners with walkers, match ten of them yourself using a form, a spreadsheet and text messages. If it will not work manually with ten people, software will not rescue it. If it does work and the manual effort is what is holding you back, you have found the thing worth building.\n\nTwo more checks. Can you name twenty people who would use it this month? And could an existing tool, such as a booking product or a simple online store, carry the idea a bit further? A store, for instance, may be quicker than an app; see [Shopify development](/development/shopify-development/)."
+    },
+    {
+      "h2": "The method: one sentence, then everything else is later",
+      "body": "1. **Write the sentence the app must make true.** One user, one outcome: \"A walker can accept a booking and get paid without a phone call.\"\n2. **List every feature you have imagined.** All of them.\n3. **Mark each one:** needed for the sentence to be true, or later.\n4. **Count the screens** the needed features require. More than about six means the sentence is really two sentences.\n5. **Choose web or mobile on evidence.** If users will open it weekly from a link, start on the web. If it depends on notifications, camera or offline use, go mobile. The [mobile app page](/development/mobile-app-development/) has the full test."
+    },
+    {
+      "h2": "What we build, and what we leave out",
+      "body": "We build the screens the sentence needs, designed properly, with real sign-in and real data. A first version should look finished even though it is narrow, because strangers will judge the idea by it.\n\nWe leave out admin panels you can replace with a spreadsheet for now, settings, referral schemes, and anything whose main purpose is to impress an investor. Adam and Dom do the design and the build themselves, so the people who cut the list with you are the ones who live with the consequences."
+    },
+    {
+      "h2": "What we need from you, and how a quote is built",
+      "body": "Bring the sentence, the full feature list, access to five or more prospective users, and a view on what happens after launch. From those we write a scope: screens, roles, the data behind them, web or mobile, and exclusions.\n\nBuild work is always quoted, never packaged. The figure attaches to that written scope. If your idea is better tested with AI workflows and a simple site than with an app, we will say so, and the [AI automation page](/solutions/ai-automation-agency/) describes that fixed-price route. All build services are on the [development index](/development/). Ready with your sentence? [Send it to us](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Writing the one-sentence job of the app",
+      "before": "The pitch describes a platform, a marketplace and a community.",
+      "after": "A single sentence with one user and one outcome that can be tested.",
+      "how": "We draft it with you on the first call and keep rewriting until a stranger understands it."
+    },
+    {
+      "name": "Cutting the feature list to a first version",
+      "before": "Forty features, all described as essential.",
+      "after": "A handful of screens, plus a dated list of what comes later and why.",
+      "how": "Each feature is tested against the sentence. If the sentence is true without it, it waits."
+    },
+    {
+      "name": "Design and build in reviewed steps",
+      "before": "A founder waits three months to see anything.",
+      "after": "Something to click within the first weeks, and a working screen at each review.",
+      "how": "Prototype first, then build screen by screen with your feedback each time."
+    },
+    {
+      "name": "Launch, feedback and what to build next",
+      "before": "Launch day is treated as the finish line.",
+      "after": "A first group of real users, a short list of what they struggled with, and an evidence-based next step.",
+      "how": "We help you watch five people use it and turn what you see into the next scope."
+    }
+  ],
+  "worked_example": {
+    "title": "A 40-item feature list becomes six screens",
+    "body": "Here is how the method would play out for, for example, a founder building a booking app for independent music teachers. The specifics are illustrative.\n\n**The list.** Forty items, including teacher profiles, reviews, lesson packages, a practice tracker, video lessons, parent accounts, sheet-music sharing, gift cards and a referral scheme.\n\n**The sentence.** \"A parent can book and pay for a lesson with a teacher they already know, without exchanging messages.\"\n\n**The cut.** Tested against that sentence, six screens remain: a teacher's availability, a booking page reached by a shared link, payment, a confirmation, the teacher's week view, and sign-in. Discovery features go, because the sentence says the parent already knows the teacher.\n\n**Web or mobile.** Parents arrive from a link in a message and book perhaps once a month. That points to a web app first.\n\n**Parked, with reasons.** Thirty-four items. Reviews wait until there are bookings to review. Video lessons are a different product.\n\n**The test after launch.** Ten teachers the founder already knows use it for a month. The measure is simple: do bookings arrive without a message thread?",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "The intended reader: a founder or small business with one idea and limited runway. We scope a narrow first version and quote it. Not for you if you cannot yet name the first ten users.",
+    "mid": "A fit for an established company testing a new product line or customer tool with a small first release. Not for you if the first release must integrate with every internal system from day one.",
+    "large": "A fit for an innovation or venture team that wants a contained experiment, agreed with IT and security and quoted after scoping. Not for you if the organisation needs a full product team in place."
+  },
+  "steps": [
+    {
+      "name": "The sentence",
+      "detail": "A call to write it and cut the list. You bring every feature you have imagined."
+    },
+    {
+      "name": "Scope and quote",
+      "detail": "Screens, roles, data, platform and exclusions in writing, with one figure."
+    },
+    {
+      "name": "Prototype",
+      "detail": "A clickable design in front of a few prospective users."
+    },
+    {
+      "name": "Build",
+      "detail": "Screen by screen, with a review at each step."
+    },
+    {
+      "name": "Launch and learn",
+      "detail": "A first user group, observed, and a note on what to build next."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What should be in a first version?",
+      "a": "Only what makes your one sentence true for one kind of user. Sign-in, the core action and whatever that action needs to complete, such as payment. If you are unsure about a feature, ask whether a user could still get the outcome without it. If yes, it belongs on the later list."
+    },
+    {
+      "q": "Web app or mobile app first?",
+      "a": "Start on the web unless your idea depends on notifications, the camera, location or working offline, or people will use it many times a week. A web app reaches everyone through a link and is quicker to change while you are still learning. You can add a mobile app once usage shows it is wanted."
+    },
+    {
+      "q": "How is an MVP quoted?",
+      "a": "From the written scope produced by the cutting exercise: the screens, the roles, the data, the platform and the exclusions. You get one figure for that scope. If you later pull something forward from the parked list, we price that addition before starting it."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "The quote states it, and it follows directly from the number of screens. A six-screen first version is a matter of weeks. Founders shorten the timeline most by deciding quickly and by having test users lined up before the build begins."
+    },
+    {
+      "q": "Who owns the code and design?",
+      "a": "You should, and the agreement says so before work starts. Accounts, domains and hosting are set up in your company's name. This matters to future investors and to any developer you hire later, so check it in every proposal you receive, not just ours."
+    }
+  ],
+  "cta": {
+    "heading": "Send us your sentence",
+    "body": "Put the one sentence and your feature list in the short form. We reply with questions, then a scoped quote."
+  }
+}

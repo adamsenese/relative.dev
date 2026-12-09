@@ -1,0 +1,110 @@
+{
+  "slug": "/solutions/ai-workflow-audit/",
+  "title": "AI Workflow Audit: Find the Hours to Hand Off | Relative",
+  "meta_description": "An AI workflow audit maps a real week of work, ranks tasks by hours returned and risk, and names the first three to hand to Claude. See how ours runs.",
+  "h1": "An AI workflow audit that ends in a ranked list, not a slide deck",
+  "eyebrow": "Workflow audit · All team sizes",
+  "lede": "An AI workflow audit is a week of looking at what your team actually does, then scoring each recurring task so you know which three to hand to an AI assistant first and which to leave alone. Ours ends in a ranked list with owners and dates. Below is the method, including the scoring, so you can run a rough version yourself.",
+  "sections": [
+    {
+      "h2": "What an AI workflow audit looks like in most teams today",
+      "body": "Usually it does not happen. Someone buys seats, people try Claude on whatever is open, and the tasks chosen are the ones that are interesting, not the ones that eat the week. Or a consultant delivers forty slides on \"opportunity areas\" and nothing changes on Monday.\n\nA useful audit is narrower. It counts recurring tasks, puts minutes beside them, and is honest about risk. It is the first step in every engagement listed on our [services page](/solutions/)."
+    },
+    {
+      "h2": "The scoring sheet you can copy",
+      "body": "One row per recurring task. Six columns:\n\n- **Task and owner.** \"Reply to new inquiries: front desk.\"\n- **Minutes each time** and **times per week.** Multiply for weekly hours.\n- **Repetition, 1 to 5.** 5 means the same shape every time. 1 means every case is different.\n- **Risk if wrong, 1 to 5.** 1 is a typo in an internal note. 5 is a wrong figure sent to a client or a regulator.\n- **Data sensitivity, 1 to 3.** 1 public or internal, 2 client-identifying, 3 health, financial account or privileged material.\n\nThe decision rule: start with tasks that have high hours, repetition of 4 or 5, and risk of 3 or less. Tasks with risk 4 or 5 can still be drafted by Claude, but only with a named reviewer. Sensitivity 3 tasks wait until you have agreed data rules; our page on [guardrails](/solutions/ai-governance-guardrails/) covers those."
+    },
+    {
+      "h2": "What Claude drafts and what your people decide",
+      "body": "The audit also settles which model does each job. Claude is our default and the core of most builds; we choose by task, cost, data policy and the tools you already pay for, and will use another model where it fits better.\n\nDuring the audit itself Claude does clerical work: turning interview notes into rows, grouping similar tasks, drafting the summary. The scores are set by people, in the room, because only your staff know how bad a wrong answer would be.\n\nLimits worth stating. An audit measures tasks, not people; it is not a performance review and should never be used as one. Times are estimates from interviews and samples, not stopwatch data. And an audit will sometimes show that the best fix is not AI at all: a cleaner template, a shared mailbox rule, or a written procedure. Where a process has never been written down, [SOP documentation](/teams/operations/sop-documentation/) may need to come first."
+    },
+    {
+      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
+      "body": "We do not sell the audit by itself, because a ranked list nobody builds from is the slide deck again. It is week 1 of both packages. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nFor a large organisation the audit is scoped to one team and becomes the basis of an [AI pilot programme](/solutions/ai-pilot-program/); see [how we work with enterprise teams](/solutions/enterprise/). Owner-led firms can read the [small business overview](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Task inventory",
+      "before": "Ask where the time goes and you get \"email\" and \"admin\".",
+      "after": "A sheet of every recurring task with an owner, minutes and frequency. \"Email\" becomes eleven distinct tasks.",
+      "how": "Thirty-minute interviews by role, plus a look through a week of sent mail and saved documents. Claude turns notes into draft rows; each person corrects their own."
+    },
+    {
+      "name": "Scoring",
+      "before": "Tasks are chosen by enthusiasm. The riskiest ones are often tried first.",
+      "after": "Every task has hours, repetition, risk and sensitivity scores that the team agreed together.",
+      "how": "A 60-minute session with the sheet on screen. Disagreements about risk are the most useful part."
+    },
+    {
+      "name": "Choosing three, and what to leave",
+      "before": "Ten pilots start at once. None finishes.",
+      "after": "Three workflows chosen, and a written list of tasks deliberately left alone, with the reason for each.",
+      "how": "Apply the decision rule, then check each pick has a willing owner. A workflow nobody wants to run is dropped however good the score."
+    },
+    {
+      "name": "Setup plan",
+      "before": "The list sits in a shared drive.",
+      "after": "Each chosen workflow has an owner, a reviewer, the documents it needs and a start date.",
+      "how": "A one-page plan per workflow, which becomes the brief for the build weeks."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: one week at a nine-person office",
+    "body": "Take a nine-person office: an owner, an office manager, two coordinators, four fee-earners and a bookkeeper.\n\n**Monday and Tuesday.** Nine interviews. The inventory comes to 31 recurring tasks. The largest by hours are inquiry replies (about 5 hours a week across two people), quote writing (4 hours), chasing missing client documents (3 hours) and the Friday cash summary (1.5 hours).\n\n**Wednesday.** Scoring session. Quote writing scores repetition 4, risk 4: the price must be right. Inquiry replies score 5 and 2. Document chasing scores 5 and 1. Payroll scores 5 on risk and 3 on sensitivity.\n\n**Thursday.** Three are chosen: inquiry replies, document-chase emails, and quotes with the owner as named reviewer. Payroll, client complaints and anything touching bank details go on the \"leave alone\" list.\n\n**Friday.** A one-page plan: three workflows, three owners, the templates each needs, and a start date the following Monday.\n\nTwenty-eight tasks were not chosen. That is the audit working.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "A good fit from about five people upward. Below that, use the scoring sheet above on your own; an afternoon will do it. Not for you if you already know your three workflows and simply want them built: say so and we will shorten week 1.",
+    "mid": "A good fit when run one department at a time. Auditing 200 people at once produces a list too long to act on. Not for you if leadership wants a headcount-reduction study; this is a different exercise.",
+    "large": "Fits as the scoping step for a single pilot team, with baseline times recorded so the pilot can be judged later. Scoped and quoted. Not for you if you need an organisation-wide process-mining programme."
+  },
+  "steps": [
+    {
+      "name": "Before: one hour of preparation",
+      "detail": "You send a staff list with roles, the tools you use, and five or six templates or example documents."
+    },
+    {
+      "name": "Days 1 and 2: interviews",
+      "detail": "Thirty minutes per role. People describe last week, not an ideal week."
+    },
+    {
+      "name": "Day 3: scoring",
+      "detail": "One 60-minute session with the owner or team lead and two or three staff."
+    },
+    {
+      "name": "Day 4: the shortlist",
+      "detail": "We propose three workflows and a leave-alone list. You decide."
+    },
+    {
+      "name": "Day 5: the plan",
+      "detail": "Owners, reviewers, documents needed and start dates, on one page per workflow."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How long does a workflow audit take, and who needs to be in the room?",
+      "a": "One working week for a team of up to about 15. Each person gives 30 minutes for an interview. The owner or team lead and two or three staff give another hour for scoring. Nobody needs to block out a day, and interviews are remote."
+    },
+    {
+      "q": "What do you need from us before the audit starts?",
+      "a": "A list of people and roles, a rough list of the software you use, and a handful of real documents: a quote, a standard letter, a report, a few typical emails with details removed if you prefer. You do not need process maps. If you had those, you would not need the audit."
+    },
+    {
+      "q": "Do you audit our software and tools, or only the tasks?",
+      "a": "Tasks first. We note which tools each task touches, because that affects how a workflow can be built, but we are not reviewing your software estate or recommending replacements. If a task is slow because of a tool, we say so in the notes and leave that decision with you."
+    },
+    {
+      "q": "What if the audit finds little worth automating?",
+      "a": "Then we tell you in week 1, before any building starts. It does happen, most often in very small teams or where the work is mostly judgement and conversation. You would leave with the inventory and a shorter list of improvements that need no AI."
+    },
+    {
+      "q": "Is the free Time-Back Plan a smaller version of the audit?",
+      "a": "It is a first sketch, not an audit. We write it from your form answers and your website, without interviews, so the 10 ideas are informed guesses ranked for a business like yours. The audit replaces guesses with your real week. Many readers use the free plan to decide whether the audit is worth doing."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Ten ideas ranked for your business and a homepage concept, within 2 business days. A sensible first look before a full audit."
+  }
+}

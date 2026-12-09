@@ -1,0 +1,110 @@
+{
+  "slug": "/solutions/ai-governance-guardrails/",
+  "title": "AI Governance and Guardrails for Claude Rollouts",
+  "meta_description": "Practical AI governance for teams using Claude: data rules, review points, approved uses and an audit trail, written so staff can follow them.",
+  "h1": "AI governance your staff can follow on a Tuesday afternoon",
+  "eyebrow": "AI governance · Large organisations",
+  "lede": "AI governance only works if the person at the desk can apply it at 3pm on a Tuesday without opening a 30-page policy. That means three things in plain words: a rule for what data may go in, a named reviewer for each workflow, and a short register of approved uses. This page shows each one, with a worked set for a contracts team.",
+  "sections": [
+    {
+      "h2": "What AI governance looks like in most organisations today",
+      "body": "There is a policy. It was written by a working group, approved by a committee and published on the intranet. It says staff must use AI \"responsibly\" and \"in line with data protection obligations\". An analyst with a supplier contract open and a deadline has no idea whether that means yes or no, so she either pastes it into whatever tool is handy or does not use the approved one at all.\n\nBoth outcomes are governance failures. The document exists; the control does not. This page is part of our work with large organisations, indexed on the [solutions page](/solutions/)."
+    },
+    {
+      "h2": "The three controls at the desk",
+      "body": "**1. A three-tier data rule.** Staff sort by tier, not by clause.\n\n- *Green: may go in.* Public material, internal procedures, your own templates, drafts without personal data.\n- *Amber: may go in for an approved workflow only.* Client or customer correspondence, commercial terms, named-individual business data.\n- *Red: must never go in.* Whatever your organisation classifies highest: typically credentials, payment data, health records, privileged advice, anything under legal hold.\n\nYour own classification scheme decides what sits where. We map the tiers to it; we do not replace it.\n\n**2. A review point per workflow.** Every approved workflow names who checks the output, what they check, and when. \"Team leader checks figures and party names before sending\" is a control. \"Outputs should be reviewed\" is not.\n\n**3. A one-page register.** One row per approved workflow: name, team, data tier, reviewer, owner, date approved, next review date. If a use is not on the register, it is not approved yet, and there is a named person to ask.\n\nA fuller written policy still has its place. Our [AI policy template](/guides/ai-policy-template/) gives you a starting draft."
+    },
+    {
+      "h2": "What the assistant drafts and what your people decide",
+      "body": "The controls are the same whichever assistant your organisation has approved. We are Claude-first and build most workflows on Claude; where another model is already licensed and suits the task, the tiers, review points and register apply unchanged.\n\nThe assistant drafts. The reviewer named in the register decides. Accountability for a document stays with the person who signs or sends it, exactly as it did before.\n\nLimits, stated plainly. Relative does not hold security or compliance certifications and does not give legal or regulatory advice. Your counsel, privacy officer and regulator determine what your obligations are; we turn their decisions into working controls. Guardrails reduce the chance of a mistake and make it visible. They do not remove it. And technical settings such as retention, access and sign-in are set by your IT team from the vendor's documentation; [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/) lists the questions to confirm with Anthropic."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "Governance work is quoted as part of a scoped engagement, with no published price. The fee depends on how many teams and workflows are covered and how much time your review functions need from us.\n\nIt starts with a pilot because guardrails written for one real team, against real cases, are specific in a way that organisation-wide principles never are. They then generalise. The [AI pilot programme](/solutions/ai-pilot-program/) page gives the charter they sit inside, and the [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/) shows how they are revised at each phase. Our general approach for organisations of 500 or more is on the [enterprise page](/solutions/enterprise/). A small firm needs far less than this: see the [small business page](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Data tiers",
+      "before": "A policy paragraph about \"sensitive information\" that each person interprets differently.",
+      "after": "Green, amber and red lists with ten or so concrete examples each, drawn from the team's own documents.",
+      "how": "We collect real examples in the audit and sort them in a session with your privacy or security lead."
+    },
+    {
+      "name": "Review points",
+      "before": "Review is assumed. Nobody can say who checked a given draft.",
+      "after": "Each workflow names a reviewer by role and lists what they verify before release.",
+      "how": "Written into the workflow guide and the Project instructions, so the draft itself reminds the user."
+    },
+    {
+      "name": "Register of approved workflows",
+      "before": "Uses spread by word of mouth. Risk and legal learn of them afterwards.",
+      "after": "One page listing every approved use, its owner and its review date. New requests have a route.",
+      "how": "A simple shared document, owned by one named person, reviewed quarterly."
+    },
+    {
+      "name": "Incidents and exceptions",
+      "before": "Someone realises they pasted the wrong thing and says nothing.",
+      "after": "A two-line rule: stop, tell the named contact the same day, no blame for reporting. Unsure cases get an answer within a working day.",
+      "how": "We draft the route with your existing incident process, not beside it."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: the guardrail set for a contracts team",
+    "body": "Take a 14-person commercial contracts team that wants help with first-pass review and clause comparison.\n\n**What may be pasted.** *Green:* the organisation's own templates, the clause library, the negotiation playbook. *Amber:* counterparty drafts and redlines, within the approved contract-intake workflow only. *Red:* anything marked privileged, documents subject to litigation hold, and agreements whose confidentiality terms forbid third-party processing. A paralegal checks that last point at intake, before anything is uploaded.\n\n**Who signs off.** The assistant produces a summary and a list of clauses that depart from the playbook. A contracts manager reads the summary against the document. Only a qualified lawyer decides what position to take. The draft never goes to the counterparty directly.\n\n**Where drafts are stored.** Outputs are saved to the matter folder in the existing document system, labelled as AI-assisted drafts. Nothing lives only in chat history.\n\n**The register row.** \"Contract intake summary. Legal: Commercial. Amber. Reviewer: contracts manager. Owner: head of legal operations. Next review: six months.\"\n\nThe workflow itself is described under [contract review intake](/teams/legal-ops/contract-review-intake/).",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "You need one page, not a framework: what may be pasted, what may not, who checks. That comes with our fixed packages. Not for you if you have fewer than 50 people and no regulator.",
+    "mid": "The three controls suit you well in a lighter form, usually one tier list and one register for the company. Not for you if you have no one who can own the register.",
+    "large": "The intended reader. It fits when risk, legal and IT will each send one person to two working sessions. Not for you if you are looking for a certified auditor or a legal opinion; we are neither."
+  },
+  "steps": [
+    {
+      "name": "Week 1: collect real cases",
+      "detail": "Interviews with the pilot team. We gather the documents and data they would actually want to use. You supply your classification scheme and existing policies."
+    },
+    {
+      "name": "Week 2: tier session",
+      "detail": "Ninety minutes with your privacy, security and legal contacts to sort examples into tiers."
+    },
+    {
+      "name": "Week 3: review points and register",
+      "detail": "Reviewer and checks agreed for each workflow. The register is created with an owner."
+    },
+    {
+      "name": "Week 4: test and train",
+      "detail": "The team tries twenty awkward cases against the rules. Wording is fixed where people hesitate."
+    },
+    {
+      "name": "Quarterly: review",
+      "detail": "The register owner checks each row, retires unused workflows and adds approved ones."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What should an AI governance framework cover for a team using Claude?",
+      "a": "At minimum: what data may be entered, by tier; which uses are approved and who owns each; who reviews output before it is relied on; where outputs are stored and for how long; and what staff do when unsure or when something goes wrong. If the framework cannot be summarised on one page for the desk, it is not finished."
+    },
+    {
+      "q": "Who should own AI governance: legal, IT, risk or operations?",
+      "a": "Shared, with one name on the register. Legal and privacy set what is permitted. IT configures access and settings. Operations owns the register and the review points, because operations knows what the work is. Governance owned by a function with no view of daily work tends to produce rules nobody can apply."
+    },
+    {
+      "q": "How do we enforce guardrails without blocking useful work?",
+      "a": "Make the approved route the easy one. Give people a workflow that already contains the right documents and rules, a quick way to ask about new uses, and an answer within a day. Blanket bans push use onto personal accounts, where you can see nothing. Specific permission with a named reviewer is safer than a general prohibition."
+    },
+    {
+      "q": "Do you hold security or compliance certifications?",
+      "a": "No. Relative Industries does not hold SOC 2, ISO or similar certifications and we will not imply otherwise. We work inside your environment and your requirements. Assurance about the AI product comes from the vendor's own documentation and your security team's assessment of it, not from us."
+    },
+    {
+      "q": "How do guardrails differ between a pilot and a full rollout?",
+      "a": "In a pilot they are narrow and specific: one team, a few workflows, a short tier list, every output reviewed. In a rollout they generalise: tiers map to the whole classification scheme, the register grows, review may become sampled for low-risk workflows, and ownership moves to a permanent role. The pilot version is where you learn what the general one must say."
+    }
+  ],
+  "cta": {
+    "heading": "Talk to us about a pilot team",
+    "body": "Use the same short form. Tell us the team and the controls your reviewers will want to see."
+  }
+}

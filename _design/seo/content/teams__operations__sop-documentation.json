@@ -1,0 +1,110 @@
+{
+  "slug": "/teams/operations/sop-documentation/",
+  "title": "AI for SOP Documentation: Write Them Once, Use Them",
+  "meta_description": "AI for SOP documentation: turn recordings, notes and old checklists into consistent procedures your team can search, with an owner for each one.",
+  "h1": "SOP documentation that gets written, and then gets used",
+  "eyebrow": "Operations teams · Mid-sized",
+  "lede": "AI for SOP documentation works when it starts from how procedures are really captured: a screen recording, a voice note, a checklist last edited three years ago. Claude turns that raw material into one standard format. Your people supply what matters: an owner, a review date and a test by someone who has never done the task.",
+  "sections": [
+    {
+      "h2": "Where operations teams lose hours to SOP documentation",
+      "body": "The knowledge exists, in the head of whoever has run payroll corrections for six years. What is missing is the afternoon to write it down, so it waits until that person is on leave and somebody else is guessing.\n\nWritten SOPs fail for three reasons: every author uses a different format, nobody owns the document, and nobody checks that a newcomer can follow it. Claude can take the writing. The rest are decisions. For the wider picture, see [Claude for operations teams](/teams/operations/)."
+    },
+    {
+      "h2": "The format and the test",
+      "body": "Every procedure fits on one or two pages and has the same seven parts:\n\n1. **Purpose:** one sentence on why the task exists.\n2. **Trigger:** what starts it, and how often.\n3. **Before you begin:** access, files and information needed.\n4. **Steps:** numbered, one action each, starting with a verb.\n5. **Exceptions:** the three things that most often go wrong, and what to do.\n6. **Owner:** a named person, not a department.\n7. **Review date:** no more than twelve months out.\n\nThen the test: hand it to someone who has never done the task and stay silent. Every question they ask is a missing line."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "The process owner approves each procedure before it is published. Each SOP carries a version date and the approver's name.\n\nThe procedures live wherever your team already looks: a shared drive, your wiki, or a Claude Project that staff can question in plain language. We build on Claude by default. If your organisation is already committed to another assistant, the format, the register and the test work the same way there. Passwords and customer records do not belong in an SOP. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "Claude writes down what it is told. Whether the recorded method is the right one, or the task should exist at all, is the owner's call. Safety-critical and regulated procedures still need review by whoever holds that responsibility."
+    },
+    {
+      "h2": "What it costs: packages for one team, a scoped quote for several",
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nSOP capture pairs with a [searchable team playbook](/solutions/team-playbook-knowledge-base/), and a [workflow audit](/solutions/ai-workflow-audit/) shows which procedures matter most. Several departments at once are quoted after a call. Much larger? See [how we work with large organisations](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Recordings and notes into the standard format",
+      "before": "The expert promises to write it up after month-end. Month-end comes round again.",
+      "after": "The expert records the task once while doing it. A draft in the seven-part format is waiting for their corrections the next morning.",
+      "how": "The transcript, any old checklist and your template go to Claude in a shared Project with the format instructions. It drafts, and lists unclear points as questions."
+    },
+    {
+      "name": "Gaps and contradictions between procedures",
+      "before": "Two SOPs give different approval limits for refunds. Nobody notices until a customer does.",
+      "after": "A quarterly pass lists where procedures disagree, overlap or refer to a step that no longer exists.",
+      "how": "Claude reads the full set and quotes conflicting passages side by side. Owners decide which is right."
+    },
+    {
+      "name": "Owners and review dates",
+      "before": "Documents are owned by 'Operations' and reviewed when something breaks.",
+      "after": "A register shows every SOP, its named owner and its next review date, with a monthly list of what is due.",
+      "how": "The register is a plain spreadsheet. Claude drafts the monthly reminder to each owner with the changes worth checking."
+    },
+    {
+      "name": "Publishing into a searchable playbook",
+      "before": "Staff ask the nearest colleague because finding the document takes longer.",
+      "after": "Staff ask a question and get the relevant steps with the SOP named, so they can read the source.",
+      "how": "Approved procedures are loaded into a Project. Answers quote the procedure and say so when nothing covers the question."
+    }
+  ],
+  "worked_example": {
+    "title": "A 14-minute recording becomes a one-page procedure",
+    "body": "Here is how this would run at a 120-person distributor. The task: setting up a new vendor.\n\n**The input.** On Monday the accounts coordinator records her screen for 14 minutes while setting up a real vendor, talking through each step. The recording tool produces a transcript.\n\n**The draft.** The transcript and the old two-line checklist go to Claude. It returns a one-page procedure with eleven numbered steps and four questions, such as who approves bank detail changes.\n\n**The check.** On Tuesday she answers the questions and corrects two steps in ten minutes. The finance manager, as owner, approves it.\n\n**The test.** On Thursday a hire in his second week sets up a vendor using only the page. He stops twice. Both gaps are added that afternoon.\n\n**The result.** A procedure with an owner, a review date and a passed test.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "A fit if you have at least a dozen recurring tasks and one person who knows them all. Foundations covers it. Not for you if four people in one room already cover for each other.",
+    "mid": "The natural home for this work: enough turnover and enough process that undocumented knowledge is a real risk. Start with one team under a package. Not for you if no manager will own the register afterwards.",
+    "large": "Suits one department or site as a pilot, scoped and quoted, usually alongside your quality or document-control function. Not for you if controlled documents must be authored inside a validated system that does not allow outside drafts."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Choose the list",
+      "detail": "You name the team and we pick 10 to 15 procedures together, ranked by how often they run and how few people know them."
+    },
+    {
+      "name": "Week 2: Agree the format",
+      "detail": "We adapt the seven-part template to your terms. You decide where published SOPs will live and who may approve."
+    },
+    {
+      "name": "Weeks 2 to 3: Capture",
+      "detail": "Experts record or dictate each task once. About 15 minutes each, done during real work."
+    },
+    {
+      "name": "Weeks 3 to 4: Draft, correct, test",
+      "detail": "Claude drafts, the expert corrects, the owner approves, and a newcomer tests at least five."
+    },
+    {
+      "name": "Month 2 onwards: Keep it alive",
+      "detail": "The register and monthly reminders run. Review sessions cover what staff asked that no SOP answered."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do we need to start if nothing is written down?",
+      "a": "A list of the tasks and the people who do them. That is all. Recording someone doing the work is faster and more accurate than asking them to write, because people leave out the steps they no longer notice. Fifteen minutes of talking while working is usually enough."
+    },
+    {
+      "q": "How do we keep SOPs from going stale?",
+      "a": "Give each one a named owner and a review date, and keep both in a register that someone looks at monthly. Then add a trigger rule: when a system, a supplier or a policy changes, the owner of every procedure that mentions it gets a prompt."
+    },
+    {
+      "q": "Can Claude write an SOP from a recording?",
+      "a": "From the transcript of one, yes. Most recording and meeting tools produce a transcript, and that text plus any old checklist is what Claude works from. Expect a solid first draft with a list of open questions. The expert still corrects it, since spoken walkthroughs skip things."
+    },
+    {
+      "q": "How many SOPs should we tackle first?",
+      "a": "Ten to fifteen for one team. Fewer and the playbook is too thin to search. More and approvals back up behind one busy manager. Pick tasks that run at least monthly and that only one or two people can do today."
+    }
+  ],
+  "cta": {
+    "heading": "Find out which procedures to capture first",
+    "body": "The free Time-Back Plan gives you 10 ideas for your team, the top 3 doable next week, within 2 business days. Rolling out to several teams? Say so in the form and we will set up a call."
+  }
+}

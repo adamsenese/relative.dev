@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/home-services/missed-calls-and-lead-follow-up/",
+  "title": "Contractor Lead Follow-Up That Does Not Drop Leads",
+  "meta_description": "Contractor lead follow-up with Claude: web forms, voicemails and messages summarised, replies drafted, and unanswered leads surfaced every morning.",
+  "h1": "Follow up every lead, even the ones that came in on a roof",
+  "eyebrow": "Home services · Lead follow-up",
+  "lede": "Contractor lead follow-up fails for a simple reason: the leads arrive while your hands are busy. This page shows how to gather every lead from every place it lands into one morning list, with a reply drafted for each. Claude does the sorting and the first draft. Someone at your business sends it. Nobody is quietly forgotten.",
+  "sections": [
+    {
+      "h2": "Where the hours go on lead follow-up",
+      "body": "A trades business does not have one inbox. It has six, and nobody checks all of them:\n\n- Voicemail, often as a transcript on your phone\n- The website contact form\n- Messages inside listing and review sites\n- Texts to the business number, and to your own\n- Social media messages\n- Email\n\nOn a busy day a lead in the fourth of those sits until the weekend. The homeowner with a tripped breaker or a leaking valve has booked someone else by then. You did not lose on price or quality. You lost on Tuesday afternoon."
+    },
+    {
+      "h2": "The morning list",
+      "body": "One list, the same shape every day. Lift the columns:\n\n- **Who and how to reach them**\n- **Came in via** (which of the six)\n- **Job type** in your words: service call, replacement, new install, warranty\n- **Urgency:** today, this week, flexible\n- **In your area?** Yes, edge, no\n- **Status:** new, replied, call queued, booked, closed\n- **Hours waiting**\n\nSort by hours waiting, with \"today\" urgency on top. The rule that makes it work: no lead leaves the list without a status a person set. Even \"not our kind of work\" gets a polite reply and a closed mark."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Phone calls. Pricing. Deciding a lead is not worth chasing. Anything that sounds like a safety issue, such as a gas smell or sparking panel, is flagged for an immediate human call and a reminder to the customer to contact the utility or emergency services. Claude does not answer the phone and does not text customers by itself."
+    },
+    {
+      "h2": "Customer details, pricing rules and who approves what",
+      "body": "Leads contain names, numbers and addresses. They are handled on a business-grade plan where data is not used for model training. Replies never quote a price unless you have set a published rate, such as a diagnostic fee. Texting customers has its own consent rules; reply on the channel the customer used and check your obligations before any bulk texting. You decide who may send: owner only, or the office manager too. Claude is our starting point, and we will use a different model if your phone or field software already includes one that fits."
+    },
+    {
+      "h2": "What it costs",
+      "body": "Foundations, $9,000 one-time over 6 weeks, covers this as one or two of its 3 workflows. Full Studio, $12,000 over 10 weeks, adds a website whose form feeds the list directly. The optional Care Plan is $99 a month, billed annually.\n\nOnce a lead is answered, the next step is [a same-day estimate](/industries/home-services/estimates-and-quotes/). The general pattern is on our [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) page, and the [home services hub](/industries/home-services/) ties it together. Larger operations: see [mid-sized companies](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "One morning list of every lead",
+      "before": "Leads are scattered across apps; the count of unanswered ones is unknown.",
+      "after": "By 7am a single list shows every new and open lead with its hours waiting.",
+      "how": "Each source is forwarded or exported to one place where your systems allow, and pasted where they do not."
+    },
+    {
+      "name": "Drafted replies with next available times",
+      "before": "A reply gets typed with one thumb between jobs, or not at all.",
+      "after": "Each lead has a draft: acknowledging the problem, asking the one question that matters, offering two time windows.",
+      "how": "Windows come from a short availability note the office updates daily."
+    },
+    {
+      "name": "Voicemail transcripts summarised",
+      "before": "You listen to a ninety-second message to learn it is a no-hot-water call two towns over.",
+      "after": "One line: name, number, job type, urgency, area.",
+      "how": "Works from the transcript your phone system produces. Garbled ones are marked 'listen'."
+    },
+    {
+      "name": "Second and third follow-ups",
+      "before": "One reply, then silence on both sides.",
+      "after": "If there is no answer, a second message is drafted at two days and a last one at six, then the lead closes.",
+      "how": "A fixed schedule you choose. Each message is short and different from the last."
+    }
+  ],
+  "worked_example": {
+    "title": "Seven leads on a busy Thursday",
+    "body": "Imagine, for example, a four-person electrical outfit with everyone on site all day.\n\n**Through the day** seven leads arrive: three voicemails, two web forms, a listing-site message and a text to the owner's own number.\n\n**By 6pm** the list shows all seven, summarised.\n\n- Two are urgent service calls: a dead circuit in a kitchen, and an outdoor outlet that trips in rain. Drafts offer Friday morning windows.\n- Two are quote requests for car charger installs. Drafts ask for a photo of the panel and the parking spot.\n- One wants a ceiling fan fitted, flexible timing. Draft offers next week.\n- One voicemail is marked \"listen\": the transcript is mostly noise.\n- One is a whole-house rewire forty miles away. Draft is a polite decline.\n\n**6:10pm.** The owner sends five replies from his phone, changing one time window. He listens to the garbled message: it is an existing customer about a warranty item. He queues that and the rewire decline as calls for Friday morning, since he would sooner speak to both.\n\n**Friday 7am.** The list opens with two calls at the top and five leads marked \"replied\". Nothing from Thursday is unaccounted for.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Made for a crew of one to twenty where the owner or one office person handles leads. Foundations fits. Not for you if you already have more work than you can take; fix capacity before chasing more leads.",
+    "mid": "With a call centre or several CSRs, the list becomes a shared queue with ownership per lead. Start one location. Not for you if your CRM already unifies every channel and is actually being used.",
+    "large": "Large and multi-brand operators have contact centre platforms. We would scope and quote a pilot on reply quality and after-hours coverage for one market. Not a fit as a replacement telephony system."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We count last month's leads by source with you. You give us access to, or exports from, each of the six."
+    },
+    {
+      "name": "Week 2: Set up",
+      "detail": "Accounts, the list, forwarding rules. You define job types, service area and who sends."
+    },
+    {
+      "name": "Weeks 3 to 4: Build",
+      "detail": "Summaries, drafts and the follow-up schedule go live for two sources, then the rest."
+    },
+    {
+      "name": "Week 5 on: Train and review",
+      "detail": "A short session for whoever sends replies, then weekly looks at leads that waited longest."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does Claude answer the phone?",
+      "a": "No. It reads what the call leaves behind: the voicemail transcript. If you want calls answered live, that is a receptionist or an answering service, and this workflow can take their notes as another source."
+    },
+    {
+      "q": "How do voicemails and texts get into the workflow?",
+      "a": "Most business phone systems can email a voicemail transcript, and that email is forwarded to the list. Texts depend on your system: some export or forward, some need a copy and paste. We map each source in the first week."
+    },
+    {
+      "q": "Can it tell a good lead from a tyre-kicker?",
+      "a": "It can sort by facts: job type, area, urgency, whether they gave a number. It cannot read intent, and we would not pretend otherwise. You will find the list makes your own judgement quicker, because the facts are lined up."
+    },
+    {
+      "q": "Who sends the replies when everyone is on a job?",
+      "a": "Whoever you name. Often the office manager sends through the day and the owner clears the rest from a phone at lunch and at five. Approving a ready draft takes seconds, which is what makes that realistic."
+    },
+    {
+      "q": "What does this cost for a small crew?",
+      "a": "$9,000 for Foundations, one-time, and it includes two other workflows, training and review sessions. Before that, the free Time-Back Plan shows what we would do for your business, with no call needed."
+    }
+  ],
+  "cta": {
+    "heading": "See every lead you are missing",
+    "body": "Ask for a free Time-Back Plan: a homepage concept plus 10 ideas, the top 3 doable next week, within 2 business days."
+  }
+}

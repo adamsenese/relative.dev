@@ -1,0 +1,114 @@
+{
+  "slug": "/teams/hr/onboarding/",
+  "title": "Employee Onboarding Automation for HR Teams",
+  "meta_description": "Employee onboarding automation with Claude: role-based plans, welcome messages, manager checklists and new hire answers. Scoped with a pilot team.",
+  "h1": "Employee onboarding that is ready before the new hire is",
+  "eyebrow": "HR teams · Large organisations",
+  "lede": "Employee onboarding automation, for an organisation hiring across many departments, means the role-based plan, the welcome note and the manager's checklist are drafted from one intake sheet before day one. HR and the hiring manager review and send them. It is piloted in one business unit first.",
+  "sections": [
+    {
+      "h2": "Where HR teams lose hours to employee onboarding",
+      "body": "Your HRIS handles the transaction: contract, payroll, equipment request. What it does not produce is the answer to a new analyst's real question, which is \"what am I supposed to be doing in week three?\"\n\nThat falls to the hiring manager, who has done it twice in four years and starts from a blank page. One department runs a careful 30-60-90 plan. Another hands over a laptop and a login. HR business partners fill the gap by hand, until a month with a dozen starters.\n\nThe surrounding HR work is mapped on [Claude for HR and people teams](/teams/hr/)."
+    },
+    {
+      "h2": "The template library and the intake sheet",
+      "body": "**A template library:** one 30-60-90 outline per job family, not per job. Each has three parts: what to learn, who to meet, what to deliver, with a checkpoint at each milestone.\n\n**An intake sheet,** one row per new hire, completed by the recruiter at offer acceptance:\n\n- Name, start date, location and working pattern\n- Job family and level\n- Manager and assigned buddy\n- First project or responsibility\n- Systems and access needed\n- Anything agreed at offer, such as a delayed start or adjusted hours\n\nEvery draft is generated from that row plus the matching template."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "The intake sheet carries only what a manager would already know. No pay, no health information, no background check results. HR approves templates. The hiring manager approves each plan. Nothing reaches the new hire without one of them sending it.\n\nClaude sits beside your HRIS and learning system and writes to neither. It is our default model. If your approved tools list points to a different one, the library and intake sheet carry over. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements. Whether works councils or unions must be consulted is your HR and legal team's call."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "A plan on paper is not a welcome. The first coffee, the introduction to the team and the honest conversation at day 30 are the manager's. So is any judgement about probation: Claude drafts the checkpoint agenda, never an assessment of the person.\n\nProcedures the new hire will need are a separate job, covered in [SOP documentation](/teams/operations/sop-documentation/). Policy questions are handled by a [handbook assistant](/teams/hr/employee-handbook-answers/)."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "This is quoted, not packaged. The quote depends on the number of job families in the pilot unit, how hiring data can be shared, the reviews your privacy and IT teams require, and how much [manager training](/solutions/claude-training-for-teams/) is included. A pilot covers one business unit for one or two hiring cycles, with a stated question and a stop rule.\n\nThe two people who scope it do the work. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. Hiring a few people a year? [The small-business page](/solutions/small-business/) is a better place to start."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Role-based 30-60-90 plans from templates",
+      "before": "Each manager writes a plan from memory, or does not.",
+      "after": "A plan drafted from the job-family template and the intake row reaches the manager five days before the start date.",
+      "how": "Claude fills the template with role, project and people from the sheet, and marks what the manager must add."
+    },
+    {
+      "name": "Welcome messages and first-week schedules",
+      "before": "The welcome email is last year's, with the wrong building.",
+      "after": "A personal note and a day-by-day first week, drafted for the manager to adjust and send.",
+      "how": "Drafted from the intake row and the site's standard first-week events."
+    },
+    {
+      "name": "Manager checklists and reminders",
+      "before": "Managers remember the day-30 conversation on day 44.",
+      "after": "A checklist before day one, then a short prompt before each checkpoint with a suggested agenda.",
+      "how": "Reminder text is drafted on a schedule from start dates. HR reviews the batch."
+    },
+    {
+      "name": "A new hire question assistant",
+      "before": "New starters save up questions, or ask whoever sits nearest.",
+      "after": "They ask and get an answer quoted from policy and onboarding documents, with a contact for anything personal.",
+      "how": "A Project holding approved onboarding and policy documents, with routing rules for sensitive topics."
+    }
+  ],
+  "worked_example": {
+    "title": "Twelve new hires in one month",
+    "body": "Here is how this would run, for example, in one business unit of a 4,000-person organisation.\n\n**The input.** In March, twelve people start across finance, customer operations and engineering. The recruiter completes twelve rows of the intake sheet as offers are accepted.\n\n**The drafts.** Five working days before each start date, Claude produces three documents per hire from the row and the matching job-family template: a 30-60-90 plan, a welcome note with a first-week schedule, and a manager checklist. Thirty-six drafts in all.\n\n**The check.** The HR business partner scans each set against the sheet. Two plans name a system the team retired, so the engineering template is corrected at source. Managers spend about fifteen minutes each adding the first project's detail, then send.\n\n**The follow-through.** Before day 30, each manager receives a prompt with the plan's first checkpoint and three suggested questions.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Not the right page if you hire a handful of people a year. A simple checklist and a handbook assistant under Foundations will do more.",
+    "mid": "Useful from roughly 20 hires a year. A published package can cover the template library and drafts for one HR team.",
+    "large": "The intended reader: volume hiring across departments with uneven manager practice. Scoped, starting with one business unit. Not for you if job families are undefined, because the library depends on them."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 2: Charter and reviews",
+      "detail": "You name the sponsor and pilot unit. Privacy and IT review the intake sheet fields and data flow."
+    },
+    {
+      "name": "Weeks 3 to 4: Build the library",
+      "detail": "HR and two managers per job family draft templates with us. Usually four to eight families for a pilot."
+    },
+    {
+      "name": "Weeks 5 to 8: First hiring cycle",
+      "detail": "Drafts run for every starter in the unit. Managers are trained in a short session."
+    },
+    {
+      "name": "Weeks 9 to 12: Second cycle and assistant",
+      "detail": "The question assistant is added. Templates are corrected from manager feedback."
+    },
+    {
+      "name": "Week 12: Decision",
+      "detail": "The sponsor reviews the measures and chooses to extend, adjust or stop."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does this replace our HRIS onboarding module?",
+      "a": "No. The HRIS keeps doing forms, tasks and compliance steps. This covers what it leaves blank: the content of the plan, the welcome and the manager's part. Drafts are produced beside the system and a person sends them, so nothing in your HR platform's configuration needs to change for a pilot."
+    },
+    {
+      "q": "What employee data is used?",
+      "a": "Only the intake sheet fields: name, start date, role, manager, location and first assignment. Pay, health details, identity documents and screening results are excluded by design. Your privacy team reviews the field list before the pilot, and can remove anything it is not comfortable with."
+    },
+    {
+      "q": "How do we keep plans role-specific?",
+      "a": "By building templates per job family and level, with the managers who do that work, and by making the intake sheet ask for the first project. A plan that names a real deliverable and real colleagues reads as written for the person. A generic plan is a sign the template is too broad."
+    },
+    {
+      "q": "Which business unit should pilot?",
+      "a": "One with steady hiring over the next quarter, a sponsor who cares about it, and managers who will give blunt feedback. Avoid the unit with the most unusual roles and the one in the middle of a reorganisation. Test the method first."
+    },
+    {
+      "q": "How do we measure whether onboarding improved?",
+      "a": "Agree measures before the pilot starts and take a baseline. Common ones are the share of starters with a plan on day one, the share of day-30 conversations held on time, and a short survey of starters at week four."
+    }
+  ],
+  "cta": {
+    "heading": "Pilot it in one business unit",
+    "body": "Use the short form. Tell us the unit, roughly how many people it hires in a quarter, and the question a pilot should answer."
+  }
+}

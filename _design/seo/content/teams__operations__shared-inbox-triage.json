@@ -1,0 +1,110 @@
+{
+  "slug": "/teams/operations/shared-inbox-triage/",
+  "title": "Shared Inbox Automation for Operations Teams",
+  "meta_description": "Shared inbox automation with Claude: every message categorised, assigned and drafted, with a daily summary so nothing sits unowned in info@.",
+  "h1": "Shared inbox automation, so nothing sits unowned",
+  "eyebrow": "Operations teams · Mid-sized",
+  "lede": "Shared inbox automation is mostly an ownership fix. Everyone can see info@ or operations@, so everyone assumes someone else has the message. With a routing table, Claude sorts each message to a named owner, drafts the routine replies, and produces a daily list of what has waited longest.",
+  "sections": [
+    {
+      "h2": "Where operations teams lose hours to the shared inbox",
+      "body": "The cost is rarely the replying. It is the reading. Five people open the same message, each decides it belongs to someone else, and it is read five times and answered by none. Then the customer chases.\n\nMeanwhile messages that need a decision sink beneath newsletters and notifications. The fix is the rule a good receptionist applies: every message gets a category, an owner and a clock."
+    },
+    {
+      "h2": "The routing table",
+      "body": "Build this before anything else. One row per category, four columns:\n\n- **Category:** written the way staff say it, such as \"delivery query\" or \"supplier invoice\".\n- **Owner:** one named person, plus a named backup for leave.\n- **Response time:** same day, next business day, or three days.\n- **Reply type:** drafted from a template, drafted from scratch, or no reply needed.\n\nMost operations inboxes settle at eight to twelve categories. Add a last row, \"unclear\", owned by the team lead. If it takes more than about one message in ten, a category is missing."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "The mailbox stays in the email system you already use. How messages reach Claude depends on what that system and your IT policy allow, and we settle it with IT in the first week. At the simplest, triage runs on the morning's messages as a batch. Claude is our default. If your team already works in Microsoft 365 Copilot or ChatGPT Enterprise and that is the better home for the triage, we will say so.\n\nDrafts are drafts. The owner reads, edits and sends from the shared address as they do now. A triage log records category, owner and time for each message. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "Complaints, refunds, legal threats and messages from regulators are routed, never answered from a template. The owner writes those replies.\n\nA person also maintains the routing table: when someone leaves, it changes that day. For the procedures behind each category, see [SOP documentation](/teams/operations/sop-documentation/). This page is one of two [guides for operations teams](/teams/operations/)."
+    },
+    {
+      "h2": "What it costs: packages for one team, a scoped quote for several",
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nTriage is usually a first workflow, as on our [email inbox triage](/solutions/email-inbox-triage/) page. If the inbox is customer support in all but name, read [reply drafting for support teams](/teams/customer-support/reply-drafting/). Several mailboxes across departments are quoted after a call. A two-person office should start at [the small-business page](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "A routing table: category, owner, response time",
+      "before": "Whoever opens the inbox first decides what matters. Ownership is settled by who feels guiltiest.",
+      "after": "Every message arrives with a category, a named owner and a due time attached.",
+      "how": "Claude classifies each message against your table and its examples. Anything it cannot place goes to the 'unclear' row for the team lead."
+    },
+    {
+      "name": "Drafted replies for the routine categories",
+      "before": "The same six answers are retyped from memory, slightly differently each time.",
+      "after": "Routine messages arrive with a reply already drafted from your approved wording. The owner edits and sends.",
+      "how": "Your templates and past good replies sit in a shared Project. Claude drafts from them and marks any detail it could not confirm."
+    },
+    {
+      "name": "An ageing report of unanswered messages",
+      "before": "Nobody knows what is overdue until the sender writes again.",
+      "after": "A short report each afternoon lists open messages past their response time, oldest first, by owner.",
+      "how": "Built from the triage log. It is a list of facts, not a chase: the team lead decides what to do with it."
+    },
+    {
+      "name": "A monthly review of what people write in about",
+      "before": "The team senses that delivery queries are up but cannot show it.",
+      "after": "A one-page summary gives volume by category, the questions that keep recurring, and what to fix upstream.",
+      "how": "Claude summarises the month's log. The lead picks one cause to remove, such as an unclear line on the order confirmation."
+    }
+  ],
+  "worked_example": {
+    "title": "An info@ inbox with 120 messages a day",
+    "body": "Here is how this would run at a 90-person equipment supplier, for example, with five people sharing info@.\n\n**The input.** By 8:30 on a Wednesday, 46 messages have arrived overnight. Across the day there will be about 120.\n\n**The sort.** Claude classifies each against a ten-row routing table. Of the 46: nineteen are notifications needing no reply, eleven are delivery queries for the dispatch coordinator, seven are supplier invoices for accounts, five are quote requests for sales, three are warranty claims for the service lead, and one is unclear.\n\n**The drafts.** The delivery queries and quote acknowledgements arrive with replies drafted from templates. The coordinator checks tracking details against the dispatch system, corrects two and sends eleven replies before 9:15.\n\n**The check.** At 4pm the ageing report lists four messages past their time. Three belong to the service lead, who is on site. The backup takes them.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Worth it once three or more people share an address and messages are slipping. Foundations fits. Not for you if one person already owns the inbox and keeps up.",
+    "mid": "The clearest case: several shared addresses, dozens to hundreds of messages a day, and no helpdesk. Begin with the busiest mailbox. Not for you if nobody can be named as owner per category.",
+    "large": "Useful for a departmental mailbox outside the ticketing system, such as facilities or vendor enquiries, scoped as a pilot with IT involved from the start. Not for you if the volume belongs in your service desk tool."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Sample the inbox",
+      "detail": "We read two weeks of real messages with you and draft the routing table. You name owners and backups."
+    },
+    {
+      "name": "Week 2: Agree access",
+      "detail": "IT confirms how messages may reach Claude. You approve the reply templates for the routine categories."
+    },
+    {
+      "name": "Week 3: Run in parallel",
+      "detail": "Triage runs beside the current habit. The team marks every wrong category so the table can be corrected."
+    },
+    {
+      "name": "Week 4: Switch on the 4pm report",
+      "detail": "The ageing report starts. Response times in the table are adjusted to what the team can actually keep."
+    },
+    {
+      "name": "Monthly: Review the themes",
+      "detail": "Thirty minutes on the summary. One upstream fix chosen each month."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does it work with a shared mailbox in Outlook or Google Workspace?",
+      "a": "The mailbox itself does not change, whichever you use. What varies is how messages get to Claude, and that depends on your tenant's settings and your IT policy. We agree the method with your IT lead or managed service provider before building anything."
+    },
+    {
+      "q": "What stops two people answering the same message?",
+      "a": "One owner per message, shown on the message itself. Only the owner sends, and where your mail system supports assignment or categories the label is visible to everyone in the mailbox. The backup acts only when the ageing report shows the owner is behind."
+    },
+    {
+      "q": "Can it handle attachments and forms?",
+      "a": "Claude can read common attachments such as PDFs and spreadsheets and pull out the details that decide the category: an invoice number, an order reference, a claim date. Web form submissions arriving as email are sorted the same way. Scanned handwriting and poor photographs are flagged for a person."
+    },
+    {
+      "q": "How is this different from a helpdesk tool?",
+      "a": "A helpdesk gives you tickets, queues and reporting, and it is the right answer at high volume or with formal service levels. This approach suits a team that wants ownership and drafts without moving off email. If you already run a helpdesk, triage and drafting can sit beside it."
+    }
+  ],
+  "cta": {
+    "heading": "See what your shared inbox would look like sorted",
+    "body": "Tell us which mailbox hurts most. The free Time-Back Plan comes back within 2 business days with 10 ideas, the top 3 doable next week. For several teams, mention it in the form and we will arrange a call."
+  }
+}

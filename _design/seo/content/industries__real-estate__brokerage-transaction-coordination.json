@@ -1,0 +1,114 @@
+{
+  "slug": "/industries/real-estate/brokerage-transaction-coordination/",
+  "title": "Transaction Coordinator AI for Brokerages | Relative",
+  "meta_description": "Transaction coordinator AI support: contract-to-close timelines, deadline reminders and party updates drafted from the contract for coordinators.",
+  "h1": "Contract-to-close, with the timeline and the emails already drafted",
+  "eyebrow": "Brokerages · Transaction coordination",
+  "lede": "Transaction coordinator AI support starts the moment a contract is executed: the dates are pulled into a timeline, the introductory emails are drafted, and the coordinator checks both against the contract before anything is sent. This page is for brokerages and large teams with a coordination function carrying many open files.",
+  "sections": [
+    {
+      "h2": "Where the hours go from contract to close",
+      "body": "A coordinator with thirty open files runs thirty calendars. Each executed contract has to be read for its dates: earnest money, inspection period, appraisal, loan commitment, title, association documents, walkthrough, closing. Each date is counted from a different starting point, some in calendar days and some in business days, and an amendment can move several at once.\n\nThen come the emails. Buyer, seller, both agents, lender, title or escrow, sometimes an attorney: each needs an introduction, and then a nudge before every deadline. Spring can double the file count without adding a coordinator."
+    },
+    {
+      "h2": "The date check: a rule for every timeline",
+      "body": "An extracted timeline is a draft until a coordinator has checked it. A rule worth adopting whatever tools you use:\n\n1. Every date on the timeline shows the contract paragraph it came from.\n2. Every calculated date shows its working: start date, number of days, calendar or business.\n3. The coordinator ticks each line against the contract and initials the timeline.\n4. Any amendment or addendum triggers a fresh extraction and a fresh check.\n5. Dates the model could not determine are marked \"not found\" and never estimated.\n6. Nothing is sent to a party until step 3 is done.\n\nA few minutes per file is the control that makes the time saving safe."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "The coordinator owns the timeline once checked. Agents own advice to their clients, and the broker owns supervision. Nobody asks Claude what a clause means for a client or whether a deadline can be extended: that is for the agent, the broker or an attorney. Funds, wire instructions and closing figures are never drafted or relayed by an assistant."
+    },
+    {
+      "h2": "Fair housing, brokerage rules and client data",
+      "body": "Contracts contain names, addresses and financial terms. They are processed on a business plan where data is not used for model training, by named staff, with the transaction system remaining the record. Wire and banking details stay out.\n\nYour broker should set the policy: which documents may be used, who reviews, and how AI-assisted emails are retained with the file. State rules on record retention and on what unlicensed staff may do still apply, and your counsel interprets them. If the brokerage already licenses another AI assistant, we build these workflows there."
+    },
+    {
+      "h2": "What it costs, and whether it fits",
+      "body": "Two doors. A coordination team can start on a package:\n\n**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nExtending to agents across offices is a rollout we scope after a call, along the lines of our [Claude rollout for teams](/solutions/claude-for-teams-rollout/). The reminder mechanics are in [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/). Agents should see [listings and lead follow-up](/industries/real-estate/listing-and-lead-follow-up/). The [real estate overview](/industries/real-estate/) covers both, and solo agents can start at the [small business route](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Timeline of dates extracted from the contract for coordinator check",
+      "before": "The coordinator reads the whole contract and types each deadline into a calendar by hand.",
+      "after": "A dated timeline with paragraph references and workings arrives for a line-by-line check.",
+      "how": "Claude reads the executed contract and addenda against your milestone list. The coordinator verifies before use."
+    },
+    {
+      "name": "Introductory and milestone emails to all parties",
+      "before": "Six or seven introductions are written per file, then reminders before each deadline.",
+      "after": "Drafts for each party, using the checked dates, are ready to review and send from the coordinator's own address.",
+      "how": "Templates by party and milestone live in a shared Project, filled only from the checked timeline."
+    },
+    {
+      "name": "Missing document and signature chasers",
+      "before": "The coordinator discovers a missing disclosure while preparing for closing.",
+      "after": "A per-file checklist shows what is outstanding, with a polite chaser drafted for each item.",
+      "how": "Your required-documents list is compared with a list of what has been received in the file."
+    },
+    {
+      "name": "A weekly pipeline summary for the broker",
+      "before": "The broker asks for status file by file, or hears about problems late.",
+      "after": "One page each Monday: closings this week, deadlines in the next seven days, files at risk and why.",
+      "how": "Summarised from the coordinators' checked timelines and notes."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: one purchase agreement, 14 milestones",
+    "body": "For example, take a brokerage with three coordinators. An executed purchase agreement arrives at 4:00 on a Tuesday.\n\n**The extraction.** A coordinator uploads the contract and one addendum. Claude returns a timeline of 14 milestones, from earnest money due through inspection period end, appraisal, loan commitment, title review and final walkthrough to closing. Each line shows the paragraph and the calculation, for instance: inspection period ends ten days after the effective date, counted in calendar days.\n\n**The check.** She works down the list with the contract open. Thirteen lines match. On one, the addendum shortened the loan commitment period and the draft had used the original. She corrects it, notes the addendum paragraph, and initials the timeline.\n\n**The emails.** From the checked dates, introductory emails are drafted for the buyer, the seller, the cooperating agent, the lender and the title company. Each lists the dates relevant to that party.\n\n**The send.** She reads each, removes a date the lender does not need, and sends them from her own address before she leaves.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "A solo agent or small team without a coordinator should start with listing and lead workflows. A timeline template may be enough.",
+    "mid": "This is written for you: two or more coordinators, steady file volume and a broker who wants consistency. Not for you if nobody will do the date check. Without it we will not build the timeline workflow.",
+    "large": "Multi-office brokerages and franchise groups need legal, compliance and IT review and a scoped engagement that starts with one pilot office."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Map one file",
+      "detail": "We follow a recent transaction end to end with a coordinator and list your standard milestones and parties."
+    },
+    {
+      "name": "Week 2: Policy and setup",
+      "detail": "The broker sets the document and review policy. Accounts and a shared Project are created."
+    },
+    {
+      "name": "Weeks 3 to 4: Timelines in parallel",
+      "detail": "Extraction runs beside the manual method on live files. Every difference is examined."
+    },
+    {
+      "name": "Week 5: Emails and chasers",
+      "detail": "Templates go live once timelines are trusted. Coordinators send from their own accounts."
+    },
+    {
+      "name": "Week 6 and after: Review",
+      "detail": "Weekly sessions, the broker summary, and a plan for agents if wanted."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can Claude read contract dates reliably?",
+      "a": "It reads standard purchase agreements well and usually finds the dates and their starting points. Usually is not always: handwritten changes, unusual addenda and counted business days can trip it. That is why each date carries its paragraph reference and working, and why a coordinator checks every line before it is used."
+    },
+    {
+      "q": "Who is responsible if a deadline is missed?",
+      "a": "The same people as today: the coordinator, the agent and the supervising broker, according to your own procedures. A tool does not change that, and we design the workflow so it cannot blur it. The checked and initialled timeline is your evidence that the control was applied."
+    },
+    {
+      "q": "Does it work with our transaction management software?",
+      "a": "It works beside it. Executed contracts come out as PDFs, and checked timelines and emails go back in through your staff. Your transaction system remains where documents, signatures and compliance checklists live, and we change nothing about how it is used."
+    },
+    {
+      "q": "How do we roll this out across agents and coordinators?",
+      "a": "Coordinators first, for four to six weeks, until timelines are trusted. Then agents, in small groups, with a short session on what the coordinator now sends and what agents should and should not do with AI themselves. The broker's policy goes out before the first agent gets access."
+    },
+    {
+      "q": "What does a brokerage-wide rollout involve?",
+      "a": "A written policy from the broker, phased accounts by office, shared templates so every file looks the same, training for each role and a regular review. It is scoped and quoted after a call, because office count and the mix of agents and staff change the work considerably."
+    }
+  ],
+  "cta": {
+    "heading": "Start with one executed contract",
+    "body": "Get a free Time-Back Plan in 2 business days, or say in the form that several offices are involved and we will arrange a call."
+  }
+}

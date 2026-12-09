@@ -1,0 +1,114 @@
+{
+  "slug": "/industries/accounting/claude-rollout-for-cpa-firms/",
+  "title": "Claude for CPA Firms: A Firm-Wide Rollout Plan",
+  "meta_description": "Claude for CPA firms with 20 to 200 staff: partner buy-in, a data rule for client information, shared Projects by service line, training and reviews.",
+  "h1": "Rolling Claude out across a multi-partner CPA firm",
+  "eyebrow": "Accounting firms · 50 to 500 people",
+  "lede": "Claude for CPA firms is rarely a software question. Seats are easy to buy. The hard parts are partners who disagree, a calendar with four months you cannot touch, confidentiality duties to clients, and service lines that need different set-ups. This page is a rollout plan for a multi-partner firm that accounts for all four.",
+  "sections": [
+    {
+      "h2": "Where the hours go in a firm-wide rollout",
+      "body": "Firms that buy seats for everyone in one go tend to find the same thing six months on: a dozen keen users, a tax partner who has banned it in his group, and no shared answer to \"can I paste this in?\". The licences were the cheap part.\n\nA rollout that sticks is sequenced by service line, timed around the calendar, and starts from a client data rule every partner has signed."
+    },
+    {
+      "h2": "Four obstacles, and how to plan for each",
+      "body": "**Partners who disagree.** Do not seek consensus on AI. Seek agreement on one page: approved tools, what client data may be entered, who reviews output. Sceptics sign a rule more readily than a vision. Our [AI policy template](/guides/ai-policy-template/) is a starting draft.\n\n**Blackout dates.** Write them down before anything else. A typical set: mid-January to mid-April, the weeks before 15 September and 15 October, and audit fieldwork peaks. No new tool lands in those windows.\n\n**Confidentiality.** Engagement letters, professional standards and rules on tax return information all bear on what staff can enter. The firm's counsel and risk partner decide; the rollout enforces the decision.\n\n**Different service lines.** Each needs its own Project:\n\n- **Tax:** intake checklists, organizer and notice-response templates, research memos as reference.\n- **CAS:** close checklists, commentary style guide, client cover notes.\n- **Audit:** firm methodology and memo templates. Be conservative, with independence in mind.\n- **Advisory:** proposal and report templates, past deliverables stripped of client names."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Professional judgement, sign-off and anything that carries the firm's opinion. A senior reviewing AI-assisted work is responsible for it exactly as before. Partners decide whether to tell clients and what engagement letters say about the firm's tools."
+    },
+    {
+      "h2": "Client financial data: what goes into Claude and what stays put",
+      "body": "Source systems stay the source: tax software, the ledger, the audit file. What enters a Project is what the signed rule allows, typically templates, firm guidance and exports for a named engagement. We set up business-grade plans where data is not used for model training, and we tell you plainly which controls to confirm with Anthropic for the plan you choose. This is a Claude rollout; where a task or an existing firm licence is better served by another model, we will say so."
+    },
+    {
+      "h2": "What it costs",
+      "body": "Two doors. One service line can start on a package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a site redesign. A sequenced rollout across lines is planned on a call and quoted, using the approach on our [Claude for Teams rollout](/solutions/claude-for-teams-rollout/) page.\n\nFor a first workflow per line, see [tax season intake](/industries/accounting/tax-season-intake/) and [month-end close reporting](/industries/accounting/month-end-close-reporting/), or browse the [accounting firm hub](/industries/accounting/). A ten-person firm is better served by the [small business](/solutions/small-business/) route."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "A client data rule the partners sign",
+      "before": "Every manager gives a different answer about what can be pasted in, so careful staff use nothing.",
+      "after": "One page, signed by the partner group, with three lists: always fine, never, and ask first.",
+      "how": "We draft it with the risk partner from the firm's existing confidentiality and security policies. Counsel reviews."
+    },
+    {
+      "name": "Shared Projects per service line",
+      "before": "Good prompts live in individuals' chat history and leave when they do.",
+      "after": "Each line has Projects holding its templates, memos and instructions, owned by a named manager.",
+      "how": "Built with that manager over two sessions, using real documents with client names removed where the rule requires."
+    },
+    {
+      "name": "Role-based training",
+      "before": "One all-hands demo. Partners leave early and staff are unsure what applies to them.",
+      "after": "Four short sessions: staff (drafting and checking), seniors (reviewing), managers (owning a Project), partners (risk and what to ask for).",
+      "how": "Each session uses that group's own work. Partners get thirty minutes, not ninety."
+    },
+    {
+      "name": "Review sessions on the firm calendar",
+      "before": "Follow-up is scheduled weekly and cancelled in every busy week.",
+      "after": "Sessions are booked in the open windows and paused in blackout dates, with a restart date agreed in advance.",
+      "how": "A calendar agreed in week one and owned by the firm administrator."
+    }
+  ],
+  "worked_example": {
+    "title": "A 60-person firm, June to December",
+    "body": "Here is how the sequence might run, for example, at a 60-person firm with tax, CAS and a small audit group.\n\n- **May.** The managing partner names the CAS partner as sponsor. Blackout dates are written down. The risk partner and counsel agree the data rule in two meetings; all nine partners sign.\n- **June.** Tax and CAS get seats: about thirty people. Tax builds an intake Project and a notice-response Project. CAS builds one Project per pilot client for close commentary.\n- **July and August.** Role-based training runs in four short sessions. Review sessions happen fortnightly.\n- **September.** The extension deadlines pause everything for tax. Audit joins, deliberately narrow: methodology questions and first drafts of planning memos, reviewed as any junior's work would be.\n- **October to November.** A second round of workflows for CAS. The firm administrator takes over the calendar.\n- **December.** Freeze. A one-page \"what is live\" guide goes to all staff before busy season.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "A firm under about thirty people does not need a phased rollout. Take a package and set the whole team up in six weeks. Not for you if you are looking for one workflow only.",
+    "mid": "Written for you: 50 to 500 people, several partners, more than one service line. Start one line on a package or plan the sequence on a call. Not for you if no partner will sponsor it; find one first.",
+    "large": "A top-tier or multi-region firm has its own innovation and risk functions. We would work as a scoped engagement with one office or line as the pilot, no package price. Not a fit if the firm requires a vendor with formal certifications we do not hold."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 2: Listen and decide",
+      "detail": "Interviews with one partner and one manager per line. The firm supplies its calendar, policies and engagement letter language, and names a sponsor."
+    },
+    {
+      "name": "Weeks 3 to 4: Rule and seats",
+      "detail": "The data rule is drafted and signed. Seats go to the first line and to every partner who wants one."
+    },
+    {
+      "name": "Weeks 5 to 8: First line",
+      "detail": "Projects, two or three workflows and role-based training for the first line."
+    },
+    {
+      "name": "Following open window: Next line",
+      "detail": "Repeat with what was learned. Each line takes four to six weeks."
+    },
+    {
+      "name": "Before busy season: Freeze",
+      "detail": "Stop adding. Publish a one-page guide to what is live and who to ask."
+    }
+  ],
+  "faq": [
+    {
+      "q": "When in the year should an accounting firm roll out Claude?",
+      "a": "Start in May or June, after the April deadline and a breath. That leaves room for a second line in early autumn and a freeze by December. Starting in November can work for a single small team, but not for a firm."
+    },
+    {
+      "q": "How do we handle client confidentiality and professional standards?",
+      "a": "The firm decides, with its counsel and risk partner, what its duties allow. We turn that decision into a signed rule, Project permissions and training. We do not interpret professional standards for you, and a rollout that skips this step should not go ahead."
+    },
+    {
+      "q": "Should every staff member get a seat?",
+      "a": "Not on day one. Give seats to the first service line and its partners, then add as each line has Projects and training ready."
+    },
+    {
+      "q": "How do we get sceptical partners on board?",
+      "a": "Do not ask them to be enthusiasts. Ask them to sign the data rule, which protects their clients, and to review one piece of AI-assisted work from their own group. Most scepticism is about risk, and a rule answers it better than a demo."
+    },
+    {
+      "q": "How does a rollout differ between tax, audit and advisory?",
+      "a": "Tax and CAS have repetitive, template-led work, so they go first. Audit goes later and narrower, focused on documentation drafts and methodology search, with independence and file requirements in view. Advisory is proposal and report drafting, and depends most on good past examples."
+    }
+  ],
+  "cta": {
+    "heading": "Plan the sequence with us",
+    "body": "Request a free Time-Back Plan. Mention that you are rolling out across service lines and we will set up a call."
+  }
+}

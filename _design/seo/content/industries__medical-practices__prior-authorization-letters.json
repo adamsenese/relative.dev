@@ -1,0 +1,114 @@
+{
+  "slug": "/industries/medical-practices/prior-authorization-letters/",
+  "title": "Prior Authorization Letter Templates and AI Drafts",
+  "meta_description": "Prior authorization letter drafting with Claude: structured templates, payer criteria checklists and appeal drafts, within your compliance rules.",
+  "h1": "Prior authorization letters without starting from a blank page",
+  "eyebrow": "Medical groups · Authorizations",
+  "lede": "A prior authorization letter template for each high-volume procedure, matched to what the payer says it needs, removes most of the blank-page time from authorizations. This page is for the practice administrator or authorization lead at a group with a dedicated team. It covers what can be built with no patient data, and what must wait for your compliance decisions.",
+  "sections": [
+    {
+      "h2": "Where the hours go on prior authorizations",
+      "body": "The slow part is rarely the typing. It is working out, again, what this payer wants for this procedure: which conservative treatments must be documented, how recent the imaging must be, which form of words the reviewer looks for. That knowledge lives in two coordinators' heads.\n\nSo letters vary by author. Newer staff submit thinner requests, which come back as denials or requests for more information, which become appeals and peer-to-peer calls that take physician time. January makes it worse: plans change, formularies change, and authorizations that were routine in December need redoing."
+    },
+    {
+      "h2": "Two layers: what needs no patient data, and what does",
+      "body": "Think of the work as two layers.\n\n**Layer one: structure.** A template per procedure and payer. A checklist of the payer's published criteria. An appeal outline per denial reason. A tracking sheet of counts. None of this contains patient information, and it is where most of the benefit sits.\n\n**Layer two: the individual letter.** Filling a template with one patient's history. Many practices keep this inside the EHR or done by hand from the template. Doing it with an AI assistant is possible only within your compliance requirements and the right agreements, and that is your decision.\n\nWe build layer one. We build layer two only where your compliance officer has approved how."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Medical necessity is a physician's statement and stays one. Coordinators confirm every clinical fact against the record and choose what to attach. Someone on your team checks each criteria checklist against the payer's current policy, because policies change and a summary is not the source. Submission happens in the payer portal, by a person."
+    },
+    {
+      "h2": "Patient information: what stays out, and what your compliance adviser decides",
+      "body": "For the template library, checklists and tracking counts, patient information stays out entirely. Records stay in the EHR.\n\nYour compliance officer decides whether patient facts may ever be used in drafting, under what agreements, on which plan and with what audit trail. Confirm plan terms with the vendor's current documentation. We default to Claude; if your group has already approved another assistant for sensitive work, layer two may belong there, and we will build to that."
+    },
+    {
+      "h2": "What it costs, and whether it fits",
+      "body": "Two doors. A published package suits one authorization team:\n\n**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nSeveral specialties or sites are scoped and quoted after a call. Dental offices have a close cousin in [insurance narratives and appeals](/industries/dental-practices/insurance-narratives-and-appeals/). The general method is in [document drafting](/solutions/document-drafting/). For the wider admin picture see [front office administration](/industries/medical-practices/front-office-admin/) and the [medical practices overview](/industries/medical-practices/). Very small offices: the [small business route](/solutions/small-business/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Template library by procedure and payer",
+      "before": "Each coordinator keeps personal copies of old letters and adapts whichever is closest.",
+      "after": "One approved template per high-volume procedure, with payer variants and marked fields for clinical facts.",
+      "how": "Claude drafts from your best past letters with identifiers removed. A physician lead approves each template."
+    },
+    {
+      "name": "Payer criteria checklists from published policies",
+      "before": "Criteria are looked up each time, or remembered, and policy updates are found out by denial.",
+      "after": "A one-page checklist per policy, with the policy's date, used before a request is submitted.",
+      "how": "Staff supply the payer's published policy document. Claude extracts the criteria as a checklist and staff verify it line by line."
+    },
+    {
+      "name": "Appeal letter structure by denial reason",
+      "before": "Appeals are written fresh, under deadline, often restating the original request.",
+      "after": "An outline per denial reason that says which criterion to address and which evidence to cite.",
+      "how": "Built from your denial categories and the matching checklist, then reviewed by the physician lead."
+    },
+    {
+      "name": "A tracking sheet summarised weekly",
+      "before": "Status lives in portal tabs and sticky notes. Nobody sees the pattern.",
+      "after": "A weekly note by payer and procedure: submitted, pending, denied, and repeat reasons.",
+      "how": "A spreadsheet of counts with no patient identifiers. Claude writes the summary for the administrator."
+    }
+  ],
+  "worked_example": {
+    "title": "Example: one template and one checklist for a high-volume procedure",
+    "body": "For example, take a 60-person orthopaedic group where one imaging-dependent procedure makes up a large share of authorizations.\n\n**The inputs.** The authorization lead gathers eight past approved letters for that procedure, with patient details removed, and one payer's published medical policy.\n\n**The checklist.** Claude reads the policy and lists its criteria: the symptoms and duration required, the conservative treatments that must be documented, the imaging needed and how recent. The lead compares the list with the policy text and corrects one item that the summary had merged from two.\n\n**The template.** From the eight letters, Claude drafts one structure: a summary of the request, history, treatments tried, findings, and a medical necessity statement, with a bracketed field for each fact and a note beside each showing which criterion it answers.\n\n**The check.** The physician lead edits the necessity wording to how she would say it and approves the template.\n\n**The use.** A coordinator opens the template for the next request, completes the fields from the record in the group's own system and ticks the checklist before submitting through the portal.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+  },
+  "fit": {
+    "smb": "A solo or two-physician office with few authorizations a week will not get its money back here. Start with front office administration instead.",
+    "mid": "This is written for you: a group with an authorization team, a few procedures that dominate volume and letters that vary by author. Not for you if compliance has not been asked yet. Ask them first.",
+    "large": "Health systems with central authorization units need a scoped engagement with compliance, privacy and IT, starting with one pilot specialty. No published price applies."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Pick the procedures",
+      "detail": "You name the three procedures and payers that drive most volume, and a physician lead."
+    },
+    {
+      "name": "Week 2: Gather sources",
+      "detail": "Your team supplies de-identified past letters and the payers' published policies."
+    },
+    {
+      "name": "Weeks 3 to 4: Build and verify",
+      "detail": "Templates and checklists are drafted. Coordinators verify each checklist against the policy. The physician approves templates."
+    },
+    {
+      "name": "Week 5: Use on live requests",
+      "detail": "Coordinators work from the library in their usual systems. We collect what was missing."
+    },
+    {
+      "name": "Week 6 and after: Review",
+      "detail": "Weekly sessions, the tracking summary begins, and a named owner takes over updates."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can we draft prior authorization letters with patient details in Claude?",
+      "a": "Only if your compliance officer has approved it, with the agreements and plan terms they require in place. Confirm what a vendor offers in its current documentation. Many groups choose to keep patient-specific drafting in the EHR and use the assistant for templates and checklists only. Either way the decision is yours, and we build to it."
+    },
+    {
+      "q": "What can be done with no patient information at all?",
+      "a": "The template library, payer criteria checklists, appeal outlines by denial reason and the weekly tracking summary. Together these remove the repeated research from each request. A coordinator then completes the letter from the record, in your systems, with the checklist beside her."
+    },
+    {
+      "q": "Who reviews letters before submission?",
+      "a": "The coordinator checks each fact against the record and each criterion against the checklist. The ordering physician owns the statement of medical necessity. Templates are approved once by a physician lead, and individual letters follow your existing sign-off. No letter is submitted without a person reading it."
+    },
+    {
+      "q": "Does this work with our EHR and payer portals?",
+      "a": "It works beside them. Templates can be stored wherever your team keeps letter templates today, often in the EHR itself. Submission stays in the payer portal. The first layer needs no connection into clinical systems."
+    },
+    {
+      "q": "Where does the time saving actually come from?",
+      "a": "From not rediscovering the criteria each time, from first submissions that address them, and from newer staff producing letters as complete as your most experienced coordinator's. We do not quote a number. Your own tracking sheet will show whether requests for more information fall."
+    }
+  ],
+  "cta": {
+    "heading": "Start with one procedure",
+    "body": "Get a free Time-Back Plan in 2 business days. If several specialties or sites are involved, say so in the form and we will set up a call."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "/teams/sales/proposals-and-rfps/",
+  "title": "AI RFP Response and Proposal Drafting for Sales Teams",
+  "meta_description": "AI RFP response with Claude: an answer library built from past submissions, first drafts by question, and a compliance check before the bid goes out.",
+  "h1": "RFP responses drafted from your best past answers",
+  "eyebrow": "Sales teams · Large organisations",
+  "lede": "AI RFP response works when it draws on an answer library, not on a model's general knowledge. Build the library from past submissions first. Then Claude can summarise a new RFP for the go or no-go call, draft each answer with its source, and check that no requirement went unanswered. Your proposal team and subject experts decide what is submitted.",
+  "sections": [
+    {
+      "h2": "Where sales teams lose hours to proposals and RFP responses",
+      "body": "A 140-question RFP arrives with a three-week deadline. The first week goes on reading it and arguing about whether to bid. The second goes on finding the answer someone wrote for a similar question last spring, which is in a document on a departed colleague's drive.\n\nSubject experts are asked the same security questions bid after bid. The night before submission, someone notices that requirement 7.3 has no response.\n\nMost of these hours are retrieval and assembly. See [Claude for sales and proposal teams](/teams/sales/) for the wider map."
+    },
+    {
+      "h2": "Build the answer library first",
+      "body": "Most teams skip this, because it produces no bid. It decides whether drafts are any good. One entry per reusable answer:\n\n- **Question pattern:** the ways buyers ask it\n- **Approved answer:** the best past version, edited once\n- **Owner:** the expert who vouches for it\n- **Last verified:** a date\n- **Evidence:** the document that supports it\n- **Restrictions:** for example \"not for public-sector bids\"\n\nTake your last eight to twelve submissions, strongest first. Claude clusters similar questions and proposes one answer per cluster. Owners approve, correct or reject. Expect a few hundred entries."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "Every draft answer names the library entry it came from and that entry's verification date. Entries older than your chosen limit are marked for the owner before use. Questions with no match are left blank and listed for an expert.\n\nPricing, legal terms and reference customers come from the people who own them, not from the library. The work sits beside your proposal tool, CRM and existing bid sign-off. We default to Claude and will recommend another model where your stack or policy favours it. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "The bid decision, the win themes, the price and every commitment in the response belong to your team. A submitted answer is a representation to a buyer and, in public procurement, often a binding one. Your legal and commercial leads decide what you may promise.\n\nFor a smaller firm's version of this work, see [proposal and quote automation](/solutions/proposal-and-quote-automation/). After the bid, [follow-ups from call notes](/teams/sales/crm-follow-ups/) pick up the thread."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "No package fits this, so it is quoted. The main factors are how many past submissions feed the library, how many experts must verify entries, the security review required for bid content, and whether one bid team or several take part. The pilot is one team and two or three live RFPs, with the library as the lasting asset whatever you decide afterwards.\n\nAdam and Dom, who would scope it and do the work, have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. A team answering a few RFPs a year can begin with a package: see [mid-sized companies](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Go or no-go summary from the RFP document",
+      "before": "Three people each read 90 pages before the qualification meeting.",
+      "after": "A two-page summary: scope, mandatory requirements, evaluation weights, deadlines, unusual terms, and the questions you could not answer well.",
+      "how": "Claude reads the full document and fills your qualification template, with page references for each point."
+    },
+    {
+      "name": "An answer library from past submissions",
+      "before": "Good answers are scattered across old bids and inboxes.",
+      "after": "A few hundred verified entries, each with an owner and a date.",
+      "how": "Claude clusters past questions and proposes a best answer for each. Owners approve."
+    },
+    {
+      "name": "First drafts by question, with sources",
+      "before": "Writers copy from last quarter's bid and hope nothing has changed.",
+      "after": "Each question has a draft tailored to this buyer's wording, with the source entry shown, or a clear 'no match'.",
+      "how": "Drafting runs only against the library. The writer edits for the buyer and the win themes."
+    },
+    {
+      "name": "A compliance matrix check before submission",
+      "before": "A missed mandatory requirement is found by the evaluator.",
+      "after": "Every requirement is listed against the section that answers it, with gaps and word-limit breaches marked.",
+      "how": "Claude compares the RFP's requirements with the final draft. The bid manager signs off the matrix."
+    }
+  ],
+  "worked_example": {
+    "title": "A 140-question RFP, from arrival to day two",
+    "body": "Here is how this would run, for example, for a bid team of five at a software company with a library already in place.\n\n**Monday, 10:00.** The RFP arrives: 140 questions, 94 pages. Claude produces the qualification summary within the hour. It shows 60% of the score on functional fit, two mandatory certifications, and a liability clause the legal lead will want to see.\n\n**Monday, 15:00.** The bid committee reads two pages, not 94, and decides to go.\n\n**Tuesday.** Drafting runs against the library. 98 of the 140 questions, 70%, come back with a first draft and a named source. 27 have partial matches. 15 have none and go to three experts by name.\n\n**The check.** Writers find six drafts resting on entries last verified over a year ago and send them to their owners.\n\n**The result.** By Tuesday evening the team knows exactly which 42 questions need real thought, with more than two weeks left.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "If you write a few proposals a month from a template, this is more than you need. Proposal and quote automation under Foundations is the right size.",
+    "mid": "A fit for a team answering one or two RFPs a month. A package can cover a first library and the drafting workflow for one team.",
+    "large": "Designed for dedicated bid teams with many experts to coordinate. Scoped and piloted on live RFPs. Not for you if every bid is bespoke engineering with little reusable text."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 2: Scope and review",
+      "detail": "Sponsor, bid team and security agree what content may be used. You supply eight to twelve past submissions."
+    },
+    {
+      "name": "Weeks 3 to 5: Build the library",
+      "detail": "Clusters are proposed and owners verify. Plan for two to three hours from each expert."
+    },
+    {
+      "name": "Weeks 6 to 9: Two live RFPs",
+      "detail": "Summary, drafting and compliance check run on real bids, with the team's edits fed back."
+    },
+    {
+      "name": "Weeks 10 to 11: Upkeep and decision",
+      "detail": "A library owner and verification rules are set. The sponsor reviews against the pilot question."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do we build an answer library from old proposals?",
+      "a": "Gather your strongest recent submissions and have Claude group questions that ask the same thing in different words. For each group it proposes the best existing answer. The expert who owns that topic then approves or rewrites it once. Most of the effort is verification."
+    },
+    {
+      "q": "How do we stop outdated answers being reused?",
+      "a": "Give every entry a last-verified date and an owner, and set a limit, often six or twelve months, after which the entry is marked before any draft uses it. Add a trigger as well: a product release or policy change sends the affected entries back to their owners."
+    },
+    {
+      "q": "Can it handle security questionnaires?",
+      "a": "Yes, and they suit the method well because questions repeat heavily. The library entries must be owned by your security team and drawn from current, approved documentation. Any answer about controls or certifications is a statement of fact about your organisation, so security signs off those responses on every submission."
+    },
+    {
+      "q": "Who reviews before submission?",
+      "a": "The same people as now, with less to assemble. Writers edit every draft, experts verify their own areas, legal reviews terms, and the bid manager signs off the compliance matrix. One added rule: no answer leaves without a named reviewer recorded against it."
+    },
+    {
+      "q": "Does it work with our proposal software?",
+      "a": "It works beside it. The library can live in a spreadsheet or in your proposal tool's content store if it has one, and drafts are pasted or imported as that tool allows. We do not assume any particular integration. What can be connected is established with your IT team during scoping."
+    }
+  ],
+  "cta": {
+    "heading": "Pilot it on your next two RFPs",
+    "body": "Tell us about the bid team and how many RFPs it answers in a quarter. The same short form reaches us, and we reply with questions before any proposal."
+  }
+}

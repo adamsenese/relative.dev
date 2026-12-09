@@ -1,0 +1,110 @@
+{
+  "slug": "/industries/law-firms/client-intake/",
+  "title": "Law Firm Intake Automation With Attorney Review",
+  "meta_description": "Law firm intake automation: inquiries summarised, screened against your practice criteria, replies and decline letters drafted for attorney approval.",
+  "h1": "Law firm intake that answers every inquiry the same day",
+  "eyebrow": "Law firms · Intake",
+  "lede": "Law firm intake automation is not a chatbot giving advice at midnight. It is every inquiry summarised in one format, checked against your practice areas, with a careful reply drafted and a list of names ready for the conflict search. A person at your firm reads it and decides. The prospect hears back the same day.",
+  "sections": [
+    {
+      "h2": "Where the hours go in legal intake",
+      "body": "A prospective client with a legal problem usually writes to several firms. The one that answers first, clearly, often gets the call. Yet in most small firms inquiries wait for an attorney to have a free half hour, because nobody else is trusted to reply.\n\nThat caution is right. A sloppy reply can suggest the firm has taken the matter, offer what reads as advice, or miss a deadline hint buried in the third paragraph. So the fix is not to remove the lawyer. It is to make the lawyer's part two minutes long."
+    },
+    {
+      "h2": "Four things particular to legal intake",
+      "body": "Generic intake tools miss these. Yours should not.\n\n1. **Conflict-check prep.** Every summary ends with a list: prospective client, opposing parties, related businesses, other counsel mentioned. Staff search from the list; a lawyer decides.\n2. **Deadline flags for a person to verify.** If the inquiry mentions a date of injury, a termination date, a served complaint or a hearing, the summary says so at the top: \"Possible deadline. Verify.\" It never computes a limitations period.\n3. **Non-engagement letters.** Every declined inquiry gets one: the firm is not representing you, deadlines may apply, consider other counsel promptly.\n4. **Wording that does not form a relationship.** Replies avoid assessing merits. They state that no attorney-client relationship exists until an engagement agreement is signed, and ask prospects not to send confidential details until conflicts are cleared.\n\nHave a partner approve the standard wording once, against your jurisdiction's rules on prospective clients."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "The decision to take or decline. The conflict decision. Any view on merits, value or timing. The deadline itself: a flag is a prompt to look, not a calculation. And the first real conversation, which is where trust is built."
+    },
+    {
+      "h2": "Confidentiality, privilege and your bar's AI guidance",
+      "body": "Inquiries can contain sensitive facts from people who are not yet clients, and duties to prospective clients still apply. We set up a business-grade plan where data is not used for model training, limit who sees intake, and record the rule in your [AI policy](/industries/law-firms/ai-policy/). Check your state bar's guidance on AI and on intake communications. Claude is our default here; another model is used when your firm's tools or policy make it the better fit."
+    },
+    {
+      "h2": "What it costs",
+      "body": "Intake is one of the 3 workflows in Foundations ($9,000, 6 weeks). Full Studio ($12,000, 10 weeks) adds a redesigned website, so the form itself asks better questions. The Care Plan is $99 a month, billed annually.\n\nFor the full small-firm picture see [an AI automation agency for law firms](/industries/law-firms/ai-automation-agency/), and for the method outside legal, [client intake automation](/solutions/client-intake-automation/). All of our [law firm pages](/industries/law-firms/) are listed on the hub. Large firms: see [enterprise](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Inquiry summaries in a standard format",
+      "before": "Web forms, emails and voicemail notes arrive in different shapes and are read in full by an attorney.",
+      "after": "Every inquiry becomes the same half page: who, what happened, when, what they want, possible deadline, parties.",
+      "how": "The format is defined once in a Project. Claude fills it from the inquiry and marks anything not stated as 'not given'."
+    },
+    {
+      "name": "Screening against practice areas and criteria",
+      "before": "The attorney decides from memory whether it is the kind of matter the firm takes.",
+      "after": "Each summary carries a match note: inside practice areas, outside, or borderline, with the criterion quoted.",
+      "how": "Your written criteria are the reference: areas, geography, matter types you decline. The note is a suggestion."
+    },
+    {
+      "name": "Drafted replies, declines and referrals",
+      "before": "Good inquiries wait. Declined ones often get no reply at all.",
+      "after": "A reply is drafted for each: an invitation to a consultation, a non-engagement letter, or a referral to a named firm or the bar's referral service.",
+      "how": "Built from partner-approved wording. Staff or an attorney sends from the firm's mailbox."
+    },
+    {
+      "name": "Conflict-check prep lists",
+      "before": "Staff reread the inquiry to pull out names, and sometimes miss the employer or the spouse.",
+      "after": "A clean list of every person and entity named, with their role.",
+      "how": "Extraction only. The search and the judgement happen in your own conflicts system."
+    }
+  ],
+  "worked_example": {
+    "title": "A weekend web inquiry, ready by Monday 8am",
+    "body": "Imagine, for example, a four-attorney employment firm. On Saturday night someone submits the web form.\n\n**The input.** Four paragraphs. She was dismissed from a warehouse job \"three weeks ago Friday\" after reporting a safety problem. She names her supervisor and the employer, mentions a severance offer she has not signed, and asks what her case is worth.\n\n**The draft summary.** \"Possible deadline. Verify: termination about three weeks ago; unsigned severance offer, which may carry its own response date. Matter type: retaliation and wrongful termination. Match: inside practice areas, employee side. Wants: valuation. Parties: prospect, employer, named supervisor.\"\n\n**The drafted reply.** It thanks her, offers a consultation at one of three times on Monday or Tuesday, asks her to bring the severance document and not to send it by email yet, and states that the firm does not represent her until an agreement is signed. It does not answer the question about value.\n\n**The check.** At 8am the intake paralegal runs the three names for conflicts. The attorney reads the summary, adds \"please do not sign anything before we speak\", and sends.\n\n**The result.** A reply before 8:15 on Monday, with the attorney's attention spent on the one sentence that needed a lawyer.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "A strong fit for a consumer-facing firm with ten or more inquiries a week. Foundations covers it. Not for you if nearly all work arrives by referral from two or three sources.",
+    "mid": "Useful where each practice group runs intake its own way. Begin with one group on a package. Not for you if an intake department and software already produce consistent summaries.",
+    "large": "High-volume intake at a large firm involves a call centre, a CRM and a conflicts department. We would scope a pilot for one intake stream and quote it. Not a fit for mass-tort lead processing."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We read thirty past inquiries with the attorney who screens them. You supply those and your written case criteria, or we write them down together."
+    },
+    {
+      "name": "Week 2: Wording",
+      "detail": "A partner approves the reply, decline and referral templates. This is the step that needs a lawyer's hour."
+    },
+    {
+      "name": "Weeks 3 to 4: Build and test",
+      "detail": "The summary, match note and drafts are run against the thirty past inquiries and compared with what you actually did."
+    },
+    {
+      "name": "Week 5 on: Live with review",
+      "detail": "Staff training, then review sessions looking at every case where the attorney overrode the draft."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can Claude decide whether to take a case?",
+      "a": "No, and it should not be set up to. It notes whether an inquiry sits inside your written criteria and quotes the criterion. An attorney decides. The useful effect is that the decision takes a minute because the facts are already laid out."
+    },
+    {
+      "q": "How do we avoid giving legal advice in an intake reply?",
+      "a": "By drafting only from wording a partner has approved. Replies describe the firm's process and next step, say nothing on merits or outcomes, and include your no-relationship statement. Whoever sends it checks that nothing has drifted."
+    },
+    {
+      "q": "Does this work with our practice management software?",
+      "a": "It sits in front of it. Summaries can be pasted or imported into your intake record, connected where your system allows it. Conflict searches and matter opening stay in the software you use now."
+    },
+    {
+      "q": "How are possible deadlines flagged?",
+      "a": "Any date or event that might start a clock is pulled to the top of the summary with the words 'verify'. A statement such as 'I was served last Tuesday' is surfaced. The period is never calculated, because that is legal judgement."
+    },
+    {
+      "q": "What happens to inquiries we decline?",
+      "a": "Each gets a drafted non-engagement letter, and a referral where you have one. A staff member sends it and the decline is logged with its date, so there is a record that the firm said no and when."
+    }
+  ],
+  "cta": {
+    "heading": "See what same-day intake would look like",
+    "body": "Request a free Time-Back Plan: a homepage concept and 10 ideas, the top 3 doable next week, in 2 business days."
+  }
+}

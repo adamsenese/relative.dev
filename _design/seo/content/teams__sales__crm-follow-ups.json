@@ -1,0 +1,110 @@
+{
+  "slug": "/teams/sales/crm-follow-ups/",
+  "title": "AI Sales Follow-Up Emails From Your Call Notes",
+  "meta_description": "AI sales follow-up emails: call notes become a recap, next steps and a CRM update in minutes, drafted by Claude and approved by the rep.",
+  "h1": "Sales follow-ups written while the call is still fresh",
+  "eyebrow": "Sales teams · Small business",
+  "lede": "AI sales follow-up emails start from one thing you already have: the notes or transcript from the call. Claude turns them into a recap for the prospect, a tidy entry for the CRM and a draft for the next touch. You read them, fix what is off and press send.",
+  "sections": [
+    {
+      "h2": "Where sales teams lose hours to sales follow-ups",
+      "body": "In a company where the owner and two others do the selling, the call is the easy part. Afterwards there are three small jobs: write to the prospect, update the CRM, set a reminder. Each takes ten minutes, and each loses to the next call.\n\nSo the recap goes out two days late. The CRM says \"good call, send pricing\". Three weeks on, nobody remembers which contact was the decision-maker, and the deal has gone quiet without anyone choosing to let it. For other sales work worth handing over, see [Claude for sales and proposal teams](/teams/sales/)."
+    },
+    {
+      "h2": "One call note, three outputs",
+      "body": "Give every rep the same five-line note to capture during or straight after a call. It is all the input needed:\n\n1. **Who** was on the call and their roles\n2. **What they want** in their own words\n3. **What worries them:** price, timing, a competitor, a sceptical boss\n4. **What we promised** and by when\n5. **Next step** and the date\n\nFrom that, or from a transcript, come the recap email, the CRM note in a fixed format, and a dated draft for the next touch. Line 4 opens the recap, because that is what the prospect is waiting for."
+    },
+    {
+      "h2": "Controls and systems: who approves, what is logged",
+      "body": "The rep sends every email from their own account. Claude does not write into your CRM by itself. The formatted note is pasted in, or passed across where your CRM and plan allow a connection. If you record calls, follow the consent rules that apply where you and your prospects are, and check with your own adviser if unsure.\n\nClaude is our default. If you already pay for another assistant and it handles this well, we will tell you to keep it. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+    },
+    {
+      "h2": "What stays with people",
+      "body": "Whether to discount, when to walk away and how hard to push are the seller's calls. The follow-up cadence is a prompt. A good rep overrides it whenever they know something the notes do not.\n\nFormal offers are another matter: see [proposal and quote automation](/solutions/proposal-and-quote-automation/) for those, and [scheduling and follow-ups](/solutions/scheduling-and-follow-ups/) for booking the next meeting."
+    },
+    {
+      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA small sales team normally takes Foundations, with follow-ups as one of the three workflows. Choose Full Studio if the website is also costing you leads. The free Time-Back Plan arrives in 2 business days and shows whether this is even your biggest opportunity. Running a sales organisation of 50 or more? Start from [the mid-sized companies page](/solutions/mid-sized-companies/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Recap emails from call notes or transcripts",
+      "before": "The recap goes out days later, from memory, and misses the one thing you promised.",
+      "after": "A draft is ready minutes after the call, opening with what was agreed and who does what by when.",
+      "how": "The note or transcript goes into a Project holding your offer details and two or three recaps you were proud of."
+    },
+    {
+      "name": "CRM-ready notes in a standard format",
+      "before": "Every rep's notes look different, and the owner's are blank.",
+      "after": "The same six fields every time: contacts, need, concerns, stage, promise, next step.",
+      "how": "Claude restructures the note into your CRM's fields. The rep pastes it in, or it passes across where your systems allow."
+    },
+    {
+      "name": "Next-touch drafts on a cadence",
+      "before": "Follow-up happens when someone remembers.",
+      "after": "A day-5 and a day-12 draft exist from the start, each referring to something specific the prospect said.",
+      "how": "Drafted with the recap and dated. The rep rereads on the day, since things change."
+    },
+    {
+      "name": "A weekly list of deals gone quiet",
+      "before": "Stalled deals are noticed at quarter end.",
+      "after": "Each Monday: open deals with no contact in 14 days, the last thing said, and a suggested next line.",
+      "how": "Built from a CRM export. The owner decides which to chase and which to close."
+    }
+  ],
+  "worked_example": {
+    "title": "A 30-minute discovery call, four minutes of follow-up",
+    "body": "Here is how this would run, for example, at a nine-person commercial cleaning company where the owner and one rep sell.\n\n**The input.** At 2:30 the rep finishes a discovery call with a facilities manager and types the five-line note: two contacts, three sites, worried about weekend cover, site visit promised for Thursday, proposal to follow.\n\n**The drafts.** By 2:34 Claude has returned three things. A recap email confirming Thursday at 10:00 and restating the weekend-cover concern in the prospect's words. A CRM note in six fields. And a day-5 follow-up that refers to the proposal.\n\n**The check.** The rep corrects one site name, softens a sentence and sends the recap at 2:40. He pastes the note into the CRM.\n\n**Day 5.** The follow-up draft is waiting. The proposal went out a day late, so he changes one line and sends.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Made for this: two to ten people selling with nobody to keep the CRM clean. Foundations covers it. Not for you if you make fewer than a handful of sales calls a week.",
+    "mid": "Works for a sales team of 10 to 40, usually with a manager owning the note format. A package covers one team. Several teams are quoted.",
+    "large": "A large sales organisation probably has tooling for this already. We would scope a pilot only where reps are visibly working around it."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Collect good examples",
+      "detail": "You send five recap emails you liked and a CRM export. We agree the five-line note."
+    },
+    {
+      "name": "Week 2: Build and test",
+      "detail": "We run ten past calls through it. You mark what sounds wrong."
+    },
+    {
+      "name": "Week 3: Live calls",
+      "detail": "Every call for a week gets drafts. Reps keep, edit or bin them and say why."
+    },
+    {
+      "name": "Week 4: Quiet-deal list",
+      "detail": "The Monday list starts. The cadence is adjusted to your sales cycle."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does it update the CRM itself?",
+      "a": "By default, no. It produces a note shaped for your CRM's fields and the rep pastes it in, which takes seconds and keeps a person looking at the record. Where your CRM and plan allow a connection, the note can be passed across. We check that for your system before promising it."
+    },
+    {
+      "q": "Will every rep's emails sound the same?",
+      "a": "Not if each rep supplies a few of their own emails as examples. Claude follows the voice it is shown, so a blunt rep's drafts stay blunt and a chatty one's stay chatty. What becomes consistent is the content: every recap confirms what was promised and names the next step."
+    },
+    {
+      "q": "Can it work from call recordings?",
+      "a": "From the transcript of one. If your phone or meeting tool produces transcripts, that text is a richer input than notes, and the five-line note becomes a quick check on it. Be sure the other party knows they are being recorded, as the rules differ by location."
+    },
+    {
+      "q": "What about confidential pricing?",
+      "a": "Your price list can sit in the Project so that drafts quote it correctly, on a business plan where data is not used for training. If you would rather it did not, leave it out and the draft marks where a price belongs. Discounts stay a human decision either way."
+    },
+    {
+      "q": "Is this useful for a two-person sales team?",
+      "a": "Often more than for a large one, because nobody else will tidy up after you. If two of you make fifteen calls a week between you, that is fifteen recaps and thirty follow-ups that currently depend on memory. Setup is small."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Tell us how you sell today. Within 2 business days you get a homepage concept and 10 ideas, with the top 3 doable next week."
+  }
+}

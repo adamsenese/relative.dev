@@ -100,6 +100,9 @@
         payload.referrer = document.referrer || '';
         var q = new URLSearchParams(location.search), t = {};
         ['utm_source', 'utm_medium', 'utm_campaign', 'ref'].forEach(function (k) { if (q.get(k)) t[k] = q.get(k); });
+        // anything the visitor arrived with earlier in this visit (kept by R.track and pages.js) fills the gaps
+        var kept = R.kept();
+        Object.keys(kept).forEach(function (k) { if (!t[k]) t[k] = kept[k]; });
         payload.tracking = t;
 
         var jobs = [];
@@ -124,6 +127,19 @@
         return Promise.all(jobs).then(function (rs) { return rs.some(Boolean); });
     };
 
+    // ---- campaign memory: utm_* and ref from the landing URL survive in-site navigation ----
+    R.kept = function () {
+        try { return JSON.parse(sessionStorage.getItem('ri-track') || '{}') || {}; } catch (e) { return {}; }
+    };
+    R.track = function () {
+        var q = new URLSearchParams(location.search), kept = R.kept(), changed = false;
+        ['utm_source', 'utm_medium', 'utm_campaign', 'ref'].forEach(function (k) {
+            var v = q.get(k);
+            if (v && (k === 'ref' || !kept[k])) { kept[k] = v.slice(0, 120); changed = true; }
+        });
+        if (changed) { try { sessionStorage.setItem('ri-track', JSON.stringify(kept)); } catch (e) { /* private mode */ } }
+    };
+
     // Flatten a lead into readable rows for the notification email.
     R.emailFields = function (p) {
         var title = p.type === 'plan_request' ? 'Plan request: ' + p.business + ' wants to talk' : 'New free-plan request: ' + p.business;
@@ -135,6 +151,8 @@
         if (p.estimate) add('Estimate', p.estimate.weekly + ' hrs/week back (~$' + p.estimate.yearly + '/yr)');
         add('Message', p.message);
         add('Campaign', [p.tracking.utm_source, p.tracking.utm_campaign].filter(Boolean).join(' / '));
+        add('Medium', p.tracking.utm_medium);
+        add('Ref', p.tracking.ref);
         add('Page', p.page);
         return f;
     };
@@ -172,5 +190,5 @@
         } catch (e) { return Promise.resolve(null); }
     };
 
-    document.addEventListener('DOMContentLoaded', function () { R.nav(); R.reveal(); });
+    document.addEventListener('DOMContentLoaded', function () { R.track(); R.nav(); R.reveal(); });
 })();

@@ -1,0 +1,110 @@
+{
+  "slug": "/solutions/claude-for-teams-rollout/",
+  "title": "Claude for Teams Rollout: Setup, Training, Reviews",
+  "meta_description": "Plan a Claude for Teams rollout: seats, shared Projects, guardrails, role-based training and weekly reviews. A practical sequence for teams of 10 to 150.",
+  "h1": "A Claude for Teams rollout that people still use in month three",
+  "eyebrow": "Claude Team plan · 10 to 150 seats",
+  "lede": "A Claude for Teams rollout fails in a familiar way: forty seats are bought, everyone logs in once, and by month three a handful of people are using it. The fix is not more enthusiasm. It is a seat order, shared Projects that exist on day one, a guide people will read, and a weekly review. Here is the sequence we use.",
+  "sections": [
+    {
+      "h2": "What a Claude for Teams rollout looks like in most teams today",
+      "body": "An all-staff email goes out with a login link and a line about using it responsibly. People open a blank chat, ask something general, get a general answer and conclude it is a slightly better search engine. Nobody loaded the price list. Nobody said what was allowed. The licence renews and someone in finance asks what it is for.\n\nThe seats were never the hard part. This page is one of several on [how we set Claude up for teams](/solutions/)."
+    },
+    {
+      "h2": "How the rollout runs: seat order and Project names",
+      "body": "**Seat order.** Give seats in three waves, two to three weeks apart:\n\n1. *Builders*: two or three people per team who do the highest-volume written work and are willing to test.\n2. *Daily users*: everyone whose role has a finished workflow waiting for them.\n3. *Everyone else*: only once there is something in a Project for them to use.\n\nA seat with no workflow attached is a seat that goes quiet.\n\n**Project naming.** Use `Team: Task`, for example `Ops: Vendor replies` or `Finance: Month-end notes`. One task per Project. Put the owner's name and the last-updated date in the first line of the instructions. A fuller structure is on our [Claude Projects setup](/solutions/claude-projects-setup/) page."
+    },
+    {
+      "h2": "What Claude drafts and what your people decide",
+      "body": "Claude drafts replies, summaries, letters and notes from what is in the Project. A named person on each team reads the draft against the source before it leaves. Decisions about price, exceptions, complaints and anything unusual stay with staff.\n\nThe acceptable-use guide is one page, written for the person at the desk. It answers four questions: what may I paste, what may I never paste, who checks my output, and who do I ask. If you need a longer formal policy as well, start from our [AI policy template](/guides/ai-policy-template/).\n\nOne limit to be honest about: plan features, admin controls and seat rules are set by Anthropic and change. Confirm with Anthropic before you rely on a specific control, and see [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/) for the questions to ask. And if a particular team's task is better served by a different model, we will tell you; Claude-first does not mean Claude-only."
+    },
+    {
+      "h2": "What it costs: packages for one team, a scoped quote for several",
+      "body": "A single team of up to about 50 can be set up on a published package. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nSeveral teams, or more than about 50 seats, is a scoped quote after a call. See the [mid-sized companies page](/solutions/mid-sized-companies/) for both routes. If you are 500 people or more, [start with a pilot team](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Seat plan",
+      "before": "Forty seats are assigned on the same day. Usage peaks in week one.",
+      "after": "Seats go out in three waves, each tied to a workflow that is ready. Late seats are a feature: people ask for them.",
+      "how": "We map roles to workflows during the audit and write the wave list with each team lead."
+    },
+    {
+      "name": "Shared Projects per team",
+      "before": "Everyone starts from an empty chat and their own memory of how the firm writes.",
+      "after": "On day one each team opens a Project holding its templates, reference documents and instructions.",
+      "how": "We build and load the Projects, then name one owner per Project responsible for keeping documents current."
+    },
+    {
+      "name": "A one-page acceptable-use guide",
+      "before": "The rules are a paragraph in the staff handbook, last read at induction.",
+      "after": "One page per team, pinned inside the Project and covered in training.",
+      "how": "Drafted with your operations and IT leads and tested against awkward real examples."
+    },
+    {
+      "name": "Role-based training and a weekly review",
+      "before": "A recorded webinar that explains what a prompt is.",
+      "after": "An hour per role on that role's own tasks, then a 30 to 45 minute review every week.",
+      "how": "See our approach to [Claude training for teams](/solutions/claude-training-for-teams/)."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: a 40-seat rollout",
+    "body": "Imagine a company with 40 office staff across operations, sales support, finance and client service.\n\n**Who gets seats first.** Ten builders: three in operations, three in client service, two in sales support, two in finance. They are chosen for volume of written work, not seniority.\n\n**Day-one Projects.** Six exist before the first login: `Ops: Vendor replies`, `Ops: Weekly summary`, `Client service: Reply drafts`, `Sales: Proposal first draft`, `Finance: Collections emails` and `Everyone: How we do things`. Each has an owner named in line one.\n\n**Wave two, week three.** Eighteen daily users join once the first four workflows have survived two weeks of real use.\n\n**Week-four review.** The team looks at which Projects were opened, by how many people, and three sample drafts from each. `Sales: Proposal first draft` is barely used because the template inside is out of date. It is fixed that afternoon. The last twelve seats go out in week five, each with a workflow attached.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "Works well for a team of 10 or more on one package. Under 10, skip the waves and give everyone a seat and three shared Projects on the same day. Not for you if only the owner will use it.",
+    "mid": "The intended reader. Fits best when one person owns the workspace and team leads will attend the weekly review. Not for you if seats have been bought for everyone with no time set aside for any of this: pause and plan first.",
+    "large": "The same sequence holds for a pilot team, wrapped in a formal approvals process and scoped individually. Not for you as a company-wide launch plan; the Enterprise plan and a phased programme are the right frame."
+  },
+  "steps": [
+    {
+      "name": "Week 1: audit and seat plan",
+      "detail": "Interviews, workflow shortlist and the wave list. You supply a staff list by role and each team's templates."
+    },
+    {
+      "name": "Week 2: workspace and Projects",
+      "detail": "Accounts, Project structure, documents loaded, acceptable-use page agreed. You decide the workspace owner."
+    },
+    {
+      "name": "Weeks 3 and 4: builders",
+      "detail": "Wave one builds and tests the first workflows on live work."
+    },
+    {
+      "name": "Weeks 4 and 5: daily users and training",
+      "detail": "Wave two gets seats and an hour of training by role. Weekly reviews begin."
+    },
+    {
+      "name": "Week 6 onward: everyone else",
+      "detail": "Remaining seats, each attached to a workflow. Reviews continue with a named internal chair."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many seats should we buy to start?",
+      "a": "Fewer than you think. Buy for your builders and the daily users of the first few workflows, often a quarter to a half of the eventual total, and add as each wave goes live. Check Anthropic's current minimums and billing terms for the Team plan before you order, since those change."
+    },
+    {
+      "q": "What should we put in shared Projects on day one?",
+      "a": "Current templates, the price or fee list, your service descriptions, a tone guide if you have one, and five to ten examples of work you consider good. Leave out anything outdated and anything your data rules exclude. A small accurate set beats a large mixed one."
+    },
+    {
+      "q": "Who should own the Claude workspace: IT, operations or a department head?",
+      "a": "Split it. IT or your managed service provider owns access: sign-in, adding and removing users. Operations owns content: which Projects exist, who maintains them, and the weekly review. Giving the whole thing to IT tends to produce a secure workspace nobody uses."
+    },
+    {
+      "q": "How do we stop people pasting in things they should not?",
+      "a": "Mostly by being specific. \"Use good judgement\" fails. \"Never paste bank details, health information or full client files; client names in correspondence are fine\" works. Put the rule on one page inside each Project, cover it in training with real examples, and give people a named person to ask."
+    },
+    {
+      "q": "How do we know in 30 days whether the rollout is working?",
+      "a": "Three signs. Each first-wave workflow is used by its intended people most working days. Team leads can show two or three recent drafts that went out after review. And people without seats are asking for them. If a Project is untouched, find out why in the review instead of sending a reminder."
+    }
+  ],
+  "cta": {
+    "heading": "Get a free Time-Back Plan, or talk to us about a rollout",
+    "body": "Use the same short form. Rolling out to several teams? Say so and we will set up a call."
+  }
+}

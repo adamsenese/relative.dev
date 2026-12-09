@@ -1,0 +1,114 @@
+{
+  "slug": "/industries/accounting/month-end-close-reporting/",
+  "title": "AI for Month-End Close and Client Reports | Relative",
+  "meta_description": "AI for month-end close in a client accounting practice: checklists tracked, variance notes drafted, client report packs assembled for staff review.",
+  "h1": "Month-end close and client reports with less retyping",
+  "eyebrow": "Accounting firms · CAS teams",
+  "lede": "AI for month-end close is most useful in the unglamorous middle: turning two exports into first-draft flux notes, keeping each client's close checklist honest, and writing the cover note a business owner will read. For a client accounting services team, Claude drafts the words around the numbers. Staff, managers and partners still review them.",
+  "sections": [
+    {
+      "h2": "Where the hours go at month end",
+      "body": "A CAS team closes dozens of sets of books in the same ten working days. The reconciliations are the known cost. The hidden one is the writing: explaining why gross margin moved three points, listing the open questions for the client's office manager, wording the cover note so the owner knows what to look at.\n\nThat commentary is written by the most stretched people, late in the cycle, often by pasting last month's note and changing figures. Retyping is where errors enter and where senior time goes. This page belongs to our set of [AI guides for accounting firms](/industries/accounting/)."
+    },
+    {
+      "h2": "A review ladder you can adopt",
+      "body": "Drafted commentary only helps if review is fixed. Use three rungs:\n\n1. **Staff** tie every figure in the draft back to the trial balance and mark each explanation as *confirmed*, *likely* or *unknown*.\n2. **Manager** reads for sense: does the story hold across accounts, and is anything missing that the client will ask about?\n3. **Partner** reads the cover note and anything above the client's threshold before it is sent.\n\nSet a threshold per client, such as any line that moved more than 10% and more than $1,000, so the draft covers what matters and ignores noise. The numbers are yours to choose.\n\nClaude explains movements from what it is given. If the ledger detail does not show why rent doubled, the draft must say \"unknown, ask client\", never guess."
+    },
+    {
+      "h2": "What stays with your people",
+      "body": "Judgement on accruals, cut-off, classification and anything an auditor would ask about. Sign-off. The client conversation when the month was bad. Claude does not post entries and does not decide that a variance is fine. It writes what the data shows, and a person decides whether that is the whole truth."
+    },
+    {
+      "h2": "Client financial data: what goes into Claude and what stays put",
+      "body": "The working inputs are exports: this month's and last month's trial balance, plus ledger detail for accounts over the threshold. The ledger itself stays in the accounting system. Each client gets its own Project so one client's figures never sit beside another's. We use a business-grade plan where data is not used for model training, and the partners approve a written rule before any export is loaded. We default to Claude and will recommend another model if your firm's stack or policy points that way."
+    },
+    {
+      "h2": "What it costs",
+      "body": "One CAS team can start on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks if the website is part of it. A rollout across tax, audit and CAS is planned on a call and quoted; see [rolling Claude out across a CPA firm](/industries/accounting/claude-rollout-for-cpa-firms/).\n\nThe general method is in [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/). Smaller practices should start from the [small business](/solutions/small-business/) page, and very large ones from [enterprise](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Per-client close checklists with open items",
+      "before": "Each bookkeeper keeps their own list. The manager asks for status by message, client by client.",
+      "after": "One checklist per client, with a daily summary of what is open, who holds it and what is waiting on the client.",
+      "how": "Claude reads the checklist tab and writes the summary. It changes nothing in the list itself."
+    },
+    {
+      "name": "Variance commentary drafted from exports",
+      "before": "A senior writes flux notes from scratch, or edits last month's.",
+      "after": "A draft arrives covering every line over the threshold, each with a source reference and a confidence mark.",
+      "how": "Two trial balance exports and ledger detail go into the client's Project with your commentary style guide."
+    },
+    {
+      "name": "Client-ready cover notes",
+      "before": "The report pack goes out with 'Please find attached'.",
+      "after": "A five-sentence note in plain language: what changed, why, what is coming, and what needs a decision.",
+      "how": "Drafted from the approved commentary only, so it cannot introduce a new claim."
+    },
+    {
+      "name": "Open-question lists for the client contact",
+      "before": "Questions trickle out one at a time over a week.",
+      "after": "One numbered list per client, sent once, each with the transaction and what you need to know.",
+      "how": "Compiled from items staff marked 'unknown'. It pairs well with [automated document requests](/industries/accounting/client-document-requests/)."
+    }
+  ],
+  "worked_example": {
+    "title": "Closing one client's month",
+    "body": "Take, for example, a twelve-person CAS team closing April for a dental practice.\n\n1. **The input.** A senior downloads two trial balance exports, March and April, and the ledger detail for accounts over the threshold. All three go into that client's Project.\n2. **The draft.** Claude lists seven lines that moved beyond the threshold. Lab fees up 22%: \"two invoices from the same lab dated 2 and 29 April; likely timing. *Likely*.\" Repairs up $3,400: \"one invoice, compressor replacement. *Confirmed* from description.\" Payroll down 9%: \"*Unknown*. No detail supplied.\"\n3. **Staff review.** The senior ties each figure to the trial balance, confirms the lab timing against the bills, and marks payroll as a client question.\n4. **Manager review.** She notices collections are not mentioned, though receivables rose, and asks for a line.\n5. **The pack.** The cover note is drafted from the approved notes: margin held, one large repair, one question on payroll. The partner reads it in two minutes and it goes with the pack.\n\nRoughly twenty minutes of writing became ten of checking. That is an illustration of the shape, not a promised figure.",
+    "note": "Illustrative example, not a client result."
+  },
+  "fit": {
+    "smb": "Worth it for a small practice with ten or more monthly clients; Foundations fits. Not for you if you prepare annual accounts only, where the repetition is too low to repay setup.",
+    "mid": "The core reader: a CAS team of eight to forty. Start one pod on a package, then extend. Not for you if your close checklists do not exist yet; write those first and we can help.",
+    "large": "For a large firm or a shared service centre we scope a pilot with one team and quote it, working with IT on data handling. Not a fit where a close platform already drafts commentary to your standard."
+  },
+  "steps": [
+    {
+      "name": "Week 1: Listen",
+      "detail": "We watch one client's close from exports to sent pack. You supply three months of packs for five clients."
+    },
+    {
+      "name": "Week 2: Set up",
+      "detail": "Accounts, one Project per pilot client, thresholds chosen by the manager, the data rule signed by a partner."
+    },
+    {
+      "name": "Weeks 3 to 4: Build",
+      "detail": "Commentary, cover note and question-list drafts are run against a closed month and compared with what was actually sent."
+    },
+    {
+      "name": "Week 5: Train",
+      "detail": "Staff learn to tie out and mark confidence; managers learn what to distrust."
+    },
+    {
+      "name": "Next close: Review",
+      "detail": "Review sessions run through the first live close and the one after."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can Claude read our general ledger exports accurately?",
+      "a": "It reads structured exports well, and it can still misread a column or sum the wrong range. That is why staff tie every figure back to the trial balance before a manager sees the draft. Treat it as a fast junior whose arithmetic you check."
+    },
+    {
+      "q": "Who checks the commentary before a client sees it?",
+      "a": "Three people in turn: staff for figures, a manager for sense, a partner for the cover note and anything over the client's threshold. If your firm uses two rungs today, keep two, but write them down."
+    },
+    {
+      "q": "Does this replace our close management software?",
+      "a": "No. Your close tool tracks tasks and sign-offs, and should keep doing so. This covers the writing around the close, which most tools leave to people. If yours drafts commentary you are happy with, you may not need this."
+    },
+    {
+      "q": "How do we keep one client's data separate from another's?",
+      "a": "One Project per client, named for the client, with only that client's exports inside. Staff work in the Project for the client in front of them. Access can follow engagement teams; confirm current sharing controls with the provider for your plan."
+    },
+    {
+      "q": "How long before a team sees time back at month end?",
+      "a": "The first live close is slower, because people check everything twice. By the second or third, drafts need less correction as the style guide improves. We measure it with you by timing the same five clients before and after."
+    }
+  ],
+  "cta": {
+    "heading": "One team, or the whole firm?",
+    "body": "Get a free Time-Back Plan in 2 business days. If you are planning several teams, say so in the form and we will set up a call."
+  }
+}

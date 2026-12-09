@@ -1,0 +1,110 @@
+{
+  "slug": "/solutions/email-inbox-triage/",
+  "title": "AI Email Triage for Business Inboxes | Relative",
+  "meta_description": "AI email triage with Claude: every message read, sorted and answered in a draft you check and send. See the workflow, the limits and the setup steps.",
+  "h1": "AI email triage: every message read, sorted and drafted",
+  "eyebrow": "Inbox triage · Small business",
+  "lede": "AI email triage means every incoming message is read, put in one of a few piles and, where the answer is routine, given a drafted reply for you to check. You start the morning with the three emails that need your judgement, not the forty that do not. Here are the categories we use, what a sorted inbox looks like, and what should never be sent without a person.",
+  "sections": [
+    {
+      "h2": "What inbox triage looks like in most teams today",
+      "body": "The owner or office manager opens the inbox before the day starts and reads from the top. Newsletters, a supplier invoice, two people asking about opening hours, a new inquiry, a client who is unhappy, a reply-all. The easy ones get answered first because they are easy. The unhappy client gets read three times and answered at 4pm. The new inquiry is flagged and found again on Thursday.\n\nReading is not the slow part. Deciding, over and over, what each message is and what to do about it is. Inbox triage is usually the first workflow we build for the firms on our [small business page](/solutions/small-business/)."
+    },
+    {
+      "h2": "How the workflow runs: five piles",
+      "body": "Every message goes into one pile:\n\n1. **Urgent.** Needs a person today: complaints, deadlines, anything about money owed or disputed, anything from a short list of key clients.\n2. **Routine.** A question you have answered before. A reply is drafted.\n3. **New inquiry.** A possible client. Summarised, with a drafted first reply. This hands off to [client intake](/solutions/client-intake-automation/).\n4. **Vendor and admin.** Invoices, statements, renewals, confirmations. Listed, not answered.\n5. **Noise.** Newsletters, notifications, cold sales emails. Counted and set aside.\n\nThen a short daily summary: what is waiting, for whom, and what is oldest.\n\nHow this connects depends on your email setup. Where your systems allow it, messages flow in and drafts appear ready to check. In the simplest version, a person passes the morning's mail through the triage Project in one batch. Both work; we start with whichever your setup supports. Claude is the model we use by default, and we choose another when your existing email suite makes that the better fit."
+    },
+    {
+      "h2": "What Claude drafts and what your people decide",
+      "body": "Claude drafts replies to routine questions, summaries of long threads and the daily list. A person sends every reply.\n\n**Never drafted for sending without a careful human read:** anything about prices, refunds or money; complaints; deadlines and commitments; legal, medical or financial advice; bad news; and any message where the sender is upset. For these the workflow flags and summarises only.\n\nOther limits. It reads what is in the email, so it cannot know about the phone call you had yesterday. It may misjudge tone in a terse message. And a shared inbox with several people answering needs rules about who owns which pile, which is covered under [shared inbox triage for operations teams](/teams/operations/shared-inbox-triage/)."
+    },
+    {
+      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
+      "body": "Inbox triage is normally one of the three workflows in Foundations. **Foundations** is $9,000, one-time, over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows in total, 8 review sessions and 60 days of support. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nWe do not sell it alone, because it works far better once your standard answers and tone are loaded as part of a proper setup. All our services are listed on the [solutions page](/solutions/). If you manage inboxes across a large organisation, begin at [Claude for enterprise teams](/solutions/enterprise/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Sorting into five piles",
+      "before": "One list, newest first. Importance is discovered by reading everything.",
+      "after": "Messages arrive labelled. Urgent is at the top; noise is out of sight.",
+      "how": "Category rules written from a few weeks of your real mail, including your list of key clients and trigger words."
+    },
+    {
+      "name": "Drafting routine replies",
+      "before": "The same answer about turnaround times is typed, slightly differently, several times a week.",
+      "after": "A draft is waiting that uses your standard answer and your sign-off. You read, adjust and send.",
+      "how": "A Project loaded with 30 to 50 past replies you approved and a short tone note."
+    },
+    {
+      "name": "Flagging money, deadlines and complaints",
+      "before": "A complaint sits unread between two newsletters.",
+      "after": "It is marked urgent with a three-line summary and no drafted reply, so a person writes the answer.",
+      "how": "Explicit rules: these topics are flagged and summarised, never auto-drafted."
+    },
+    {
+      "name": "Daily summary",
+      "before": "Nobody is sure what is still unanswered, or whose it is.",
+      "after": "One short list each morning: waiting items by person, oldest first.",
+      "how": "Generated from the sorted piles; takes a minute to read."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: Monday, 8:40am",
+    "body": "Picture the shared inbox of a nine-person office after a weekend. There are 46 new emails.\n\n**The sort.**\n- *Urgent, 4:* a client disputing an invoice; a deadline moved forward by a supplier; a complaint about a missed callback; a key client asking for a call today.\n- *Routine, 19:* opening hours, document requests, appointment changes, \"did you receive my form?\".\n- *New inquiry, 5:* each summarised in three lines.\n- *Vendor and admin, 7:* four invoices, two renewals, one statement.\n- *Noise, 11.*\n\n**The drafts.** All 19 routine messages have replies waiting. The office manager reads each one. She sends 14 unchanged, edits four, and deletes one draft because the client rang on Friday and the matter is settled, which the email could not have known.\n\n**The flags.** The invoice dispute and the complaint have summaries only. The owner writes both replies himself.\n\n**The summary.** \"4 urgent (2 for Sam, 2 for Dana). 5 new inquiries awaiting first reply. Oldest unanswered: Thursday.\"\n\nBy about 9:15 the routine mail is done and the morning is spent on the four that matter.",
+    "note": "Illustrative example, not a client result. The numbers are scenario props."
+  },
+  "fit": {
+    "smb": "Written for you. It suits an inbox of roughly 30 or more messages a day handled by one to three people. Not for you if you receive a dozen emails a day; a tidy set of filters will do.",
+    "mid": "A fit for a team or shared mailbox, with ownership rules added. Not for you as a company-wide mail policy; start with the one inbox that hurts most.",
+    "large": "Fits a single service desk or departmental mailbox as a pilot workflow, scoped and quoted, with your mail system and retention rules decided by IT. Not for you if the mailbox routinely receives regulated records."
+  },
+  "steps": [
+    {
+      "name": "Week 1: read the mail",
+      "detail": "We review two to four weeks of messages with you. You supply your standard answers and name your key clients."
+    },
+    {
+      "name": "Week 2: categories and rules",
+      "detail": "The five piles are adapted to your inbox. You decide what is always urgent."
+    },
+    {
+      "name": "Week 3: drafts",
+      "detail": "The reply Project is loaded and tested on last week's mail. You mark what sounds wrong."
+    },
+    {
+      "name": "Week 4: live, with review",
+      "detail": "Drafts are used on real mail. Every reply is read before sending, permanently."
+    },
+    {
+      "name": "Weeks 5 and 6: adjust",
+      "detail": "Miscategorised messages are collected and the rules corrected in the weekly review."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does Claude send emails by itself?",
+      "a": "No. In every version we build, a person reads the draft and presses send. That is not a temporary safety step for the first month; it is the design. The time saved comes from not having to compose routine replies, not from removing the person."
+    },
+    {
+      "q": "Will it work with Gmail or Outlook as we use them now?",
+      "a": "You keep your mailbox, addresses and folders. How closely the workflow connects depends on your plan and settings, so we check in week 1. Where a direct connection is not available or not wanted, the batch version, where someone passes the morning's mail through the Project, works with any email system."
+    },
+    {
+      "q": "How does it learn our tone and our standard answers?",
+      "a": "From examples. We load 30 to 50 replies you were happy with, your standard answers on recurring questions, and a short note on how you address clients. It does not train on your mail in the background. When a draft sounds off, we change the instruction or add a better example."
+    },
+    {
+      "q": "What about emails with sensitive client details?",
+      "a": "You decide in week 2 what must stay out, and the rule is written down. Messages containing those details are handled by a person in the usual way. We use business-grade plans where your data is not used for model training. In a regulated field, your compliance adviser's view comes first."
+    },
+    {
+      "q": "How many hours a week does inbox triage usually return?",
+      "a": "Our typical figure for a small team is about three hours a week, and we measure the real number with you instead of assuming it. It depends on volume and on how much of your mail is truly routine. An inbox that is mostly complaints and negotiation will return much less."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Tell us where your inbox time goes. You will get 10 ideas and a homepage concept within 2 business days."
+  }
+}
