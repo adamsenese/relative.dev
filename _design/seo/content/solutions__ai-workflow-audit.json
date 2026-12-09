@@ -16,11 +16,11 @@
     },
     {
       "h2": "What Claude drafts and what your people decide",
-      "body": "The audit also settles which model does each job. Claude is our default and the core of most builds; we choose by task, cost, data policy and the tools you already pay for, and will use another model where it fits better.\n\nDuring the audit itself Claude does clerical work: turning interview notes into rows, grouping similar tasks, drafting the summary. The scores are set by people, in the room, because only your staff know how bad a wrong answer would be.\n\nLimits worth stating. An audit measures tasks, not people; it is not a performance review and should never be used as one. And an audit will sometimes show that the best fix is not AI at all: a cleaner template, a shared mailbox rule, or a written procedure. Where a process has never been written down, [SOP documentation](/teams/operations/sop-documentation/) may need to come first."
+      "body": "The audit also settles which model does each job. Claude is our default and the core of most builds; we choose by task, cost, data policy and the tools you already pay for, and will use another model where it fits better.\n\nDuring the audit itself Claude does clerical work: turning interview notes into rows, grouping similar tasks, drafting the summary. The scores are set by people, in the room, because only your staff know how bad a wrong answer would be.\n\nLimits worth stating. An audit measures tasks, not people, and should never be used as a performance review. It will sometimes show that the best fix is not AI at all: a cleaner template, a shared mailbox rule, or a written procedure. Where a process has never been written down, [SOP documentation](/teams/operations/sop-documentation/) may need to come first."
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "We do not sell the audit by itself, because a ranked list nobody builds from is the slide deck again. It is week 1 of both packages. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nFor a large organisation the audit is scoped to one team and becomes the basis of an [AI pilot programme](/solutions/ai-pilot-program/); see [how we work with enterprise teams](/solutions/enterprise/)."
+      "body": "We do not sell the audit by itself, because a ranked list nobody builds from is the slide deck again. It is week 1 of both packages. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. Claude seats are billed separately by Anthropic.\n\nFor a large organisation the audit is scoped to one team and becomes the basis of an [AI pilot programme](/solutions/ai-pilot-program/); see [how we work with enterprise teams](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -80,15 +80,15 @@
   "faq": [
     {
       "q": "How long does a workflow audit take, and who needs to be in the room?",
-      "a": "One working week for a team of up to about 15. Each person gives 30 minutes for an interview. The owner or team lead and two or three staff give another hour for scoring. Nobody needs to block out a day, and interviews are remote."
+      "a": "One working week for a team of up to about 15. Each person gives 30 minutes for an interview. The owner or team lead and two or three staff give another hour for scoring. Interviews are remote."
     },
     {
       "q": "What do you need from us before the audit starts?",
-      "a": "A list of people and roles, a rough list of the software you use, and a handful of real documents: a quote, a standard letter, a report, a few typical emails with details removed if you prefer. You do not need process maps. If you had those, you would not need the audit."
+      "a": "A list of people and roles, a rough list of the software you use, and a handful of real documents: a quote, a standard letter, a report, a few typical emails with details removed if you prefer. You do not need process maps."
     },
     {
       "q": "Do you audit our software and tools, or only the tasks?",
-      "a": "Tasks first. We note which tools each task touches, because that affects how a workflow can be built, but we are not reviewing your software estate or recommending replacements. If a task is slow because of a tool, we say so in the notes and leave that decision with you."
+      "a": "Tasks first. We note which tools each task touches, but we are not reviewing your software estate or recommending replacements. If a task is slow because of a tool, we say so in the notes and leave that decision with you."
     },
     {
       "q": "What if the audit finds little worth automating?",

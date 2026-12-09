@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "What an AI pilot program looks like in most organisations today",
-      "body": "A team is given access and told to explore. There is no baseline, so nobody can say what changed. There is no end date, so it becomes \"the pilot\" for a year. Enthusiasts report great things; everyone else has quietly stopped. When the budget holder asks whether to fund a wider rollout, the answer is a slide of quotes.\n\nA pilot without a charter is a trial subscription. This is one of the large-organisation services indexed on our [solutions page](/solutions/)."
+      "body": "A team is given access and told to explore. There is no baseline, so nobody can say what changed. There is no end date, so it becomes \"the pilot\" for a year. Enthusiasts report great things; everyone else has quietly stopped. When the budget holder asks whether to fund a wider rollout, the answer is a slide of quotes.\n\nA pilot without a charter is a trial subscription. Our other services are on the [solutions page](/solutions/)."
     },
     {
       "h2": "The pilot charter",
@@ -16,11 +16,11 @@
     },
     {
       "h2": "What the model drafts and what your people decide",
-      "body": "We are Claude-first, so most pilots run on Anthropic's Claude; we find it the strongest for the long-document drafting pilots tend to test. The charter is model-agnostic. If your organisation has standardised on Microsoft 365 Copilot or ChatGPT Enterprise, or requires open-weight models on its own infrastructure, the same structure applies.\n\nWhatever the model, it drafts and summarises; people approve. In a pilot, reviewers also record what they corrected, because that record is evidence.\n\nLimits. A pilot shows what happened in one team; it does not prove the result will transfer, which is why a second team follows before a department. And a pilot cannot stand in for your security review: controls are agreed first, as described under [governance and guardrails](/solutions/ai-governance-guardrails/)."
+      "body": "We are Claude-first, so most pilots run on Anthropic's Claude; we find it the strongest for the long-document drafting pilots tend to test. The charter is model-agnostic. If your organisation has standardised on Microsoft 365 Copilot or ChatGPT Enterprise, or requires open-weight models on its own infrastructure, the same structure applies.\n\nWhatever the model, it drafts and summarises; people approve. In a pilot, reviewers also record what they corrected, because that record is evidence.\n\nLimits. A pilot shows what happened in one team, not that the result will transfer, which is why a second team follows before a department. Nor can it stand in for your security review: controls are agreed first, as described under [governance and guardrails](/solutions/ai-governance-guardrails/)."
     },
     {
       "h2": "How a scoped engagement is priced, and why it starts with a pilot",
-      "body": "We do not publish a price for pilots. Each is quoted as a fixed fee against a written scope: team size, number of workflows, how much approvals support you need, and duration.\n\nThe reader's fair question is why a two-person studio. The people who write the charter are the people who sit with the team, and Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nWhat follows a successful pilot is set out in our [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/). The broader offer is on the [enterprise page](/solutions/enterprise/); a company of under 500 may be better served by the [mid-sized route](/solutions/mid-sized-companies/)."
+      "body": "We do not publish a price for pilots. Each is quoted as a fixed fee against a written scope: team size, number of workflows, how much approvals support you need, and duration.\n\nWhy a two-person studio? The people who write the charter are the people who sit with the team, and Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nWhat follows a successful pilot is set out in our [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/). The broader offer is on the [enterprise page](/solutions/enterprise/); a company of under 500 may be better served by the [mid-sized route](/solutions/mid-sized-companies/)."
     }
   ],
   "workflows": [
@@ -55,7 +55,7 @@
     "note": "Illustrative example, not a client result."
   },
   "fit": {
-    "smb": "You do not need a charter and a sponsor; you need three workflows and a few weeks. The fixed packages on our small business page are built for that. Not for you if the whole company fits in one room.",
+    "smb": "You do not need a charter and a sponsor; you need three workflows and a few weeks. The fixed packages on our small business page are built for that.",
     "mid": "Worth borrowing in lighter form: write the question, the baseline and the decision date on one page before your first team starts. Not for you if a formal pilot would only delay a decision you have already made.",
     "large": "The intended reader. It fits when there is a real decision to inform and someone willing to hear a no. Not for you if expansion is already committed and the pilot is for show."
   },
@@ -84,7 +84,7 @@
   "faq": [
     {
       "q": "How do we choose the right team for a pilot?",
-      "a": "Look for volume, repetition and a willing lead. The best pilot teams produce a lot of similar written work, have a manager who will attend every checkpoint, and are not in the middle of a system migration. Avoid the team with the most sensitive data and the team that is already overstretched."
+      "a": "The best pilot teams produce a lot of similar written work, have a manager who will attend every checkpoint, and are not in the middle of a system migration. Avoid the team with the most sensitive data and the team that is already overstretched."
     },
     {
       "q": "How long should an AI pilot run?",
@@ -92,7 +92,7 @@
     },
     {
       "q": "What do we measure, and what counts as success?",
-      "a": "Three things: time per task against the baseline, quality on a sampled check by people who know the work, and how many of the team use each workflow weekly. The sponsor sets the targets before the start. Success is whatever was written in the charter, not what looks best afterwards."
+      "a": "Time per task against the baseline, quality on a sampled check by people who know the work, and how many of the team use each workflow weekly. The sponsor sets the targets first. Success is whatever was written in the charter, not what looks best afterwards."
     },
     {
       "q": "What happens to the pilot team if we decide not to expand?",
@@ -100,7 +100,7 @@
     },
     {
       "q": "How do you scope and price a pilot?",
-      "a": "After a first call we send a written scope with the team, workflows, approvals support, duration and deliverables, and a fixed fee for that scope. Any later phase is a separate quote, so approving a pilot commits you to the pilot only."
+      "a": "A first call, then a written scope and a fixed fee for it, built from the four factors listed above. Any later phase is a separate quote, so approving a pilot commits you to the pilot only."
     }
   ],
   "cta": {

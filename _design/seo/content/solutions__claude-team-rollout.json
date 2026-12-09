@@ -16,11 +16,11 @@
   },
   {
    "h2": "What Claude drafts and what your people decide",
-   "body": "Claude drafts replies, summaries, letters and notes from what is in the Project. A named person on each team reads the draft against the source before it leaves. Decisions about price, exceptions, complaints and anything unusual stay with staff.\n\nThe acceptable-use guide is one page, written for the person at the desk. It answers four questions: what may I paste, what may I never paste, who checks my output, and who do I ask. If you need a longer formal policy as well, start from our [AI policy template](/guides/ai-policy-template/).\n\nOne limit to be honest about: plan features, admin controls and seat rules are set by Anthropic and change. Confirm with Anthropic before you rely on a specific control, and see [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/) for the questions to ask. And if a particular team's task is better served elsewhere, for instance a team that lives in spreadsheets inside Microsoft 365 or Google Workspace, we will tell you; Claude-first does not mean Claude-only."
+   "body": "Claude drafts replies, summaries, letters and notes from what is in the Project. A named person on each team reads the draft against the source before it leaves. Decisions about price, exceptions, complaints and anything unusual stay with staff.\n\nThe acceptable-use guide is one page, written for the person at the desk. It answers four questions: what may I paste, what may I never paste, who checks my output, and who do I ask. If you need a longer formal policy as well, start from our [AI policy template](/guides/ai-policy-template/).\n\nOne limit: plan features, admin controls and seat rules are set by Anthropic and change. Confirm before you rely on a specific control, and see [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/) for the questions to ask. And if a particular team's task is better served elsewhere, for instance a team that lives in spreadsheets inside Microsoft 365 or Google Workspace, we will tell you; Claude-first does not mean Claude-only."
   },
   {
    "h2": "What it costs: packages for one team, a scoped quote for several",
-   "body": "A single team of up to about 50 can be set up on a published package. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nSeveral teams, or more than about 50 seats, is a scoped quote after a call. See the [mid-sized companies page](/solutions/mid-sized-companies/) for both routes. If you are 500 people or more, [start with a pilot team](/solutions/enterprise/)."
+   "body": "A single team of up to about 50 can be set up on a published package. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. Claude seats are billed separately by Anthropic.\n\nSeveral teams, or more than about 50 seats, is a scoped quote after a call. See the [mid-sized companies page](/solutions/mid-sized-companies/) for both routes. If you are 500 people or more, [start with a pilot team](/solutions/enterprise/)."
   }
  ],
  "workflows": [
@@ -92,15 +92,15 @@
   },
   {
    "q": "Who should own the Claude workspace: IT, operations or a department head?",
-   "a": "Split it. IT or your managed service provider owns access: sign-in, adding and removing users. Operations owns content: which Projects exist, who maintains them, and the weekly review. Giving the whole thing to IT tends to produce a secure workspace nobody uses."
+   "a": "Split it. IT or your managed service provider owns access: sign-in, adding and removing users. Operations owns content: which Projects exist, who maintains them, and the weekly review."
   },
   {
    "q": "How do we stop people pasting in things they should not?",
-   "a": "Mostly by being specific. \"Use good judgement\" fails. \"Never paste bank details, health information or full client files; client names in correspondence are fine\" works. Put the rule on one page inside each Project, cover it in training with real examples, and give people a named person to ask."
+   "a": "\"Use good judgement\" fails. \"Never paste bank details, health information or full client files; client names in correspondence are fine\" works. Put the rule on one page inside each Project, cover it in training with real examples, and give people a named person to ask."
   },
   {
    "q": "How do we know in 30 days whether the rollout is working?",
-   "a": "Three signs. Each first-wave workflow is used by its intended people most working days. Team leads can show two or three recent drafts that went out after review. And people without seats are asking for them. If a Project is untouched, find out why in the review instead of sending a reminder."
+   "a": "Three signs. Each first-wave workflow is used by its intended people most working days. Team leads can show two or three recent drafts that went out after review. And people without seats are asking for them."
   }
  ],
  "cta": {

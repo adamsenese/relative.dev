@@ -4,11 +4,11 @@
   "meta_description": "AI adoption change management that works at the desk: champions, role-based training, weekly reviews and honest answers to staff concerns.",
   "h1": "AI adoption is a change management job before it is a software job",
   "eyebrow": "AI adoption · Large organisations",
-  "lede": "AI adoption change management is the work that decides whether licences turn into habits. It is done at the level of the team: a few trusted champions with protected time, training on real tasks, a weekly review, and managers who can answer hard questions honestly.",
+  "lede": "AI adoption change management is the work that decides whether licences turn into habits. It happens team by team: a few trusted champions with protected time, training on real tasks, a weekly review, and managers who can answer hard questions honestly.",
   "sections": [
     {
       "h2": "What AI change management looks like in most organisations today",
-      "body": "A launch event, an intranet page, an e-learning module with a quiz and a target for \"active users\". Managers are told to encourage their teams and are given nothing to say when someone asks whether this means redundancies.\n\nThree months on, people log in but few have changed how they work. This page is about that gap; our other large-organisation work is on the [solutions page](/solutions/)."
+      "body": "A launch event, an intranet page, an e-learning module with a quiz and a target for \"active users\". Managers are told to encourage their teams and are given nothing to say when someone asks whether this means redundancies.\n\nThree months on, people log in but few have changed how they work. This page is about that gap; our other work is on the [solutions page](/solutions/)."
     },
     {
       "h2": "The champions programme",
@@ -24,7 +24,7 @@
     },
     {
       "h2": "How a scoped engagement is priced, and why it starts with a pilot",
-      "body": "No price is published. The work is quoted as part of a scoped engagement, based on the number of departments and champions and how long we stay alongside them.\n\nWe start with a pilot team because the scripts and agenda above are only a draft until they have met your culture. The [AI pilot programme](/solutions/ai-pilot-program/) page describes that first step and the [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/) what follows. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nMore is on [the enterprise page](/solutions/enterprise/). With under 50 people, change management is a conversation, not a programme: see [the small business page](/solutions/small-business/)."
+      "body": "No price is published. The quote depends on the number of departments and champions and how long we stay alongside them.\n\nWe start with a pilot team because the scripts and agenda above are only a draft until they have met your culture. The [AI pilot programme](/solutions/ai-pilot-program/) page describes that first step and the [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/) what follows. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nMore is on [the enterprise page](/solutions/enterprise/); under 50 people, see [the small business page](/solutions/small-business/)."
     }
   ],
   "workflows": [
@@ -59,7 +59,7 @@
     "note": "Illustrative example, not a client result."
   },
   "fit": {
-    "smb": "You do not need a programme. In a small firm, the owner using the workflows visibly and asking how they are going each week is the change management. Not for you if you have fewer than about 50 people.",
+    "smb": "You do not need a programme. In a small firm, the owner using the workflows visibly and asking how they are going each week is the change management.",
     "mid": "A lighter version fits well: three to six champions, the weekly agenda and the manager conversations. Not for you if leadership has not yet decided what it will say about roles.",
     "large": "The intended reader. It fits when HR, the sponsor and line managers will all take part. Not for you if adoption is to be driven by usage targets alone; that produces logins, not habits."
   },
@@ -88,11 +88,11 @@
     },
     {
       "q": "How do we pick champions, and how much time do they need?",
-      "a": "Ask each team who they go to when they are stuck, and pick those people. Aim for one per 10 to 15 staff, include a sceptic, and review the group each quarter. They need two protected hours a week, agreed in writing with their manager."
+      "a": "Ask each team who they go to when stuck, and pick those people, a sceptic among them. Review the group each quarter. Each champion needs two protected hours a week, agreed in writing."
     },
     {
       "q": "How do we talk to staff about job security?",
-      "a": "Truthfully and early, through line managers, with leadership having agreed the message first. Say what the tools are being used for now, what is not planned, and how people will hear if that changes. Where consultation duties apply, your HR and counsel lead."
+      "a": "Truthfully and early, through line managers, with leadership having agreed the message first. Say what the tools are being used for now, what is not planned, and how people will hear if that changes."
     },
     {
       "q": "How do we measure adoption without surveillance?",

@@ -469,6 +469,13 @@ html.im .brands { margin-top: 104px; padding-top: 40px; border-top: 1px solid va
 html.im .brands ul { list-style: none; margin: 32px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px clamp(36px, 6vw, 80px); color: var(--ink); }
 html.im .brands svg { display: block; width: auto; height: var(--h, 26px); }
 html.im .brands .t-small { margin-top: 28px; }
+html.im .ai { margin-top: 48px; text-align: center; }
+html.im .ai ul { list-style: none; margin: 24px auto 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; row-gap: 8px; max-width: 56rem; font: 450 clamp(17px, 1.5vw, 20px)/1.3 var(--sans); letter-spacing: -0.01em; }
+html.im .ai li { display: flex; align-items: center; white-space: nowrap; }
+html.im .ai li + li::before { content: ""; width: 1px; height: 1em; background: var(--edge); margin: 0 clamp(12px, 1.6vw, 20px); }
+html.im .ai .link { text-decoration-color: var(--hair); padding: 6px 0; }
+html.im .ai .link:hover { text-decoration-color: var(--blue); }
+html.im .ai .t-small { margin: 20px auto 0; max-width: 34em; }
 html.im .sections { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 20px; flex-basis: 100%; }
 html.im .endline .sections { order: -1; margin-bottom: 2px; }
 html.im .foot .sections { margin-top: 8px; }
@@ -701,7 +708,7 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
     html.im #who .grid { --face: 96px; }
     html.im .brands { margin-top: 64px; }
     html.im .brands svg { height: calc(var(--h, 26px) * 0.85); }
-    html.im .sections { gap: 0 10px; flex-wrap: nowrap; font-size: 10px; letter-spacing: 0.04em; }
+    html.im .sections { gap: 0 8px; flex-wrap: nowrap; font-size: 9.5px; letter-spacing: 0.02em; }
     html.im .endline .sections a { padding: 2px 0; }
     html.im[data-page="hire"] #top { padding-top: calc(var(--bar) + 20px); }
     html.im #top h1 { margin-top: 14px; }

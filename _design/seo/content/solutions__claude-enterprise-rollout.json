@@ -20,7 +20,7 @@
     },
     {
       "h2": "How a scoped engagement is priced, and why it starts with a pilot",
-      "body": "There is no published price for organisations of this size, because the work varies too much to quote honestly from a web page. A quote is built from four things: the size of the pilot team, the number of workflows, the approvals work your process requires, and how long you want us alongside the team.\n\nStarting with a pilot keeps the first commitment small and the decision reversible. Why a two-person studio? Because the two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nIf you are closer to 100 people than 1,000, the [mid-sized companies page](/solutions/mid-sized-companies/) describes a lighter route."
+      "body": "There is no published price for organisations of this size, because the work varies too much to quote honestly from a web page. Four things set the figure: pilot team size, workflow count, the approvals work your process requires, and how long we stay alongside the team.\n\nStarting with a pilot keeps the first commitment small and the decision reversible. Why a two-person studio? Because the two people who scope the pilot are the two who do the work, and they have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles.\n\nIf you are closer to 100 people than 1,000, the [mid-sized companies page](/solutions/mid-sized-companies/) describes a lighter route."
     }
   ],
   "workflows": [
@@ -40,7 +40,7 @@
       "name": "Workflow build and role-based training",
       "before": "Generic awareness training, then people are left to find their own uses.",
       "after": "Each pilot member is trained on the workflows for their role and uses them on live work in the same week.",
-      "how": "Built in working sessions with the people who will run them."
+      "how": "Built alongside the pilot team, on their own cases."
     },
     {
       "name": "Evidence pack",
@@ -55,7 +55,7 @@
     "note": "Illustrative example, not a client result."
   },
   "fit": {
-    "smb": "Not the right page. A business under 50 people does not need phases and gates; the fixed packages on our small business page will serve you better.",
+    "smb": "Not the right page. A business under 50 people needs a fixed package, not phases and gates.",
     "mid": "Partly. If you have 200 to 499 people and a formal security review, borrow the pilot and evidence pack and skip the rest. Not for you if you can simply start with one department on a package.",
     "large": "Written for you. It fits when a sponsor in a business unit can name a pilot team and get security and legal to a meeting. Not for you if no one is willing to stop the pilot should the evidence be weak."
   },
@@ -96,11 +96,11 @@
     },
     {
       "q": "How is a scoped engagement priced when there is no published rate?",
-      "a": "After a call, we send a written scope: team, workflows, approvals support, duration and deliverables, with a fixed fee for that scope. It is not hourly. Each later phase is quoted separately, so you are never committed beyond the phase you have approved."
+      "a": "As a fixed fee against a written scope, sent after a call, never hourly. Each later phase is quoted separately, so you are never committed beyond the phase you have approved."
     },
     {
       "q": "Can you work alongside our internal AI or digital team?",
-      "a": "Yes. Often they set the standards and tenant configuration while we do the close work with the pilot team. We document everything so your team can run phase three and four with less of us. That handover is a goal of the engagement."
+      "a": "Yes. Often they set the standards and tenant configuration while we do the close work with the pilot team. We document everything so your team can run phase three and four with less of us."
     }
   ],
   "cta": {

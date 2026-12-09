@@ -26,10 +26,10 @@ ROOT = HERE.parent.parent
 ORIGIN = 'https://relative.dev'
 ORG = {'@id': ORIGIN + '/#org'}
 REVIEWED = '2026-12-09'          # default "Last reviewed" date; a content file may carry its own "reviewed"
-ASSET_V = '1'                    # cache-buster for pages.css / pages.js
+ASSET_V = '2'                    # cache-buster for pages.css / pages.js
 
-SECTIONS = ['solutions', 'development', 'industries', 'teams', 'guides']
-SECTION_LABEL = {'solutions': 'Solutions', 'development': 'Development', 'industries': 'Industries', 'teams': 'Teams', 'guides': 'Guides'}
+SECTIONS = ['solutions', 'platforms', 'development', 'industries', 'teams', 'guides']
+SECTION_LABEL = {'solutions': 'Solutions', 'platforms': 'Platforms', 'development': 'Development', 'industries': 'Industries', 'teams': 'Teams', 'guides': 'Guides'}
 ALWAYS_OK = {'/', '/hire/', '/hire/#start', '/for/'}      # link targets that exist outside this programme
 
 CTA_LABEL = {
@@ -55,6 +55,13 @@ BRANDS = [('cme', 'CME', 26), ('marvin', 'Marvin Windows', 24), ('hyatt', 'Hyatt
 BRANDS_HEADING = "Brands we've worked with"
 BRANDS_CAPTION = 'Selected work by Adam and Dom, in agency and in-house roles.'
 
+# The AI row is typeset names only: no AI-company logos anywhere (STRATEGY "Naming other companies' AI products").
+AI_HEADING = 'AI we build with'
+AI_CAPTION = 'Claude-first, chosen by the job. Relative is an independent studio, with no affiliation with these companies.'
+AI_NAMES = [('Claude', '/platforms/claude-implementation/'), ('ChatGPT', '/platforms/chatgpt-enterprise-rollout/'),
+            ('Grok', '/platforms/grok-implementation/'), ('Gemini', '/platforms/gemini-for-google-workspace-rollout/'),
+            ('Microsoft 365 Copilot', '/platforms/microsoft-365-copilot-rollout/'), ('open-weight models', '/platforms/open-weight-model-deployment/')]
+
 LIMITS = {'title': 60, 'meta_description': 155}
 WORDS = {'page': (900, 1400), 'hub': (600, 900), 'guide': (900, 1800)}
 COUNTS = {'workflows': (3, 5), 'steps': (3, 6), 'faq': (4, 6)}
@@ -62,7 +69,8 @@ NEVER = ['trusted by', 'our clients include', 'clients include', 'case study', '
 
 ACRONYM = {'ai': 'AI', 'hr': 'HR', 'it': 'IT', 'cpa': 'CPA', 'crm': 'CRM', 'rfp': 'RFP', 'rfps': 'RFPs', 'sop': 'SOP', 'nda': 'NDA',
            'mvp': 'MVP', 'dtc': 'DTC', 'sows': 'SOWs', 'gpts': 'GPTs', 'chatgpt': 'ChatGPT', 'claude': 'Claude', 'shopify': 'Shopify',
-           'ecommerce': 'e-commerce'}
+           'ecommerce': 'e-commerce', 'openai': 'OpenAI', 'api': 'API', 'grok': 'Grok', 'gemini': 'Gemini', 'google': 'Google',
+           'workspace': 'Workspace', 'microsoft': 'Microsoft', 'copilot': 'Copilot'}
 
 MARK = '<svg viewBox="0 0 256 256" aria-hidden="true" focusable="false">' + ''.join(
     f'<path d="M{x} {y}l32 32-32 32-32-32z"/>' for x, y in
@@ -282,6 +290,15 @@ def nice_date(iso):
     return f'{int(m.group(3))} {months[int(m.group(2)) - 1]} {m.group(1)}'
 
 
+def ai_block(live=lambda slug: False, here=None, tag='section', cls='block ai', hid='ai-h'):
+    """The typeset row of AI names. A name links to its /platforms/ page when that page exists (and is not this page)."""
+    items = []
+    for name, slug in AI_NAMES:
+        items.append(f'<li><a href="{esc(slug)}">{esc(name)}</a></li>' if live(slug) and slug != here else f'<li>{esc(name)}</li>')
+    return (f'<{tag} class="{cls}" aria-labelledby="{hid}">\n<h2 id="{hid}">{esc(AI_HEADING)}</h2>\n'
+            f'<ul>{"".join(items)}</ul>\n<p>{esc(AI_CAPTION)}</p>\n</{tag}>')
+
+
 def crumbs_for(page, by_slug):
     chain, cur, guard = [], page, 0
     while cur and guard < 6:
@@ -425,6 +442,7 @@ def render(page, c, by_slug, content, logo_html, opts, rep):
         parts.append(f'<section class="block" aria-labelledby="rel-h">\n<p class="lab">Keep reading</p>\n<h2 id="rel-h">Related</h2>\n{link_list(related, by_slug, content)}\n</section>')
 
     parts.append(brands_block(logo_html))
+    parts.append(ai_block(lambda s: s in content, slug))
 
     foot_links = ''.join(f'<a href="/{s}/">{SECTION_LABEL[s]}</a>' for s in SECTIONS if f'/{s}/' in content)
     field_attr = '' if opts.field else ' data-field="off"'
@@ -632,7 +650,7 @@ def main():
     docs, links_by_slug = {}, {}
     for slug in [p['slug'] for p in pages if p['slug'] in content]:
         if slug.strip('/').split('/')[0] not in SECTIONS:
-            rep.err(slug, 'outside the five sections; skipped')
+            rep.err(slug, 'outside the six sections; skipped')
             continue
         doc, links, _, _ = render(by_slug[slug], content[slug], by_slug, content, logo_html, opts, rep)
         docs[slug], links_by_slug[slug] = doc, links
