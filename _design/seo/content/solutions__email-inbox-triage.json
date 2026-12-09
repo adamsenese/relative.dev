@@ -52,7 +52,7 @@
   "worked_example": {
     "title": "For example: Monday, 8:40am",
     "body": "Picture the shared inbox of a nine-person office after a weekend. There are 46 new emails.\n\n**The sort.**\n- *Urgent, 4:* a client disputing an invoice; a deadline moved forward by a supplier; a complaint about a missed callback; a key client asking for a call today.\n- *Routine, 19:* opening hours, document requests, appointment changes, \"did you receive my form?\".\n- *New inquiry, 5:* each summarised in three lines.\n- *Vendor and admin, 7:* four invoices, two renewals, one statement.\n- *Noise, 11.*\n\n**The drafts.** All 19 routine messages have replies waiting. The office manager reads each one. She sends 14 unchanged, edits four, and deletes one draft because the client rang on Friday and the matter is settled, which the email could not have known.\n\n**The flags.** The invoice dispute and the complaint have summaries only. The owner writes both replies himself.\n\n**The summary.** \"4 urgent (2 for Sam, 2 for Dana). 5 new inquiries awaiting first reply. Oldest unanswered: Thursday.\"",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "Written for you. It suits an inbox of roughly 30 or more messages a day handled by one to three people. Not for you if you receive a dozen emails a day; a tidy set of filters will do.",
@@ -96,7 +96,7 @@
     },
     {
       "q": "What about emails with sensitive client details?",
-      "a": "You decide in week 2 what must stay out, and the rule is written down. Messages containing those details are handled by a person in the usual way. We use business-grade plans where your data is not used for model training. In a regulated field, your compliance adviser's view comes first."
+      "a": "You decide in week 2 what must stay out, and the rule is written down. Messages containing those details are handled by a person in the usual way. We use business-grade plans where your data is not used for model training by default. In a regulated field, your compliance adviser's view comes first."
     },
     {
       "q": "How many hours a week does inbox triage usually return?",

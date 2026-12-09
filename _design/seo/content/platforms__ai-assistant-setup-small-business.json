@@ -1,0 +1,118 @@
+{
+  "slug": "/platforms/ai-assistant-setup-small-business/",
+  "title": "AI Assistant Setup for Small Business: Pick and Go",
+  "meta_description": "AI assistant setup for small business: pick one assistant based on the tools you already pay for, set it up properly, and stop comparing.",
+  "h1": "Pick one AI assistant for your small business, and set it up properly",
+  "eyebrow": "AI assistant setup · Small business",
+  "lede": "AI assistant setup for small business does not need a month of comparing. Pick one assistant based on the tools you already pay for, set it up with your own documents, and move on. We set small teams up on Claude (Anthropic's AI assistant) at a fixed price, and we will tell you when the assistant already inside your office software is enough.",
+  "sections": [
+    {
+      "h2": "The short answer for a small office",
+      "body": "Pick one, set it up with your own documents, and use it every day for six weeks. An office that does this with any of the main assistants will be ahead of one still reading comparisons. If you would like to compare properly anyway, our [Claude vs ChatGPT test](/guides/claude-vs-chatgpt-for-business/) takes an afternoon."
+    },
+    {
+      "h2": "Three questions that decide it",
+      "body": "1. **What does your office run on?** Microsoft 365, Google Workspace, or neither in any serious way.\n2. **Where do your three most time-consuming jobs happen?** Inside one app, such as email or a spreadsheet. Or across documents: quotes from a price list, letters from templates, answers from a handbook.\n3. **Does anyone here already use one well?** Meaning daily, with something set up that others borrow.\n\nHow to read the answers:\n\n- Jobs across documents: Claude.\n- Jobs inside one app, and you already pay for that suite's assistant: use it.\n- Someone already uses one well: build on that, unless it is a personal account. Then move it to a business plan."
+    },
+    {
+      "h2": "Why we set small teams up on Claude by default",
+      "body": "Three reasons. Most small-office busywork is drafting from your own material: quotes, replies, letters, reports. In our daily use, that is where Claude is strongest. A shared Project keeps one job's documents and instructions together, so the newest hire gets the same quality of draft as the owner. And business plans do not use your content to train models, though you should confirm the current terms.\n\nRelative is an independent studio with no tie to any AI company. Claude is our preference, not an obligation. What a prepared setup looks like is on our [Claude Projects setup](/solutions/claude-projects-setup/) page."
+    },
+    {
+      "h2": "When the assistant you already pay for is enough",
+      "body": "If your week is mostly email threads, meeting notes and spreadsheets, and your Microsoft 365 or Google Workspace plan includes an assistant, start there. It is already in the apps your staff have open.\n\nIt is also enough if you have no repeated drafting job to speak of. Being honest about that will save you $9,000. If you are set on the suite assistant and still want help, say so in the free plan form and we will tell you whether we are the right people."
+    },
+    {
+      "h2": "Setup matters more than the choice",
+      "body": "Whichever you pick, the same five things separate an assistant that gets used from one that does not:\n\n- **Business accounts,** not personal ones.\n- **Your documents loaded:** price list, templates, policies, three good examples of each kind of email.\n- **Written instructions** for each repeated job.\n- **A named checker.** Claude drafts and a person decides.\n- **A weekly half-hour** to fix what is not working."
+    },
+    {
+      "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks: an audit of your week, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nThese prices are for the Claude and website offer. Before either, the free Time-Back Plan gives you a homepage concept and 10 ideas, the top 3 doable next week, within 2 business days. [Request yours](/hire/#start). Other tools we work with are on the [platforms index](/platforms/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "A three-question decision",
+      "before": "Weeks of trial accounts, articles and second thoughts.",
+      "after": "One meeting, three answers, one assistant chosen.",
+      "how": "We ask in the free plan form and confirm when work starts."
+    },
+    {
+      "name": "Accounts and shared setups",
+      "before": "Two people on personal accounts and everyone else on nothing.",
+      "after": "Business accounts for the team, and a shared Project for each repeated job, holding your own documents.",
+      "how": "We create the Projects with you in Claude and load the documents you already trust."
+    },
+    {
+      "name": "Three first workflows",
+      "before": "The owner writes every quote and answers every enquiry.",
+      "after": "Drafts are prepared from your price list and past replies, checked by a named person, then sent.",
+      "how": "Chosen from the audit by hours returned, and built with the person who does the job."
+    },
+    {
+      "name": "Training and review sessions",
+      "before": "One demo, then silence.",
+      "after": "Each person is trained on their own tasks, with review sessions to fix what is not sticking.",
+      "how": "Short sessions on live work: four reviews in Foundations, eight in Full Studio."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: a nine-person office decides in one meeting",
+    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "body": "Picture a nine-person surveying office on Microsoft 365. The owner has tried two assistants on a personal account and cannot choose.\n\n**The meeting, 40 minutes.** Question 1: Microsoft 365, and their plan does not currently include the assistant. Question 2: the three heaviest jobs are fee quotes from a rate card, covering letters for reports, and answering client emails about timing. All three draw on documents. Question 3: the office manager uses one occasionally, with nothing shared.\n\n**The decision.** Claude, on a business plan, for all nine.\n\n**Weeks 1 to 2.** An audit of the week. Three Projects are created: Quotes, Report Letters and Client Replies. Each holds the rate card, 10 good past examples and a page of instructions.\n\n**Weeks 3 to 6.** Each workflow goes live in turn. The office manager checks quotes and the owner checks letters. Four review sessions fix small things: the rate card had two versions, and the letter template was out of date.\n\n**Week 6.** Three workflows are running, and nobody is comparing assistants any more."
+  },
+  "fit": {
+    "smb": "Written for you: 1 to 49 people, an owner or office manager deciding. Not for you if nobody can spare an hour a week for six weeks.",
+    "mid": "Above 50 people, one decision rarely fits every team. Start with [multi-model strategy](/platforms/multi-model-ai-strategy/), or put one team on a package.",
+    "large": "Not this page. A large organisation needs a pilot team and a security review: see [enterprise teams](/solutions/enterprise/)."
+  },
+  "steps": [
+    {
+      "name": "Day 1: ask for the free plan",
+      "detail": "A short form."
+    },
+    {
+      "name": "Within 2 business days: the plan",
+      "detail": "It arrives by email. Pick what to start with."
+    },
+    {
+      "name": "Weeks 1 to 2: audit and setup",
+      "detail": "Accounts, Projects, your documents. You supply the documents and one person who knows where they are."
+    },
+    {
+      "name": "Weeks 3 to 6: workflows and training",
+      "detail": "Three workflows live, training by role, four review sessions."
+    },
+    {
+      "name": "After week 6: support",
+      "detail": "30 days of support, then the optional Care Plan."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which AI assistant is best for a small business?",
+      "a": "The one you set up properly. For offices whose busywork is drafting from their own documents, we recommend Claude and set it up at a fixed price."
+    },
+    {
+      "q": "We already pay for Microsoft 365 or Google Workspace. Is that enough?",
+      "a": "Sometimes. Check first whether your plan includes the assistant. If it does and your time goes on email and spreadsheets, start there. If your time goes on quotes, letters and answers drawn from your own documents, a prepared Claude setup usually does more."
+    },
+    {
+      "q": "Can we use more than one?",
+      "a": "You can, but in an office under 20 people we would not. Choose one, use it for six weeks, and add a second only if a specific job is clearly being done badly."
+    },
+    {
+      "q": "Do your packages work if we do not want Claude?",
+      "a": "The published packages are built around Claude, and their prices apply to the Claude and website offer. If you are committed to another assistant, tell us in the free plan form. We will say honestly whether we can help, and quote that work separately."
+    },
+    {
+      "q": "How fast can we be set up?",
+      "a": "The free plan arrives within 2 business days. Foundations runs 6 weeks. The pace depends mostly on how quickly you can hand over your documents."
+    }
+  ],
+  "cta": {
+    "heading": "Start with a free Time-Back Plan",
+    "body": "Use the short form. Tell us what your office runs on and which assistant you lean towards."
+  }
+}

@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "Two doors. Operations or client service can start as one team on a package:\n\n**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA firm-wide rollout with advisors, phased seats and annual review is scoped and quoted after a call. Useful reading: our [AI policy template](/guides/ai-policy-template/), [governance and guardrails](/solutions/ai-governance-guardrails/) and the [Claude rollout for teams](/solutions/claude-team-rollout/). For what advisors will actually do, see [meeting prep and follow-up](/industries/financial-advisors/client-meeting-prep-and-follow-up/). The [wealth management overview](/industries/financial-advisors/) covers the sector, and very small firms should use the [small business route](/solutions/small-business/)."
+      "body": "Two doors. Operations or client service can start as one team on a package:\n\n**Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nA firm-wide rollout with advisors, phased seats and annual review is scoped and quoted after a call. Useful reading: our [AI policy template](/guides/ai-policy-template/), [governance and guardrails](/solutions/ai-governance-guardrails/) and the [Claude rollout for teams](/solutions/claude-team-rollout/). For what advisors will actually do, see [meeting prep and follow-up](/industries/financial-advisors/client-meeting-prep-and-follow-up/). The [wealth management overview](/industries/financial-advisors/) covers the sector, and very small firms should use the [small business route](/solutions/small-business/)."
     }
   ],
   "workflows": [
@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "Example: a 35-person RIA, phased",
     "body": "For example, consider a 35-person firm: twelve advisors, nine in client service, six in operations, and the rest in investment, marketing and management. The COO sponsors. The CCO joins from the first call.\n\n**Month one.** Interviews show five people already using consumer AI tools. The CCO sets two non-negotiables: no account numbers or identity documents in any tool, and no advisor use until supervision is written. A draft register is produced and amended twice.\n\n**Month two.** Operations and client service get accounts and a shared Project with procedures and templates. They start with onboarding checklists and transfer status emails. Client-facing drafts are reviewed by a team lead before sending, under the conditional rule.\n\n**Month three.** The supervision procedure is signed: AI-assisted client emails fall under existing review, with recaps sampled monthly. Advisors join in two groups, each with a one-hour session on the register and the meeting workflows.\n\n**After.** The register carries a review date. New hires receive the training in their first week.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "A firm of five does not need a rollout plan. Write a one-page rule with whoever handles compliance and start with meeting workflows.",

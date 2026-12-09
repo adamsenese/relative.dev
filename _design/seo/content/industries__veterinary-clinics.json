@@ -12,7 +12,7 @@
     },
     {
       "h2": "Client and patient records: what stays in your practice software",
-      "body": "Your practice management system remains the medical record. Workflows use small exports, such as a due list or yesterday's procedures, and the notes for a single visit. We use business-grade plans where data is not used for model training.\n\nThe firm line is clinical advice. Only a veterinarian with a relationship to that patient advises on its care, and your state's practice rules govern who may say what. Every workflow routes symptom and medication questions to the medical team, and a doctor approves every discharge sheet.\n\nWe are Claude-first for its plain, kind writing. If your practice software ships a drafting or dictation feature the doctors already like, we build around it."
+      "body": "Your practice management system remains the medical record. Workflows use small exports, such as a due list or yesterday's procedures, and the notes for a single visit. We use business-grade plans where data is not used for model training by default.\n\nThe firm line is clinical advice. Only a veterinarian with a relationship to that patient advises on its care, and your state's practice rules govern who may say what. Every workflow routes symptom and medication questions to the medical team, and a doctor approves every discharge sheet.\n\nWe are Claude-first for its plain, kind writing. If your practice software ships a drafting or dictation feature the doctors already like, we build around it."
     },
     {
       "h2": "Guides for veterinary clinics",

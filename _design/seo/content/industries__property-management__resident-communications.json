@@ -20,7 +20,7 @@
     },
     {
       "h2": "Tenant data, fair housing wording and owner approvals",
-      "body": "Notice periods, required content and delivery rules vary by state and city, and getting them wrong can void a notice. Your counsel sets the templates; we do not give legal advice. The same template library applies to every resident, which supports fair housing consistency. Resident data sits on a business-grade plan where it is not used for model training; ledgers stay in your management software. Renewal terms follow each owner's written instruction. Claude is the default, with other models used where your systems make them a better fit."
+      "body": "Notice periods, required content and delivery rules vary by state and city, and getting them wrong can void a notice. Your counsel sets the templates; we do not give legal advice. The same template library applies to every resident, which supports fair housing consistency. Resident data sits on a business-grade plan where it is not used for model training by default; ledgers stay in your management software. Renewal terms follow each owner's written instruction. Claude is the default, with other models used where your systems make them a better fit."
     },
     {
       "h2": "What it costs",

@@ -20,7 +20,7 @@
     },
     {
       "h2": "Controls and systems: who approves, what is logged",
-      "body": "Agents send every reply from the helpdesk as they do today. How drafts reach the agent depends on your helpdesk and plan, which we confirm with you before building. Claude is our default model. If your helpdesk's built-in assistant already drafts well from clean content, we will say so.\n\nRefunds, credits, account changes and anything legal are never offered in a draft unless your policy text says so, and such tickets are tagged for a lead. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+      "body": "Agents send every reply from the helpdesk as they do today. How drafts reach the agent depends on your helpdesk and plan, which we confirm with you before building. Claude is our default model. If your helpdesk's built-in assistant already drafts well from clean content, we will say so.\n\nRefunds, credits, account changes and anything legal are never offered in a draft unless your policy text says so, and such tickets are tagged for a lead. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
     },
     {
       "h2": "What stays with people",
@@ -28,7 +28,7 @@
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",
-      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nThe macro clean-up and reply drafting are typically two of the workflows. If support arrives in a shared mailbox instead of a helpdesk, see [shared inbox triage](/teams/operations/shared-inbox-triage/). Several queues or regions are quoted after a call. Contact centres with hundreds of agents should start from [the enterprise page](/solutions/enterprise/)."
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nThe macro clean-up and reply drafting are typically two of the workflows. If support arrives in a shared mailbox instead of a helpdesk, see [shared inbox triage](/teams/operations/shared-inbox-triage/). Several queues or regions are quoted after a call. Contact centres with hundreds of agents should start from [the enterprise page](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "A morning queue of 90 tickets",
-    "body": "Here is how this would run, for example, for a twelve-agent team at a software company.\n\n**The input.** At 8:00 the queue holds 90 new tickets.\n\n**The sort.** Each is tagged. 55 can be answered from help content alone: password resets, export steps, plan differences. 20 need an account lookup: billing dates, a missing invoice, a disputed charge. 15 are bugs or angry customers and go to tier two with a summary.\n\n**The drafts.** For the 55, a full draft is attached. For the 20, the draft explains the policy and leaves a marked gap where the account detail belongs.\n\n**The check.** Agents work the 55 first. Most go out with light edits. Four are rewritten because the article behind them is wrong, and those are flagged for the content owner. Agents then look up the 20 accounts and complete those replies.",
+    "body": "Consider a twelve-agent team at a software company, for example.\n\n**The input.** At 8:00 the queue holds 90 new tickets.\n\n**The sort.** Each is tagged. 55 can be answered from help content alone: password resets, export steps, plan differences. 20 need an account lookup: billing dates, a missing invoice, a disputed charge. 15 are bugs or angry customers and go to tier two with a summary.\n\n**The drafts.** For the 55, a full draft is attached. For the 20, the draft explains the policy and leaves a marked gap where the account detail belongs.\n\n**The check.** Agents work the 55 first. Most go out with light edits. Four are rewritten because the article behind them is wrong, and those are flagged for the content owner. Agents then look up the 20 accounts and complete those replies.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -100,7 +100,7 @@
     },
     {
       "q": "What about customer personal data?",
-      "a": "Tickets contain it, so decide with your privacy lead what may be processed and under which terms. We set this up on business-grade plans where data is not used for model training, keep account records in your own systems, and leave payment details out of scope entirely."
+      "a": "Tickets contain it, so decide with your privacy lead what may be processed and under which terms. We set this up on business-grade plans where data is not used for model training by default, keep account records in your own systems, and leave payment details out of scope entirely."
     },
     {
       "q": "How does it affect response time and quality measures?",

@@ -1,0 +1,118 @@
+{
+  "slug": "/platforms/consolidating-ai-tools/",
+  "title": "Consolidating AI Tools Across a Company | Relative",
+  "meta_description": "Consolidating AI tools across a company: inventory what people use, choose a default and named exceptions, migrate setups, and retire the rest.",
+  "h1": "Consolidating AI tools: one default, a few named exceptions",
+  "eyebrow": "AI tool consolidation · Mid-sized companies",
+  "lede": "Consolidating AI tools starts with finding out what you have. A typical mid-sized company is paying for several assistants through expense claims and team budgets, and governing none of them. This page gives the inventory method, a rule for choosing one default and a few named exceptions, and a checklist for moving people without losing what worked.",
+  "sections": [
+    {
+      "h2": "How companies end up with four AI tools",
+      "body": "Nobody did anything wrong. One team expensed an assistant early. IT enabled the one inside the office suite. Engineering chose its own. Then a director asked for another.\n\nLicences are the small part of the cost. With four tools a data rule cannot be enforced, shared setups are scattered, training has to be done four times, and a new starter has no idea which one the company trusts."
+    },
+    {
+      "h2": "The inventory: who, what, which data, who pays",
+      "body": "One row per tool, seven columns:\n\n1. Tool and plan: personal or business.\n2. Who uses it, and how often.\n3. The three jobs it is used for most.\n4. What data goes into it.\n5. Shared setups that exist, and who relies on them.\n6. Who pays, and how.\n7. Renewal date.\n\nFill it in from three sources: a five-question staff survey with an amnesty, a search of expense claims and card statements, and IT's list of sign-ins and installed apps. Any one source alone misses a lot. People answer honestly only when told that nothing they report will be held against them."
+    },
+    {
+      "h2": "Choosing a default, and the exceptions worth keeping",
+      "body": "The default is the tool most staff can use for most work under your data rules.\n\nRelative is an independent studio and Claude-first. Where no suite assistant is embedded, we usually recommend Claude (Anthropic's AI assistant) as the default. Where the company lives in Microsoft 365 or Google Workspace, the suite's own assistant is often the base, with Claude as the exception for drafting-heavy teams. It depends on your stack, as our [multi-model strategy](/platforms/multi-model-ai-strategy/) explains.\n\nOur rule: **one default and at most two exceptions.** An exception needs a named job the default cannot do, an owner, and a review date."
+    },
+    {
+      "h2": "Migrating shared setups, prompts and habits",
+      "body": "- List every shared setup in each tool being retired.\n- For each one, decide: keep, merge or drop.\n- Copy the instructions. Collect reference documents from their original source, not from the old tool.\n- Rebuild in the default, and test with three questions whose answers the team knows.\n- Ask each person for the five prompts they use most, and move those.\n- Tell people early that chat history will generally not come with them. Give them two weeks to save what they need.\n- Set a retirement date.\n\nIf the default is Claude, the destination is described in our [Claude rollout for teams](/solutions/claude-team-rollout/)."
+    },
+    {
+      "h2": "Bringing personal accounts inside the policy",
+      "body": "Personal accounts are the real exposure: work data on consumer terms, tied to a private email address. Three steps. Offer every user of one a business seat in the same week. Set a date after which work data in personal accounts breaks policy. And say so in writing: our [AI policy template](/guides/ai-policy-template/) has the wording.\n\nDo not start with a ban. People who are banned without being given a replacement keep using the tool and stop telling you."
+    },
+    {
+      "h2": "How a scoped engagement is priced",
+      "body": "There is no package price for consolidation. We quote after a call: headcount, the number of tools you suspect, how many shared setups need moving and how many roles need retraining.\n\nIf you end with one team on Claude and nothing to migrate, a published package may be enough: see [mid-sized companies](/solutions/mid-sized-companies/). Each platform we work with is on the [platforms index](/platforms/). [Tell us what you are paying for](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Inventory by survey and expense review",
+      "before": "Finance sees a few subscriptions, IT sees others, and nobody sees the personal accounts.",
+      "after": "One sheet with every tool, its users, its data and its cost.",
+      "how": "A short survey with an amnesty, an expense search and IT's sign-in list, reconciled in a week."
+    },
+    {
+      "name": "A default and named exceptions",
+      "before": "Each renewal is argued separately.",
+      "after": "A one-page decision: the default, up to two exceptions, the reason for each.",
+      "how": "The inventory decides most of it. A side-by-side test settles what is close."
+    },
+    {
+      "name": "Migration of shared setups",
+      "before": "Useful setups disappear with the cancelled subscription.",
+      "after": "Each shared setup is kept, merged or dropped on purpose, rebuilt and tested.",
+      "how": "Done with the setup's owner, from original documents."
+    },
+    {
+      "name": "Retraining and a retirement date",
+      "before": "Old tools linger for a year \"just in case\".",
+      "after": "Staff are retrained by role, and old subscriptions end on a published date.",
+      "how": "Short sessions on the rebuilt setups, then cancellations handled by finance."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: four tools to two in six weeks",
+    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "body": "Imagine a 150-person company on Google Workspace. The finance lead has noticed AI subscriptions on expense claims.\n\n**Weeks 1 to 2: inventory.** The survey gets 118 replies. Together with the expense search it shows four assistants: the suite's own, enabled for everyone and used by about 50 people. A second assistant on 22 personal accounts. A third bought by marketing for nine people, with six shared setups. A fourth on engineering's budget.\n\n**Week 2: decision.** Default: the suite assistant, for everyday in-document work. Exception one: Claude for marketing and the bids team, whose work is long-form drafting from house documents. Engineering's coding tool is recorded as a development tool under its own rule. The 22 personal accounts are to be closed out.\n\n**Weeks 3 to 5: migration.** Marketing's six setups become four Claude Projects: two merged, one dropped. Each passes its three test questions. The 22 people are offered business seats, and 14 of them turn out to need only the default.\n\n**Week 6: retirement.** Two subscriptions are cancelled on the published date. The policy is updated, and a one-page guide tells staff which tool is for what."
+  },
+  "fit": {
+    "smb": "Unlikely to be needed. In a small office, consolidation is a ten-minute conversation: pick one and cancel the rest. See [AI assistant setup for small business](/platforms/ai-assistant-setup-small-business/).",
+    "mid": "Written for you: 50 to 499 people, several tools, no single owner. Not for you if leadership will not back a retirement date.",
+    "large": "The inventory takes longer, and procurement and security join the decision. It is scoped, starting with one division: see [enterprise teams](/solutions/enterprise/)."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 2: inventory",
+      "detail": "Survey, expense search, IT list. You supply finance and IT contacts and a message from leadership announcing the amnesty."
+    },
+    {
+      "name": "Week 2: decide",
+      "detail": "Default and exceptions, signed off by one named person."
+    },
+    {
+      "name": "Weeks 3 to 5: migrate",
+      "detail": "Shared setups rebuilt and tested. Personal accounts moved to business seats."
+    },
+    {
+      "name": "Weeks 4 to 5: retrain",
+      "detail": "Sessions by role."
+    },
+    {
+      "name": "Week 6: retire",
+      "detail": "Cancellations, the policy update and the staff guide."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should a company standardise on one AI assistant?",
+      "a": "On one default, yes. On only one tool, not necessarily. Most companies do best with a default for general work and one or two exceptions for jobs the default does poorly."
+    },
+    {
+      "q": "How do we find out what staff are already using?",
+      "a": "Ask them, with an amnesty, and check the answer against expense claims and IT's sign-in list. A five-question survey is enough. Without the amnesty you will hear only about the approved tools."
+    },
+    {
+      "q": "What do we lose when we switch tools?",
+      "a": "Chat history, usually, plus some habits and any feature the old tool had that the new one lacks. You should not lose shared setups or favourite prompts, because those can be rebuilt."
+    },
+    {
+      "q": "How do we move shared setups from one assistant to another?",
+      "a": "By hand, and that is a good thing. Copy the instructions, fetch the reference documents from their original source, rebuild in the new tool and test with questions the team can answer. Expect some to be unused or duplicated. Drop those."
+    },
+    {
+      "q": "What will you recommend as the default?",
+      "a": "It depends on your stack. With no embedded suite assistant, usually Claude. Where the company lives in Microsoft 365 or Google Workspace, often the suite's assistant, with Claude for drafting-heavy teams. Your inventory may point another way."
+    }
+  ],
+  "cta": {
+    "heading": "Get a free Time-Back Plan, or talk to us about consolidating",
+    "body": "Use the same short form. List the AI tools you know about. We will help you find the rest."
+  }
+}

@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "Two doors. A clerk's office or one department can start on a published package:\n\n**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nSeveral departments are scoped and quoted after a call. Departments that write council reports should read [staff reports and agendas](/industries/local-government/staff-reports-and-agendas/). The inbox method is in [email inbox triage](/solutions/email-inbox-triage/) and [shared inbox triage](/teams/operations/shared-inbox-triage/). See the [local government overview](/industries/local-government/), or the [enterprise route](/solutions/enterprise/) for large agencies."
+      "body": "Two doors. A clerk's office or one department can start on a published package:\n\n**Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nSeveral departments are scoped and quoted after a call. Departments that write council reports should read [staff reports and agendas](/industries/local-government/staff-reports-and-agendas/). The inbox method is in [email inbox triage](/solutions/email-inbox-triage/) and [shared inbox triage](/teams/operations/shared-inbox-triage/). See the [local government overview](/industries/local-government/), or the [enterprise route](/solutions/enterprise/) for large agencies."
     }
   ],
   "workflows": [
@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "Example: a records request arrives on Friday",
     "body": "For example, take a city of 40,000 with a three-person clerk's office. At 4:40 on a Friday, an email arrives at the general address asking for \"all communications about the Elm Street rezoning\".\n\n**The log.** On Monday morning the deputy clerk pastes the email into the office's workspace. Claude fills the log entry: requester, date and time received, description, and planning as the likely department. It proposes a response deadline using the office's written counting rule, and shows the working so she can see which day it treated as day one.\n\n**The confirmation.** She checks the calculation against the statute summary the attorney approved, and confirms it.\n\n**The letters.** Two drafts are ready. An acknowledgment from the template, with the confirmed deadline. And a clarification letter, because \"all communications\" has no date range: it asks the requester for a period and whether they mean email only.\n\n**The check.** The clerk, as records officer, reads both, adjusts the clarification wording and signs. They go out Monday before noon.\n\n**The tracking.** The request appears on the planning director's list in the weekly summary. Searching, and every decision about records, proceeds as before.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "A clerk's office of three in a small town can use the two lists above today. A package fits if the same office also wants help with minutes and resident replies.",

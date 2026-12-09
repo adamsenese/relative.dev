@@ -20,7 +20,7 @@
   },
   {
    "h2": "Guardrails: a person reviews before anything goes out",
-   "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training, keep sensitive records where they already live, and work within your compliance requirements."
+   "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements."
   },
   {
    "h2": "What it costs: packages for one team, a scoped quote for several",
@@ -56,7 +56,7 @@
  "worked_example": {
   "title": "For example: an 80-person firm, three departments, ten weeks",
   "body": "Suppose an 80-person services firm wants operations, finance and client service using Claude by the end of the quarter.\n\n**Weeks 1 and 2.** We interview 18 people across the three departments. IT confirms how people will sign in. The sponsor picks operations to go first.\n\n**Weeks 3 to 5.** Operations gets four Projects and three workflows: shared inbox replies, vendor onboarding letters and the weekly ops summary. Eleven people are trained in two sessions.\n\n**Weeks 6 to 8.** Finance follows with two workflows, month-end commentary and collections emails, under a stricter review rule: the controller signs off anything containing a figure. Client service starts its audit in parallel.\n\n**Weeks 9 and 10.** Client service goes live with reply drafting. Each department now has a weekly review on the calendar, a one-page guide and a named Project owner. The sponsor receives a short memo listing what is in use, what was dropped and why.",
-  "note": "Illustrative example, not a client result. The numbers are scenario props."
+  "note": "Illustrative example, not a client result."
  },
  "fit": {
   "smb": "Probably more structure than you need. Under 50 people, one package covers the whole company. Not for you if you have no IT function at all; start simpler.",

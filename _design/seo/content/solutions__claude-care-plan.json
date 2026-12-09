@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "For example: six months after setup",
     "body": "Imagine a seven-person firm that finished Foundations in the spring and took the Care Plan.\n\n**The price list changes.** In September the owner raises two service fees. She forwards the new sheet. The Proposals Project is updated, the superseded file removed, and one draft quote run to confirm it picks up the new figures. She checks the draft and replies \"good\".\n\n**A new hire starts.** In October a coordinator joins. The office manager asks for the role guide. It is updated to reflect a changed sign-off, and the new coordinator has a short walkthrough of the inbox and follow-up workflows in her first week. The office manager remains her reviewer for a month.\n\n**A workflow needs a tweak.** In November the firm starts offering evening appointments. Drafted replies keep saying \"between 9 and 5\". The standard-answers file and one instruction line are changed.\n\nThen the owner asks whether Claude could also prepare the monthly management report. That is a new workflow. We say so, describe what it would involve, and quote it separately. Nothing is started until she decides.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "Written for you, if we set up your workflows and nobody on staff wants to own upkeep. Not for you if you have a capable office manager who enjoys this: use the monthly checklist and save the fee.",

@@ -20,7 +20,7 @@
     },
     {
       "h2": "Client financial data: what goes into Claude and what stays put",
-      "body": "Source systems stay the source: tax software, the ledger, the audit file. What enters a Project is what the signed rule allows, typically templates, firm guidance and exports for a named engagement. We set up business-grade plans where data is not used for model training, and we tell you plainly which controls to confirm with Anthropic for the plan you choose. This is a Claude rollout because we think Claude suits document-heavy professional work. Where a task is better served elsewhere, for instance spreadsheet work inside Microsoft 365 Copilot the firm already licenses, we will say so."
+      "body": "Source systems stay the source: tax software, the ledger, the audit file. What enters a Project is what the signed rule allows, typically templates, firm guidance and exports for a named engagement. We set up business-grade plans where data is not used for model training by default, and we tell you plainly which controls to confirm with Anthropic for the plan you choose. This is a Claude rollout because we think Claude suits document-heavy professional work. Where a task is better served elsewhere, for instance spreadsheet work inside Microsoft 365 Copilot the firm already licenses, we will say so."
     },
     {
       "h2": "What it costs",

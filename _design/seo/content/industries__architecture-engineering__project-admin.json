@@ -16,7 +16,7 @@
     },
     {
       "h2": "Project confidentiality and professional sign-off",
-      "body": "Your professional obligations do not change because a draft was prepared by software. You remain responsible for every response issued under your name, so review is not optional. Check client agreements for confidentiality terms, and exclude projects with security restrictions. If you are unsure how your licensing board or liability insurer views AI-assisted drafting, ask them; that is their call, not ours.\n\nPractices work on business-grade plans where project content is not used for model training."
+      "body": "Your professional obligations do not change because a draft was prepared by software. You remain responsible for every response issued under your name, so review is not optional. Check client agreements for confidentiality terms, and exclude projects with security restrictions. If you are unsure how your licensing board or liability insurer views AI-assisted drafting, ask them; that is their call, not ours.\n\nPractices work on business-grade plans where project content is not used for model training by default."
     },
     {
       "h2": "Drawings, and which assistant we use",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A weekly site meeting, written up the same afternoon",
-    "body": "Here is how a Thursday would go at, for example, an eight-person practice with a school extension on site. The details are a scenario.\n\n**10:00.** The project architect attends the weekly site meeting and takes notes on a tablet in her usual shorthand.\n\n**11:45, back at the desk.** She pastes the notes into the minutes workflow. Fifteen minutes later she is reading draft minutes in the firm's template: six attendees, four decisions, eleven actions each with an owner and a date. She corrects one owner and adds a line about the weather delay.\n\n**12:15.** Three RFIs arrived overnight. The workflow drafts replies to two. One asks which hardware set applies to a corridor door; the draft cites the door schedule and the hardware section of the specification. The other asks for a finish already given in the finishes schedule. She checks both references against the drawings and issues them.\n\n**The third RFI** asks whether a beam can be notched for a duct. The workflow has flagged it as a design question and drafted nothing but a log entry. She forwards it to the structural engineer.\n\n**13:00.** Minutes issued, log updated, and a client update drafted for her to send on Friday.",
+    "body": "It is Thursday at an eight-person practice with a school extension on site. The details are a scenario.\n\n**10:00.** The project architect attends the weekly site meeting and takes notes on a tablet in her usual shorthand.\n\n**11:45, back at the desk.** She pastes the notes into the minutes workflow. Fifteen minutes later she is reading draft minutes in the firm's template: six attendees, four decisions, eleven actions each with an owner and a date. She corrects one owner and adds a line about the weather delay.\n\n**12:15.** Three RFIs arrived overnight. The workflow drafts replies to two. One asks which hardware set applies to a corridor door; the draft cites the door schedule and the hardware section of the specification. The other asks for a finish already given in the finishes schedule. She checks both references against the drawings and issues them.\n\n**The third RFI** asks whether a beam can be notched for a duct. The workflow has flagged it as a design question and drafted nothing but a log entry. She forwards it to the structural engineer.\n\n**13:00.** Minutes issued, log updated, and a client update drafted for her to send on Friday.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -92,7 +92,7 @@
     },
     {
       "q": "How do we protect project confidentiality?",
-      "a": "Use a business-grade plan where content is not used to train models, limit access to the project team, and keep an exclusion list for projects with security or contractual restrictions. Read the confidentiality clause in each client agreement. Where a client prohibits third-party tools, that project stays out."
+      "a": "Use a business-grade plan where content is not used to train models by default, limit access to the project team, and keep an exclusion list for projects with security or contractual restrictions. Read the confidentiality clause in each client agreement. Where a client prohibits third-party tools, that project stays out."
     },
     {
       "q": "Does it work with our project management software?",

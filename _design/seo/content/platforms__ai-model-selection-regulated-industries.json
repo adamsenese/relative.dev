@@ -1,0 +1,114 @@
+{
+  "slug": "/platforms/ai-model-selection-regulated-industries/",
+  "title": "AI Model Selection for Regulated Industries",
+  "meta_description": "AI model selection for regulated industries: the questions on data, retention, location and contracts to put to each vendor, and how to decide.",
+  "h1": "Choosing an AI model in a regulated industry: the questions before the demo",
+  "eyebrow": "Model selection · Regulated organisations",
+  "lede": "AI model selection for regulated industries is mostly settled before any demo, by questions about data, retention, location and contract. Our view is that the model is rarely the constraint. The deployment route and the paperwork are. This page gives the questions by stakeholder, and one rule: get every answer from the vendor in writing, not from a blog, including this one.",
+  "sections": [
+    {
+      "h2": "Our view: the contract and deployment route matter more than the model",
+      "body": "Several providers' models can draft a competent letter. Where they differ, for your purposes, is in the terms you can sign and the route by which you reach them.\n\nRelative is an independent studio and Claude-first for the work itself. That preference answers none of the questions below. We hold no compliance attestations of our own, we do not vouch for any vendor's, and we do not give legal or regulatory advice. We work within the requirements your counsel and compliance function set. Other platform pages are on the [platforms index](/platforms/)."
+    },
+    {
+      "h2": "Questions for privacy and security",
+      "body": "1. Is our content used to train models, and on which plans is that excluded?\n2. How long are inputs and outputs kept, and can we shorten it?\n3. Where is data processed and stored?\n4. Who at the vendor can access our content?\n5. Which subprocessors are involved?\n6. How is data encrypted?\n7. What sign-in and access controls do we get?\n8. What is logged, and can we export it?\n9. Which independent audit reports can you share?\n10. How and when are we told of an incident?"
+    },
+    {
+      "h2": "Questions for legal and records",
+      "body": "11. Which agreement governs business use?\n12. Do you offer the sector-specific agreements our rules require?\n13. Who owns inputs and outputs?\n14. What happens to our data at termination?\n15. Can you delete on request, and confirm it?\n16. Can retention match our records schedule?\n17. How are we told of changes to terms, models or subprocessors?\n18. What are the liability and indemnity positions?\n19. Can we restrict features and connections?\n20. Who is our contact for regulatory queries?"
+    },
+    {
+      "h2": "Hosted, cloud-provider or self-hosted: three routes compared in principle",
+      "body": "- **Direct from the model vendor,** on a business plan or API. Fastest to start, and you get the vendor's own features. You depend on their terms and regions.\n- **Through a cloud provider you already contract with.** The model runs under an agreement your procurement and security teams already know. Features may differ from the vendor's own product, so check.\n- **Self-hosted open-weight models.** Data stays inside your environment. You take on the running, as our [open-weight deployment](/platforms/open-weight-model-deployment/) page sets out.\n\nSettle the route before the model."
+    },
+    {
+      "h2": "What no vendor answer can settle: your own obligations",
+      "body": "A vendor can tell you what they do with data. They cannot tell you whether a use is permitted under your rules. These stay with you and your advisers:\n\n- whether a category of information may be processed by a third party at all\n- professional duties of confidentiality and supervision\n- client or patient consent\n- how drafts and outputs are classified as records\n- what you must be able to show a regulator about human review.\n\nPut those decisions in a short memo before the pilot. Our [governance and guardrails](/solutions/ai-governance-guardrails/) page shows how they become rules staff can follow."
+    },
+    {
+      "h2": "Starting with a workload that carries no regulated data",
+      "body": "You do not need every answer to begin. Choose work with no regulated data in it: answers from internal policies, template letters with the particulars left blank, meeting agendas, supplier correspondence, training material. Two sector versions: the [non-clinical pilot for healthcare administration](/industries/healthcare-administration/non-clinical-pilot/) and the [rollout for financial advisers](/industries/financial-advisors/compliance-friendly-rollout/).\n\nThe work is scoped and quoted, with no published price, and begins with one pilot team. The two people who scope it are the two who do it. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. [Tell us about the team](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "A question list by stakeholder",
+      "before": "Each function sends the vendor its own questionnaire, months apart.",
+      "after": "One list of 20 questions, grouped by who must be satisfied, sent once.",
+      "how": "We adapt the list with your privacy, security, legal and records leads. They set the standard."
+    },
+    {
+      "name": "Written answers compared side by side",
+      "before": "Vendor claims are remembered from sales calls.",
+      "after": "A grid of written answers, each marked satisfied, not satisfied or needs follow-up by the stakeholder who owns it.",
+      "how": "We assemble the grid. Your people mark it."
+    },
+    {
+      "name": "A first workload with no regulated data",
+      "before": "Nothing starts until every question is closed.",
+      "after": "One team works on unregulated tasks under a half-page rule while due diligence continues.",
+      "how": "Tasks are chosen with compliance, with excluded data written out in examples."
+    },
+    {
+      "name": "A decision memo for the risk owner",
+      "before": "The decision is implied by a purchase order.",
+      "after": "Three pages: the route chosen, the open risks, the conditions and the person accepting them.",
+      "how": "Drafted by us from the grid, then decided and signed by your risk owner."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: 20 questions, three vendors, written answers",
+    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "body": "Say a compliance officer and an IT lead at a 700-person regulated firm are asked to recommend an assistant for staff.\n\n**Week 1.** They adapt the 20 questions with privacy, legal and records, adding two specific to their regulator. The list goes to three vendors on the same day.\n\n**Weeks 2 to 4.** Replies arrive. One vendor answers all 22 in a week. Another refers five to a sales call, and those answers are sent back for written confirmation.\n\n**Week 4.** The grid shows no vendor failing outright. Two leave the retention question at \"needs follow-up\". One route, through the firm's existing cloud provider, satisfies location and contract questions that the direct route does not.\n\n**Meanwhile.** Since week 2, a 12-person operations team has been piloting on policy answers and template letters, with no client data.\n\n**Week 6.** The memo recommends the cloud-provider route, lists two conditions, and is signed by the risk owner. Counsel has reviewed the firm's own obligations separately."
+  },
+  "fit": {
+    "smb": "A small regulated practice needs a shorter version: the first five privacy questions and a conversation with your adviser. Then see [small business](/solutions/small-business/).",
+    "mid": "A fit if you have a compliance lead and an IT lead who can run the grid in a month. Not for you if leadership wants a tool chosen before the answers are in.",
+    "large": "Written for you. It fits when privacy, security, legal and records will each own their questions. Not for you if you want us to say a vendor is compliant. We cannot, and nor can any outside studio."
+  },
+  "steps": [
+    {
+      "name": "Week 1: adapt and send",
+      "detail": "The question list, tailored by your stakeholders, goes to each vendor. You supply the four function leads."
+    },
+    {
+      "name": "Weeks 2 to 4: collect and mark",
+      "detail": "Written answers into the grid, each marked by its owner."
+    },
+    {
+      "name": "Weeks 2 to 6: unregulated pilot",
+      "detail": "One team on safe tasks, under a half-page rule."
+    },
+    {
+      "name": "Week 5: obligations memo",
+      "detail": "Your counsel records what no vendor can settle."
+    },
+    {
+      "name": "Week 6: decide",
+      "detail": "Decision memo to the risk owner."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which AI model is safest for a regulated organisation?",
+      "a": "There is no general answer, and you should distrust anyone who offers one. Safety here depends on the terms you sign, the route you use and the controls you run, far more than on the model."
+    },
+    {
+      "q": "What should we get in writing from a vendor?",
+      "a": "Training use, retention, processing location, subprocessors, vendor staff access, deletion and incident notice, each with a link to the current terms. A verbal assurance from a sales call does not count until it is confirmed in writing."
+    },
+    {
+      "q": "Does Relative hold compliance certifications?",
+      "a": "No. Relative is a two-person studio and claims no compliance attestations. We work with accounts your organisation controls, and keep regulated data out of the pilot unless your compliance function has approved its use."
+    },
+    {
+      "q": "Where can a regulated organisation start safely?",
+      "a": "With tasks that carry no regulated data: internal policy answers, blank templates, agendas, supplier emails. A pilot there gives staff the habits and the risk owner real evidence while due diligence continues."
+    }
+  ],
+  "cta": {
+    "heading": "Talk to us about a pilot team",
+    "body": "Use the same short form. Tell us your sector, who owns the risk decision and which team could start on unregulated work."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "/platforms/",
+  "title": "AI Platform Implementation: Claude-First, Not Only",
+  "meta_description": "AI platform implementation from an independent, Claude-first studio: Claude, ChatGPT Enterprise, Microsoft 365 Copilot, Gemini, Grok, open-weight models.",
+  "h1": "We implement the AI platform you have chosen, and tell you what we would choose",
+  "eyebrow": "Platforms · Claude-first, model-agnostic",
+  "lede": "Relative Industries offers AI platform implementation as an independent, Claude-first studio. We roll out Claude (Anthropic's AI assistant) by default, and we implement the platform you have already chosen when that is the better fit. Each page says what we would use, when we would choose differently and why.",
+  "sections": [
+    {
+      "h2": "Our position: Claude-first, flexible, independent",
+      "body": "Claude is our default and the core of most of what we build. We also work with the other platforms below, where the task, your data policy or your existing stack points that way.\n\nWe have no reseller, referral or other formal relationship with any AI company. You buy licences from the vendor, on the vendor's terms."
+    },
+    {
+      "h2": "By platform: one paragraph each",
+      "body": "**Claude.** What we reach for first: drafting, long documents, team playbooks and agent work. [Claude implementation](/platforms/claude-implementation/) maps Claude Team, Claude Enterprise, Claude Code and the Claude API to the groups inside one organisation.\n\n**ChatGPT Enterprise.** If you have standardised on it, we do not reopen the choice. The [ChatGPT Enterprise rollout](/platforms/chatgpt-enterprise-rollout/) restarts a stalled licence with one pilot team.\n\n**The OpenAI API.** For features inside your own software when your stack points to OpenAI: [OpenAI API implementation](/platforms/openai-api-implementation/).\n\n**Microsoft 365 Copilot.** Usually the base layer for an organisation that lives in Outlook, Word and Teams. The [Copilot rollout](/platforms/microsoft-365-copilot-rollout/) starts with a permissions clean-up.\n\n**Gemini for Google Workspace.** The same logic for companies on Gmail and Docs: the [Gemini rollout](/platforms/gemini-for-google-workspace-rollout/).\n\n**Grok (from xAI).** When leadership asks for it by name, we run a [side-by-side Grok pilot](/platforms/grok-implementation/).\n\n**Open-weight models,** such as Meta's Llama and Mistral AI's models. For the few workloads that may not leave your environment: [open-weight deployment](/platforms/open-weight-model-deployment/)."
+    },
+    {
+      "h2": "Across platforms: strategy, agents, consolidation, regulated industries",
+      "body": "- [Multi-model strategy](/platforms/multi-model-ai-strategy/): five questions behind every recommendation.\n- [AI agents](/platforms/ai-agents-implementation/): one bounded job and a permission ladder.\n- [Consolidating AI tools](/platforms/consolidating-ai-tools/): one default, two exceptions.\n- [Model selection for regulated industries](/platforms/ai-model-selection-regulated-industries/): 20 questions for vendors.\n- [AI assistant setup for small business](/platforms/ai-assistant-setup-small-business/): pick one in a meeting."
+    },
+    {
+      "h2": "How we choose a model for a job",
+      "body": "Five questions, in order: data rules, where staff already work, person or software, a test on your own material, and who will own it. We stop at the first that forces an answer."
+    },
+    {
+      "h2": "How engagements are scoped and priced",
+      "body": "Platform work for mid-sized and large organisations is scoped and quoted, usually beginning with one pilot team. Small teams have fixed-price packages for the Claude and website offer, on the [small business page](/solutions/small-business/). Larger programmes are under [enterprise teams](/solutions/enterprise/). Both start with the same [short form](/hire/#start)."
+    },
+    {
+      "h2": "Brands Adam and Dom have worked with",
+      "body": "Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Claude",
+      "before": "Seats bought, patchy use.",
+      "after": "Each group on the right Claude product, under one set of rules.",
+      "how": "A pilot per group, then a handover to IT."
+    },
+    {
+      "name": "ChatGPT Enterprise and the OpenAI API",
+      "before": "An empty workspace, or a feature judged by a demo.",
+      "after": "A few maintained shared GPTs per team. Features with a test set.",
+      "how": "Our Claude method, applied to OpenAI's products."
+    },
+    {
+      "name": "Microsoft 365 Copilot and Gemini for Google Workspace",
+      "before": "An assistant switched on over years of loose file sharing.",
+      "after": "Sharing reviewed first, then training by role.",
+      "how": "Readiness with your IT team, then a pilot or waves."
+    },
+    {
+      "name": "Grok (from xAI) and open-weight models",
+      "before": "A request from leadership, or a belief that everything must be on-premise.",
+      "after": "A tested answer, or one private workload with an owner.",
+      "how": "A four-week side-by-side test, or a requirement check."
+    },
+    {
+      "name": "Strategy, agents and consolidation",
+      "before": "Four tools, no owner, talk of agents.",
+      "after": "One default, named exceptions, agents that start by drafting.",
+      "how": "An inventory, five questions and a permission ladder."
+    }
+  ],
+  "fit": {
+    "smb": "Start with the small business setup page and the free Time-Back Plan.",
+    "mid": "Most of this section is written for you. Begin with the page for the platform you run on.",
+    "large": "The platform pages describe a scoped pilot with one team."
+  },
+  "steps": [
+    {
+      "name": "Tell us what you run",
+      "detail": "Your size, your tools and what is stuck."
+    },
+    {
+      "name": "We reply with a view",
+      "detail": "Which platform for which job, and why."
+    },
+    {
+      "name": "One team first",
+      "detail": "A package for a small team, or a scoped pilot."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do you only work with Claude?",
+      "a": "No. Claude is our default and the tool we know most deeply. We also implement the other platforms on this page where they suit the job."
+    },
+    {
+      "q": "Do you have a formal relationship with any AI company, or resell their licences?",
+      "a": "No. Relative is an independent studio. We hold no reseller, referral or accreditation arrangement with Anthropic, OpenAI, Microsoft, Google, xAI or anyone else."
+    },
+    {
+      "q": "Can you help if we have already bought a different platform?",
+      "a": "Yes. Most rollouts stall for want of shared setups, an owner and a review habit. We fix those on the platform you have."
+    },
+    {
+      "q": "How do you decide which model to recommend?",
+      "a": "By those five questions. Claude is where we start. Your data rules, your existing tools and a test on your own material decide where we end up."
+    },
+    {
+      "q": "How is this work priced?",
+      "a": "Small teams can use the published fixed-price packages. Larger platform work is scoped and quoted, usually starting with one pilot team."
+    }
+  ],
+  "cta": {
+    "heading": "Get a free Time-Back Plan, or talk to us about a team rollout",
+    "body": "Use the same short form. Tell us what you run today."
+  }
+}

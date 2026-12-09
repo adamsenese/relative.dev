@@ -20,7 +20,7 @@
     },
     {
       "h2": "Tenant data, fair housing wording and owner approvals",
-      "body": "Fair housing law is federal, state and often local, and your obligations are yours to confirm with counsel. We build the workflow to support consistency: fixed sources, fixed questions, a log. Prospect details sit on a business-grade plan where data is not used for model training. Rent and concession changes come only from the owner-approved listing sheet. We default to Claude and pick another model when your current systems suit it better."
+      "body": "Fair housing law is federal, state and often local, and your obligations are yours to confirm with counsel. We build the workflow to support consistency: fixed sources, fixed questions, a log. Prospect details sit on a business-grade plan where data is not used for model training by default. Rent and concession changes come only from the owner-approved listing sheet. We default to Claude and pick another model when your current systems suit it better."
     },
     {
       "h2": "What it costs",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A Saturday inquiry about a two-bedroom",
-    "body": "Here is how it would go, for example, at a 180-door company with one leasing agent.\n\n**7:42pm Saturday.** A message arrives from a listing site: \"Is the 2 bed on Alder St still available? We have a dog. Is there parking and could we see it this week?\"\n\n**7:44pm.** A draft is ready, built from the Alder Street listing sheet. Yes, available from the 1st. Rent and deposit as listed. Dogs are accepted with the stated pet deposit and monthly pet rent; the sheet's size limit is quoted. One assigned space, street parking by permit. Three showing slots: Monday 5:30, Tuesday 12:15, Wednesday 5:30. The written screening criteria are attached. It asks two things: desired move-in date and preferred slot.\n\n**7:50pm.** The agent gets a notification, reads the draft on her phone, and sends it unchanged.\n\n**8:05pm.** The prospect picks Tuesday. A confirmation is drafted with the address and where to meet.\n\n**Wednesday morning.** The standard post-showing message goes out with the application link.\n\nNothing in the exchange mentioned who \"we\" were, and nobody asked. A second prospect that evening received the same facts in the same words.",
+    "body": "An example: a 180-door company with one leasing agent.\n\n**7:42pm Saturday.** A message arrives from a listing site: \"Is the 2 bed on Alder St still available? We have a dog. Is there parking and could we see it this week?\"\n\n**7:44pm.** A draft is ready, built from the Alder Street listing sheet. Yes, available from the 1st. Rent and deposit as listed. Dogs are accepted with the stated pet deposit and monthly pet rent; the sheet's size limit is quoted. One assigned space, street parking by permit. Three showing slots: Monday 5:30, Tuesday 12:15, Wednesday 5:30. The written screening criteria are attached. It asks two things: desired move-in date and preferred slot.\n\n**7:50pm.** The agent gets a notification, reads the draft on her phone, and sends it unchanged.\n\n**8:05pm.** The prospect picks Tuesday. A confirmation is drafted with the address and where to meet.\n\n**Wednesday morning.** The standard post-showing message goes out with the application link.\n\nNothing in the exchange mentioned who \"we\" were, and nobody asked. A second prospect that evening received the same facts in the same words.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {

@@ -12,7 +12,7 @@
     },
     {
       "h2": "Controls: who approves, what is logged",
-      "body": "The general counsel decides in advance what may be processed, how outputs are stored and which matters are excluded. Those are questions of privilege and confidentiality, and they are for your lawyers. Access is limited to the legal team. Every matter records its reviewing attorney. Relative does not give legal advice. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nClaude is our default for legal work because it stays close to long documents and quotes its sources. If your CLM or document tool includes a comparison feature your lawyers already trust, we design round it."
+      "body": "The general counsel decides in advance what may be processed, how outputs are stored and which matters are excluded. Those are questions of privilege and confidentiality, and they are for your lawyers. Access is limited to the legal team. Every matter records its reviewing attorney. Relative does not give legal advice. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nClaude is our default for legal work because it stays close to long documents and quotes its sources. If your CLM or document tool includes a comparison feature your lawyers already trust, we design round it."
     },
     {
       "h2": "Guides for legal operations teams",

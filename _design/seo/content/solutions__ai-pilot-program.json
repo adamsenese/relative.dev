@@ -52,7 +52,7 @@
   "worked_example": {
     "title": "For example: a charter for a 25-person claims operations team",
     "body": "Suppose the head of claims operations at an insurer sponsors a pilot in one regional team of 25.\n\n**The question.** Should AI-assisted drafting be extended to the other three regional teams next year?\n\n**Workflows.** Acknowledgement letters; file summaries for handover between adjusters; requests for missing documents; answers to procedural questions from the claims manual.\n\n**Out of scope.** Coverage decisions, reserve figures, anything in litigation, medical records.\n\n**Baseline.** Over one week, twelve adjusters log time on the four tasks. Say a file summary takes about 25 minutes and a missing-documents request about 10.\n\n**Measures.** Time per task from a second sampled week in week 8; 50 drafts checked by two team leaders against the current quality standard; weekly use by person.\n\n**Stop rule.** Under half the team active by week 6, or any letter sent with a wrong policy detail that review should have caught.\n\n**Decision date.** The Friday of week 10. The sponsor reads the memo and chooses.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "You do not need a charter and a sponsor; you need three workflows and a few weeks. The fixed packages on our small business page are built for that. Not for you if the whole company fits in one room.",

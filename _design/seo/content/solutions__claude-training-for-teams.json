@@ -52,7 +52,7 @@
   "worked_example": {
     "title": "For example: three sessions for an office team",
     "body": "Say an operations office of eight has had its Projects set up the week before.\n\n**Session 1, Tuesday: the inbox.** Everyone brings five emails they answered last week. They draft replies in the reply Project and compare them with what they actually sent. Two instructions are corrected live: the sign-off, and how the firm refers to its turnaround times. *Next morning:* routine replies start from a draft.\n\n**Session 2, the following Tuesday: letters and summaries.** The group turns one set of meeting notes into a client summary using the template. One draft contains a wrong date, planted on purpose. Half the room misses it. The review checklist is introduced then, not before. *Next morning:* meeting summaries.\n\n**Session 3, a week later: questions and the weekly report.** People ask the playbook Project things a new starter would ask, and check each answer against its source document. The manager reviews the report draft in front of the group. *Next morning:* the Friday report starts from a draft.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "Useful, but as part of a package, not alone. With fewer than 15 people one or two sessions cover everyone. Not for you if nobody has Claude set up yet: do that first.",

@@ -20,7 +20,7 @@
     },
     {
       "h2": "Guardrails and review points",
-      "body": "- **Data classes** stated in plain words, with examples from the team's own work.\n- **Review** by a named person before anything goes to a customer, a regulator or the board.\n- **Sharing scope** chosen on purpose: a GPT built on HR documents should not be visible to the whole organisation.\n- **Retirement.** Anything unused for a quarter is archived.\n\nThe fuller version is in the [enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/)."
+      "body": "- **Data classes** stated in plain words, with examples from the team's own work.\n- **Review** by a named person before anything goes to a customer, a regulator or the board.\n- **Sharing scope** chosen on purpose: a GPT built on HR documents should not be visible to the whole organisation.\n\nThe fuller version is in the [enterprise AI rollout checklist](/guides/enterprise-ai-rollout-checklist/)."
     },
     {
       "h2": "Where we would add a second model, and why",
@@ -42,25 +42,25 @@
       "name": "Shared GPTs per team",
       "before": "Hundreds of personal GPTs, most opened once.",
       "after": "Five maintained GPTs per team, each with a specification, sources and an owner.",
-      "how": "Built in working sessions with the people who will use them, from documents they already trust."
+      "how": "Built with the people who will use them, from documents they trust."
     },
     {
       "name": "Role-based training",
       "before": "A one-hour webinar on prompting, attended once.",
       "after": "Each role practises its own three tasks on live work, using the team's GPTs.",
-      "how": "Short sessions by role, with a one-page card to keep."
+      "how": "Short sessions by role."
     },
     {
       "name": "Weekly review and adoption report",
       "before": "Adoption is reported as licences activated.",
       "after": "The sponsor sees weekly users by team, tasks in regular use, sampled quality checks and what was dropped.",
-      "how": "Collected from week one by the team lead, with us in the room for the first eight weeks."
+      "how": "Collected weekly by the team lead."
     }
   ],
   "worked_example": {
     "title": "For example: restarting a stalled 600-seat rollout",
     "note": "Illustrative example, not a client result. The numbers are scenario props.",
-    "body": "Imagine an organisation that bought 600 seats nine months ago. A usage review suggests that about a third of people open it in a typical week, mostly for one-off questions.\n\n**Weeks 1 to 2.** We choose one pilot team: 28 people in procurement, with a willing manager. Ten short interviews show the same pattern. People tried it, got a generic answer and went back to their templates.\n\n**Weeks 3 to 5.** Five shared GPTs are built from procurement's own documents: supplier replies, contract summary, tender comparison, policy answers and the monthly spend commentary. Each has its three test questions. One fails its tests twice and is cut back to a narrower job.\n\n**Weeks 5 to 10.** Training by role, then a 30-minute review every week. The team lead keeps a simple tally: who used which GPT, and which drafts needed heavy editing.\n\n**Week 10.** The sponsor receives a four-page report and a recommendation for the second team. The other 572 seats have not been touched yet, on purpose."
+    "body": "Imagine an organisation that bought 600 seats nine months ago. A usage review suggests that about a third of people open it in a typical week, mostly for one-off questions.\n\n**Weeks 1 to 2.** We choose one pilot team: 28 people in procurement, with a willing manager. Ten short interviews show the same pattern: a generic answer, then back to the old templates.\n\n**Weeks 3 to 5.** Five shared GPTs are built from procurement's own documents: supplier replies, contract summary, tender comparison, policy answers and the monthly spend commentary. Each has its three test questions. One fails its tests twice and is cut back to a narrower job.\n\n**Weeks 5 to 10.** Training by role, then a 30-minute review every week. The team lead keeps a simple tally: who used which GPT, and which drafts needed heavy editing.\n\n**Week 10.** The sponsor receives a four-page report and a recommendation for the second team. The other 572 seats have not been touched yet, on purpose."
   },
   "fit": {
     "smb": "Not for you. A small office does not need a pilot inside its own company. See the [small business page](/solutions/small-business/) for a simpler start.",
@@ -96,19 +96,19 @@
     },
     {
       "q": "You are a Claude-first studio. Why should you run this?",
-      "a": "Because the hard part is not specific to any vendor. Choosing a pilot team, building shared setups from real documents, training by role and reviewing weekly is the same craft on either product. We will also tell you plainly if a team would be better served another way, since we sell no licences."
+      "a": "Because the hard part is not specific to any vendor. Choosing a pilot team, building shared setups from real documents, training by role and reviewing weekly is the same craft on either product."
     },
     {
       "q": "Should we build custom GPTs for each team?",
-      "a": "Yes, but few. Five that are maintained will be used. Fifty will not. Build them for the team's most repeated tasks, give each an owner, and archive any that go unused for a quarter."
+      "a": "Yes, but few. Five that are maintained will be used. Fifty will not. Build them for the team's most repeated tasks and give each an owner."
     },
     {
       "q": "What should we confirm with OpenAI directly?",
-      "a": "How your content is used and retained, where it is processed, which admin and usage reports your plan includes, how sharing of GPTs can be restricted, and what happens to data when a seat is removed. Ask for the current terms in writing. Do not rely on our summary or anyone else's."
+      "a": "How your content is used and retained, where it is processed, which admin and usage reports your plan includes, how sharing of GPTs can be restricted, and what happens to data when a seat is removed. Ask for the current terms in writing."
     },
     {
       "q": "Can ChatGPT Enterprise and Claude coexist?",
-      "a": "They can, if each has a stated job. A common pattern is one assistant as the default for everyone and the other for one or two named teams. What fails is leaving the choice to each person, which doubles the training and halves the shared knowledge."
+      "a": "They can, if each has a stated job. A common pattern is one assistant as the default for everyone and the other for one or two named teams. What fails is leaving the choice to each person."
     }
   ],
   "cta": {

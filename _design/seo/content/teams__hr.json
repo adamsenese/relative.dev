@@ -12,7 +12,7 @@
     },
     {
       "h2": "Controls: who approves, what is logged",
-      "body": "The document set is approved by HR and holds policies, not personnel records. There is no link to payroll or the HRIS. Staff are told not to enter sensitive details, and questions of that kind are routed to a named contact. Your HR lead and counsel decide what the policies say. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nWe build this on Claude first. It cites sources and says when a policy is silent, and that is what an HR assistant needs most. If staff already use an assistant built into your HRIS, we weigh that fairly."
+      "body": "The document set is approved by HR and holds policies, not personnel records. There is no link to payroll or the HRIS. Staff are told not to enter sensitive details, and questions of that kind are routed to a named contact. Your HR lead and counsel decide what the policies say. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nWe build this on Claude first. It cites sources and says when a policy is silent, and that is what an HR assistant needs most. If staff already use an assistant built into your HRIS, we weigh that fairly."
     },
     {
       "h2": "Guides for HR teams",

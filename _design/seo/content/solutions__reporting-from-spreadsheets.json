@@ -52,7 +52,7 @@
   "worked_example": {
     "title": "For example: the Friday report",
     "body": "Take a 120-person distribution company. The operations analyst produces a weekly service report for the leadership team.\n\n**Two exports in.** Orders shipped, from the warehouse system: 2,140 rows. Support tickets, from the helpdesk: 312 rows.\n\n**The draft.** One page in the usual layout: orders shipped, on-time rate, tickets opened, tickets per hundred orders, average first-response time, each beside last week's figure.\n\n**Three flagged changes.**\n1. On-time rate fell from 96% to 91%. Most late orders shipped from one of the three warehouses on Tuesday and Wednesday.\n2. Tickets about damaged goods roughly doubled, from 14 to 29, concentrated in one product line.\n3. First-response time improved from 5.2 hours to 3.8.\n\n**The check.** The analyst confirms 2,140 rows were used, and that total orders match the warehouse system's own weekly summary. She opens the late orders in the source and sees the Tuesday dip coincided with a carrier collection that was missed. Claude did not know that. She adds it.\n\n**Sent** at 11am under her name, with the cause stated as hers.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "Suitable if you have one or two reports rebuilt by hand each week or month. Not for you if the report is a five-minute job already; the setup would cost more than it returns.",
@@ -96,7 +96,7 @@
     },
     {
       "q": "Is it safe to use financial data this way?",
-      "a": "That is a decision for your finance lead and, where relevant, your auditors. We use business-grade plans where your data is not used for model training, and we keep account numbers, payroll detail and similar records out unless you have explicitly approved them. Many teams start with operational data and add financial reports later."
+      "a": "That is a decision for your finance lead and, where relevant, your auditors. We use business-grade plans where your data is not used for model training by default, and we keep account numbers, payroll detail and similar records out unless you have explicitly approved them. Many teams start with operational data and add financial reports later."
     }
   ],
   "cta": {

@@ -20,7 +20,7 @@
     },
     {
       "h2": "Customer details, pricing rules and who approves what",
-      "body": "The form collects contact details, an address and photos of someone's home. They go to you, and to a business-grade AI plan where data is not used for model training, for the summary and draft. The site publishes prices only where you choose to: a diagnostic fee, a starting-from figure, or none. Past-job photos go up only with the customer's permission. We default to Claude for summaries and drafts and will use another model if it suits your set-up better."
+      "body": "The form collects contact details, an address and photos of someone's home. They go to you, and to a business-grade AI plan where data is not used for model training by default, for the summary and draft. The site publishes prices only where you choose to: a diagnostic fee, a starting-from figure, or none. Past-job photos go up only with the customer's permission. We default to Claude for summaries and drafts and will use another model if it suits your set-up better."
     },
     {
       "h2": "What it costs",

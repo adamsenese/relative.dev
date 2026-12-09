@@ -12,7 +12,7 @@
     },
     {
       "h2": "Customer details, pricing rules and who approves what",
-      "body": "Two things need protecting. Your **price book** is how you make a living: it stays in your own account on a business-grade plan where data is not used for model training, and drafts use your prices without inventing any. Your **customers' details** are used to prepare their quote or message and nothing more.\n\nThen one decision: who may send what without the owner seeing it. Start strict.\n\nWe set up Claude by default because, in our experience, it is very good at turning rough notes into clear writing. If your field service software has a built-in assistant that does a step well, we leave that step there."
+      "body": "Two things need protecting. Your **price book** is how you make a living: it stays in your own account on a business-grade plan where data is not used for model training by default, and drafts use your prices without inventing any. Your **customers' details** are used to prepare their quote or message and nothing more.\n\nThen one decision: who may send what without the owner seeing it. Start strict.\n\nWe set up Claude by default because, in our experience, it is very good at turning rough notes into clear writing. If your field service software has a built-in assistant that does a step well, we leave that step there."
     },
     {
       "h2": "Guides for home service and trades businesses",

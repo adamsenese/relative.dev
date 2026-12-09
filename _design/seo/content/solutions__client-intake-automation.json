@@ -52,7 +52,7 @@
   "worked_example": {
     "title": "For example: a web inquiry at 9pm",
     "body": "Take a seven-person immigration consultancy.\n\n**9:04pm.** A web inquiry arrives: a software engineer wants help with a work visa for a job starting in ten weeks. The employer is named. He mentions a previous application that was refused.\n\n**9:05pm.** The summary is filed: \"New client. Work visa, employer-sponsored. Start date in 10 weeks: tight. Previous refusal mentioned, no details. Flags: deadline; prior refusal needs review. Suggested next step: consultation call this week.\" Fit label: likely fit, with a note that prior refusals are on the firm's \"senior review\" list.\n\n**8:00am.** The office manager opens the sorted inquiries. A reply is drafted: acknowledgement, two consultation slots, the consultation fee from the fee sheet, and a request for the refusal letter and passport details page before the call.\n\n**8:10am.** She checks the fee against the sheet, removes the passport request because the firm collects identity documents through its secure portal instead, and sends.\n\n**8:12am.** She forwards the summary to the senior consultant, who decides whether to take the case after the call. The employer name goes through the firm's usual conflict check, by hand.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "Written for you. It suits firms receiving more than a few inquiries a week across form, email and phone. Not for you if new clients arrive only by personal referral and a conversation; there is little to automate.",

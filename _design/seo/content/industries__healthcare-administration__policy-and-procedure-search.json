@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "Example: a visitor policy exception, answered with its source",
     "body": "For example, imagine the pilot running in patient access and security at a mid-sized hospital, on administrative policies only.\n\n**The question.** A unit coordinator types: can a second overnight visitor stay if the first is the designated support person?\n\n**The answer.** Claude returns two sentences drawn from the visitor management policy. It quotes the clause on overnight visitors and the clause listing who may approve an exception. Beneath, it shows the policy number, the title and the revision date.\n\n**The gap.** It adds that the policy does not say how the exception is recorded, and suggests asking the house supervisor named in the clause.\n\n**The check.** The coordinator opens the cited section to read the clause in context, then calls the supervisor.\n\n**The loop.** At month end, the policy owner sees that exception recording was asked about eleven times and had no answer. She drafts an amendment for the committee.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "A small practice does not need a pilot charter. Load the office manual into a shared Project instead, as described on our medical practices pages.",

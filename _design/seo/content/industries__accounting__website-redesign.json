@@ -20,7 +20,7 @@
     },
     {
       "h2": "Client financial data: what goes into Claude and what stays put",
-      "body": "The form asks for facts about the engagement, not documents. No tax IDs, no uploads from strangers. Documents come later, through your portal, once someone is a client. Inquiry summaries run on a business-grade plan where data is not used for model training. Claude is the default; we choose the model by the job and by what your firm already uses."
+      "body": "The form asks for facts about the engagement, not documents. No tax IDs, no uploads from strangers. Documents come later, through your portal, once someone is a client. Inquiry summaries run on a business-grade plan where data is not used for model training by default. Claude is the default; we choose the model by the job and by what your firm already uses."
     },
     {
       "h2": "What it costs",

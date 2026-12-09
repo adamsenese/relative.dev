@@ -20,7 +20,7 @@
     },
     {
       "h2": "Confidentiality, privilege and your bar's AI guidance",
-      "body": "Inquiries can contain sensitive facts from people who are not yet clients, and duties to prospective clients still apply. We set up a business-grade plan where data is not used for model training, limit who sees intake, and record the rule in your [AI policy](/industries/law-firms/ai-policy/). Check your state bar's guidance on AI and on intake communications. Claude is our default here; another model is used when your firm's tools or policy make it the better fit."
+      "body": "Inquiries can contain sensitive facts from people who are not yet clients, and duties to prospective clients still apply. We set up a business-grade plan where data is not used for model training by default, limit who sees intake, and record the rule in your [AI policy](/industries/law-firms/ai-policy/). Check your state bar's guidance on AI and on intake communications. Claude is our default here; another model is used when your firm's tools or policy make it the better fit."
     },
     {
       "h2": "What it costs",

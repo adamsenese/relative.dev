@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "Example: a planning staff report from three memos",
     "body": "For example, picture the planning department of a city of 150,000. A rezoning item is going to council in three weeks.\n\n**The sources.** The analyst gathers three documents: the transportation engineer's memo on traffic, the finance department's note on fee revenue, and the planning commission's summary of its hearing. She also supplies the standard template and the prior council report on the same site.\n\n**The draft.** Claude produces background from the prior report, a discussion section that condenses the traffic memo and the commission summary, a fiscal impact section that repeats the finance figures unchanged, and three alternatives in parallel form from her bullet points. Each paragraph carries a bracketed note naming its source. The recommendation heading is left empty.\n\n**The check.** She reads each paragraph against its memo. One sentence overstates the engineer's conclusion, so she replaces it with his wording. She removes the bracketed notes and completes the notice and attachments sections from the packet checklist.\n\n**The review.** The director writes the recommendation, edits the discussion and signs. The attorney's office reviews as usual.\n\n**The record.** The pilot log notes which sections began as drafts and what was changed.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "A small town with a manager and a clerk writes few enough reports that a good template is sufficient. Start with the records and inquiries workflows.",

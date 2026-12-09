@@ -1,0 +1,118 @@
+{
+  "slug": "/platforms/microsoft-365-copilot-rollout/",
+  "title": "Microsoft 365 Copilot Rollout: Readiness to Adoption",
+  "meta_description": "A Microsoft 365 Copilot rollout plan from an independent studio: permissions readiness, a pilot team, role-based training and honest adoption measures.",
+  "h1": "A Microsoft 365 Copilot rollout that starts with what people can already see",
+  "eyebrow": "Microsoft 365 Copilot · Large organisations",
+  "lede": "A Microsoft 365 Copilot rollout should begin before a single licence is assigned, with a look at what your people can already open. An assistant that works across files surfaces whatever current permissions allow. This page sets out the readiness work, a pilot team, training by role and adoption measures a sponsor can believe.",
+  "sections": [
+    {
+      "h2": "If you run on Microsoft 365, Copilot is probably your base layer",
+      "body": "Relative is an independent studio. We are Claude-first, and we have no formal relationship with Microsoft or with any AI company.\n\nEven so, our advice to an organisation whose work lives in Outlook, Word, Excel and Teams is that the assistant inside those apps is usually the right foundation. Sign-in, files and administration are already in place."
+    },
+    {
+      "h2": "Before licences: what your permissions already expose",
+      "body": "Years of sharing leave a residue: sites open to everyone, links set to \"people in your organisation\", old project folders holding salary sheets. Staff rarely found them, because they had to know where to look. An assistant that answers questions across files removes that barrier.\n\nA readiness checklist to work through with IT:\n\n- Sites and teams with organisation-wide access.\n- Broad sharing links more than a year old.\n- HR, finance, legal and board locations, with membership confirmed by each owner.\n- Sites with no current owner.\n- Sensitivity labels, if you use them: are they applied where it matters?\n\nConfirm with Microsoft how Copilot applies permissions and labels in your tenant. The clean-up is worth doing whatever the answer."
+    },
+    {
+      "h2": "Choosing the pilot team and its use cases",
+      "body": "A good pilot team has 20 to 50 people, one manager who wants it, repetitive document and email work, and data whose permissions are already clean.\n\nThe executive team is a poor first pilot. Their work is unusual and their training time is scarce.\n\nPick three to five use cases and time each one before the pilot starts. A baseline taken afterwards is a guess. The charter we use is on our [AI pilot programme](/solutions/ai-pilot-program/) page."
+    },
+    {
+      "h2": "Training by role, inside the apps people use",
+      "body": "Train in the app where the task happens, on the person's own files:\n\n- **Outlook:** catching up on a thread, and drafting the reply.\n- **Word:** a first draft from an existing document.\n- **Excel:** explaining and summarising a workbook.\n- **Teams:** the recap and actions after a meeting.\n\nWhat is available depends on your licences and configuration. Each role gets three tasks, a 45-minute session and a one-page card. Managers get a fourth item: what to ask about in the weekly team meeting. Our [AI change management](/solutions/ai-change-management/) page explains why."
+    },
+    {
+      "h2": "Where we would add another model for specific teams",
+      "body": "For most staff, nowhere. For a few teams we would add Claude (Anthropic's AI assistant): those who draft long, careful documents from a curated set of sources, such as bids, policy or legal operations. Engineers may want Claude Code. A team that needs sourced answers from a defined body of documents may suit a dedicated setup, described in [internal knowledge search](/teams/it-knowledge/internal-knowledge-search/).\n\nEach is a named exception with an owner and a review date. Google-based subsidiaries have their own page: [Gemini for Google Workspace rollout](/platforms/gemini-for-google-workspace-rollout/)."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "There is no published price. We quote once we know the size of the readiness review, the pilot team, the roles to train and the reporting the sponsor needs. The quote covers readiness and one pilot, with a stop rule.\n\nWhy a two-person studio? The two who scope it do the work, alongside your IT team, who keep control of the tenant throughout. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. Other platforms are on the [platforms index](/platforms/). [Tell us about the pilot team](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Permissions and oversharing review",
+      "before": "Licences are assigned first, and the first surprising answer becomes a security incident.",
+      "after": "Broad access is found and fixed before anyone has the assistant, with owners signing off sensitive locations.",
+      "how": "Run with IT from your tenant's own sharing and access reports. We prepare the list and IT makes the changes."
+    },
+    {
+      "name": "A pilot team with baselines",
+      "before": "A scattering of licences across departments, with no way to compare before and after.",
+      "after": "One team, three to five use cases, each timed in advance.",
+      "how": "A two-page charter and a sampled week of timings."
+    },
+    {
+      "name": "Role-based training in the apps",
+      "before": "A generic launch session and a link to a video library.",
+      "after": "Each role practises its own tasks in Outlook, Word, Excel and Teams.",
+      "how": "Short sessions by role, with task cards."
+    },
+    {
+      "name": "Adoption and value report",
+      "before": "Success is reported as licences activated.",
+      "after": "Weekly users, tasks in regular use, timed comparisons and sampled quality checks.",
+      "how": "Collected weekly by the pilot lead and written up at week eight."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: readiness, pilot and report in a 1,500-person organisation",
+    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "body": "Picture a 1,500-person organisation where a transformation lead has budget for Copilot.\n\n**Weeks 1 to 3: readiness.** IT runs the access reports. Suppose they show 60 sites open to the whole organisation and several hundred old broad links. Owners review the 60. HR and finance confirm membership of their locations. Nothing is licensed yet.\n\n**Week 3: pilot choice.** Finance operations, 40 people, a willing manager. Four use cases: supplier email replies, month-end commentary drafts, meeting recaps, and explaining inherited workbooks. Each is timed across a sampled week.\n\n**Weeks 4 to 8: pilot.** Three role sessions in week 4. Thirty-minute reviews weekly. One use case, the commentary draft, is narrowed in week 6 after reviewers found it too generic.\n\n**Week 8: report.** The sponsor receives six pages: weekly users out of 40, the tasks in regular use, timings against baseline for the sampled week, 30 drafts quality-checked by team leads, and the use case that was cut back. It ends with a recommendation for the next two teams."
+  },
+  "fit": {
+    "smb": "Not this page. A small office on Microsoft 365 needs an afternoon's sharing check and a simple decision. See [small business](/solutions/small-business/).",
+    "mid": "Partly. With 100 to 499 people, do the readiness checklist in full and run the pilot as your first wave. Not for you if you have no one who administers the tenant.",
+    "large": "Written for you. It fits when IT will run the readiness review with us and a sponsor can name a pilot team. Not for you if licences must be live for everyone next month regardless of what the review finds."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 3: readiness",
+      "detail": "Access and sharing review with IT. You supply tenant admins and the owners of sensitive locations."
+    },
+    {
+      "name": "Week 3: charter",
+      "detail": "Pilot team, use cases, baselines, stop rule."
+    },
+    {
+      "name": "Week 4: train",
+      "detail": "Sessions by role, in the apps."
+    },
+    {
+      "name": "Weeks 4 to 8: run",
+      "detail": "Weekly reviews, adjustments, sampled checks."
+    },
+    {
+      "name": "Week 8: report",
+      "detail": "Adoption and value report, and a recommendation."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why would we use an independent studio for a Microsoft product?",
+      "a": "Because the licensing is the easy part and the vendor will help you with it. What decides the outcome is the pilot design, the training and the weekly review, and that is our work on every platform."
+    },
+    {
+      "q": "What should be fixed before Copilot is switched on?",
+      "a": "Broad access. Review sites open to the whole organisation, old sharing links, and the membership of HR, finance, legal and board locations. Then confirm with Microsoft how permissions and labels are applied in your tenant."
+    },
+    {
+      "q": "Which teams should pilot first?",
+      "a": "A team of 20 to 50 with repetitive document and email work, a manager who wants it and clean permissions. Avoid the executive team as a first pilot."
+    },
+    {
+      "q": "How do we measure adoption honestly?",
+      "a": "Report weekly users, not licences. Name the tasks in regular use. Compare timings against a baseline taken before the pilot, for a sampled week. Have team leads quality-check a sample of drafts. Include what did not work."
+    },
+    {
+      "q": "Can Copilot and Claude coexist?",
+      "a": "Yes. A common arrangement is Copilot for everyone, inside the Microsoft apps, and Claude for one or two named teams whose work is long-form drafting from curated sources."
+    }
+  ],
+  "cta": {
+    "heading": "Talk to us about a pilot team",
+    "body": "Use the same short form. Tell us the size of the organisation, the team you would pilot with and where IT stands on readiness."
+  }
+}

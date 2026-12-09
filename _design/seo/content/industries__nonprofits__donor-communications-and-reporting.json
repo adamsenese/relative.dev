@@ -20,11 +20,11 @@
     },
     {
       "h2": "Donor data, funder rules and board comfort",
-      "body": "Use the minimum. An acknowledgment needs a name, a gift amount, a date, a designation and a segment. It does not need a wealth rating or visit notes. Exports are trimmed to those fields before drafting, and the CRM remains the record.\n\nDonor data is handled on a business plan where data is not used for model training. Your own privacy policy and any promises made to donors come first, and your board may want a short written rule on AI use. If your CRM includes its own drafting assistant, some of this may be better done there, and we will say where."
+      "body": "Use the minimum. An acknowledgment needs a name, a gift amount, a date, a designation and a segment. It does not need a wealth rating or visit notes. Exports are trimmed to those fields before drafting, and the CRM remains the record.\n\nDonor data is handled on a business plan where data is not used for model training by default. Your own privacy policy and any promises made to donors come first, and your board may want a short written rule on AI use. If your CRM includes its own drafting assistant, some of this may be better done there, and we will say where."
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "Two doors. A development team can start on a package:\n\n**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nExtending to programmes, finance and communications is a rollout scoped after a call. The board report uses the method in [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/), and letters follow [document drafting](/solutions/document-drafting/). If grants are your pressure point, read [grant writing from your own record](/industries/nonprofits/grant-writing/). See the [nonprofits overview](/industries/nonprofits/), or the [small business route](/solutions/small-business/) for very small teams."
+      "body": "Two doors. A development team can start on a package:\n\n**Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nExtending to programmes, finance and communications is a rollout scoped after a call. The board report uses the method in [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/), and letters follow [document drafting](/solutions/document-drafting/). If grants are your pressure point, read [grant writing from your own record](/industries/nonprofits/grant-writing/). See the [nonprofits overview](/industries/nonprofits/), or the [small business route](/solutions/small-business/) for very small teams."
     }
   ],
   "workflows": [
@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "Example: a week of 140 gifts",
     "body": "For example, take a regional food bank with a five-person development team. The first week of December brings 140 gifts.\n\n**The export.** On Monday the database coordinator exports the week's gifts with six fields: name, amount, date, designation, segment and tribute name where relevant. Nothing else.\n\n**The drafts.** Claude sorts them by the grid: 46 first gifts, 61 repeat gifts, 18 monthly donors who get no letter this week, 9 tribute gifts, 5 mid-level gifts and 1 major gift. It drafts letters for the 121 that need one. Repeat-gift letters mention the donor's years of giving. Tribute letters come in pairs: one to the donor, one to the family. The major gift is listed for a personal call, with no draft.\n\n**The review.** Two gift officers split the batch and read each letter against the record. They correct a designation, rewrite one tribute letter entirely and add a handwritten line to the mid-level five.\n\n**The signature.** The director signs on Wednesday. Letters go out that day.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "A one-person development shop can use the segment grid today. A package rarely makes sense unless grants and other workflows are included.",
@@ -88,7 +88,7 @@
   "faq": [
     {
       "q": "How do we protect donor data?",
-      "a": "By sending only the fields a letter needs and nothing else, on a business plan where data is not used for model training. The CRM stays the system of record. Wealth screening, contact reports and payment details stay out. Your privacy policy governs, and we write the rule down for the team."
+      "a": "By sending only the fields a letter needs and nothing else, on a business plan where data is not used for model training by default. The CRM stays the system of record. Wealth screening, contact reports and payment details stay out. Your privacy policy governs, and we write the rule down for the team."
     },
     {
       "q": "Can letters stay personal at volume?",

@@ -16,7 +16,7 @@
     },
     {
       "h2": "Guardrails: a person reviews before anything goes out",
-      "body": "No reply drafted from a web inquiry is sent without someone reading it.\n\nForms should ask only for what you need at this stage. Do not collect health details, card numbers or identity documents through a contact form. If you are in a regulated field, what the site may say and collect is a question for your own compliance adviser, and we build within the answer. A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training, keep sensitive records where they already live, and work within your compliance requirements."
+      "body": "No reply drafted from a web inquiry is sent without someone reading it.\n\nForms should ask only for what you need at this stage. Do not collect health details, card numbers or identity documents through a contact form. If you are in a regulated field, what the site may say and collect is a question for your own compliance adviser, and we build within the answer. A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements."
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
@@ -52,7 +52,7 @@
   "worked_example": {
     "title": "For example: from contact form to booked call",
     "body": "Follow one inquiry through a redesigned site for a six-person landscaping firm.\n\n**Tuesday, 7:42pm.** A homeowner fills in the form on her phone. Fields: service (patio), zip code, rough size (about 300 square feet), timing (before summer), budget band, and a photo upload. It takes her two minutes. She sees a confirmation saying a person will reply by the next working day.\n\n**7:43pm.** The inquiry lands in the inbox with a summary: \"New client. Patio, approx. 300 sq ft, in service area, wants completion before June, mid budget band. Photo attached. Suggested next step: site visit.\" It is labelled as a new client and a good fit.\n\n**Wednesday, 8:15am.** The office manager opens it. A reply is drafted: thanks, a line on how patio projects run, two site-visit slots, and a request for a second photo of the access path. She changes one slot and sends.\n\n**8:50am.** The homeowner picks Thursday. The visit goes in the calendar, and the summary becomes the top of the job sheet. Nobody retyped anything.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "Written for you. Best for firms whose inquiries arrive by form and email and whose site is more than three years old. Not for you if your current site already converts and the form asks good questions: take Foundations and keep the site.",

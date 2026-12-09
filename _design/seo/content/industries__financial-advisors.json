@@ -12,7 +12,7 @@
     },
     {
       "h2": "Compliance review, recordkeeping and client data",
-      "body": "Three questions come before any tool: which client information may be entered where, how AI-assisted communications are supervised, and what must be retained. They belong to the chief compliance officer and the firm's counsel.\n\nWe bring structure, drafts and setup, and we do not provide regulatory advice. No workflow here generates recommendations. Account numbers and identity documents stay out, and client information is handled on a business plan where data is not used for model training."
+      "body": "Three questions come before any tool: which client information may be entered where, how AI-assisted communications are supervised, and what must be retained. They belong to the chief compliance officer and the firm's counsel.\n\nWe bring structure, drafts and setup, and we do not provide regulatory advice. No workflow here generates recommendations. Account numbers and identity documents stay out, and client information is handled on a business plan where data is not used for model training by default."
     },
     {
       "h2": "Guides for financial advisory firms",

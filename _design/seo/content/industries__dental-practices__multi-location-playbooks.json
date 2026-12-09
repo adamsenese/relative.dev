@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "Two ways in. A published package covers one team: the operations lead and a first set of office managers.\n\n**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA rollout across many locations is scoped and quoted after a call. Claude is our default for playbooks, since Projects keep answers tied to your documents. A group standardised on Microsoft 365 Copilot or Gemini for Google Workspace may be better served there. See the [Claude rollout for teams](/solutions/claude-team-rollout/), the [searchable team playbook](/solutions/team-playbook-knowledge-base/), the [small business route](/solutions/small-business/) for a single office, and the [dental practices overview](/industries/dental-practices/)."
+      "body": "Two ways in. A published package covers one team: the operations lead and a first set of office managers.\n\n**Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nA rollout across many locations is scoped and quoted after a call. Claude is our default for playbooks, since Projects keep answers tied to your documents. A group standardised on Microsoft 365 Copilot or Gemini for Google Workspace may be better served there. See the [Claude rollout for teams](/solutions/claude-team-rollout/), the [searchable team playbook](/solutions/team-playbook-knowledge-base/), the [small business route](/solutions/small-business/) for a single office, and the [dental practices overview](/industries/dental-practices/)."
     }
   ],
   "workflows": [
@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "Example: six locations, one answer on broken appointments",
     "body": "Take a six-location group, for example. The operations lead keeps hearing different answers to \"how do we handle a broken appointment?\"\n\n**The input.** Each office sends its written policy, or a paragraph describing what it actually does. Six documents go into the group's Project.\n\n**The comparison.** Claude lays them side by side. Four offices charge a fee after a second missed visit. One charges after the first. One never charges but requires a deposit to rebook.\n\n**The decision.** The operations lead and owners meet for thirty minutes. They make the second-miss fee core, allow the deposit rule as a local variation at the one office with a long waiting list,.\n\n**The result.** The playbook entry is rewritten and approved. When a manager at any location now asks the question, the answer cites the section and notes the single local variation. The patient script and new-hire guide are redrafted from the same entry.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "A single practice does not need this page. If you have one or two offices, start with the front desk workflows and a Foundations package.",

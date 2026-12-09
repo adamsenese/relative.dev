@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "For example: five Projects for a ten-person office",
     "body": "Imagine a ten-person bookkeeping and payroll office.\n\n**Inbox** gets 30 past replies the owner approved, the service list and the standard answer about turnaround times. First test: a new inquiry about catch-up bookkeeping. The draft names the right service and asks for the two documents the firm always asks for.\n\n**Proposals** gets the template, the current fee schedule and three winning proposals. Test: call notes for a restaurant with two locations. The draft prices from the schedule. The owner still checks the figure.\n\n**Client Letters** gets six templates. Test: a year-end reminder letter. The first draft is too formal, so the tone line is changed from \"professional\" to \"plain and friendly, as if writing to someone you have met\".\n\n**Playbook** gets 14 procedures. Test: \"How do we set up a new payroll client?\" The answer cites the procedure it came from.\n\n**Reporting** gets the monthly report format and definitions. Test: last month's export. The draft flags one figure it cannot reconcile, which is the behaviour the instructions ask for.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "The intended reader. Five Projects and one afternoon of sorting documents will change what your team gets back. Not for you if your templates and price list do not exist yet; write those first.",

@@ -12,7 +12,7 @@
     },
     {
       "h2": "What we build: features inside your app or tool",
-      "body": "Narrow features with a clear input and output:\n\n- A draft-reply button in a support or account tool.\n- Classification and routing of incoming requests.\n- Extraction from documents into structured fields.\n- Answers from your own content, with the source shown.\n- Summaries attached to records, so a handover takes minutes.\n\nOne feature at a time. If a feature needs to choose its own steps and take actions, read [AI agents](/platforms/ai-agents-implementation/) first."
+      "body": "Narrow features with a clear input and output:\n\n- A draft-reply button in a support or account tool.\n- Classification and routing of incoming requests.\n- Extraction from documents into structured fields.\n- Answers from your own content, with the source shown.\n- Summaries attached to records.\n\nIf a feature needs to choose its own steps and take actions, read [AI agents](/platforms/ai-agents-implementation/) first."
     },
     {
       "h2": "Keeping the model swappable: why we insist on it",
@@ -28,7 +28,7 @@
     },
     {
       "h2": "How a project is scoped and quoted",
-      "body": "There is no package price for integration work. We quote after a short call and a look at the tool: the feature, the systems it touches, the test set, and who reviews outputs. The quote names what is built, the four budgets and what you supply.\n\nA single team that needs an assistant set up, not a feature built, can start on a published package: see [mid-sized companies](/solutions/mid-sized-companies/). Not sure which you need? The [free Time-Back Plan](/hire/#start) will tell you. The rest of our platform work is on the [platforms index](/platforms/)."
+      "body": "There is no package price for integration work. We quote after a short call and a look at the tool: the feature, the systems it touches, the test set, and who reviews outputs. The quote names what is built, the four budgets and what you supply.\n\nA single team that needs an assistant set up, not a feature built, can start on a published package: see [mid-sized companies](/solutions/mid-sized-companies/). [Tell us about the tool](/hire/#start). The rest of our platform work is on the [platforms index](/platforms/)."
     }
   ],
   "workflows": [
@@ -42,25 +42,25 @@
       "name": "A switchable model layer",
       "before": "Provider calls are scattered through the codebase, each with its own prompt.",
       "after": "One layer holds the calls, prompts and settings, so another model can be tried in an afternoon.",
-      "how": "Built first, before the feature, and run against the test set on at least two models."
+      "how": "Built first, and run against the test set on at least two models."
     },
     {
       "name": "Cost, latency and failure handling",
       "before": "The first invoice is a surprise, and a slow response freezes the screen.",
       "after": "A ceiling per use, a usage alert, a timeout and a manual fallback.",
-      "how": "Limits set in code and in the provider account, and checked in staging at realistic volume."
+      "how": "Limits set in code and in the provider account."
     },
     {
       "name": "Human review where it counts",
       "before": "Generated text goes straight to customers.",
       "after": "Drafts appear for a person to edit and send. Internal-only outputs are sampled weekly.",
-      "how": "The review step is part of the interface, with edits logged to improve the prompt."
+      "how": "The review step is part of the interface."
     }
   ],
   "worked_example": {
     "title": "For example: a draft-reply feature in a support tool",
     "note": "Illustrative example, not a client result. The numbers are scenario props.",
-    "body": "Take a 90-person company whose support team answers tickets in its own internal tool.\n\n**The test set.** The support lead picks 60 closed tickets across the common types and marks what a good reply contained. Pass bar: 48 of 60 usable with light edits.\n\n**The budgets.** A cost ceiling per reply is set from the provider's published rates, and a latency budget of a few seconds. If either is missed the button shows \"draft unavailable\" and the agent writes as before.\n\n**The model layer.** The first build runs the 60 tickets on one of OpenAI's models and on Claude. Both clear the bar. The company's contract is with OpenAI, so the feature ships there, and the comparison is kept on file.\n\n**Review.** Every draft opens in the reply box for the agent to edit. Nothing sends itself. Edits are logged, and each month the ten most-edited drafts are used to tighten the prompt.\n\n**Six months on.** A new model is released. Re-running the 60 tickets takes an hour."
+    "body": "Take a 90-person company whose support team answers tickets in its own internal tool.\n\n**The test set.** The support lead picks 60 closed tickets across the common types and marks what a good reply contained. Pass bar: 48 of 60 usable with light edits.\n\n**The budgets.** A cost ceiling per reply is set from the provider's published rates, and a latency budget of a few seconds. If either is missed the button shows \"draft unavailable\" and the agent writes as before.\n\n**The model layer.** The first build runs the 60 tickets on one of OpenAI's models and on Claude. Both clear the bar. The company's contract is with OpenAI, so the feature ships there, and the comparison is kept on file.\n\n**Review.** Every draft opens in the reply box for the agent to edit. Edits are logged, and each month the ten most-edited drafts are used to tighten the prompt.\n\n**Six months on.** A new model is released. Re-running the 60 tickets takes an hour."
   },
   "fit": {
     "smb": "Rarely needed. A small office gets more from an assistant set up with its own documents. Not for you unless you already have software of your own and someone to maintain it.",
@@ -92,19 +92,19 @@
   "faq": [
     {
       "q": "Why would a Claude-first studio build on the OpenAI API?",
-      "a": "Because your contract, your existing code or your test results may point there, and those are good reasons. Our preference is a default, not a rule. The work that makes a feature reliable is the same on either API, and we build so you can change later."
+      "a": "Because your contract, your existing code or your test results may point there, and those are good reasons. Our preference is a default, not a rule. We build so you can change later."
     },
     {
       "q": "Which model should we use?",
-      "a": "The smallest and cheapest one that clears your pass bar within the latency budget. We do not recommend by name on a web page, because the line-up changes every few months. The test set decides, on the day."
+      "a": "The smallest and cheapest one that clears your pass bar within the latency budget. We do not name one here, because the line-up keeps changing. The test set decides."
     },
     {
       "q": "How do we keep costs predictable?",
-      "a": "Set a ceiling per use before building, send only the text the feature needs, cap output length, and put a usage alert on the provider account. Then check the real figures after the first month against the estimate. Most cost surprises come from features with no ceiling."
+      "a": "Set a ceiling per use before building, send only the text the feature needs, cap output length, and put a usage alert on the provider account. Review it monthly."
     },
     {
       "q": "How do we test that outputs are good enough?",
-      "a": "With real examples marked by the people who do the job, a pass bar agreed in advance, and a re-run every time the prompt or model changes. After launch, sample live outputs each week. A demo is not a test."
+      "a": "With real examples marked by the people who do the job, a pass bar agreed in advance, and a re-run every time the prompt or model changes. After launch, sample live outputs each week."
     },
     {
       "q": "Can we switch providers later?",

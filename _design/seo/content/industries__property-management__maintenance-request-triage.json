@@ -20,7 +20,7 @@
     },
     {
       "h2": "Tenant data, fair housing wording and owner approvals",
-      "body": "Requests include names, units and sometimes details about a household. We use a business-grade plan where data is not used for model training, and keep the ledger and lease files in your management software. Replies use the same wording and the same response standards for every resident, which is both good service and a fair housing safeguard. Owner approval limits are loaded per property so a draft never commits an owner's money. Claude is the default; we choose another model where your existing tools make it the better fit."
+      "body": "Requests include names, units and sometimes details about a household. We use a business-grade plan where data is not used for model training by default, and keep the ledger and lease files in your management software. Replies use the same wording and the same response standards for every resident, which is both good service and a fair housing safeguard. Owner approval limits are loaded per property so a draft never commits an owner's money. Claude is the default; we choose another model where your existing tools make it the better fit."
     },
     {
       "h2": "What it costs",

@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "Example: peak week in admissions",
     "body": "For example, picture the undergraduate admissions office of a university in the week before its main application deadline. The general inbox receives 600 messages.\n\n**Sorting.** Claude places 410 in the general lane, 160 in the record-specific lane and 30 in the sensitive lane. The 30 are at the top of a counsellor's queue within minutes.\n\n**Drafting.** Of the 410 general messages, 380 have a clear answer in the published policy library: test policy, recommendation deadlines, fee waivers, accepted qualifications. Each draft cites its page. The other 30 ask things the site does not cover, and are passed to staff with a note saying so.\n\n**Approving.** Four admissions officers review drafts in batches. They approve most as written, edit some for tone and reject a handful where the question was subtly about the applicant's own file. Those move to lane two.\n\n**Routing.** The 160 record-specific messages go to the processing team with one-line summaries. Staff answer from the application system.\n\n**Reporting.** Friday's report shows that 70 people asked whether a recommender can submit after the deadline.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "A small college or a single graduate programme with one inbox can run a lighter version. Not for you if your published policies are out of date: fix the pages first.",

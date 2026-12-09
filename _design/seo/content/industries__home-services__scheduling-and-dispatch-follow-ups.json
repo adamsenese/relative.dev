@@ -20,7 +20,7 @@
     },
     {
       "h2": "Customer details, pricing rules and who approves what",
-      "body": "The schedule export contains names, addresses and phone numbers. It is processed on a business-grade plan where data is not used for model training, and is not kept beyond what the workflow needs. Job summaries describe work done and never restate prices unless they match the invoice. Messages go out through the channel you already use, under your existing consent arrangements for texts. The dispatcher approves batches; the owner sets which message types need a second look. Claude is the default tool; if your dispatch platform has built-in AI that does a step well, we use that step."
+      "body": "The schedule export contains names, addresses and phone numbers. It is processed on a business-grade plan where data is not used for model training by default, and is not kept beyond what the workflow needs. Job summaries describe work done and never restate prices unless they match the invoice. Messages go out through the channel you already use, under your existing consent arrangements for texts. The dispatcher approves batches; the owner sets which message types need a second look. Claude is the default tool; if your dispatch platform has built-in AI that does a step well, we use that step."
     },
     {
       "h2": "What it costs",

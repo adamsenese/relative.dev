@@ -16,7 +16,7 @@
     },
     {
       "h2": "Controls and systems: who approves, what is logged",
-      "body": "Nothing sends itself. The AR lead reviews the batch, edits where they know something the report does not, and sends from the usual address.\n\nThe draft is only as fresh as the export. The rule we set: pull the aged receivables report and the latest bank receipts on the morning of the run, never the night before. Customer contact details and balances stay in your accounting system. Claude (Anthropic's AI assistant) is where we start. If your company has standardised on another AI system, the ladder and the review step carry over unchanged. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+      "body": "Nothing sends itself. The AR lead reviews the batch, edits where they know something the report does not, and sends from the usual address.\n\nThe draft is only as fresh as the export. The rule we set: pull the aged receivables report and the latest bank receipts on the morning of the run, never the night before. Customer contact details and balances stay in your accounting system. Claude (Anthropic's AI assistant) is where we start. If your company has standardised on another AI system, the ladder and the review step carry over unchanged. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
     },
     {
       "h2": "What stays with people",
@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",
-      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nCollections sits well beside [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/) and the payables work in [AI for accounts payable](/teams/finance/accounts-payable/). Multi-entity credit control is quoted after a call. An owner chasing their own invoices should use [the small-business page](/solutions/small-business/)."
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nCollections sits well beside [reporting from spreadsheets](/solutions/reporting-from-spreadsheets/) and the payables work in [AI for accounts payable](/teams/finance/accounts-payable/). Multi-entity credit control is quoted after a call. An owner chasing their own invoices should use [the small-business page](/solutions/small-business/)."
     }
   ],
   "workflows": [
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A Tuesday collections run",
-    "body": "Here is how this would run, for example, at a 150-person wholesaler with three people in finance.\n\n**The input, 8:30.** The AR lead exports aged receivables and yesterday's bank receipts. 85 accounts are overdue.\n\n**The draft.** Claude removes six accounts whose payments arrived yesterday from the reminder set and notes them. It drafts 70 reminders: 31 at rung 2, 24 at rung 3, 15 at rung 4. Eight key accounts get the gentler variant.\n\n**The call list.** 15 accounts are flagged for a call instead: nine past rung 4, four above the value threshold, and two that promised a date and missed it.\n\n**The check, 9:15.** The AR lead reads the batch. She holds two reminders because she knows a credit note is pending, and softens one. 68 go out by 10:00.\n\n**The result.** The afternoon goes on calls to the 15, each with its history on one page.",
+    "body": "Take a 150-person wholesaler with three people in finance as an example.\n\n**The input, 8:30.** The AR lead exports aged receivables and yesterday's bank receipts. 85 accounts are overdue.\n\n**The draft.** Claude removes six accounts whose payments arrived yesterday from the reminder set and notes them. It drafts 70 reminders: 31 at rung 2, 24 at rung 3, 15 at rung 4. Eight key accounts get the gentler variant.\n\n**The call list.** 15 accounts are flagged for a call instead: nine past rung 4, four above the value threshold, and two that promised a date and missed it.\n\n**The check, 9:15.** The AR lead reads the batch. She holds two reminders because she knows a credit note is pending, and softens one. 68 go out by 10:00.\n\n**The result.** The afternoon goes on calls to the 15, each with its history on one page.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {

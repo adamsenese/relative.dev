@@ -16,7 +16,7 @@
     },
     {
       "h2": "Controls and systems: who approves, what is logged",
-      "body": "The mailbox stays in the email system you already use. How messages reach Claude depends on what that system and your IT policy allow, and we settle it with IT in the first week. At the simplest, triage runs on the morning's messages as a batch. Claude is our default. If your team already works in Microsoft 365 Copilot or ChatGPT Enterprise and that is the better home for the triage, we will say so.\n\nDrafts are drafts. The owner reads, edits and sends from the shared address as they do now. A triage log records category, owner and time for each message. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+      "body": "The mailbox stays in the email system you already use. How messages reach Claude depends on what that system and your IT policy allow, and we settle it with IT in the first week. At the simplest, triage runs on the morning's messages as a batch. Claude is our default. If your team already works in Microsoft 365 Copilot or ChatGPT Enterprise and that is the better home for the triage, we will say so.\n\nDrafts are drafts. The owner reads, edits and sends from the shared address as they do now. A triage log records category, owner and time for each message. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
     },
     {
       "h2": "What stays with people",
@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",
-      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nTriage is usually a first workflow, as on our [email inbox triage](/solutions/email-inbox-triage/) page. If the inbox is customer support in all but name, read [reply drafting for support teams](/teams/customer-support/reply-drafting/). Several mailboxes across departments are quoted after a call. A two-person office should start at [the small-business page](/solutions/small-business/)."
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nTriage is usually a first workflow, as on our [email inbox triage](/solutions/email-inbox-triage/) page. If the inbox is customer support in all but name, read [reply drafting for support teams](/teams/customer-support/reply-drafting/). Several mailboxes across departments are quoted after a call. A two-person office should start at [the small-business page](/solutions/small-business/)."
     }
   ],
   "workflows": [
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "An info@ inbox with 120 messages a day",
-    "body": "Here is how this would run at a 90-person equipment supplier, for example, with five people sharing info@.\n\n**The input.** By 8:30 on a Wednesday, 46 messages have arrived overnight. Across the day there will be about 120.\n\n**The sort.** Claude classifies each against a ten-row routing table. Of the 46: nineteen are notifications needing no reply, eleven are delivery queries for the dispatch coordinator, seven are supplier invoices for accounts, five are quote requests for sales, three are warranty claims for the service lead, and one is unclear.\n\n**The drafts.** The delivery queries and quote acknowledgements arrive with replies drafted from templates. The coordinator checks tracking details against the dispatch system, corrects two and sends eleven replies before 9:15.\n\n**The check.** At 4pm the ageing report lists four messages past their time. Three belong to the service lead, who is on site. The backup takes them.",
+    "body": "Take a 90-person equipment supplier with five people sharing info@ as an example.\n\n**The input.** By 8:30 on a Wednesday, 46 messages have arrived overnight. Across the day there will be about 120.\n\n**The sort.** Claude classifies each against a ten-row routing table. Of the 46: nineteen are notifications needing no reply, eleven are delivery queries for the dispatch coordinator, seven are supplier invoices for accounts, five are quote requests for sales, three are warranty claims for the service lead, and one is unclear.\n\n**The drafts.** The delivery queries and quote acknowledgements arrive with replies drafted from templates. The coordinator checks tracking details against the dispatch system, corrects two and sends eleven replies before 9:15.\n\n**The check.** At 4pm the ageing report lists four messages past their time. Three belong to the service lead, who is on site. The backup takes them.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {

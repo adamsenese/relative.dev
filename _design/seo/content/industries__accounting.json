@@ -12,7 +12,7 @@
     },
     {
       "h2": "Client financial data: what goes into Claude and what stays put",
-      "body": "Tax software, ledgers and portals stay the system of record. Workflows use exports and document lists, on business-grade plans where data is not used for model training. Your confidentiality duties, the rules on tax return information and your written security plan are yours and your counsel's to interpret.\n\nWe are Claude-first because it is strong at long documents and at writing in a firm's voice. A firm deep in Microsoft 365 may sensibly keep spreadsheet tasks in Copilot, and we will say so."
+      "body": "Tax software, ledgers and portals stay the system of record. Workflows use exports and document lists, on business-grade plans where data is not used for model training by default. Your confidentiality duties, the rules on tax return information and your written security plan are yours and your counsel's to interpret.\n\nWe are Claude-first because it is strong at long documents and at writing in a firm's voice. A firm deep in Microsoft 365 may sensibly keep spreadsheet tasks in Copilot, and we will say so."
     },
     {
       "h2": "Guides for accounting firms",

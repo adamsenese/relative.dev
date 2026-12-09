@@ -16,7 +16,7 @@
     },
     {
       "h2": "Controls and systems: who approves, what is logged",
-      "body": "HR approves the document set, and only current, signed-off policies are loaded. The assistant holds no employee records and has no link to payroll or your HRIS, so it cannot look up anyone's balance or file. Staff are told plainly not to type sensitive details into it.\n\nWe build this on Claude (Anthropic's AI assistant) by default. If your company has already standardised on another assistant, the three lanes and the test set apply there in exactly the same way. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+      "body": "HR approves the document set, and only current, signed-off policies are loaded. The assistant holds no employee records and has no link to payroll or your HRIS, so it cannot look up anyone's balance or file. Staff are told plainly not to type sensitive details into it.\n\nWe build this on Claude (Anthropic's AI assistant) by default. If your company has already standardised on another assistant, the three lanes and the test set apply there in exactly the same way. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
     },
     {
       "h2": "What stays with people",
@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",
-      "body": "For one team, the published packages apply. **Foundations** is $9,000 over 6 weeks: audit, Claude setup, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nThe handbook assistant is one workflow. Teams often add a broader [team playbook](/solutions/team-playbook-knowledge-base/), and it sits comfortably under the rules in our [AI policy template](/guides/ai-policy-template/). For many locations or union agreements, we quote after a call. Organisations hiring at volume should also read [onboarding for larger HR teams](/teams/hr/onboarding/) and [the enterprise page](/solutions/enterprise/)."
+      "body": "For one team, the published packages apply. **Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nThe handbook assistant is one workflow. Teams often add a broader [team playbook](/solutions/team-playbook-knowledge-base/), and it sits comfortably under the rules in our [AI policy template](/guides/ai-policy-template/). For many locations or union agreements, we quote after a call. Organisations hiring at volume should also read [onboarding for larger HR teams](/teams/hr/onboarding/) and [the enterprise page](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A manager asks about parental leave for a part-time employee",
-    "body": "Here is how this would run, for example, at a 180-person company.\n\n**The question.** A team manager types: \"One of my part-time staff is expecting. Is she eligible for parental leave, and how much?\"\n\n**The answer.** The assistant quotes section 6.2: eligibility after twelve months of continuous service, with no minimum weekly hours. It quotes 6.4 on duration and how pay is calculated for part-time staff. It names the notice period in 6.5.\n\n**The limit.** It adds that it cannot confirm this employee's length of service or pay, and that statutory entitlements may apply alongside the policy. It gives the HR adviser's name for both.\n\n**The check.** The manager reads the two clauses, then messages HR with one specific question instead of five.",
+    "body": "Picture a 180-person company, as an example.\n\n**The question.** A team manager types: \"One of my part-time staff is expecting. Is she eligible for parental leave, and how much?\"\n\n**The answer.** The assistant quotes section 6.2: eligibility after twelve months of continuous service, with no minimum weekly hours. It quotes 6.4 on duration and how pay is calculated for part-time staff. It names the notice period in 6.5.\n\n**The limit.** It adds that it cannot confirm this employee's length of service or pay, and that statutory entitlements may apply alongside the policy. It gives the HR adviser's name for both.\n\n**The check.** The manager reads the two clauses, then messages HR with one specific question instead of five.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {

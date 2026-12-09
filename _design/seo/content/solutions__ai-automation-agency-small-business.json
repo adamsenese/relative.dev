@@ -16,7 +16,7 @@
     },
     {
       "h2": "Guardrails: a person reviews before anything goes out",
-      "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training, keep sensitive records where they already live, and work within your compliance requirements. For a small business this comes down to one page: what may be pasted in, what may not, and who checks each kind of draft."
+      "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements. For a small business this comes down to one page: what may be pasted in, what may not, and who checks each kind of draft."
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
@@ -51,8 +51,8 @@
   ],
   "worked_example": {
     "title": "For example: six weeks at an eight-person office",
-    "body": "Here is how it would run for an eight-person office, and what the owner does each week.\n\n**Week 1.** We interview everyone for half an hour. *Owner:* one hour with us, plus sending templates and a price list.\n\n**Week 2.** Accounts and Projects are set up; documents loaded. *Owner:* 30 minutes to decide who reviews what and what must never be pasted in.\n\n**Week 3.** The inbox workflow is built with the office manager. *Owner:* reads ten drafted replies and marks what sounds wrong.\n\n**Week 4.** Quotes and follow-ups are built. *Owner:* 45 minutes checking that draft quotes price correctly from the list.\n\n**Week 5.** Two training sessions. *Owner:* attends one, and says out loud that this is how the office now works.\n\n**Week 6.** First review session. One workflow is adjusted; the playbook gets four missing procedures. *Owner:* 45 minutes.\n\nThat is roughly an hour a week from the owner and two from the office manager. Then 30 days of support.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "body": "As an example, here is an eight-person office and what its owner does each week.\n\n**Week 1.** We interview everyone for half an hour. *Owner:* one hour with us, plus sending templates and a price list.\n\n**Week 2.** Accounts and Projects are set up; documents loaded. *Owner:* 30 minutes to decide who reviews what and what must never be pasted in.\n\n**Week 3.** The inbox workflow is built with the office manager. *Owner:* reads ten drafted replies and marks what sounds wrong.\n\n**Week 4.** Quotes and follow-ups are built. *Owner:* 45 minutes checking that draft quotes price correctly from the list.\n\n**Week 5.** Two training sessions. *Owner:* attends one, and says out loud that this is how the office now works.\n\n**Week 6.** First review session. One workflow is adjusted; the playbook gets four missing procedures. *Owner:* 45 minutes.\n\nThat is roughly an hour a week from the owner and two from the office manager. Then 30 days of support.",
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "Written for you, if you have roughly 5 to 49 people and at least one person besides the owner doing office work. Not for you if you are a sole operator with a light inbox: the fee will not earn itself back.",

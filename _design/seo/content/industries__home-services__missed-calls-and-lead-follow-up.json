@@ -20,7 +20,7 @@
     },
     {
       "h2": "Customer details, pricing rules and who approves what",
-      "body": "Leads contain names, numbers and addresses. They are handled on a business-grade plan where data is not used for model training. Replies never quote a price unless you have set a published rate, such as a diagnostic fee. Texting customers has its own consent rules; reply on the channel the customer used and check your obligations before any bulk texting. You decide who may send: owner only, or the office manager too. Claude is our starting point, and we will use a different model if your phone or field software already includes one that fits."
+      "body": "Leads contain names, numbers and addresses. They are handled on a business-grade plan where data is not used for model training by default. Replies never quote a price unless you have set a published rate, such as a diagnostic fee. Texting customers has its own consent rules; reply on the channel the customer used and check your obligations before any bulk texting. You decide who may send: owner only, or the office manager too. Claude is our starting point, and we will use a different model if your phone or field software already includes one that fits."
     },
     {
       "h2": "What it costs",

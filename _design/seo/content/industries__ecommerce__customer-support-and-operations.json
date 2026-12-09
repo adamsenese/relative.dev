@@ -20,7 +20,7 @@
     },
     {
       "h2": "Customer data, store access and who can change what",
-      "body": "The workflow reads from exports or connections your systems allow: order number, items, status, tracking. It does not need payment details and should not be given them. It drafts; it does not issue refunds, edit orders or change stock. Those permissions stay with named staff in your store admin.\n\nTeams work on business-grade plans where your data is not used to train models. We default to Anthropic's Claude, which in our experience holds a brand voice and a policy document well. If your company has standardised on ChatGPT Enterprise or another assistant, we design around that."
+      "body": "The workflow reads from exports or connections your systems allow: order number, items, status, tracking. It does not need payment details and should not be given them. It drafts; it does not issue refunds, edit orders or change stock. Those permissions stay with named staff in your store admin.\n\nTeams work on business-grade plans where your data is not used to train models by default. We default to Anthropic's Claude, which in our experience holds a brand voice and a policy document well. If your company has standardised on ChatGPT Enterprise or another assistant, we design around that."
     },
     {
       "h2": "What it costs, and whether this fits your brand",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "The Monday after a sale: 400 messages",
-    "body": "Here is how the morning would go for, for example, a homeware brand with four support agents. The numbers are an illustration.\n\n**08:00.** The inbox holds 400 messages from the weekend. The triage workflow has tagged them: 230 where-is-my-order, 70 returns, 45 product questions, 30 address or order changes, 15 damaged items, 10 wholesale.\n\n**08:15.** The lead scans the 30 change requests first, because those orders have not shipped yet. Drafts are ready; she approves 26 and handles four by phone.\n\n**08:45.** Agents open the where-is-my-order batch. Each draft was written from the morning's order export and already contains the status and tracking link. For 190 orders in transit, the agent reads and sends. For 40 not yet dispatched, the draft gives the dispatch window from the sale terms and is flagged for a second look.\n\n**10:30.** Damaged-item messages go to the senior agent. Drafts apologise and ask for a photo; the refund-or-replace decision is hers.\n\n**Friday.** The weekly report shows that a third of product questions concerned one lamp's bulb fitting. The ecommerce manager adds that detail to the product page.",
+    "body": "Imagine the morning at a homeware brand with four support agents. The numbers are an illustration.\n\n**08:00.** The inbox holds 400 messages from the weekend. The triage workflow has tagged them: 230 where-is-my-order, 70 returns, 45 product questions, 30 address or order changes, 15 damaged items, 10 wholesale.\n\n**08:15.** The lead scans the 30 change requests first, because those orders have not shipped yet. Drafts are ready; she approves 26 and handles four by phone.\n\n**08:45.** Agents open the where-is-my-order batch. Each draft was written from the morning's order export and already contains the status and tracking link. For 190 orders in transit, the agent reads and sends. For 40 not yet dispatched, the draft gives the dispatch window from the sale terms and is flagged for a second look.\n\n**10:30.** Damaged-item messages go to the senior agent. Drafts apologise and ask for a photo; the refund-or-replace decision is hers.\n\n**Friday.** The weekly report shows that a third of product questions concerned one lamp's bulb fitting. The ecommerce manager adds that detail to the product page.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -96,7 +96,7 @@
     },
     {
       "q": "What customer data does it use?",
-      "a": "The minimum needed to answer: name, order number, items, status and tracking. Payment details are not required and should be excluded from any export. Your team works on a business-grade plan where data is not used for model training. If you operate under specific privacy rules, your own counsel should confirm the setup."
+      "a": "The minimum needed to answer: name, order number, items, status and tracking. Payment details are not required and should be excluded from any export. Your team works on a business-grade plan where data is not used for model training by default. If you operate under specific privacy rules, your own counsel should confirm the setup."
     },
     {
       "q": "When should we set this up before peak season?",

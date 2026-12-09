@@ -52,7 +52,7 @@
   "worked_example": {
     "title": "For example: a quote sent on Tuesday",
     "body": "Consider a four-person kitchen fitting firm. On Tuesday the owner sends a quote for a full kitchen refit to a couple who want it done before a family visit in August.\n\n**Friday, day 3.** The morning list shows the quote, with \"last contact: Tuesday, quote sent\". A draft is waiting:\n\n*\"Hi Laura, I wanted to check the quote for the kitchen came through and see if you had any questions, particularly on the worktop options we talked about. Happy to talk it through by phone if that is easier. Best, Dan.\"*\n\nDan reads it, changes nothing, and approves. Thirty seconds.\n\n**The following Friday, day 10.** No reply. The second draft is on the list:\n\n*\"Hi Laura, just a quick note in case the timing has shifted. To finish before August we would need to order units by the end of the month.\"*\n\nBefore approving, Dan checks his phone. Laura texted on Wednesday asking about a different worktop. He deletes the draft, replies to the text, and marks the quote as in discussion. The list was right about the date and wrong about the situation, which is why he looks first.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "Written for you. Any firm that sends quotes, books appointments or issues invoices will find at least two of the five worth doing. Not for you if you already chase everything on time; leave what works alone.",

@@ -20,7 +20,7 @@
     },
     {
       "h2": "Guardrails: a person reviews before anything goes out",
-      "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training, keep sensitive records where they already live, and work within your compliance requirements. In practice each workflow has a named reviewer and a short written rule for what may be pasted into Claude and what may not."
+      "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements. In practice each workflow has a named reviewer and a short written rule for what may be pasted into Claude and what may not."
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "For example: a 12-person firm, six weeks",
     "body": "Picture a 12-person professional firm. Today it has one shared Claude login and prompts scattered across three people's notes.\n\n**Week 1.** We interview nine people for 30 minutes each and log the recurring tasks. Three rise to the top: answering new inquiries, drafting engagement letters and writing the Monday status email to clients.\n\n**Week 2.** Everyone gets their own seat. Three Projects are created and loaded with the letter template, the fee schedule, the service descriptions and a dozen past replies the partners liked.\n\n**Weeks 3 and 4.** The office manager runs inquiry replies; a senior associate checks every engagement letter against the fee schedule before it is sent.\n\n**Week 5.** Two training sessions by role. The Monday email instruction is rewritten because drafts were too long.\n\n**Week 6.** A review session shows the letter workflow is used daily, the inquiry workflow most days, and the status email by half the team.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "A good fit if you have 5 to 49 people and an owner or office manager who can give two hours a week. Start with Foundations. This is not for you if you are a team of one or two with simple needs: set it up yourself and spend the money elsewhere.",

@@ -24,7 +24,7 @@
     },
     {
       "h2": "What it costs, and whether it fits",
-      "body": "**Foundations** is $9,000 one-time over 6 weeks: the audit, Claude set up for your team, 3 workflows, training, 4 review sessions and 30 days of support. **Full Studio** is $12,000 over 10 weeks and adds a website redesign, 5 workflows, 8 review sessions and 60 days of support. The Care Plan is $99 a month, billed annually.\n\nA small practice usually starts with Foundations. We default to Claude for its careful reading of long manuals. A practice already paying for Microsoft 365 Copilot may not need a second tool for email. See also the [website redesign](/industries/medical-practices/website-redesign/) if phones are the bigger problem, [prior authorization letters](/industries/medical-practices/prior-authorization-letters/), the [medical practices overview](/industries/medical-practices/) and, for hospital departments, the [enterprise route](/solutions/enterprise/)."
+      "body": "**Foundations** is $9,000 one-time over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The Care Plan is $99 a month, billed annually.\n\nA small practice usually starts with Foundations. We default to Claude for its careful reading of long manuals. A practice already paying for Microsoft 365 Copilot may not need a second tool for email. See also the [website redesign](/industries/medical-practices/website-redesign/) if phones are the bigger problem, [prior authorization letters](/industries/medical-practices/prior-authorization-letters/), the [medical practices overview](/industries/medical-practices/) and, for hospital departments, the [enterprise route](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -56,7 +56,7 @@
   "worked_example": {
     "title": "Example: a practice manager's Monday",
     "body": "Here is how a Monday could run, for example, at a six-provider family practice.\n\n**8:10. Vendor email.** A supplier has invoiced for a delivery that arrived short. The manager pastes the email thread and types: ask for a credit, keep the relationship. Claude drafts four sentences with the order reference from the thread. She checks the dates against the packing slip and sends it.\n\n**10:30. Policy update.** The physicians have agreed a new late-arrival policy. She gives Claude the decision in two lines and the current manual section. It returns a revised section, a short staff announcement and a front desk script. One physician reads the script and changes \"must\" to \"may need to\". The manual section is replaced the same afternoon.\n\n**2:00. Welcome packet.** The new patient packet is three years old. Claude redrafts it from the current policies: parking, what to bring, how billing works, how to reach the office. It is a template, so it holds no patient details. She corrects the portal instructions and sends it to print.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props, not outcomes."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "A fit for a practice of 3 to 40 staff where one manager carries the admin. Foundations covers it. Not for you if you want AI to chart, code or talk to patients about care: we do not start there.",

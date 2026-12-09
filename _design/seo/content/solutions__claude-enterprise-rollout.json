@@ -52,7 +52,7 @@
   "worked_example": {
     "title": "For example: a 30-person pilot in a 2,000-person organisation",
     "body": "Consider a 30-person customer operations team inside a 2,000-person organisation.\n\n**Scope.** Four workflows: drafting replies to routine account queries, summarising long case histories for handover, preparing the weekly service report, and answering staff questions from the procedures manual. Excluded: payment details, complaints under formal review, and anything flagged legal.\n\n**Gate 1, week 3.** Security and legal sign the review pack. Nothing is built on live data before this.\n\n**Gate 2, week 6.** Mid-point check with the sponsor. The service report workflow is working; case summaries need a tighter template.\n\n**Gate 3, week 10.** The evidence pack is delivered: time per task before and after from a sampled week, 40 drafts quality-checked by team leads, and use by person. Twenty-four of the 30 are using at least one workflow weekly.\n\n**The expansion memo.** Two pages for the budget holder: what was shown, what risks appeared, the recommended second team and what it would need.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "Not the right page. A business under 50 people does not need phases and gates; the fixed packages on our small business page will serve you better.",

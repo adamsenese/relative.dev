@@ -12,7 +12,7 @@
     },
     {
       "h2": "Confidentiality, privilege and your bar's AI guidance",
-      "body": "This is the constraint that matters most. Duties of competence, confidentiality, supervision and reasonable fees apply to AI tools, and bar guidance is still developing. Read your own jurisdiction's position. We do not give ethics advice.\n\nOur part is practical: business-grade plans where data is not used for model training, a written rule on what may be entered, matter files left in your practice management system, and attorney review on every output.\n\nWe are Claude-first, mainly for how it handles long documents and a firm's style. Client guidelines or an existing ChatGPT Enterprise agreement are good reasons to choose differently."
+      "body": "This is the constraint that matters most. Duties of competence, confidentiality, supervision and reasonable fees apply to AI tools, and bar guidance is still developing. Read your own jurisdiction's position. We do not give ethics advice.\n\nOur part is practical: business-grade plans where data is not used for model training by default, a written rule on what may be entered, matter files left in your practice management system, and attorney review on every output.\n\nWe are Claude-first, mainly for how it handles long documents and a firm's style. Client guidelines or an existing ChatGPT Enterprise agreement are good reasons to choose differently."
     },
     {
       "h2": "Guides for law firms",

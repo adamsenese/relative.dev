@@ -52,7 +52,7 @@
   "worked_example": {
     "title": "For example: a new coordinator's first week",
     "body": "Imagine a 70-person company where a new operations coordinator starts on Monday. The playbook holds 48 documents across onboarding, purchasing, travel, client setup and IT basics.\n\nOver five days she asks it 12 how-do-we questions. Among them: how to raise a purchase order under the approval limit, which form a new client needs, how to book travel, who signs off overtime, and what to do when a delivery arrives damaged.\n\n**Eleven get sourced answers.** Each names its document. For the purchase order, the answer gives the steps and cites \"Purchasing procedure, section 2\".\n\n**One does not.** \"How do we handle a client who wants to pay by cheque?\" The playbook replies that the documents do not cover it and that finance owns payments. She asks the finance lead, who answers in two lines.\n\n**Friday.** That question is in the unanswered log. The finance lead adds a paragraph to the payments procedure. The next person to ask gets an answer.\n\nHer manager was interrupted once, not twelve times.",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "A lighter version suits you: one Project, a dozen procedures, one owner. Not for you if nothing is written down and nobody has time to be interviewed.",

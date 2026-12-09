@@ -52,7 +52,7 @@
   "worked_example": {
     "title": "For example: the guardrail set for a contracts team",
     "body": "Take a 14-person commercial contracts team that wants help with first-pass review and clause comparison.\n\n**What may be pasted.** *Green:* the organisation's own templates, the clause library, the negotiation playbook. *Amber:* counterparty drafts and redlines, within the approved contract-intake workflow only. *Red:* anything marked privileged, documents subject to litigation hold, and agreements whose confidentiality terms forbid third-party processing. A paralegal checks that last point at intake, before anything is uploaded.\n\n**Who signs off.** The assistant produces a summary and a list of clauses that depart from the playbook. A contracts manager reads the summary against the document. Only a qualified lawyer decides what position to take.\n\n**Where drafts are stored.** Outputs are saved to the matter folder in the existing document system, labelled as AI-assisted drafts.\n\n**The register row.** \"Contract intake summary. Legal: Commercial. Amber. Reviewer: contracts manager. Owner: head of legal operations. Next review: six months.\"\n\nThe workflow itself is described under [contract review intake](/teams/legal-ops/contract-review-intake/).",
-    "note": "Illustrative example, not a client result. The numbers are scenario props."
+    "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "You need one page, not a framework: what may be pasted, what may not, who checks. Not for you if you have fewer than 50 people and no regulator.",

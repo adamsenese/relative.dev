@@ -24,11 +24,11 @@
     },
     {
       "h2": "What we do not claim to know",
-      "body": "This page makes no claims about Grok's plans, features, limits or prices. The product changes quickly, and we could not verify details to the standard a published page needs. Anything you read elsewhere should be checked with xAI on the day.\n\nOur deepest day-to-day experience is with Claude. What we bring to a Grok pilot is method: a fair test, guardrails and a written recommendation. That is a narrower promise than some pages make, and it is a true one."
+      "body": "This page makes no claims about Grok's plans, features, limits or prices. The product changes quickly, and we could not verify details to the standard a published page needs. Anything you read elsewhere should be checked with xAI on the day.\n\nOur deepest day-to-day experience is with Claude. What we bring to a Grok pilot is method: a fair test, guardrails and a written recommendation. That is a narrow promise, and a true one."
     },
     {
       "h2": "How a scoped engagement is priced",
-      "body": "A pilot like this has no package price. We quote after a short conversation about the team, the three use cases and who will score. The quote covers the four weeks and the memo.\n\nIf the memo says \"adopt\" or \"pair\", the rollout that follows is quoted separately. If you are testing because tools have multiplied, read [consolidating AI tools](/platforms/consolidating-ai-tools/). Everything else we implement is on the [platforms index](/platforms/). To begin, [use the short form](/hire/#start)."
+      "body": "A pilot like this has no package price. We quote after a short conversation about the team, the three use cases and who will score.\n\nIf the memo says \"adopt\" or \"pair\", the rollout that follows is quoted separately. If you are testing because tools have multiplied, read [consolidating AI tools](/platforms/consolidating-ai-tools/). Everything else we implement is on the [platforms index](/platforms/). To begin, [use the short form](/hire/#start)."
     }
   ],
   "workflows": [
@@ -60,7 +60,7 @@
   "worked_example": {
     "title": "For example: a communications team asked to pilot Grok",
     "note": "Illustrative example, not a client result. The numbers are scenario props.",
-    "body": "Say a 14-person communications team is told by a director to try Grok. The team already uses another assistant daily.\n\n**Week 1.** Three use cases are chosen: first drafts of press statements, summaries of long reports for internal briefings, and rewriting technical notes in plain language. Five tasks each, drawn from last month's published work.\n\n**Weeks 2 and 3.** Four team members run and score the tasks on both tools, 30 scores per task set. Outputs are pasted into a sheet with the tool name hidden.\n\n**Week 4.** Suppose the scores are close on summaries, the existing assistant leads on statements, and Grok is preferred for plain-language rewrites. Two of xAI's written answers on data are still outstanding.\n\n**The memo.** \"Pair, conditionally\": keep the current assistant as the default, add Grok for plain-language rewriting by three named people, non-sensitive material only, and review in three months once the data answers are in. The director gets a decision with evidence behind it."
+    "body": "Say a 14-person communications team is told by a director to try Grok. The team already uses another assistant daily.\n\n**Week 1.** Three use cases are chosen: first drafts of press statements, summaries of long reports for internal briefings, and rewriting technical notes in plain language. Five tasks each, drawn from last month's published work.\n\n**Weeks 2 and 3.** Four team members run the tasks on both tools. Outputs go into a sheet with the tool name hidden, then are scored.\n\n**Week 4.** Suppose the scores are close on summaries, the existing assistant leads on statements, and Grok is preferred for plain-language rewrites. Two of xAI's written answers on data are still outstanding.\n\n**The memo.** \"Pair, conditionally\": keep the current assistant as the default, add Grok for plain-language rewriting by three named people, non-sensitive material only, and review in three months once the data answers are in. The director gets a decision with evidence behind it."
   },
   "fit": {
     "smb": "Probably not. A small office should pick one assistant and set it up well. Not for you unless Grok is the one you have already chosen.",
@@ -88,15 +88,15 @@
   "faq": [
     {
       "q": "Do you implement Grok, or only Claude?",
-      "a": "We implement Grok for teams that want it, starting with a pilot. Claude is our default and the tool we know most deeply, and we say so. If the pilot shows Grok suits a job, we set it up for that job with the same guardrails and training we would use anywhere."
+      "a": "We implement Grok for teams that want it, starting with a pilot. Claude is our default and the tool we know most deeply, and we say so. If the pilot shows Grok suits a job, we set it up for that job."
     },
     {
       "q": "What is Grok best used for in a business?",
-      "a": "We will not answer that in general on a web page, because we cannot verify it for your work and the product keeps changing. The pilot answers it for three of your own jobs in four weeks. That is more use than a list from us."
+      "a": "We will not answer that in general on a web page, because we cannot verify it for your work and the product keeps changing. The pilot answers it for three of your own jobs in four weeks."
     },
     {
       "q": "What should we ask xAI before a pilot?",
-      "a": "Whether business content trains models, how long it is kept and how it is deleted, where it is processed, what admin controls exist, whether answers draw on public sources, and which terms apply to business use. Ask for written answers, and keep sensitive material out until you have them."
+      "a": "The six questions on this page: training use, retention and deletion, processing location, admin controls, public sources and business terms. Ask for written answers, and keep sensitive material out until you have them."
     },
     {
       "q": "Can Grok run alongside the assistant we already have?",
@@ -104,7 +104,7 @@
     },
     {
       "q": "How long does a pilot take?",
-      "a": "Four weeks from the first session to the memo, assuming the team can give about two hours a week each. Waiting for a vendor's written answers on data can take longer. The pilot can proceed on non-sensitive material in the meantime."
+      "a": "Four weeks from the first session to the memo, assuming the team can give about two hours a week each. Written answers from a vendor can take longer. The pilot proceeds on non-sensitive material meanwhile."
     }
   ],
   "cta": {

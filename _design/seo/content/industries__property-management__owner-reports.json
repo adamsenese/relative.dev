@@ -20,7 +20,7 @@
     },
     {
       "h2": "Tenant data, fair housing wording and owner approvals",
-      "body": "Owner reports mention units and sometimes residents. Keep tenant personal details out of narratives: \"the resident in unit 2 gave notice\" is enough. Exports are loaded per owner so one owner's figures never appear in another's report. We use business-grade plans where data is not used for model training. Decisions that need owner approval under your management agreement are flagged, never assumed. Claude is our default model; we select others where your stack calls for it."
+      "body": "Owner reports mention units and sometimes residents. Keep tenant personal details out of narratives: \"the resident in unit 2 gave notice\" is enough. Exports are loaded per owner so one owner's figures never appear in another's report. We use business-grade plans where data is not used for model training by default. Decisions that need owner approval under your management agreement are flagged, never assumed. Claude is our default model; we select others where your stack calls for it."
     },
     {
       "h2": "What it costs",

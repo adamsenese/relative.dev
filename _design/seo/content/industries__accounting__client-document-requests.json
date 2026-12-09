@@ -20,7 +20,7 @@
     },
     {
       "h2": "Client financial data: what goes into Claude and what stays put",
-      "body": "The tracker holds names of documents, not their contents. Statements stay in your portal or ledger software. We set up a business-grade plan where data is not used for model training and write a short rule on what staff may paste in. Your confidentiality duties to clients are yours to interpret. Claude is our default tool; if your firm has standardised on a different assistant, we will build on that where it suits the job better."
+      "body": "The tracker holds names of documents, not their contents. Statements stay in your portal or ledger software. We set up a business-grade plan where data is not used for model training by default and write a short rule on what staff may paste in. Your confidentiality duties to clients are yours to interpret. Claude is our default tool; if your firm has standardised on a different assistant, we will build on that where it suits the job better."
     },
     {
       "h2": "What it costs",

@@ -20,7 +20,7 @@
     },
     {
       "h2": "Client and patient records: what stays in your practice software",
-      "body": "The record of care stays in your practice management system, and the final discharge sheet is saved back to it as you do now. What goes into Claude is the doctor's notes for this visit, the patient's name, species and weight, and your templates. Use a business-grade plan where data is not used for model training. Controlled drug records and prescribing rules are unaffected and remain your responsibility. Claude is the default we set up; where your practice software has its own drafting feature that works, we build around it."
+      "body": "The record of care stays in your practice management system, and the final discharge sheet is saved back to it as you do now. What goes into Claude is the doctor's notes for this visit, the patient's name, species and weight, and your templates. Use a business-grade plan where data is not used for model training by default. Controlled drug records and prescribing rules are unaffected and remain your responsibility. Claude is the default we set up; where your practice software has its own drafting feature that works, we build around it."
     },
     {
       "h2": "What it costs",

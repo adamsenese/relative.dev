@@ -20,7 +20,7 @@
     },
     {
       "h2": "Client financial data: what goes into Claude and what stays put",
-      "body": "The working inputs are exports: this month's and last month's trial balance, plus ledger detail for accounts over the threshold. The ledger itself stays in the accounting system. Each client gets its own Project so one client's figures never sit beside another's. We use a business-grade plan where data is not used for model training, and the partners approve a written rule before any export is loaded. We default to Claude and will recommend another model if your firm's stack or policy points that way."
+      "body": "The working inputs are exports: this month's and last month's trial balance, plus ledger detail for accounts over the threshold. The ledger itself stays in the accounting system. Each client gets its own Project so one client's figures never sit beside another's. We use a business-grade plan where data is not used for model training by default, and the partners approve a written rule before any export is loaded. We default to Claude and will recommend another model if your firm's stack or policy points that way."
     },
     {
       "h2": "What it costs",

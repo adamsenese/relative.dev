@@ -20,7 +20,7 @@
     },
     {
       "h2": "Customer rates, carrier data and the system of record",
-      "body": "Contract rates and carrier costs are the most sensitive numbers in the building. Workflows are set up so rate tables are not needed for extraction or drafting; the rep supplies the figure. The TMS stays the system of record, read through exports and reports where it allows, with nothing written back automatically.\n\nTeams work on business-grade plans where data is not used for model training. We default to Anthropic's Claude because it follows a strict field list and admits what it cannot find. If your company has standardised on ChatGPT Enterprise or Microsoft 365 Copilot, we build there instead."
+      "body": "Contract rates and carrier costs are the most sensitive numbers in the building. Workflows are set up so rate tables are not needed for extraction or drafting; the rep supplies the figure. The TMS stays the system of record, read through exports and reports where it allows, with nothing written back automatically.\n\nTeams work on business-grade plans where data is not used for model training by default. We default to Anthropic's Claude because it follows a strict field list and admits what it cannot find. If your company has standardised on ChatGPT Enterprise or Microsoft 365 Copilot, we build there instead."
     },
     {
       "h2": "What it costs, and whether this fits your company",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A morning of 70 quote requests",
-    "body": "Here is how a morning would run on, for example, a six-rep spot desk. The figures are an illustration.\n\n**07:30.** Seventy quote emails have arrived since the previous evening. Each has been read and turned into a row on the standard sheet.\n\n**The breakdown.** Fifty rows are complete. Fourteen are missing something: six have no weight, five no delivery date, three name a city with no state. Six are not quotes at all (two tenders, three tracking questions, one invoice dispute) and have been routed elsewhere.\n\n**07:45.** Reps open the fifty complete requests. Each has a drafted reply restating lane, dates and equipment, with the rate left blank. A rep checks the row against the original email, prices from the usual tools, types the figure and sends. Two rows are corrected first: one pickup date was read from an older message in the chain.\n\n**08:30.** For the fourteen incomplete requests, drafted one-line questions go to the customer: \"Can you confirm weight and piece count for Thursday's Dallas to Atlanta load?\"\n\n**End of morning.** The desk lead reviews the sheet for the customers and lanes that came up most. That list feeds the pricing conversation, which remains a human one.",
+    "body": "Picture a morning on a six-rep spot desk. The figures are an illustration.\n\n**07:30.** Seventy quote emails have arrived since the previous evening. Each has been read and turned into a row on the standard sheet.\n\n**The breakdown.** Fifty rows are complete. Fourteen are missing something: six have no weight, five no delivery date, three name a city with no state. Six are not quotes at all (two tenders, three tracking questions, one invoice dispute) and have been routed elsewhere.\n\n**07:45.** Reps open the fifty complete requests. Each has a drafted reply restating lane, dates and equipment, with the rate left blank. A rep checks the row against the original email, prices from the usual tools, types the figure and sends. Two rows are corrected first: one pickup date was read from an older message in the chain.\n\n**08:30.** For the fourteen incomplete requests, drafted one-line questions go to the customer: \"Can you confirm weight and piece count for Thursday's Dallas to Atlanta load?\"\n\n**End of morning.** The desk lead reviews the sheet for the customers and lanes that came up most. That list feeds the pricing conversation, which remains a human one.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -96,7 +96,7 @@
     },
     {
       "q": "What about customer rate confidentiality?",
-      "a": "Extraction and drafting do not need your rate tables, so they are left out. Customer emails are processed on a business-grade plan where data is not used for model training, with access limited to the desk. If particular customers prohibit the use of AI tools in their contracts, those accounts are excluded by rule."
+      "a": "Extraction and drafting do not need your rate tables, so they are left out. Customer emails are processed on a business-grade plan where data is not used for model training by default, with access limited to the desk. If particular customers prohibit the use of AI tools in their contracts, those accounts are excluded by rule."
     },
     {
       "q": "What volume makes this worthwhile?",

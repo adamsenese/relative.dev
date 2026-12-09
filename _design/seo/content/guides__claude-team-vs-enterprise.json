@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "The short answer",
-      "body": "If you are a company of a few dozen to a couple of hundred people, can buy with a card, and have no hard requirement about identity management or contract terms, start on Claude Team. It is the self-serve business plan, and it gives a group shared Projects and central billing.\n\nIf your IT or security team says \"must\" about single sign-on, automated provisioning, audit logs, retention controls or negotiated terms, or if procurement needs a contract and an invoice, talk to Anthropic's sales team about Claude Enterprise.\n\nWhich of those capabilities sits on which plan today is for Anthropic to tell you. Confirm it before you decide."
+      "body": "If you are a company of a few dozen to a hundred or so people, can buy with a card, and have no hard requirement about provisioning, audit or contract terms, start on Claude Team. It is the smaller of the two business plans, and it gives a group shared Projects and central billing.\n\nIf your IT or security team says \"must\" about automated provisioning, role-based access, audit logs, retention controls or negotiated terms, or if procurement needs a contract and an invoice, you are looking at Claude Enterprise, which Anthropic sells self-serve and through its sales team.\n\nWhen we last read Anthropic's pricing page, in December 2026, single sign-on was listed on both plans, while automated provisioning, role-based access, audit logs and custom retention were listed on Enterprise only. That split has moved before. Confirm it before you decide."
     },
     {
       "h2": "Six questions that decide it",
@@ -20,11 +20,11 @@
     },
     {
       "h2": "Data handling: what to confirm in Anthropic's current terms",
-      "body": "Put these to Anthropic and keep the answers:\n\n- Is our data used to train models on this plan? Anthropic's commercial terms have said not by default for business plans. Read the current version yourself.\n- How long are conversations and files retained, and can we change that?\n- Where is data processed?\n- Which staff at the vendor can access our content, and in what circumstances?\n- What compliance documentation is available for our security review?\n\nYour own counsel and compliance lead decide whether the answers are sufficient. We cannot vouch for a vendor's compliance, and a regulated firm should treat this list as a minimum."
+      "body": "Put these to Anthropic and keep the answers:\n\n- Is our data used to train models on this plan? When we last read them, in December 2026, Anthropic's Commercial Terms said it may not train models on customer content from its commercial services, and its pricing page listed model training as \"none by default\" on Team and Enterprise. Read the current versions yourself, and ask what \"by default\" leaves open.\n- How long are conversations and files retained, and can we change that?\n- Where is data processed?\n- Which staff at the vendor can access our content, and in what circumstances?\n- What compliance documentation is available for our security review?\n\nYour own counsel and compliance lead decide whether the answers are sufficient. We cannot vouch for a vendor's compliance, and a regulated firm should treat this list as a minimum."
     },
     {
       "h2": "Cost: where to find current pricing and what else to budget",
-      "body": "We do not quote Anthropic's prices, because they change and Enterprise is priced through sales. Team pricing is on Anthropic's pricing page. Check per-seat cost, any minimum seat count, and monthly versus annual billing.\n\nThen budget what the licence does not cover: someone's time to own the rollout, setup of shared Projects with your documents, training, and review. An unused seat is the most expensive kind. Phasing, as in [our 200-person rollout plan](/guides/roll-out-claude-200-person-team/), keeps licence spend in step with use."
+      "body": "We do not quote Anthropic's prices, because they change. Per-seat prices are on Anthropic's pricing page, and larger Enterprise agreements go through its sales team. Check per-seat cost, any minimum or maximum seat count, how usage is charged, and monthly versus annual billing.\n\nThen budget what the licence does not cover: someone's time to own the rollout, setup of shared Projects with your documents, training, and review. An unused seat is the most expensive kind. Phasing, as in [our 200-person rollout plan](/guides/roll-out-claude-200-person-team/), keeps licence spend in step with use."
     },
     {
       "h2": "Moving from Team to Enterprise later",
@@ -63,12 +63,12 @@
   ],
   "worked_example": {
     "title": "Three organisations, six questions",
-    "body": "Here is how three organisations might answer, as an example.\n\n**A 25-person accountancy.** Seats: 20. Identity: no. Evidence: nice. Terms: they need confirmation that client data is not used for training, which they check in the current terms. Usage: normal. Buying: card. *Result: Team.*\n\n**A 150-person engineering firm.** Seats: 90 after phasing. Identity: nice today, must within a year. Evidence: nice. Terms: two clients ask about AI use, so they collect Anthropic's documentation. Usage: a few heavy users on long specifications. Buying: card, with finance approval. *Result: start on Team with a phased rollout, and ask Anthropic now how a later move works.*\n\n**A 1,200-person insurer.** Seats: 300 in year one. Identity: must. Evidence: must. Terms: must, with a security questionnaire. Buying: procurement. *Result: an Enterprise conversation, alongside a pilot design.*",
+    "body": "Here is how three organisations might answer, as an example.\n\n**A 25-person accountancy.** Seats: 20. Identity: no. Evidence: nice. Terms: they need confirmation that client data is not used for training by default, which they check in the current terms. Usage: normal. Buying: card. *Result: Team.*\n\n**A 150-person engineering firm.** Seats: 90 after phasing. Identity: nice today, must within a year. Evidence: nice. Terms: two clients ask about AI use, so they collect Anthropic's documentation. Usage: a few heavy users on long specifications. Buying: card, with finance approval. *Result: start on Team with a phased rollout, and ask Anthropic now how a later move works.*\n\n**A 1,200-person insurer.** Seats: 300 in year one. Identity: must. Evidence: must. Terms: must, with a security questionnaire. Buying: procurement. *Result: an Enterprise conversation, alongside a pilot design.*",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
     "smb": "Under 50 people, Team is nearly always the answer, unless a regulator or client imposes a specific requirement. Spend the effort on setup.",
-    "mid": "The real decision is here. Run the six questions with IT and finance. Many firms start on Team and revisit at 150 to 200 seats.",
+    "mid": "The real decision is here. Run the six questions with IT and finance. Many firms start on Team and revisit as they near the plan's seat ceiling, which Anthropic publishes.",
     "large": "You are almost certainly looking at Enterprise, and the plan is the easy part. The work is the pilot, approvals and adoption, which we scope with you."
   },
   "steps": [
@@ -92,11 +92,11 @@
   "faq": [
     {
       "q": "At what size does Enterprise make sense?",
-      "a": "There is no single threshold. Requirements usually force the move, not headcount: a mandate for single sign-on and automated provisioning, a security review that needs audit logs, or procurement that will not buy by card. Those tend to appear somewhere between 100 and 500 people, earlier in regulated sectors."
+      "a": "There is no single threshold. Requirements usually force the move, not headcount: a mandate for automated provisioning, a security review that needs audit logs, or procurement that will not buy by card. Those tend to appear somewhere between 100 and 500 people, earlier in regulated sectors."
     },
     {
       "q": "Is our data used for training on business plans?",
-      "a": "Anthropic's commercial terms have stated that data from its business plans is not used to train models by default. Terms are updated, so read the current version and get confirmation for your plan before relying on it. If you have client or regulatory obligations, have your counsel review the wording."
+      "a": "Not by default. Anthropic's Commercial Terms state that it may not train models on customer content from its commercial services, and its plan pages describe Team and Enterprise as having no model training on your content by default. We last read both in December 2026. Terms are updated, so read the current version and get confirmation for your plan before relying on it. If you have client or regulatory obligations, have your counsel review the wording."
     },
     {
       "q": "Can we start on Team and move to Enterprise later?",
@@ -104,7 +104,7 @@
     },
     {
       "q": "What does each cost?",
-      "a": "Team has a published per-seat price on Anthropic's pricing page. Enterprise is quoted by Anthropic's sales team. We do not repeat figures because they change. Whatever the licence costs, plan separately for setup, training and an owner's time, which decide whether the licences are used."
+      "a": "Anthropic publishes per-seat prices on its pricing page, and its sales team handles larger Enterprise agreements. The two plans charge for usage differently, so compare like with like. We do not repeat figures because they change. Whatever the licence costs, plan separately for setup, training and an owner's time, which decide whether the licences are used."
     },
     {
       "q": "Do we need outside help to set either up?",

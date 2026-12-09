@@ -20,7 +20,7 @@
     },
     {
       "h2": "Client confidentiality and brand approvals",
-      "body": "Briefs often arrive under NDA and may describe unreleased products or campaigns. Check what each NDA says about third-party tools, and keep a list of clients whose material is excluded. Past pitches are reused as structure, never as another client's strategy or figures.\n\nWe set agencies up on business-grade plans where content is not used for model training. Our default is Anthropic's Claude, because it writes closer to a human register than most and takes a house style well. If your team already lives in ChatGPT or Gemini for Google Workspace, we will build the same workflow there."
+      "body": "Briefs often arrive under NDA and may describe unreleased products or campaigns. Check what each NDA says about third-party tools, and keep a list of clients whose material is excluded. Past pitches are reused as structure, never as another client's strategy or figures.\n\nWe set agencies up on business-grade plans where content is not used for model training by default. Our default is Anthropic's Claude, because it writes closer to a human register than most and takes a house style well. If your team already lives in ChatGPT or Gemini for Google Workspace, we will build the same workflow there."
     },
     {
       "h2": "What it costs, and whether this fits your agency",
@@ -55,7 +55,7 @@
   ],
   "worked_example": {
     "title": "A brief on Tuesday, in the review queue by Wednesday",
-    "body": "Here is how the day would go at, for example, a 14-person agency. The details are a scenario, not a record.\n\n**Tuesday, 14:00.** A regional gym chain sends a two-page brief: launch three new locations, a modest budget, start next month. The founder has a twenty-minute call and jots notes.\n\n**Tuesday, 16:00.** An account lead drops the brief and notes into the proposal workflow. The draft restates the client's goal, then recommends four menu items: launch campaign concept, paid social set-up and management, local landing pages, and monthly reporting. Each carries its menu price and inclusions. A timeline is built from the menu's typical durations. The creative idea section holds a placeholder and three prompts from the call notes.\n\n**The assumptions list.** Generated alongside: the client supplies photography of each location two weeks before launch; two rounds of revisions on creative; media spend is billed separately; landing pages use the client's existing site platform.\n\n**Wednesday, 09:30.** The founder writes the idea section herself, drops one service she thinks the client is not ready for, and trims the price on reporting.\n\n**Wednesday, 11:00.** Proposal, scope of work and assumptions list are ready. If the client later asks for a fourth location, the change has a written scope to be priced against.",
+    "body": "A day at a 14-person agency, as a scenario and not a record.\n\n**Tuesday, 14:00.** A regional gym chain sends a two-page brief: launch three new locations, a modest budget, start next month. The founder has a twenty-minute call and jots notes.\n\n**Tuesday, 16:00.** An account lead drops the brief and notes into the proposal workflow. The draft restates the client's goal, then recommends four menu items: launch campaign concept, paid social set-up and management, local landing pages, and monthly reporting. Each carries its menu price and inclusions. A timeline is built from the menu's typical durations. The creative idea section holds a placeholder and three prompts from the call notes.\n\n**The assumptions list.** Generated alongside: the client supplies photography of each location two weeks before launch; two rounds of revisions on creative; media spend is billed separately; landing pages use the client's existing site platform.\n\n**Wednesday, 09:30.** The founder writes the idea section herself, drops one service she thinks the client is not ready for, and trims the price on reporting.\n\n**Wednesday, 11:00.** Proposal, scope of work and assumptions list are ready. If the client later asks for a fourth location, the change has a written scope to be priced against.",
     "note": "Illustrative example, not a client result."
   },
   "fit": {
@@ -96,7 +96,7 @@
     },
     {
       "q": "Is client brief information safe?",
-      "a": "Briefs are handled on a business-grade plan where content is not used to train models, and only your team has access. Before using any brief, check its NDA for restrictions on third-party tools. An excluded-clients list keeps sensitive accounts out by rule, not by memory."
+      "a": "Briefs are handled on a business-grade plan where content is not used to train models by default, and only your team has access. Before using any brief, check its NDA for restrictions on third-party tools. An excluded-clients list keeps sensitive accounts out by rule, not by memory."
     },
     {
       "q": "Is the Foundations package right for a small agency?",

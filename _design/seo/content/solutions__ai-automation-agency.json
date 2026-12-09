@@ -16,7 +16,7 @@
     },
     {
       "h2": "Guardrails: a person reviews before anything goes out",
-      "body": "The assistant drafts; people decide. Drafts land in a review queue or a draft email, never straight in a customer's inbox. Teams work on business-grade plans where your data is not used to train models. Sensitive records stay where they live.\n\nWe are Claude-first, not Claude-only. Claude is our default and the core of most builds, because in our experience it follows a team's written instructions dependably across long documents. Where another model suits the task, your data policy or the tools you already run, such as a company standardised on Microsoft 365 Copilot or ChatGPT Enterprise, we build with that instead."
+      "body": "The assistant drafts; people decide. Drafts land in a review queue or a draft email, never straight in a customer's inbox. Teams work on business-grade plans where your data is not used to train models by default. Sensitive records stay where they live.\n\nWe are Claude-first, not Claude-only. Claude is our default and the core of most builds, because in our experience it follows a team's written instructions dependably across long documents. Where another model suits the task, your data policy or the tools you already run, such as a company standardised on Microsoft 365 Copilot or ChatGPT Enterprise, we build with that instead."
     },
     {
       "h2": "What it costs",

@@ -52,7 +52,7 @@
  "worked_example": {
   "title": "For example: a 40-seat rollout",
   "body": "Imagine a company with 40 office staff across operations, sales support, finance and client service.\n\n**Who gets seats first.** Ten builders: three in operations, three in client service, two in sales support, two in finance. They are chosen for volume of written work, not seniority.\n\n**Day-one Projects.** Six exist before the first login: `Ops: Vendor replies`, `Ops: Weekly summary`, `Client service: Reply drafts`, `Sales: Proposal first draft`, `Finance: Collections emails` and `Everyone: How we do things`.\n\n**Wave two, week three.** Eighteen daily users join once the first four workflows have survived two weeks of real use.\n\n**Week-four review.** The team looks at which Projects were opened, by how many people, and three sample drafts from each. `Sales: Proposal first draft` is barely used because the template inside is out of date. It is fixed that afternoon. The last twelve seats go out in week five, each with a workflow attached.",
-  "note": "Illustrative example, not a client result. The numbers are scenario props."
+  "note": "Illustrative example, not a client result."
  },
  "fit": {
   "smb": "Works well for a team of 10 or more on one package. Under 10, skip the waves and give everyone a seat and three shared Projects on the same day. Not for you if only the owner will use it.",
