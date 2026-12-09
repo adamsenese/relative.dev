@@ -68,6 +68,17 @@ Wiring: `hour` sets `#heroCount`, and `#heroTip` follows the counter; calculator
 Re-tested after the changes: the stubbed FormSubmit run (success, forced failure, honeypot), calculator defaults, package buttons and estimate note all pass; no console errors at 1440×900 or 390×844, with the field, `?field=off` and `?motion=reduce`.
 
 
+## Round 2 (REVIEW.md)
+
+| Item | What changed |
+|---|---|
+| **N1** quiet zones across chapters | `site.js` now builds the quiet list from every `[data-quiet]` element that is on screen, whichever chapter owns it: the active chapter's first, then its neighbours', then the bar and edge labels, up to 16 (the Artist's new limit). It is recomputed on every scroll frame and sent with `setQuiet` only when the set changes, and with `show()` on a chapter change. |
+| **N2** space before the ending | At 960px and wider the gap above `#end` is back to 168px and the ending is a full 100svh, so the sun rises on paper directly after the FAQ and the page turns once the FAQ is under the bar (the F5 rule is unchanged). Below 960px it is as before. |
+
+**How N1 was checked.** A script scrolled /hire in 27 stops at 1440×900 and 41 stops at 390×844, and the homepage in 15 stops at each size. At every stop it hid the page content, captured the field alone, and counted non-ground pixels inside every visible `[data-quiet]` rect, the bar and the edge labels. Result: no tiles inside any text on the homepage, and none on /hire except one transient case, below. The stubbed form test was re-run and passes (success, forced failure, honeypot); no console errors.
+
+**One transient left, for the Artist.** After an instant scroll jump on a phone, a fading ghost of the anchored `pair` bodies lingers for a second or two inside `#who`'s copy (two stops in the scan). The quiet mask seems to be applied before the persistence pass, so stale state inside a rect that has just become quiet fades out instead of being cut. It does not happen with continuous scrolling in the captures.
+
 ## Waiting on, or worth a look from, the Artist
 
 - **`hour` events in reduced motion.** On /hire the counter stayed at 0 with `?motion=reduce` until I set it from the page. Worth checking that the events fire synchronously on `show()` as 3.2 says.
