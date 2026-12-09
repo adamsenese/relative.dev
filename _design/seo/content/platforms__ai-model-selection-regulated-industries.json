@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: 20 questions, three vendors, written answers",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Say a compliance officer and an IT lead at a 700-person regulated firm are asked to recommend an assistant for staff.\n\n**Week 1.** They adapt the 20 questions with privacy, legal and records, adding two specific to their regulator. The list goes to three vendors on the same day.\n\n**Weeks 2 to 4.** Replies arrive. One vendor answers all 22 in a week. Another refers five to a sales call, and those answers are sent back for written confirmation.\n\n**Week 4.** The grid shows no vendor failing outright. Two leave the retention question at \"needs follow-up\". One route, through the firm's existing cloud provider, satisfies location and contract questions that the direct route does not.\n\n**Meanwhile.** Since week 2, a 12-person operations team has been piloting on policy answers and template letters, with no client data.\n\n**Week 6.** The memo recommends the cloud-provider route, lists two conditions, and is signed by the risk owner. Counsel has reviewed the firm's own obligations separately."
   },
   "fit": {

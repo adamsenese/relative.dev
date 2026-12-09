@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: a 120-person company in three waves",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Consider a 120-person company on Google Workspace, with an operations lead running the rollout.\n\n**Before wave 1.** The admin's sharing review finds 40 folders open to the whole company. Owners close 31 of them and confirm the rest are meant to be open.\n\n**Wave 1, weeks 1 to 2.** Twenty-five people in operations and finance. Two role sessions. Three tasks each.\n\n**Wave 2, weeks 3 to 4.** Sales and account management, 45 people. The task cards are rewritten after wave 1 showed which prompts people really used.\n\n**Wave 3, weeks 5 to 6.** Everyone else. The proposals team of six also gets one Claude Project loaded with 20 past proposals, the pricing rules and a tone guide.\n\n**Measurement.** A five-question survey at weeks 2 and 8, whatever usage reporting the admin console provides, and the weekly review notes."
   },
   "fit": {

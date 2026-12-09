@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "Where the week goes in a manufacturer",
-      "body": "Inside sales starts each morning with RFQs: an email, a drawing, a specification, and a deadline. Reading them properly takes most of the morning. Afternoons go to quote letters and order acknowledgments. Customer service fields ship-date questions and certificate requests. Purchasing spends Tuesday confirming promise dates and Thursday chasing the ones that slipped. On Monday, everyone reads spreadsheets aloud in a meeting.\n\nOn the floor, a different kind of busywork: changeover logs, nonconformance tags and maintenance requests, written on paper and typed up later."
+      "body": "Inside sales starts each morning with RFQs: an email, a drawing, a specification, and a deadline. Reading them properly, down to material, finish, tolerances and quantity breaks, takes most of the morning. Afternoons go to quote letters and order acknowledgments. Customer service fields ship-date questions and certificate requests. Purchasing spends Tuesday confirming promise dates and Thursday chasing the ones that slipped. Monday's meeting is spreadsheets read aloud.\n\nOn the floor, a different kind of busywork: changeover logs, nonconformance tags and maintenance requests, written on paper and typed up later."
     },
     {
       "h2": "Customer drawings, controlled documents and the system of record",
@@ -44,7 +44,7 @@
     }
   ],
   "fit": {
-    "smb": "A small shop where the owner handles every RFQ can start with Foundations. Not for you if you quote a handful of jobs a month.",
+    "smb": "A small shop where the owner handles every RFQ can start with Foundations. Not for you if you quote a few jobs a month.",
     "mid": "A manufacturer of 50 to 500 starts with one office team on a package, then plans further teams. Not for you if most work is under restrictions that rule out AI tools.",
     "large": "A multi-site company gets a scoped pilot at one plant or office, with IT, security and compliance involved and no published price. Not for you if the aim is to replace the ERP."
   },

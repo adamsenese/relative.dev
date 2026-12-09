@@ -16,11 +16,11 @@
     },
     {
       "h2": "Guardrails: a person reviews before anything goes out",
-      "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements. For a small business this comes down to one page: what may be pasted in, what may not, and who checks each kind of draft."
+      "body": "We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements. For a small business this comes down to one page. A typical one reads: customer names and job details may be pasted in; card numbers, bank details and anything medical may not; the owner checks every quote, the office manager checks every reply."
     },
     {
       "h2": "What it costs: Foundations $9,000, Full Studio $12,000",
-      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nChoose Foundations if you like your website and want the busywork gone. Choose Full Studio if the site is part of the problem; the [website redesign page](/solutions/website-redesign-with-ai-workflows/) explains what that adds. Everything on this page belongs to our [small business offer](/solutions/small-business/) and the wider [solutions index](/solutions/). If you are reading on behalf of a company of several hundred, go to [Claude for enterprise teams](/solutions/enterprise/) instead."
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nChoose Foundations if you like your website and want the busywork gone. Choose Full Studio if the site is part of the problem; the [website redesign page](/solutions/website-redesign-with-ai-workflows/) explains what that adds. Everything on this page belongs to our [small business offer](/solutions/small-business/) and the wider [solutions index](/solutions/). Reading for a company of several hundred? Go to [Claude for enterprise teams](/solutions/enterprise/)."
     }
   ],
   "workflows": [
@@ -88,7 +88,7 @@
     },
     {
       "q": "How much of my own time does the six weeks take?",
-      "a": "About an hour a week for the owner, a little more in week 1. Your office manager or lead coordinator gives around two hours a week because they are building the workflows with us. If you cannot find that hour, wait for a quieter season. It will not work without you."
+      "a": "About an hour a week for the owner, a little more in week 1. Your office manager or lead coordinator gives around two hours a week because they are building the workflows with us. If you cannot find that hour, wait for a quieter season."
     },
     {
       "q": "Do we need new software, or does this work with what we have?",
@@ -96,7 +96,7 @@
     },
     {
       "q": "What does it cost and what is included?",
-      "a": "Foundations is $9,000 for 6 weeks: audit, setup, 3 workflows, training, 4 review sessions and 30 days of support. Full Studio is $12,000 for 10 weeks and adds a website redesign and two more workflows. Both are one-time fees. Seats are extra and billed by the provider."
+      "a": "Foundations is $9,000 for 6 weeks: audit, setup, 3 workflows, training, 4 review sessions and 30 days of support. Full Studio, at $12,000 for 10 weeks, brings a website redesign and two further workflows. Both are one-time fees; seats are billed by the provider."
     },
     {
       "q": "What if my team does not use it after you leave?",

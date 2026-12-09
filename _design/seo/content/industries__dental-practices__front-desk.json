@@ -16,7 +16,7 @@
     },
     {
       "h2": "Patient information: what stays in your practice system",
-      "body": "The starting set of workflows is built so that no patient chart data is needed. Claude drafts *wording*: templates with a blank where the name goes. Your practice software holds the list of who is due and does the merging and sending, as it does today.\n\nInquiry replies are the one place a name and a message arrive from outside. We set those up so staff remove anything health-related before drafting, or simply use a template reply. Working with patient details is a decision for you and your compliance adviser, including which agreements must be in place. We work within what you decide and hold no compliance certification."
+      "body": "The starting set of workflows is built so that no patient chart data is needed. Claude drafts *wording*: templates with a blank where the name goes. Your practice software holds the list of who is due and does the merging and sending, as it does today.\n\nInquiry replies are the one place a name and a message arrive from outside. We set those up so staff remove anything health-related before drafting, or use a template reply. Working with patient details is a decision for you and your compliance adviser, including which agreements must be in place. We work within what you decide and hold no compliance certification."
     },
     {
       "h2": "What it costs, and whether it fits",

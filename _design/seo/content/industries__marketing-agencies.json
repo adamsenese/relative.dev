@@ -8,11 +8,11 @@
   "sections": [
     {
       "h2": "Where the week goes in a marketing agency",
-      "body": "Client work fills Monday to Wednesday. On Thursday night a founder writes the proposal due Friday, from memory and an old deck. The scope of work is a paragraph. In the first week of every month, account managers export from five platforms and write commentary for a dozen clients each. Recap emails after calls go out late or not at all.\n\nThe pattern is the same at ten people and at eighty: the most senior people write the most repetitive documents, and nobody enjoys it."
+      "body": "Client work fills Monday to Wednesday. On Thursday night a founder writes the proposal due Friday, from memory and an old deck. The scope of work is a paragraph: \"social media management\", with no count of posts, platforms or rounds of revisions, which is where scope creep begins. In the first week of every month, account managers export from five platforms and write commentary for a dozen clients each. Recap emails after calls go out late or not at all.\n\nAt ten people or eighty, the most senior people write the most repetitive documents."
     },
     {
       "h2": "Client confidentiality and brand approvals",
-      "body": "Briefs arrive under NDA; performance data belongs to the client. Check each contract, and any client AI policy, before an account is included, and keep an excluded list. Each client's material sits in its own workspace so nothing crosses between accounts. Client-facing creative still goes through the brand approvals you already have. Nothing here bypasses them.\n\nOur default is Claude (Anthropic's AI assistant): in our experience it writes in a natural register and says when the data does not support a claim. Agencies built on Google Workspace may prefer Gemini for some steps, and others already use ChatGPT. We choose per task and tell you why."
+      "body": "Briefs arrive under NDA; performance data belongs to the client. Check each contract, and any client AI policy, before an account is included, and keep an excluded list. Each client's material sits in its own workspace so nothing crosses between accounts. Client-facing creative still goes through the brand approvals you already have.\n\nOur default is Claude (Anthropic's AI assistant): in our experience it writes in a natural register and says when the data does not support a claim. Agencies built on Google Workspace may prefer Gemini for some steps, and others already use ChatGPT. We choose per task and tell you why."
     },
     {
       "h2": "Guides for marketing agencies",

@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: restarting a stalled 600-seat rollout",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Imagine an organisation that bought 600 seats nine months ago. A usage review suggests that about a third of people open it in a typical week, mostly for one-off questions.\n\n**Weeks 1 to 2.** We choose one pilot team: 28 people in procurement, with a willing manager. Ten short interviews show the same pattern: a generic answer, then back to the old templates.\n\n**Weeks 3 to 5.** Five shared GPTs are built from procurement's own documents: supplier replies, contract summary, tender comparison, policy answers and the monthly spend commentary. Each has its three test questions. One fails its tests twice and is cut back to a narrower job.\n\n**Weeks 5 to 10.** Training by role, then a 30-minute review every week. The team lead keeps a simple tally: who used which GPT, and which drafts needed heavy editing.\n\n**Week 10.** The sponsor receives a four-page report and a recommendation for the second team. The other 572 seats have not been touched yet, on purpose."
   },
   "fit": {

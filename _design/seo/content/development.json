@@ -37,7 +37,7 @@
       "how": "A first version, built in reviewed steps."
     },
     {
-      "name": "Mobile app development by the two people who will actually build it",
+      "name": "Mobile app development by the two people who will build it",
       "before": "Twenty-two requested features.",
       "after": "Five that matter, tested by real users.",
       "how": "Only when a web page would not do."
@@ -79,7 +79,7 @@
     },
     {
       "q": "What size of project do you take on?",
-      "a": "First versions and focused phases: a store's key templates, a web app around one process, a mobile app with a handful of screens, a pilot tool for one team. If a project needs a large standing team, we are the wrong choice and will say so early."
+      "a": "First versions and focused phases: a store's key templates, a web app around one process, a mobile app with a few screens, a pilot tool for one team. If a project needs a large standing team, we are the wrong choice and will say so early."
     },
     {
       "q": "Do you support what you build?",

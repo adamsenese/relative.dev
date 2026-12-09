@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: an intake agent on a short leash",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Consider an 80-person company whose service team handles about 300 requests a week by email and web form.\n\n**The job, on half a page.** For each request: read it, find the customer's account, check the contract level and open orders, draft a reply and draft a ticket with the right category. Out of scope: refunds, complaints and anything mentioning legal action. Those go straight to a person.\n\n**Permissions.** Read on the inbox, the account system and the order system. Draft for the reply and the ticket. Nothing sends or saves without a click from a team member. That is rung 3 for two actions and rung 1 for everything else.\n\n**Dry run.** Fifty past requests are replayed. On 41, the draft ticket matches what staff did. The nine misses are mostly one confusing category, which is renamed. Then two weeks alongside the team.\n\n**Week 6 review.** The log shows which drafts were discarded and why. One action, adding an internal note to the account, is moved to rung 4. Sending replies stays on rung 3."
   },
   "fit": {

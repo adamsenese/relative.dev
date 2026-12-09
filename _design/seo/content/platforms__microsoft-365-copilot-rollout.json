@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: readiness, pilot and report in a 1,500-person organisation",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Picture a 1,500-person organisation where a transformation lead has budget for Copilot.\n\n**Weeks 1 to 3: readiness.** IT runs the access reports. Suppose they show 60 sites open to the whole organisation and several hundred old broad links. Owners review the 60. HR and finance confirm membership of their locations. Nothing is licensed yet.\n\n**Week 3: pilot choice.** Finance operations, 40 people, a willing manager. Four use cases: supplier email replies, month-end commentary drafts, meeting recaps, and explaining inherited workbooks. Each is timed across a sampled week.\n\n**Weeks 4 to 8: pilot.** Three role sessions in week 4. Thirty-minute reviews weekly. One use case, the commentary draft, is narrowed in week 6 after reviewers found it too generic.\n\n**Week 8: report.** The sponsor receives six pages: weekly users out of 40, the tasks in regular use, timings against baseline for the sampled week, 30 drafts quality-checked by team leads, and the use case that was cut back. It ends with a recommendation for the next two teams."
   },
   "fit": {

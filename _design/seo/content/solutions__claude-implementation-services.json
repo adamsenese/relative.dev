@@ -4,7 +4,7 @@
  "meta_description": "Claude implementation services for 50 to 500 person teams: audit, setup, workflows by department, training and weekly reviews.",
  "h1": "Claude implementation services for mid-sized teams",
  "eyebrow": "Claude implementation · Mid-sized teams",
- "lede": "You have approval to bring Claude (Anthropic's AI assistant) into the company and no spare headcount to do it. Claude implementation services supply the missing hands for ten weeks or so: the audit, the setup, the workflows for each department, the training and the reviews. Below: who does what on each side, and five decisions to make before kickoff.",
+ "lede": "You have approval to bring Claude (Anthropic's AI assistant) into the company and no spare headcount to do it. Claude implementation services supply the missing hands for ten weeks or so: the audit, the setup, the workflows for each department, the training and the reviews. Below: who does what, and five decisions to make before kickoff.",
  "sections": [
   {
    "h2": "What Claude implementation services cover, and what they do not",
@@ -20,11 +20,11 @@
   },
   {
    "h2": "Guardrails: a person reviews before anything goes out",
-   "body": "A person reviews before anything goes out. We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements."
+   "body": "We set up business-grade Claude plans where your data is not used for model training by default, keep sensitive records where they already live, and work within your compliance requirements. At this size the rule is written per department, because the risks differ: finance's page might say the controller signs off anything containing a figure, while client service's says no account numbers in a prompt and a team lead reads every reply to a complaint."
   },
   {
    "h2": "What it costs: packages for one team, a scoped quote for several",
-   "body": "One team can start on a published package. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nA rollout across several departments is scoped and quoted after a call. See the [mid-sized companies page](/solutions/mid-sized-companies/), or the [small business page](/solutions/small-business/) if you are under 50 people. Every service is on the [solutions index](/solutions/)."
+   "body": "One team can start on a published package. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. Claude seats are billed separately by Anthropic.\n\nA rollout across several departments is scoped and quoted after a call. See the [mid-sized companies page](/solutions/mid-sized-companies/), or the [small business page](/solutions/small-business/) if you are under 50 people. Every service is on the [solutions index](/solutions/)."
   }
  ],
  "workflows": [
@@ -84,7 +84,7 @@
  "faq": [
   {
    "q": "What does an outside implementation team do that our IT team cannot?",
-   "a": "Your IT team can provision seats in an afternoon. What they rarely have time for is sitting with the finance analyst to learn how month-end commentary is written, then building and testing a workflow for it. Implementation is mostly operational work inside each department."
+   "a": "Your IT team can provision seats in an afternoon. What they rarely have time for is sitting with the finance analyst to learn how month-end commentary is written, then building and testing a workflow for it."
   },
   {
    "q": "How many of our people need to be involved, and for how many hours a week?",
@@ -100,7 +100,7 @@
   },
   {
    "q": "What happens after the engagement ends?",
-   "a": "Everything built is yours and documented: Project instructions, workflow guides, the acceptable-use pages. Each department has a named owner and a recurring review. After that, some teams take the Care Plan; others commission a further phase. The support window covers questions."
+   "a": "Everything built is yours and documented: Project instructions, workflow guides, the acceptable-use pages. Each department has a named owner and a recurring review. After that, some teams take the Care Plan and others commission a further phase."
   }
  ],
  "cta": {

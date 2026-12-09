@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: four tools to two in six weeks",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Imagine a 150-person company on Google Workspace. The finance lead has noticed AI subscriptions on expense claims.\n\n**Weeks 1 to 2: inventory.** The survey gets 118 replies. Together with the expense search it shows four assistants: the suite's own, enabled for everyone and used by about 50 people. A second assistant on 22 personal accounts. A third bought by marketing for nine people, with six shared setups. A fourth on engineering's budget.\n\n**Week 2: decision.** Default: the suite assistant, for everyday in-document work. Exception one: Claude for marketing and the bids team, whose work is long-form drafting from house documents. Engineering's coding tool is recorded as a development tool under its own rule. The 22 personal accounts are to be closed out.\n\n**Weeks 3 to 5: migration.** Marketing's six setups become four Claude Projects: two merged, one dropped. Each passes its three test questions. The 22 people are offered business seats, and 14 of them turn out to need only the default.\n\n**Week 6: retirement.** Two subscriptions are cancelled on the published date. The policy is updated, and a one-page guide tells staff which tool is for what."
   },
   "fit": {

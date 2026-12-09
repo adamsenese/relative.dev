@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: three groups in a 900-person organisation",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Picture a 900-person organisation with a sponsor in operations.\n\n**Operations, weeks 1 to 10.** Thirty-five people on Claude Enterprise. Four Projects built from their own procedures. Measure: time per task in a sampled week, before and after.\n\n**Engineering, weeks 6 to 14.** A 30-person group starts on Claude Code once the repository and secrets rules are agreed. Measure: review time and rework.\n\n**Product, weeks 10 to 18.** One team builds a summary feature on the Claude API. Before any build they collect 80 real records as a test set and agree a pass bar and a cost ceiling per summary. Measure: pass rate and cost per use.\n\n**What the sponsor receives.** Three short reports in the same layout, including what did not work."
   },
   "fit": {

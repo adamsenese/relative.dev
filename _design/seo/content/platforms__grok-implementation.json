@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: a communications team asked to pilot Grok",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Say a 14-person communications team is told by a director to try Grok. The team already uses another assistant daily.\n\n**Week 1.** Three use cases are chosen: first drafts of press statements, summaries of long reports for internal briefings, and rewriting technical notes in plain language. Five tasks each, drawn from last month's published work.\n\n**Weeks 2 and 3.** Four team members run the tasks on both tools. Outputs go into a sheet with the tool name hidden, then are scored.\n\n**Week 4.** Suppose the scores are close on summaries, the existing assistant leads on statements, and Grok is preferred for plain-language rewrites. Two of xAI's written answers on data are still outstanding.\n\n**The memo.** \"Pair, conditionally\": keep the current assistant as the default, add Grok for plain-language rewriting by three named people, non-sensitive material only, and review in three months once the data answers are in. The director gets a decision with evidence behind it."
   },
   "fit": {

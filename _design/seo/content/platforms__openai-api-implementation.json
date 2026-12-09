@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: a draft-reply feature in a support tool",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Take a 90-person company whose support team answers tickets in its own internal tool.\n\n**The test set.** The support lead picks 60 closed tickets across the common types and marks what a good reply contained. Pass bar: 48 of 60 usable with light edits.\n\n**The budgets.** A cost ceiling per reply is set from the provider's published rates, and a latency budget of a few seconds. If either is missed the button shows \"draft unavailable\" and the agent writes as before.\n\n**The model layer.** The first build runs the 60 tickets on one of OpenAI's models and on Claude. Both clear the bar. The company's contract is with OpenAI, so the feature ships there, and the comparison is kept on file.\n\n**Review.** Every draft opens in the reply box for the agent to edit. Edits are logged, and each month the ten most-edited drafts are used to tighten the prompt.\n\n**Six months on.** A new model is released. Re-running the 60 tickets takes an hour."
   },
   "fit": {

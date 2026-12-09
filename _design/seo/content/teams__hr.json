@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "The recurring work in HR, sorted by risk",
-      "body": "HR combines repeatable writing with very sensitive information, so sort by risk.\n\n**Hand over the first draft.** Answers to policy questions, with the clause cited. Role-based onboarding plans. Welcome notes and first-week schedules. Job descriptions from a template. Manager reminders and checklists.\n\n**Draft, with HR checking every word.** Policy updates. All-staff announcements. Interview question sets. Summaries of anonymous survey comments.\n\n**Keep with people.** Anything about a named employee: performance, pay, health, grievances, investigations, accommodations. Hiring and firing decisions. Legal interpretation.\n\nA simple test: if the document would sit in a personnel file, Claude should not be drafting it."
+      "body": "HR combines repeatable writing with very sensitive information, so sort by risk.\n\n**Hand over the first draft.** Answers to policy questions, with the clause cited: how much notice a holiday request needs, or what the handbook says about leave in a first year. Role-based onboarding plans. Welcome notes and first-week schedules. Job descriptions from a template. Manager reminders and checklists.\n\n**Draft, with HR checking every word.** Policy updates. All-staff announcements. Interview question sets. Summaries of anonymous survey comments.\n\n**Keep with people.** Anything about a named employee: performance, pay, health, grievances, investigations, accommodations. Hiring and firing decisions. Legal interpretation.\n\nA simple test: if the document would sit in a personnel file, Claude should not be drafting it."
     },
     {
       "h2": "Controls: who approves, what is logged",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Does it connect to our HRIS or payroll?",
-      "a": "No, deliberately. The HRIS and payroll keep their records and nothing reads from or writes to them. Claude works from policy documents and an intake sheet with a handful of non-sensitive fields. That separation is what keeps employee data out of scope."
+      "a": "No, deliberately. The HRIS and payroll keep their records and nothing reads from or writes to them. Claude works from policy documents and an intake sheet with a few non-sensitive fields. That separation is what keeps employee data out of scope."
     },
     {
       "q": "How does an HR team start, and how is a large employer scoped?",

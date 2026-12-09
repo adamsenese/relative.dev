@@ -45,7 +45,7 @@
     {
       "name": "Service pages from real questions",
       "before": "Pages describe the firm in its own vocabulary.",
-      "after": "Each service page answers the questions clients actually send, in the order they ask them.",
+      "after": "Each service page answers the questions clients send, in the order they ask them.",
       "how": "We sort a year of inquiries by topic. Claude drafts from that; you correct anything that is not how you work."
     }
   ],

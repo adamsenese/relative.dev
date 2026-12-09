@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: a nine-person office decides in one meeting",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Picture a nine-person surveying office on Microsoft 365. The owner has tried two assistants on a personal account and cannot choose.\n\n**The meeting, 40 minutes.** Question 1: Microsoft 365, and their plan does not currently include the assistant. Question 2: the three heaviest jobs are fee quotes from a rate card, covering letters for reports, and answering client emails about timing. All three draw on documents. Question 3: the office manager uses one occasionally, with nothing shared.\n\n**The decision.** Claude, on a business plan, for all nine.\n\n**Weeks 1 to 2.** An audit of the week. Three Projects are created: Quotes, Report Letters and Client Replies. Each holds the rate card, 10 good past examples and a page of instructions.\n\n**Weeks 3 to 6.** Each workflow goes live in turn. The office manager checks quotes and the owner checks letters. Four review sessions fix small things: the rate card had two versions, and the letter template was out of date.\n\n**Week 6.** Three workflows are running, and nobody is comparing assistants any more."
   },
   "fit": {

@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: one classification workload for a records team",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Picture a records team in a 3,000-person organisation. Its documents may not leave the network, under a written retention and handling policy.\n\n**Requirement check, week 1.** Legal and security read the policy with us. It names the document class and prohibits external processing. This one is real.\n\n**The workload.** Not \"an assistant for records\". One job: assigning each incoming document to one of 14 categories and flagging those needing a person's review. The team does this by hand for about 2,000 documents a month.\n\n**Test set, weeks 2 to 3.** The team labels 300 past documents. Pass bar: agreement with the human label on 270, and every uncertain case flagged for review.\n\n**Model choice, weeks 3 to 4.** Legal reviews the licences of two candidates. Infrastructure runs both on existing hardware. The smaller one meets the bar.\n\n**Deployment, weeks 5 to 8.** Infrastructure stands up the service behind existing access controls. For the first month every classification is checked by a person. After that, flagged items and a 10% sample.\n\n**Everything else** the records team does, such as drafting procedures and summarising public guidance, stays on the organisation's hosted assistant."
   },
   "fit": {

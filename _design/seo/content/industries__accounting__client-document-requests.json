@@ -74,7 +74,7 @@
     },
     {
       "name": "Weeks 3 to 4: Build",
-      "detail": "The ladder and the Monday summary run on a handful of clients. You decide the day counts and who is exempt."
+      "detail": "The ladder and the Monday summary run on a few clients. You decide the day counts and who is exempt."
     },
     {
       "name": "Week 5 on: Train and review",
@@ -95,7 +95,7 @@
       "a": "The row is marked received but not correct, and a reply is drafted that says what came in, what was needed, and how to tell them apart. Typical cases: a transaction list in place of a statement, or the wrong month."
     },
     {
-      "q": "Is this useful for monthly bookkeeping as well as tax?",
+      "q": "Is this useful for monthly bookkeeping and tax?",
       "a": "It is more useful monthly, because the same request repeats twelve times and patterns show. After a quarter the tracker tells you which clients need a standing calendar reminder and which need read-only bank access discussed."
     },
     {

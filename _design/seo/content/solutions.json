@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "Services",
-      "body": "- [Claude consultant](/solutions/claude-consultant/): what the first six weeks involve, and when not to hire one.\n- [AI workflow audit](/solutions/ai-workflow-audit/): the scoring sheet we use, free to copy.\n- [Claude Projects setup](/solutions/claude-projects-setup/): which Projects to create and what goes in each.\n- [Claude Team rollout](/solutions/claude-team-rollout/): seat order, naming and the weekly review.\n- [Claude implementation for mid-sized teams](/solutions/claude-implementation-services/): who does what, department by department.\n- [Claude training for teams](/solutions/claude-training-for-teams/): session plans by role.\n- [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/): four phases and their gates.\n- [AI pilot programme](/solutions/ai-pilot-program/): the charter, with a stop rule.\n- [AI governance and guardrails](/solutions/ai-governance-guardrails/): controls staff can apply at the desk.\n- [AI change management](/solutions/ai-change-management/): champions, and what managers should say.\n- [AI automation agency](/solutions/ai-automation-agency/) and its [small business version](/solutions/ai-automation-agency-small-business/): the engagement compared with the alternatives.\n- [Website redesign](/solutions/website-redesign-with-ai-workflows/): a site that feeds your intake.\n- [Care Plan](/solutions/claude-care-plan/): small, ongoing upkeep.\n\nClaude is our default because we think it writes the best first drafts, but it is not the only thing we set up. We also work with ChatGPT and the OpenAI API, Grok (from xAI), Microsoft 365 Copilot, Gemini and open-weight models, and choose by task, data policy, cost and the tools you already run. Relative is an independent studio with no affiliation to any of these companies."
+      "body": "- [Claude consultant](/solutions/claude-consultant/): what the first six weeks involve, and when not to hire one.\n- [AI workflow audit](/solutions/ai-workflow-audit/): the scoring sheet we use, free to copy.\n- [Claude Projects setup](/solutions/claude-projects-setup/): which Projects to create and what goes in each.\n- [Claude Team rollout](/solutions/claude-team-rollout/): seat order, naming and the weekly review.\n- [Claude implementation for mid-sized teams](/solutions/claude-implementation-services/): who does what, department by department.\n- [Claude training for teams](/solutions/claude-training-for-teams/): session plans by role.\n- [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/): four phases and their gates.\n- [AI pilot programme](/solutions/ai-pilot-program/): the charter, with a stop rule.\n- [AI governance and guardrails](/solutions/ai-governance-guardrails/): controls staff can apply at the desk.\n- [AI change management](/solutions/ai-change-management/): champions, and what managers should say.\n- [AI automation agency](/solutions/ai-automation-agency/) and its [small business version](/solutions/ai-automation-agency-small-business/): the engagement compared with the alternatives.\n- [Website redesign](/solutions/website-redesign-with-ai-workflows/): a site that feeds your intake.\n- [Care Plan](/solutions/claude-care-plan/): small, ongoing upkeep.\n\nClaude is our default because we think it writes the best first drafts, but it is not the only thing we set up. We also work with ChatGPT and the OpenAI API, Grok (from xAI), Microsoft 365 Copilot, Google's Gemini and open-weight models, and choose by task, data policy, cost and the tools you already run. Relative is an independent studio with no affiliation to any of these companies."
     },
     {
       "h2": "Workflows we set up most often",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Packages and prices",
-      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic. Large organisations are scoped and quoted; there is no published price for them."
+      "body": "**Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. Claude seats are billed separately by Anthropic. Large organisations are scoped and quoted."
     },
     {
       "h2": "Design and development work",
@@ -97,7 +97,7 @@
     },
     {
       "q": "Do you work with large organisations?",
-      "a": "Yes, through a scoped engagement that starts with one pilot team and a written charter. There is no package for organisations of 500 or more. The enterprise page explains what a pilot includes and how it is quoted."
+      "a": "Yes, through a scoped engagement that starts with one pilot team and a written charter. The enterprise page explains what a pilot includes and how it is quoted."
     },
     {
       "q": "What is the free Time-Back Plan?",

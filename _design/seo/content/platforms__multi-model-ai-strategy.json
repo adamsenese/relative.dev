@@ -59,7 +59,7 @@
   ],
   "worked_example": {
     "title": "For example: one company, four jobs, three vendors",
-    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "note": "Illustrative example, not a client result.",
     "body": "Take a 220-person professional services company on Microsoft 365.\n\n**Job 1: client drafting.** Proposals and reports written from past work and a house style. Question 2 points to documents, and question 4 is tested on 10 past proposals. The team prefers Claude's drafts. Outcome: Claude, with a Project per practice area.\n\n**Job 2: in-document help.** Email threads, meeting recaps, spreadsheet summaries for everyone. Question 2 settles it. Outcome: Microsoft 365 Copilot.\n\n**Job 3: classifying 3,000 inbound requests a week** in the service tool. Question 3: software is calling the model. A test set of 100 requests is run on two models. A smaller, faster model from the Claude API passes. Outcome: that model, behind a switchable layer.\n\n**Job 4: one client's files that may not leave the building.** Question 1 stops the sequence. Outcome: an open-weight model on the company's own server, for that client's document search only.\n\n**The written strategy:** Copilot as the base layer, Claude as the first exception, the private model as the second. Three vendors, four jobs, two pages, reviewed in June."
   },
   "fit": {
