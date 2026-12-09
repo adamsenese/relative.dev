@@ -751,3 +751,11 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
 }
 html.im.reduced *, html.im.reduced *::before, html.im.reduced *::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; animation-iteration-count: 1 !important; }
 html.im.reduced .cta .dm, html.im.reduced .brand svg path, html.im.reduced .wrow h3::before, html.im.reduced #heroWeek .week-cell { transition: none; }
+
+/* phones: the AI names stack, divided by hair rules, so no line ever starts with a divider */
+@media (max-width: 600px) {
+    html.im .ai ul { display: block; max-width: 15rem; }
+    html.im .ai li { display: block; padding: 9px 0; white-space: normal; }
+    html.im .ai li + li { border-top: 1px solid var(--hair); }
+    html.im .ai li + li::before { content: none; }
+}

@@ -4,11 +4,11 @@
   "meta_description": "AI for small business, set up for you: audit, Claude, three workflows and training in six weeks for $9,000. Start with a free Time-Back Plan in 2 days.",
   "h1": "AI for small business: your week back, at a fixed price",
   "eyebrow": "Small business · Under 50",
-  "lede": "AI for small business does not need a strategy document. It needs someone to find the hours worth handing over, set the tools up around your own templates and prices, and stay until your team uses them without thinking. We do that in six weeks for a fixed price, and the first step is free.",
+  "lede": "AI for small business does not need a strategy document. It needs someone to spot which hours can go, build the setup from your own templates and prices, and keep turning up until it is habit. That takes us six weeks at a fixed price, and the first step is free.",
   "sections": [
     {
       "h2": "What a small business gets back",
-      "body": "In an owner-led business the owner is the bottleneck. What comes back first is routine written work. Our typical figures for a small team are about 3 hours a week on the inbox and new inquiries, 4 on quotes, proposals and letters, 2 on follow-ups and 3 on intake and forms. We measure your real numbers with you.\n\nClaude (Anthropic's AI assistant) is what we set up for most firms, because its drafts tend to need the least rewriting. If you already pay for ChatGPT or Microsoft 365 Copilot, or another model suits a task better, we use that and say why."
+      "body": "In an owner-led business the owner is the bottleneck. What comes back first is routine written work. Our typical figures for a small team are about 3 hours a week on the inbox and new inquiries, 4 on quotes, proposals and letters, 2 on follow-ups and 3 on intake and forms. We measure your real numbers with you.\n\nMost small firms end up on Claude (Anthropic's AI assistant) with us: owners rewrite its drafts least. If you already pay for ChatGPT or Microsoft 365 Copilot, or another model suits a task better, we use that and say why."
     },
     {
       "h2": "The first workflows",
@@ -54,7 +54,7 @@
     }
   ],
   "fit": {
-    "smb": "For you, with up to 49 people and an owner or office manager who can give an hour or two a week. Not for you as a sole operator with a light inbox.",
+    "smb": "For you, if the business has up to 49 people and someone senior can spare an hour or two a week. Not for you as a sole operator with a light inbox.",
     "mid": "With 50 to 499 people, one team can start on a package; the mid-sized companies page adds the seat plan and policy.",
     "large": "With 500 or more, packages do not apply. Work is scoped and begins with a pilot team."
   },

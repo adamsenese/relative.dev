@@ -1,5 +1,0 @@
-User-agent: *
-Disallow: /_design/
-Disallow: /for/
-
-Sitemap: https://relative.dev/sitemap.xml

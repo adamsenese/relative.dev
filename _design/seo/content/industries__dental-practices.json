@@ -1,7 +1,7 @@
 {
   "slug": "/industries/dental-practices/",
   "title": "AI for Dental Practices | Relative",
-  "meta_description": "AI for dental practices: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for dental practices: recall, unscheduled treatment follow-ups, insurance narratives and office answers drafted by Claude. Chart data stays put.",
   "h1": "AI for dental practices: where the hours come back",
   "eyebrow": "Dental practices · Overview",
   "lede": "AI for dental practices is not about the chair. It is about the desk: recall, unscheduled treatment, insurance letters and the policy questions every office answers ten times a day. This overview shows where Claude (Anthropic's AI assistant) helps, what it should never touch, and which guide fits your practice.",
@@ -12,7 +12,7 @@
     },
     {
       "h2": "Patient information: what stays in your practice system",
-      "body": "Start with work that needs no chart data. Message wording, templates, policy answers and narrative structure can all be drafted without a name or a record. Your practice system keeps the patient list and does the sending.\n\nGoing further is a decision for the practice and its compliance adviser, including which agreements must be in place. We work within that decision and hold no healthcare compliance certification."
+      "body": "Start with work that needs no chart data. Message wording, templates, policy answers and narrative structure can all be drafted without a name or a record. Your practice system keeps the patient list and does the sending.\n\nGoing further, and under which agreements, is for the practice and its compliance adviser to decide. We work within that decision and hold no healthcare compliance certification."
     },
     {
       "h2": "Guides for dental practices",
@@ -76,7 +76,7 @@
       "a": "Small practices use published packages: Foundations at $9,000 or Full Studio at $12,000, with an optional Care Plan at $99 a month billed annually. Groups start one team on a package and scope the rest. Large organisations are quoted after a scoping call."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our practice management system?",
       "a": "It works beside it. Your practice management system remains the record and keeps scheduling, reports and outbound messages. Claude supplies wording, letters and answers from documents. We do not connect to clinical records for the starting workflows, and they do not need it."
     }
   ],

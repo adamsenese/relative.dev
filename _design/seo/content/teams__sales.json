@@ -1,7 +1,7 @@
 {
   "slug": "/teams/sales/",
   "title": "Claude for Sales and Proposal Teams | Relative",
-  "meta_description": "Claude for sales and proposal teams: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
+  "meta_description": "Claude for sales and proposal teams: call recaps, CRM notes, follow-ups and RFP first drafts. Sellers keep the price, the promise and the relationship.",
   "h1": "Claude for sales and proposal teams: the recurring work worth handing over",
   "eyebrow": "Teams · Sales and proposals",
   "lede": "Claude (Anthropic's AI assistant) for sales and proposal teams takes the writing that follows a conversation: the recap, the CRM note, the next touch, the first draft of an RFP answer. Sellers keep the conversation, the price and every promise made to a buyer.",
@@ -12,7 +12,7 @@
     },
     {
       "h2": "Controls: who approves, what is logged",
-      "body": "Reps send from their own accounts. RFP answers come only from library entries with an owner and a verification date, and the bid manager signs the compliance matrix. Price lists can be supplied as a source, and discounts never are. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nClaude is our first choice for proposal work, since it handles long RFP documents and holds a supplied voice well. Where a CRM's built-in assistant already writes decent call notes, we leave that alone and build round it."
+      "body": "Reps send from their own accounts. RFP answers come only from library entries with an owner and a verification date, and the bid manager signs the compliance matrix. Price lists can be supplied as a source, and discounts never are. A person reviews before anything goes out. Teams work on business-grade Claude plans where data is not used for model training by default, and sensitive records stay where they already live.\n\nClaude is our first choice for proposal work, since it handles long RFP documents and holds a supplied voice well. Where a CRM's built-in assistant already writes decent call notes, we leave that alone and build round it."
     },
     {
       "h2": "Guides for sales teams",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Starting, and what it costs",
-      "body": "Small teams start with a fixed price. For one team the published packages apply: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a website redesign included. The Care Plan is $99 a month, billed annually. Large bid organisations get a scoped pilot, never a list price: see [the enterprise page](/solutions/enterprise/). After the sale, see [Claude for customer support teams](/teams/customer-support/). All functions are in the [teams index](/teams/)."
+      "body": "One team starts on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a website redesign. Large bid organisations get a scoped pilot, never a list price: see [the enterprise page](/solutions/enterprise/). After the sale, see [Claude for customer support teams](/teams/customer-support/). All functions are in the [teams index](/teams/)."
     }
   ],
   "workflows": [
@@ -68,15 +68,15 @@
       "a": "Recaps, CRM notes, follow-ups, RFP summaries and first drafts from an approved library suit it well. Setting a price, offering a discount, naming a reference customer or deciding whether a lead is qualified do not. Those belong to a person."
     },
     {
-      "q": "What controls should stay in place?",
+      "q": "What should a sales manager keep control of?",
       "a": "The rep reviews and sends everything under their own name. Product claims come from approved sources only. RFP answers carry a named reviewer. Legal still reads terms. Add one rule: where the source material does not contain the answer, the draft leaves a visible gap instead of filling it."
     },
     {
-      "q": "Does it work beside the systems we already run?",
+      "q": "Does it work with our CRM and proposal tool?",
       "a": "Yes. It works from call notes or transcripts and CRM exports, and produces text shaped for your CRM's fields and your proposal tool. Whether anything passes across directly depends on what those systems and your plan allow. Pasting works on day one."
     },
     {
-      "q": "How does one team start, and how is a larger rollout scoped?",
+      "q": "How does a sales team start, and how is a bid organisation scoped?",
       "a": "A small sales team starts with Foundations and follow-ups as the first workflow. A large bid team starts with a scoped pilot on two or three live RFPs, quoted after a call. The free Time-Back Plan is the first step for either."
     }
   ],

@@ -1,7 +1,7 @@
 {
   "slug": "/industries/local-government/",
   "title": "Generative AI for Local Government Agencies",
-  "meta_description": "Generative AI for local government agencies: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "Generative AI for local government agencies: inquiry replies, records request logging, staff reports and agenda packets drafted for a public employee.",
   "h1": "Generative AI for local government agencies: where the hours come back",
   "eyebrow": "Local government · Pilot teams",
   "lede": "Generative AI for local government agencies earns its place in the written work around public service: acknowledging inquiries, logging records requests, assembling staff reports and agenda packets. An assistant drafts; a public employee reviews and signs.",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "What working with a two-person studio looks like",
-      "body": "You work with Adam and Dom from the first call to the last review session. They have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles. A government engagement is scoped and quoted, and usually begins with one pilot team; [Claude for enterprise teams](/solutions/enterprise/) explains how pilots run.\n\nOur default is Claude (Anthropic's AI assistant), which we find the most dependable for long, formal documents. Many agencies already license Microsoft 365 Copilot or Gemini for Google Workspace, and some must keep data on their own infrastructure, so we choose by task, data policy and what you are permitted to use.\n\nNeighbouring sectors: [higher education](/industries/higher-education/) and [healthcare administration](/industries/healthcare-administration/). All sectors are on the [industries index](/industries/). Very small offices can start from our [small business page](/solutions/small-business/)."
+      "body": "You work with Adam and Dom from the first call to the last review session. They have worked with brands including CME, Marvin Windows, Hyatt and P&G in agency and in-house roles. A government engagement is scoped and quoted, and usually begins with one pilot team; [Claude for enterprise teams](/solutions/enterprise/) explains how pilots run.\n\nWe start from Claude (Anthropic's AI assistant), the tool we find most dependable on long, formal documents. Many agencies already license Microsoft 365 Copilot or Gemini for Google Workspace, and some must keep data on their own infrastructure, so we choose by task, data policy and what you are permitted to use.\n\nNeighbouring sectors: [higher education](/industries/higher-education/) and [healthcare administration](/industries/healthcare-administration/). All sectors are on the [industries index](/industries/). Very small offices can start from our [small business page](/solutions/small-business/)."
     }
   ],
   "workflows": [
@@ -80,7 +80,7 @@
       "a": "There is no published price here. Government work is scoped and quoted against a written statement of work, usually for one pilot team, so it can pass through purchasing. Very small offices may suit one of our fixed packages."
     },
     {
-      "q": "How long before we see hours back?",
+      "q": "How long before staff notice a difference?",
       "a": "Once a workflow is live, staff usually notice within weeks, on routine replies and report first drafts. The longer part comes before: records, security and purchasing reviews. Start those early."
     }
   ],

@@ -1,10 +1,10 @@
 {
   "slug": "/industries/real-estate/",
   "title": "AI for Real Estate Brokerages and Teams | Relative",
-  "meta_description": "AI for real estate brokerages: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for real estate brokerages: listing copy, lead follow-up and contract-to-close timelines drafted by Claude, checked by agents and coordinators.",
   "h1": "AI for real estate brokerages: where the hours come back",
   "eyebrow": "Real estate · Overview",
-  "lede": "AI for real estate brokerages is useful in two places: the writing agents owe every listing and lead, and the dates and emails coordinators manage from contract to close. This overview shows where Claude (Anthropic's AI assistant) helps, where fair housing and brokerage rules set limits, and which guide to read.",
+  "lede": "AI for real estate brokerages is useful in two places: the writing agents owe every listing and lead, and the dates and emails coordinators manage from contract to close. Here is where Claude (Anthropic's AI assistant) fits, where fair housing and brokerage rules set limits, and which guide to read.",
   "sections": [
     {
       "h2": "Where the week goes in real estate teams and brokerages",
@@ -73,10 +73,10 @@
     },
     {
       "q": "What does it cost for a small brokerage, and how are larger ones priced?",
-      "a": "Small teams use published packages: Foundations at $9,000 one-time or Full Studio at $12,000 with a website redesign, plus an optional Care Plan at $99 a month billed annually. Larger brokerages start one team on a package and scope the rest. Franchise groups are quoted."
+      "a": "Small teams use published packages: Foundations at $9,000 one-time or Full Studio at $12,000 with a website redesign, plus an optional Care Plan at $99 a month billed annually. A larger brokerage puts one team on a package first; the remainder is scoped. Franchise groups are quoted."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our CRM and transaction system?",
       "a": "It works with what your CRM and transaction system can export and accept: lead lists, closing dates, executed contracts as PDFs. Those systems stay the record. Where a CRM's built-in assistant already covers a task, we would sooner you used it than paid for overlap."
     }
   ],

@@ -55,8 +55,8 @@
     "note": "Illustrative example, not a client result."
   },
   "fit": {
-    "smb": "Rarely needed. A small firm should configure the client area in software it already pays for. Not for you if you have fewer than a few dozen active clients at a time.",
-    "mid": "The reader this is for: a firm of 50 to 300 whose existing portal handles files but not status or requests. A three-view first version, scoped and quoted. Not for you if engagement status is not tracked anywhere yet.",
+    "smb": "Rarely needed. A small firm should configure the client area in software it already pays for. Not for you while active clients number in the teens: email is still cheaper.",
+    "mid": "Written mainly for a firm of 50 to 300 whose existing portal handles files but not status or requests. A three-view first version, scoped and quoted. Not for you if engagement status is not tracked anywhere yet.",
     "large": "A fit for one practice or office as a first release, with IT, security and risk defining storage and sign-in, quoted after discovery. Not for you if a firm-wide client platform is already in procurement."
   },
   "steps": [

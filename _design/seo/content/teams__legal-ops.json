@@ -1,7 +1,7 @@
 {
   "slug": "/teams/legal-ops/",
   "title": "Claude for Legal Operations | Relative",
-  "meta_description": "Claude for legal operations: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
+  "meta_description": "Claude for legal operations: intake, risk tiering, playbook comparison and template drafts prepared for attorney review. Advice and sign-off stay put.",
   "h1": "Claude for legal operations: the recurring work worth handing over",
   "eyebrow": "Teams · Legal operations",
   "lede": "Claude (Anthropic's AI assistant) for legal operations prepares work for lawyers and never replaces their review. Intake, tiering, comparison against your playbook and first drafts from your templates can be handed over. Advice, negotiation and sign-off cannot, and this page marks where that line falls.",
@@ -12,7 +12,7 @@
     },
     {
       "h2": "Controls: who approves, what is logged",
-      "body": "The general counsel decides in advance what may be processed, how outputs are stored and which matters are excluded. Those are questions of privilege and confidentiality, and they are for your lawyers. Access is limited to the legal team. Every matter records its reviewing attorney. Relative does not give legal advice. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nClaude is our default for legal work because it stays close to long documents and quotes its sources. If your CLM or document tool includes a comparison feature your lawyers already trust, we design round it."
+      "body": "The general counsel decides in advance what may be processed, how outputs are stored and which matters are excluded. Those are questions of privilege and confidentiality, and they are for your lawyers. Access is limited to the legal team. Every matter records its reviewing attorney. We give no legal advice. A person reviews before anything goes out. Teams work on business-grade Claude plans where data is not used for model training by default, and sensitive records stay where they already live.\n\nClaude is our default for legal work because it stays close to long documents and quotes its sources. If your CLM or document tool includes a comparison feature your lawyers already trust, we design round it."
     },
     {
       "h2": "Guides for legal operations teams",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "Starting, and what it costs",
-      "body": "Small legal teams start with a fixed price. For one team the published packages apply: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a website redesign included. The Care Plan is $99 a month, billed annually. Larger departments get a scoped pilot with no published price, described on [the enterprise page](/solutions/enterprise/). The workspace itself is covered in [Claude for IT and knowledge management teams](/teams/it-knowledge/). All functions are in the [teams index](/teams/)."
+      "body": "One team starts on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks with a website redesign. Larger departments get a scoped pilot with no published price, described on [the enterprise page](/solutions/enterprise/). The workspace itself is covered in [Claude for IT and knowledge management teams](/teams/it-knowledge/). All functions are in the [teams index](/teams/)."
     }
   ],
   "workflows": [
@@ -68,15 +68,15 @@
       "a": "Preparation suits it: gathering facts, proposing a tier, comparing a draft with your standard, filling templates and reporting on the queue. Judgement does not: advising, accepting risk, negotiating, or handling anything novel or connected to a dispute. An attorney reviews every output that informs a legal decision."
     },
     {
-      "q": "What controls should stay in place?",
+      "q": "What must the general counsel keep control of?",
       "a": "Attorney review and existing signature authority, unchanged. Add restricted access, a record of the reviewer on every matter, a written list of excluded matter types, and the general counsel's decision on privilege and confidentiality made before any document is processed."
     },
     {
-      "q": "Does it work beside the systems we already run?",
+      "q": "Does it work with our CLM or matter system?",
       "a": "Yes. Your CLM or matter system remains the record. The work happens before and beside it: an intake form, comparison and drafting in a restricted workspace, with results filed as you file them today. Any connection to legal systems is decided with IT and the general counsel."
     },
     {
-      "q": "How does one team start, and how is a larger rollout scoped?",
+      "q": "How does a legal team start, and how is a larger department scoped?",
       "a": "A small team starts with a package and the NDA workflow, usually within a month. A larger department starts with approvals from the general counsel, IT, security and privacy, then a pilot on one or two contract types, quoted individually. Either can begin with the free Time-Back Plan."
     }
   ],

@@ -1,7 +1,7 @@
 {
   "slug": "/industries/law-firms/",
   "title": "AI for Law Firms | Relative",
-  "meta_description": "AI for law firms: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for law firms: intake summaries, engagement letters, status updates and firm know-how drafted by Claude for attorney review. No unsupervised research.",
   "h1": "AI for law firms: where the hours come back",
   "eyebrow": "Law firms · All sizes",
   "lede": "AI for law firms is most useful, and safest, in the work that surrounds legal judgement: intake, letters, status updates, first-pass summaries and the firm's own know-how. We set up Claude (Anthropic's AI assistant) to draft those for attorney review. We do not build unsupervised legal research.",
@@ -12,7 +12,7 @@
     },
     {
       "h2": "Confidentiality, privilege and your bar's AI guidance",
-      "body": "This is the constraint that matters most. Duties of competence, confidentiality, supervision and reasonable fees apply to AI tools, and bar guidance is still developing. Read your own jurisdiction's position. We do not give ethics advice.\n\nOur part is practical: business-grade plans where data is not used for model training by default, a written rule on what may be entered, matter files left in your practice management system, and attorney review on every output.\n\nWe are Claude-first, mainly for how it handles long documents and a firm's style. Client guidelines or an existing ChatGPT Enterprise agreement are good reasons to choose differently."
+      "body": "This is the constraint that matters most. Duties of competence, confidentiality, supervision and reasonable fees apply to AI tools, and bar guidance is still developing. Your state bar's position is the one that counts. We do not give ethics advice.\n\nOur part is practical: business-grade plans where data is not used for model training by default, a written rule on what may be entered, matter files left in your practice management system, and attorney review on every output.\n\nWe are Claude-first, mainly for how it handles long documents and a firm's style. Client guidelines or an existing ChatGPT Enterprise agreement are good reasons to choose differently."
     },
     {
       "h2": "Guides for law firms",
@@ -76,11 +76,11 @@
       "a": "Small firms pay $9,000 or $12,000, one-time, with an optional $99 a month Care Plan billed annually. Large firms receive a fixed quote for a scoped pilot. We publish no price for that."
     },
     {
-      "q": "How long before we see hours back?",
+      "q": "How long before attorneys get time back?",
       "a": "Intake summaries are often live in week three. The fuller effect comes after the review sessions, once drafts need few corrections."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our practice management and document systems?",
       "a": "Yes, alongside your practice management and document systems, connected where they permit and by export where they do not. Conflicts, billing and the matter file stay where they are."
     }
   ],

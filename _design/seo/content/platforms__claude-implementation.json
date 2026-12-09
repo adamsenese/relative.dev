@@ -24,7 +24,7 @@
     },
     {
       "h2": "What to confirm with Anthropic before you buy",
-      "body": "- How content is used and retained under each product. The assistant, the coding tool and the API are covered by separate terms: read each.\n- Sign-in and provisioning options on the plan you are considering.\n- Where data is processed, if location matters to you.\n- Seat minimums, billing, and how Claude Code and API usage are charged.\n- What administrators can see and export.\n\nThe binding answer comes from Anthropic, in writing."
+      "body": "- How content is used and retained under each product. Check which of Anthropic's terms covers the assistant, the coding tool and the API, and read each.\n- Sign-in and provisioning options on the plan you are considering.\n- Where data is processed, if location matters to you.\n- Seat minimums, billing, and how Claude Code and API usage are charged.\n- What administrators can see and export.\n\nThe binding answer comes from Anthropic, in writing."
     },
     {
       "h2": "How a scoped engagement is priced, and why it starts with a pilot",

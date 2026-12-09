@@ -84,7 +84,7 @@
   "faq": [
     {
       "q": "Can we use Claude without entering patient health information?",
-      "a": "Yes, and that is how we suggest a practice starts. Recall wording, follow-up versions, policy answers and inquiry templates are all written without chart data. Your practice system keeps the patient list and does the sending. Going beyond that is your decision to make with your compliance adviser."
+      "a": "Yes, and that is how we suggest a practice starts. Recall wording, follow-up versions, policy answers and inquiry templates are all written without chart data. The list of who is due, and the sending, never leave your practice system. Going beyond that is your decision to make with your compliance adviser."
     },
     {
       "q": "Does it connect to our practice management software?",

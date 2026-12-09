@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "Our default, stated plainly",
-      "body": "We use Claude first: for drafting, long documents, team playbooks and agent work. Three reasons. In our daily use it produces the first drafts we edit least. Its business plans do not use customer content for model training, though you should confirm the current terms yourself. And we know how to set it up well, which matters more than small differences between models.\n\nA default is a starting point. Relative is an independent studio, so nothing but the work decides when we depart from it."
+      "body": "We use Claude first: for drafting, long documents, team playbooks and agent work. Three reasons. In our daily use it produces the first drafts we edit least. Its business plans do not use customer content for model training by default, though you should confirm the current terms yourself. And we know how to set it up well, which matters more than small differences between models.\n\nA default is a starting point. Relative is an independent studio, so nothing but the work decides when we depart from it."
     },
     {
       "h2": "Five questions that decide the model",

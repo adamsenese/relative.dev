@@ -1,10 +1,10 @@
 {
   "slug": "/industries/veterinary-clinics/",
   "title": "AI for Veterinary Clinics | Relative",
-  "meta_description": "AI for veterinary clinics: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for veterinary clinics: reminders, check-ins, discharge sheets and estimate explanations drafted from your protocols. Vets approve anything clinical.",
   "h1": "AI for veterinary clinics: where the hours come back",
   "eyebrow": "Veterinary clinics · Independent practices",
-  "lede": "AI for veterinary clinics should take writing off the team without touching medicine. We set up Claude (Anthropic's AI assistant) to draft reminders, check-ins, discharge sheets and estimate explanations from your own protocols and the doctor's notes. Staff send them, veterinarians approve anything clinical, and no client gets medical advice from software.",
+  "lede": "AI for veterinary clinics should take writing off the team without touching medicine. Claude (Anthropic's AI assistant), set up our way, drafts reminders, check-ins, discharge sheets and estimate explanations from your own protocols and the doctor's notes. Staff send them, veterinarians approve anything clinical, and no client gets medical advice from software.",
   "sections": [
     {
       "h2": "Where the week goes in veterinary clinics",
@@ -82,11 +82,11 @@
       "a": "$9,000 for Foundations or $12,000 for Full Studio, one-time. The optional Care Plan is $99 a month, billed annually. Hospital groups are scoped and quoted after a conversation."
     },
     {
-      "q": "How long before we see hours back?",
+      "q": "How soon does the desk get relief?",
       "a": "Check-in messages are usually going out by week three. Discharge drafting follows once the doctors have agreed one outline, which is the step that takes longest."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our veterinary practice software?",
       "a": "Yes, beside your practice management system. It uses exports you already produce, and finished documents are saved back as usual."
     }
   ],

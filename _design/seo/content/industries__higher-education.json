@@ -1,7 +1,7 @@
 {
   "slug": "/industries/higher-education/",
   "title": "Claude for Higher Education Staff | Relative",
-  "meta_description": "Claude for higher education: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "Claude for higher education administration: inboxes answered from published policy, committee papers and procedures, piloted in one unit for one term.",
   "h1": "Claude for higher education: where the hours come back",
   "eyebrow": "Higher education · Overview",
   "lede": "Claude (Anthropic's AI assistant) for higher education, as we approach it, means an assistant working for administrative staff: inboxes answered from published policy, committee papers, procedures and routine reports. Teaching and research are out of scope. This overview explains where a unit-level pilot fits and which of two guides to read.",
@@ -80,7 +80,7 @@
       "a": "Institutional work is scoped, not priced from a list. The quote reflects the unit, the number of staff, the workflows and the reviews required, and it is fixed for the pilot. Very small schools may fit our published small business packages, which are described elsewhere on the site."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our student system and CRM?",
       "a": "It sits beside your student system, CRM and document stores, which remain the systems of record. Inputs are public pages, notes and standard aggregate exports. If the institution already has an agreement with an AI vendor, we would normally build the pilot on that platform."
     }
   ],

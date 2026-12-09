@@ -1,7 +1,7 @@
 {
   "slug": "/industries/healthcare-administration/",
   "title": "Generative AI for Health Systems: Start Non-Clinical",
-  "meta_description": "Generative AI for health systems: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "Generative AI for health systems, starting on the administrative side: one non-clinical pilot team, no patient data, a charter and a stop rule.",
   "h1": "Generative AI for health systems: where the hours come back",
   "eyebrow": "Health systems · Overview",
   "lede": "Generative AI for health systems does not have to begin with clinical risk. Administrative teams write, search and summarise all day without touching a patient record. This overview explains where a bounded pilot with Claude (Anthropic's AI assistant) fits, what stays out, and which of two guides to read.",
@@ -45,7 +45,7 @@
   ],
   "fit": {
     "smb": "Independent practices should not use this page. Our medical and dental pages describe published packages that fit a small office.",
-    "mid": "A single hospital or clinic group can run the same pilot with a shorter approvals path. Not for you without a senior sponsor.",
+    "mid": "One hospital or a clinic group: the same pilot, usually with fewer sign-offs. Not for you without a senior sponsor.",
     "large": "This is where large organisations start: one non-clinical team, a charter, an approvals pack and a stop rule, scoped and quoted."
   },
   "steps": [
@@ -59,7 +59,7 @@
     },
     {
       "name": "Pilot",
-      "detail": "Two or three workflows in daily use, with a weekly review of real outputs."
+      "detail": "The team uses two or three workflows every day; we review real outputs with them each week."
     },
     {
       "name": "Decision",
@@ -80,7 +80,7 @@
       "a": "Small independent practices use the published packages described on our medical practices pages. Health systems and hospitals are always scoped: the quote reflects the pilot team's size, the workflows, the approvals required and the duration, and it is fixed for the pilot."
     },
     {
-      "q": "How long before we see hours back?",
+      "q": "How long from approval to a working pilot?",
       "a": "Approvals usually take longer than the build. Once a pilot team has access, the first workflows are in use within a couple of weeks. We do not forecast hours. The pilot charter names what will be measured, and the report states what was found."
     }
   ],

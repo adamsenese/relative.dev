@@ -15,7 +15,7 @@ Python 3.8+, standard library only. Run it from anywhere.
 | Reads | |
 |---|---|
 | `_design/seo/pages.json` | The briefs. Treated as final; never written. Do not rerun `_build/build.py`. |
-| `_design/seo/content/*.json` | One file per page or hub, in the shape described in `CONTENT-SCHEMA.md`. Sub-folders (such as `_samples/`) are ignored. |
+| `_design/seo/content/*.json` | One file per page or hub, in the shape described in `CONTENT-SCHEMA.md`. Sub-folders (such as `_samples/`) are ignored. Slugs must sit in one of the six sections: solutions, platforms, development, industries, teams, guides. |
 | `assets/logos/*.svg` | The four mono marks, inlined into every page. |
 
 | Writes | |
@@ -78,12 +78,13 @@ The same `--out` trick previews the real content without touching the site root.
 
 ## The template
 
-Order on every page: bar, breadcrumb, eyebrow / H1 / lede with the primary button, the writer's sections, (hubs: the list of child pages), workflows as before and after, the worked example with its note, "Is this a fit?" by size, the package block, steps, questions, related pages, the brands row, the closing call to action, footer.
+Order on every page: bar, breadcrumb, eyebrow / H1 / lede with the primary button, the writer's sections, (hubs: the list of child pages), workflows as before and after, the worked example with its note, "Is this a fit?" by size, the package block, steps, questions, related pages, the brands row, the AI row, the closing call to action, footer.
 
 - **One H1**; every block is an H2; workflows, sizes, steps and questions are H3s.
 - **Buttons** come from `cta` in the brief: `free_plan` "Get your free Time-Back Plan", `team_rollout` "Plan your team rollout", `pilot` "Talk to us about a pilot team", `project_quote` "Tell us about your project". All go to the brief's `cta_href`.
 - **Prices** appear only where the brief says `pricing: "packages"`. The block sits straight after the writer's own cost section if there is one, otherwise after the fit section. `scoped` pages show no price anywhere in the template.
 - **Brands row**: heading, four inline mono marks, and the caption, exactly as in the strategy. The same block is on `/hire/` (under the two portraits) and `/for/` (above its footer). It is not on the homepage.
+- **AI row**: directly under the brands row, the heading "AI we build with", six typeset names (Claude, ChatGPT, Grok, Gemini, Microsoft 365 Copilot, open-weight models) and the independence caption. Text only: no AI-company logos, per the strategy's naming rules. Each name links to its `/platforms/` page when that page exists. The same row is on `/hire/`; it is not on the homepage or `/for/`.
 - **Breadcrumb and related links** come from `hub` and `related` in the brief. Labels are made from the slug.
 - **Structured data**: one `@graph` with `BreadcrumbList`, `FAQPage`, and `Service`, `Article` or `CollectionPage` (with an `ItemList` of children) by `schema_type`. Provider and publisher point to `https://relative.dev/#org`. Prices are marked up only on the three package pages listed in `OFFER_PAGES`.
 - **Open Graph image**: `plan.jpg` (the hourglass) on `free_plan` pages, `hire.jpg` (the week) on the rest.

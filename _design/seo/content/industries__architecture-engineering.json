@@ -1,7 +1,7 @@
 {
   "slug": "/industries/architecture-engineering/",
   "title": "AI for Architecture and Engineering Firms",
-  "meta_description": "AI for architecture and engineering firms: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for architecture and engineering firms: minutes, RFI logs, fee proposals and qualifications packages drafted for a professional to review and issue.",
   "h1": "AI for architecture and engineering firms: where the hours come back",
   "eyebrow": "Architecture and engineering · All sizes",
   "lede": "AI for architecture and engineering firms belongs around the design work, never in it. Qualifications packages, meeting minutes, RFI logs and fee proposals consume principals, project managers and marketing coordinators alike. This page shows where the week goes, what can be drafted safely, and where professional responsibility draws a hard line.",
@@ -44,14 +44,14 @@
     }
   ],
   "fit": {
-    "smb": "A practice of 3 to 30 starts with Foundations for project admin. Not for you if you run one or two projects a year.",
+    "smb": "A practice of 3 to 30 starts with Foundations for project admin. Not worth it with only a project or two a year.",
     "mid": "A firm of 50 to 300 starts with the marketing team or one studio on a package. Not for you if nobody can verify the project master sheets.",
-    "large": "A large firm runs a scoped pilot on selected projects or one office, with risk, legal and IT involved and no published price. Not for you if client or insurer terms bar AI-assisted drafting."
+    "large": "For a large firm: one office or a few chosen projects as a scoped, quoted pilot, agreed with risk, legal and IT. Not for you if client or insurer terms bar AI-assisted drafting."
   },
   "steps": [
     {
       "name": "Free plan",
-      "detail": "A short form, then a Time-Back Plan within 2 business days."
+      "detail": "Tell us about one live project. The Time-Back Plan arrives within 2 business days."
     },
     {
       "name": "Write the hand-off list",
@@ -73,14 +73,14 @@
     },
     {
       "q": "What should a firm never hand to AI?",
-      "a": "Design decisions, code and life-safety interpretation, review of submittals and shop drawings, site observations, and anything stamped or sealed. Those carry professional liability and need professional judgement. Projects with security or confidentiality restrictions are excluded altogether."
+      "a": "Anything that needs a licence to decide: design, code and life-safety readings, submittal and shop drawing review, site observations, stamped or sealed documents. Those carry professional liability and need professional judgement. Projects with security or confidentiality restrictions are excluded altogether."
     },
     {
       "q": "What does it cost for a small firm, and how are larger ones priced?",
-      "a": "Small teams start on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks, which includes a website redesign. The Care Plan is $99 a month, billed annually. Multi-office or multi-discipline rollouts are scoped on a call."
+      "a": "A small practice pays $9,000 for Foundations (6 weeks) or $12,000 for Full Studio (10 weeks, with a website redesign), one-time. The Care Plan is $99 a month, billed annually. Multi-office or multi-discipline rollouts are scoped on a call."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our project and document systems?",
       "a": "It works beside your project management and document systems. Drafts are prepared for you to file in whatever you use, and summaries are built from its exports. We promise no direct connection to a specific product."
     }
   ],

@@ -4,7 +4,7 @@
   "meta_description": "Medical practice website redesign: clear service and insurance pages, new patient steps that cut phone calls, and non-clinical inquiries sorted for staff.",
   "h1": "A medical practice website that answers the questions your phones get",
   "eyebrow": "Medical practices · Website",
-  "lede": "A medical practice website redesign should start with your front desk's call log, not a gallery of templates. This page is for the practice manager or physician owner of a small practice whose phones carry questions the website ought to answer. It shows how ten common calls become the site's structure, with Claude (Anthropic's AI assistant) drafting from your staff's answers, and why health information stays out of the web forms.",
+  "lede": "A medical practice website redesign should start with your front desk's call log, not a gallery of templates. It is written for a small practice whose phones carry questions the website ought to answer, and for whoever manages or owns it. It shows how ten common calls become the site's structure, with Claude (Anthropic's AI assistant) drafting from your staff's answers, and why health information stays out of the web forms.",
   "sections": [
     {
       "h2": "Where the hours go when the website does not answer",

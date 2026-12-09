@@ -1,7 +1,7 @@
 {
   "slug": "/industries/manufacturing/",
   "title": "AI for Manufacturing Companies | Relative",
-  "meta_description": "AI for manufacturing companies: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for manufacturing companies: RFQ intake sheets, quote letters, acknowledgments and supplier chasers drafted around the ERP, every figure signed off.",
   "h1": "AI for manufacturing companies: where the hours come back",
   "eyebrow": "Manufacturing · All sizes",
   "lede": "AI for manufacturing companies pays off first in the office, not on the line. The people who quote, acknowledge, expedite and chase are buried in email around the ERP. This page shows where their week goes, what to hand over first, what must stay with your people, and when a small custom app is the better answer.",
@@ -51,7 +51,7 @@
   "steps": [
     {
       "name": "Free plan",
-      "detail": "A short form, then a Time-Back Plan within 2 business days."
+      "detail": "Name the office team under most pressure. The Time-Back Plan arrives within 2 business days."
     },
     {
       "name": "Audit",
@@ -77,10 +77,10 @@
     },
     {
       "q": "What does it cost for a small company, and how are larger ones priced?",
-      "a": "Small teams start on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks, which includes a website redesign. The Care Plan is $99 a month, billed annually. Custom apps and work across several plants are scoped and quoted, with no price given in advance."
+      "a": "An office team starts on Foundations at $9,000 or Full Studio at $12,000, the second including a website redesign. The Care Plan is $99 a month, billed annually. Custom apps and work across several plants are scoped and quoted, with no price given in advance."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our ERP?",
       "a": "It works beside your ERP using the reports and exports it already produces. Nothing is written back. We do not claim ready-made connections to particular systems; the audit establishes what yours can provide."
     }
   ],

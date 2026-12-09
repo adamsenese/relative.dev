@@ -12,7 +12,7 @@
     },
     {
       "h2": "Customer data, store access and who can change what",
-      "body": "An AI workflow needs order numbers, items, status and tracking. It never needs payment details. It drafts replies; it does not issue refunds or edit orders, and those permissions stay with named staff. Build work happens on a duplicate theme, so the live store is untouched until you approve a launch.\n\nOur default assistant is Claude (Anthropic's AI assistant), because we find it holds a brand voice and a policy document well. If your team already runs ChatGPT Enterprise or your helpdesk's own AI, we design around it."
+      "body": "An AI workflow needs order numbers, items, status and tracking. It never needs payment details. It drafts replies; it does not issue refunds or edit orders, and those permissions stay with named staff. We build on a copy of your theme, and nothing reaches the live store until you approve the launch.\n\nOur default assistant is Claude (Anthropic's AI assistant): give it your tone guide and returns policy and it stays inside both. If your team already runs ChatGPT Enterprise or your helpdesk's own AI, we design around it."
     },
     {
       "h2": "Guides for ecommerce brands",
@@ -44,7 +44,7 @@
     }
   ],
   "fit": {
-    "smb": "A small brand usually needs either a focused redesign, which is quoted, or Foundations for the inbox. Not for you if you are still finding your first hundred customers.",
+    "smb": "A small brand usually needs either a focused redesign, which is quoted, or Foundations for the inbox. Not for you before the first hundred customers.",
     "mid": "A mid-sized brand typically starts with the theme audit or with one support team on a package, then plans the rest. Not for you if you need a retained agency on call daily.",
     "large": "A brand inside a larger group gets a scoped engagement with central ecommerce, security and data teams involved, and no published price. Not for you if a global platform team owns every change."
   },
@@ -77,10 +77,10 @@
     },
     {
       "q": "What does it cost for a small brand, and how are larger ones priced?",
-      "a": "Small teams start on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks, which includes a website redesign. The Care Plan is $99 a month, billed annually. Store builds and redesigns are quoted per project at every size, and larger organisations are always scoped."
+      "a": "For AI workflows, a small team takes Foundations at $9,000 or Full Studio at $12,000, which adds a website redesign. The optional Care Plan is $99 a month, billed annually. Store builds and redesigns are quoted per project at every size, and larger organisations are always scoped."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our store and helpdesk?",
       "a": "It works with what your systems can share. At the simplest that means order and ticket exports; where your store and helpdesk allow connections, we use them. We check during the audit and promise no specific integration beforehand."
     }
   ],

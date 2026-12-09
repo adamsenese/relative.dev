@@ -20,7 +20,7 @@
     },
     {
       "h2": "Where we would add Claude alongside, and why",
-      "body": "Two kinds of work, in our experience: long documents, and drafting from a curated playbook.\n\nA proposals team is the clearest case. It works from a library of past bids, pricing rules and tone guidance. A Claude Project holding exactly those documents, with written instructions, gives more consistent drafts than an assistant looking across a whole Drive. The curation is what makes the difference.\n\nTwo assistants only work if staff know which is which. That takes one page: \"In a Google app, use Gemini. Writing a proposal, open the Proposals Project.\" How we set up the Claude side is covered in [Claude for Teams rollout](/solutions/claude-team-rollout/)."
+      "body": "Two kinds of work, in our experience: long documents, and drafting from a curated playbook.\n\nA proposals team is the clearest case. It works from a library of past bids, pricing rules and tone guidance. A Claude Project holding exactly those documents, with written instructions, gives more consistent drafts than an assistant looking across a whole Drive. The curation is what makes the difference.\n\nTwo assistants only work if staff know which is which. That takes one page: \"In a Google app, use Gemini. Writing a proposal, open the Proposals Project.\" How we set up the Claude side is covered in [Claude Team rollout](/solutions/claude-team-rollout/)."
     },
     {
       "h2": "What to confirm with Google before you roll out",

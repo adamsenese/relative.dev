@@ -1,7 +1,7 @@
 {
   "slug": "/industries/logistics/",
   "title": "AI for Logistics Companies | Relative",
-  "meta_description": "AI for logistics companies: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for logistics companies: quote requests extracted, replies drafted with the rate left to the rep, status notes from tracking exports. Where to begin.",
   "h1": "AI for logistics companies: where the hours come back",
   "eyebrow": "Logistics · Brokers, carriers, 3PLs",
   "lede": "AI for logistics companies earns its keep in the inbox. Brokers, carriers and 3PLs run on email that has to be read, retyped and answered before a load or a customer moves on. This page maps the week, picks the workflows to start with, sets out what stays human, and points you to a detailed guide for each.",
@@ -51,7 +51,7 @@
   "steps": [
     {
       "name": "Free plan",
-      "detail": "A short form, then a Time-Back Plan within 2 business days."
+      "detail": "Send the form with your desk size. The Time-Back Plan follows within 2 business days."
     },
     {
       "name": "Count",
@@ -73,15 +73,15 @@
     },
     {
       "q": "What should a company never hand to AI?",
-      "a": "The rate, carrier selection, credit decisions and anything said to a customer about a late or damaged shipment. Contract rate tables should stay out of the setup. Accounts with contractual restrictions on AI tools are excluded entirely."
+      "a": "The rate, carrier selection, credit decisions, and the call or email when a shipment is late or damaged. Contract rate tables should stay out of the setup. Accounts with contractual restrictions on AI tools are excluded entirely."
     },
     {
       "q": "What does it cost for a small company, and how are larger ones priced?",
-      "a": "Small teams start on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks, which includes a website redesign. The Care Plan is $99 a month, billed annually. Portals and multi-office rollouts are scoped and quoted."
+      "a": "One desk: Foundations, $9,000 over 6 weeks, or Full Studio, $12,000 over 10 weeks with a website redesign. The Care Plan is $99 a month, billed annually. Portals and multi-office rollouts are scoped and quoted."
     },
     {
-      "q": "Does it work with the software we already use?",
-      "a": "It works alongside your TMS or WMS, using the exports and reports they produce. We do not claim a ready-made connection to any named system. What yours can send and receive is established in the first week."
+      "q": "Does it work with our TMS or WMS?",
+      "a": "It works alongside your TMS or WMS, using the exports and reports they produce. No ready-made connector is promised. What yours can send and receive is established in the first week."
     }
   ],
   "cta": {

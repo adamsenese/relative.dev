@@ -16,11 +16,11 @@
     },
     {
       "h2": "Controls and systems: who approves, what is logged",
-      "body": "HR approves the document set, and only current, signed-off policies are loaded. The assistant holds no employee records and has no link to payroll or your HRIS, so it cannot look up anyone's balance or file. Staff are told plainly not to type sensitive details into it.\n\nWe build this on Claude (Anthropic's AI assistant) by default. If your company has already standardised on another assistant, the three lanes and the test set apply there in exactly the same way. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
+      "body": "HR approves the document set, and only current, signed-off policies are loaded. The assistant holds no employee records and has no link to payroll or your HRIS, so it cannot look up anyone's balance or file. Staff are told plainly not to type sensitive details into it.\n\nOur default for this is Claude (Anthropic's AI assistant). If your company has already standardised on another assistant, the three lanes and the test set apply there in exactly the same way. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements."
     },
     {
       "h2": "What stays with people",
-      "body": "Employment law varies by country, state and sometimes city, and a handbook is not legal advice. Neither is an answer drawn from it. Your HR lead and counsel decide what the policies say. The assistant only repeats them.\n\nIt also should not be anyone's first stop for a problem. An employee asking about harassment or a medical accommodation should reach a person at once, which is why lane 2 routes, quickly and without questions."
+      "body": "Employment law varies by country, state and sometimes city, and a handbook is not legal advice. Neither is an answer drawn from it. What the policies say remains a matter for your HR lead and counsel. The assistant only repeats them.\n\nIt also should not be anyone's first stop for a problem. An employee asking about harassment or a medical accommodation should reach a person at once, which is why lane 2 routes, quickly and without questions."
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",

@@ -1,7 +1,7 @@
 {
   "slug": "/industries/medical-practices/",
   "title": "AI for Medical Practices | Relative",
-  "meta_description": "AI for medical practices: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for medical practices, begun where no patient information is needed: the office manual, notices, authorization templates and the website.",
   "h1": "AI for medical practices: where the hours come back",
   "eyebrow": "Medical practices · Overview",
   "lede": "AI for medical practices should begin on the administrative side, where no patient information is needed: the office manual, notices, vendor email, letter templates and the website. This overview explains where Claude (Anthropic's AI assistant) helps a private practice, where the line sits, and which of three guides to read first.",
@@ -76,11 +76,11 @@
       "a": "Clinical judgement, triage, anything said to a patient about their own care, and coding or medical necessity decisions. Do not enter patient information unless your compliance adviser has approved exactly how. Hiring and disciplinary decisions stay with people as well."
     },
     {
-      "q": "How long before we see hours back?",
+      "q": "How soon does the front office feel it?",
       "a": "The first workflow is usually in use in week three of a Foundations engagement, and the manual search tends to cut interruptions straight away. We do not promise a figure. The weekly review sessions exist so you can see for yourself what is being used."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our EHR and billing system?",
       "a": "Yes, by staying beside it. The EHR, billing system, payer portals and patient portal carry on unchanged. The workflows run on documents, templates and business email. Your new website links out to the portal and scheduling tool you already have."
     }
   ],

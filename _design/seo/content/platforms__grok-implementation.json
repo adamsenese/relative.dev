@@ -88,7 +88,7 @@
   "faq": [
     {
       "q": "Do you implement Grok, or only Claude?",
-      "a": "We implement Grok for teams that want it, starting with a pilot. Claude is our default and the tool we know most deeply, and we say so. If the pilot shows Grok suits a job, we set it up for that job."
+      "a": "We implement Grok for teams that want it, starting with a pilot. Our default is Claude, and it is the tool we have the most hours in. If the pilot shows Grok suits a job, we set it up for that job."
     },
     {
       "q": "What is Grok best used for in a business?",

@@ -255,3 +255,11 @@ html.pg .foot span { padding: 8px 0; }
     html.pg body::before, html.pg #hourfield, html.pg .bar .link, html.pg .hero .acts { display: none; }
     html.pg .close, html.pg .foot { background: none; color: var(--ink); }
 }
+
+/* phones: the AI names stack, divided by hair rules, so no line ever starts with a divider */
+@media (max-width: 600px) {
+    html.pg .ai ul { display: block; max-width: 15rem; }
+    html.pg .ai li { display: block; padding: 9px 0; white-space: normal; }
+    html.pg .ai li + li { border-top: 1px solid var(--hair); }
+    html.pg .ai li + li::before { content: none; }
+}

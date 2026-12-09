@@ -1,7 +1,7 @@
 {
   "slug": "/industries/accounting/",
   "title": "AI for Accounting Firms | Relative",
-  "meta_description": "AI for accounting firms: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for accounting firms: document chasing, intake and close commentary drafted by Claude from your own exports, with staff review. Where to start.",
   "h1": "AI for accounting firms: where the hours come back",
   "eyebrow": "Accounting firms · All sizes",
   "lede": "AI for accounting firms pays off in the work around the numbers: chasing documents, sorting intake, writing the note that explains the report. We set up Claude (Anthropic's AI assistant) to draft that work from your own templates and exports, with your staff reviewing everything before a client sees it.",
@@ -76,11 +76,11 @@
       "a": "Small firms: $9,000 for Foundations or $12,000 for Full Studio, one-time. The Care Plan is $99 a month, billed annually. Large firms get a scoped quote after a conversation, usually for a pilot team first."
     },
     {
-      "q": "How long before we see hours back?",
+      "q": "How soon does a firm notice the difference?",
       "a": "The first workflow is usually in use by week three or four of a package. Expect the first live cycle to feel slower while people check everything."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our tax, ledger and portal software?",
       "a": "It works beside your tax, ledger and portal software, using their exports and logs, connected where those systems allow it. Nothing is replaced."
     }
   ],

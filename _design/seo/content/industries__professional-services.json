@@ -1,7 +1,7 @@
 {
   "slug": "/industries/professional-services/",
   "title": "AI for Professional Services Firms | Relative",
-  "meta_description": "AI for professional services firms: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for professional services firms: proposals, statements of work and status updates drafted from an owned library, within your engagement terms.",
   "h1": "AI for professional services firms: where the hours come back",
   "eyebrow": "Professional services · Mid-sized firms",
   "lede": "AI for professional services firms works best on the unbilled half of the week: proposals, statements of work, status updates and the hunt for the last good version of anything. This page shows where that time goes in a firm of 50 to 300, what to hand over first, and where client confidentiality sets the limits.",
@@ -12,7 +12,7 @@
     },
     {
       "h2": "Client confidentiality and engagement terms",
-      "body": "Engagement letters and NDAs govern what may be reused. Before any past work goes into a shared library, your general counsel or risk partner should confirm the rules. We build libraries from anonymised material by default and tag anything that names a client with its permission status. Regulated practices should confirm the arrangement with their own advisers; we work within your requirements and do not give legal advice.\n\nOur default is Anthropic's Claude, chosen for how it handles long documents and a house style. A firm already standardised on Microsoft 365 Copilot or ChatGPT Enterprise can have the same workflows built there."
+      "body": "Engagement letters and NDAs govern what may be reused. Before any past work goes into a shared library, your general counsel or risk partner should confirm the rules. We build libraries from anonymised material by default and tag anything that names a client with its permission status. Regulated practices should confirm the arrangement with their own advisers. We follow the rules you set and give no legal advice.\n\nOur default is Anthropic's Claude, chosen for how it handles long documents and a house style. If the firm has already committed to Microsoft 365 Copilot or ChatGPT Enterprise, we build the library and drafting routine there."
     },
     {
       "h2": "Guides for professional services firms",
@@ -77,10 +77,10 @@
     },
     {
       "q": "What does it cost for a small firm, and how are larger ones priced?",
-      "a": "Small teams start on a published package: Foundations at $9,000 over 6 weeks, or Full Studio at $12,000 over 10 weeks, which includes a website redesign. The Care Plan is $99 a month, billed annually. Multi-practice rollouts and portal builds are scoped and quoted."
+      "a": "One practice starts on a published package: $9,000 for Foundations over 6 weeks, or $12,000 for Full Studio over 10 weeks with a website redesign. The Care Plan is $99 a month, billed annually. Multi-practice rollouts and portal builds are scoped and quoted."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with the document tools we have?",
       "a": "It works from documents and exports in the tools you have, and drafts in your existing templates. We do not promise direct connections to particular practice management or document systems before seeing them."
     }
   ],

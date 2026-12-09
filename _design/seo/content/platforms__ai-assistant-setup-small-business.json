@@ -16,7 +16,7 @@
     },
     {
       "h2": "Why we set small teams up on Claude by default",
-      "body": "Three reasons. Most small-office busywork is drafting from your own material: quotes, replies, letters, reports. In our daily use, that is where Claude is strongest. A shared Project keeps one job's documents and instructions together, so the newest hire gets the same quality of draft as the owner. And business plans do not use your content to train models, though you should confirm the current terms.\n\nRelative is an independent studio with no tie to any AI company. Claude is our preference, not an obligation. What a prepared setup looks like is on our [Claude Projects setup](/solutions/claude-projects-setup/) page."
+      "body": "Three reasons. Most small-office busywork is drafting from your own material: quotes, replies, letters, reports. In our daily use, that is where Claude is strongest. A shared Project keeps one job's documents and instructions together, so the newest hire gets the same quality of draft as the owner. And business plans do not use your content to train models by default, though you should confirm the current terms.\n\nRelative is an independent studio with no tie to any AI company. Claude is our preference, not an obligation. What a prepared setup looks like is on our [Claude Projects setup](/solutions/claude-projects-setup/) page."
     },
     {
       "h2": "When the assistant you already pay for is enough",

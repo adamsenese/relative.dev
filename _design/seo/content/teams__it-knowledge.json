@@ -1,7 +1,7 @@
 {
   "slug": "/teams/it-knowledge/",
   "title": "Claude for IT and Knowledge Management Teams | Relative",
-  "meta_description": "Claude for IT and knowledge management teams: the recurring work worth handing over, the controls to keep, and how a first team gets started in a month.",
+  "meta_description": "Claude for IT and knowledge management teams: the five admin decisions for the workspace, then knowledge search that starts with one team's documents.",
   "h1": "Claude for IT and knowledge management teams: the recurring work worth handing over",
   "eyebrow": "Teams · IT and knowledge",
   "lede": "Claude (Anthropic's AI assistant) for IT and knowledge management teams means two jobs. One is to run the workspace well: identity, roles, ownership, offboarding. The other is to make internal knowledge findable, starting with one team's documents. This page covers both and the handover between them.",
@@ -12,7 +12,7 @@
     },
     {
       "h2": "Controls: who approves, what is logged",
-      "body": "Access follows your directory. Shared Projects have named business owners and a register. Data use, retention and logging are confirmed with Anthropic in writing and judged by your security, privacy and legal teams, not by us. Knowledge answers cite the document and its date. A person reviews before anything goes out. We set teams up on business-grade Claude plans where data is not used for model training by default, sensitive records stay in the systems where they already live, and we work within your compliance requirements.\n\nWe are Claude-first for knowledge work, because it reasons well over long documents and cites them. Where your collaboration suite's assistant is already licensed across the organisation, such as Microsoft 365 Copilot, we will tell you which jobs it handles perfectly well."
+      "body": "Access follows your directory. Shared Projects have named business owners and a register. Data use, retention and logging are confirmed with Anthropic in writing and judged by your security, privacy and legal teams, not by us. Knowledge answers cite the document and its date. A person reviews before anything goes out. Teams work on business-grade Claude plans where data is not used for model training by default, and sensitive records stay where they already live.\n\nWe are Claude-first for knowledge work, because it reasons well over long documents and cites them. Where your collaboration suite's assistant is already licensed across the organisation, such as Microsoft 365 Copilot, we will tell you which jobs it handles perfectly well."
     },
     {
       "h2": "Guides for IT and knowledge management teams",
@@ -68,15 +68,15 @@
       "a": "Drafting knowledge articles, summarising vendor documentation, writing change notices and answering how-to questions from a curated set suit it. Granting access, approving exceptions, accepting risk and deciding which document is authoritative do not. The custodial side is mostly decisions, made once."
     },
     {
-      "q": "What controls should stay in place?",
+      "q": "Which IT controls extend to the workspace?",
       "a": "Your identity, access and offboarding processes extend to the workspace unchanged. Add a register of shared Projects with owners, approval of each connector by security, written vendor answers on data handling, and a test set for any knowledge collection, reviewed monthly."
     },
     {
-      "q": "Does it work beside the systems we already run?",
+      "q": "How does it sit with our identity provider and document stores?",
       "a": "Yes. Sign-in runs through your identity provider where your plan supports it, and documents stay in their current repositories unless you choose to curate a copy. Which connections exist and who may enable them should be confirmed with Anthropic and approved by security one at a time."
     },
     {
-      "q": "How does one team start, and how is a larger rollout scoped?",
+      "q": "How does the first team start, and how is a wider rollout scoped?",
       "a": "One team starts once the five admin decisions are made: a pilot group, its documents and a test set. A wider rollout is scoped as an engagement covering the teams in sequence and the reviews each needs. It is quoted after scoping, not from a list."
     }
   ],

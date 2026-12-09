@@ -1,14 +1,14 @@
 {
   "slug": "/industries/insurance-agencies/",
   "title": "AI for Independent Insurance Agencies | Relative",
-  "meta_description": "AI for independent insurance agencies: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for independent insurance agencies: renewal summaries, questionnaires, certificate requests and the service inbox, with advice left to licensed staff.",
   "h1": "AI for independent insurance agencies: where the hours come back",
   "eyebrow": "Insurance agencies · Overview",
-  "lede": "AI for independent insurance agencies belongs in preparation and service work: renewal summaries, questionnaires, comparison notes, certificate requests and the service inbox. Advice stays with licensed people. This overview shows where Claude (Anthropic's AI assistant) takes work off account managers and service staff, and which guide to read.",
+  "lede": "AI for independent insurance agencies belongs in preparation and service work: renewal summaries, questionnaires, comparison notes, certificate requests and the service inbox. Advice stays with licensed people. The sections below show where Claude (Anthropic's AI assistant) takes work off account managers and service staff, and which guide to read.",
   "sections": [
     {
       "h2": "Where the week goes in insurance agencies",
-      "body": "An agency runs on two clocks. The renewal clock counts down on every account, with commercial business bunching around the first of January and the first of July. The service clock never stops: certificates wanted today, vehicles added, endorsements requested, billing queried.\n\nAccount managers end up processing renewals when they should be reviewing them. Service representatives open every email to find out what it is. Producers wait for comparisons. The knowledge to do it well is all there. The hours are not."
+      "body": "An agency runs on two clocks. The renewal clock counts down on every account, with commercial accounts clustering on the 1 January and 1 July dates. The service clock never stops: certificates wanted today, vehicles added, endorsements requested, billing queried.\n\nAccount managers end up processing renewals when they should be reviewing them. Service representatives open every email to find out what it is. Producers wait for comparisons. The knowledge to do it well is all there. The hours are not."
     },
     {
       "h2": "Client data, errors and omissions exposure and carrier rules",
@@ -76,7 +76,7 @@
       "a": "Smaller agencies use published packages: Foundations at $9,000 one-time, Full Studio at $12,000 with a website redesign, and an optional Care Plan at $99 a month billed annually. Mid-sized agencies start one team on a package. Large brokerages are scoped and quoted."
     },
     {
-      "q": "How long before we see hours back?",
+      "q": "When does renewal prep start to feel lighter?",
       "a": "Renewal preparation is typically in use by week three or four of a six-week engagement, and inbox triage runs in parallel with the team before it is relied on. We do not quote hours saved. You will see the effect in your own renewal calendar."
     }
   ],

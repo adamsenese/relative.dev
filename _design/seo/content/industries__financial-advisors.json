@@ -1,10 +1,10 @@
 {
   "slug": "/industries/financial-advisors/",
   "title": "AI for Wealth Management Firms | Relative",
-  "meta_description": "AI for wealth management firms: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for wealth management firms: meeting prep, recaps, CRM notes and a written policy, built with your compliance officer in the room from the start.",
   "h1": "AI for wealth management firms: where the hours come back",
   "eyebrow": "Wealth management · Overview",
-  "lede": "AI for wealth management firms is most defensible on the administrative side of advice: meeting preparation, recaps, CRM notes, onboarding paperwork and a written policy. This overview shows where Claude (Anthropic's AI assistant) helps an advisory firm, what the compliance officer must decide, and which guide fits.",
+  "lede": "AI for wealth management firms is most defensible on the administrative side of advice: meeting preparation, recaps, CRM notes, onboarding paperwork and a written policy. Below: where Claude (Anthropic's AI assistant) is useful in an advisory firm, what the compliance officer must decide, and which guide fits.",
   "sections": [
     {
       "h2": "Where the week goes in financial advisory firms",
@@ -72,11 +72,11 @@
       "a": "Recommendations, suitability judgements, portfolio decisions and performance claims. Do not enter account numbers or identity documents. Do not send client communications that have bypassed the review your firm requires. If a task would count as advice when a person did it, it stays with a person."
     },
     {
-      "q": "How long before we see hours back?",
+      "q": "When do advisors start to feel it?",
       "a": "Agendas and CRM notes are normally in use by the third week. Recaps follow once the advisor trusts the format. In larger firms the pace is set by compliance review, which is as it should be. We do not quote a number of hours."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our CRM and note-taker?",
       "a": "It works from what your CRM and any approved note-taker can export, and finished notes go back in by paste or import. Email archiving and review stay as they are. We do not connect to custodial or portfolio systems for this work."
     }
   ],

@@ -1,10 +1,10 @@
 {
   "slug": "/industries/property-management/",
   "title": "AI for Property Management | Relative",
-  "meta_description": "AI for property management: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for property management: maintenance triage, leasing replies, owner report narratives and resident notices drafted for a coordinator to approve.",
   "h1": "AI for property management: where the hours come back",
   "eyebrow": "Property management · All sizes",
-  "lede": "AI for property management earns its place in the message traffic: maintenance requests, leasing inquiries, owner questions, resident notices. We set up Claude (Anthropic's AI assistant) to sort and draft from your listing sheets, leases and exports. A coordinator or manager approves each one, and emergencies always reach a person.",
+  "lede": "AI for property management earns its place in the message traffic: maintenance requests, leasing inquiries, owner questions, resident notices. Claude (Anthropic's AI assistant) sorts and drafts from your listing sheets, leases and exports. A coordinator or manager approves each one, and emergencies always reach a person.",
   "sections": [
     {
       "h2": "Where the week goes in property management companies",
@@ -76,11 +76,11 @@
       "a": "$9,000 for Foundations or $12,000 for Full Studio, one-time, plus an optional Care Plan at $99 a month billed annually. Larger portfolios across several offices are scoped and quoted after a call."
     },
     {
-      "q": "How long before we see hours back?",
+      "q": "How quickly do coordinators see fewer messages to write?",
       "a": "Triage or leasing replies are typically running by week three or four. The owner-report benefit shows at the second statement run."
     },
     {
-      "q": "Does it work with the software we already use?",
+      "q": "Does it work with our property management software?",
       "a": "It runs beside your property management software using exports and forwarded inboxes, connected where your system allows. Ledgers, leases and work orders stay in that software."
     }
   ],

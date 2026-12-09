@@ -1,10 +1,10 @@
 {
   "slug": "/industries/nonprofits/",
   "title": "AI for Nonprofits | Relative",
-  "meta_description": "AI for nonprofits: where the hours go, which workflows to hand to Claude first, what stays with your people, and how to start.",
+  "meta_description": "AI for nonprofits: grant applications from your own record, acknowledgments by donor segment and board reports from the same gift data, signed by a person.",
   "h1": "AI for nonprofits: where the hours come back",
   "eyebrow": "Nonprofits · Overview",
-  "lede": "AI for nonprofits earns its keep in the development office: grant applications built from your own record, acknowledgments that go out on time, and board reports that do not take two days. This overview shows where Claude (Anthropic's AI assistant) helps a stretched team, what funders and boards will ask, and which guide to read.",
+  "lede": "AI for nonprofits earns its keep in the development office: grant applications built from your own record, acknowledgments that go out on time, and board reports that do not take two days. Read on for where Claude (Anthropic's AI assistant) helps a stretched team, what funders and boards will ask, and which guide to read.",
   "sections": [
     {
       "h2": "Where the week goes in nonprofits",
@@ -44,7 +44,7 @@
     }
   ],
   "fit": {
-    "smb": "A small organisation: the free plan first. Foundations at $9,000 only when grants carry real income and staff time is the constraint. Not for you if you submit two or three applications a year.",
+    "smb": "A small organisation: the free plan first. Foundations at $9,000 only when grants carry real income and staff time is the constraint. Not for you if grants are an occasional job.",
     "mid": "A development team of 3 to 15: a package for that team, then a conversation about other departments.",
     "large": "Universities, health foundations and national charities: a scoped pilot team, working with advancement services and data governance. No published price."
   },
@@ -76,7 +76,7 @@
       "a": "Published packages: Foundations at $9,000 one-time and Full Studio at $12,000 with a website redesign, plus an optional Care Plan at $99 a month billed annually. If that is out of reach, the free plan and the lists in our guides will take you a long way. Large institutions are scoped."
     },
     {
-      "q": "How long before we see hours back?",
+      "q": "When is the first real application drafted?",
       "a": "The first real application is usually drafted in week three, once the Project and outcomes sheet exist. Acknowledgments can start in the same week. We do not promise hours. Much depends on how clean your source documents and gift data already are."
     }
   ],
