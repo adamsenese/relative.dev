@@ -455,10 +455,10 @@ html.im #heroWeek .week-cell.back::after, html.im #heroWeek .week-cell[data-tip]
 html.im #heroWeek .week-cell[data-tip]:hover { transform: rotate3d(1, 0, 0, 180deg); }
 
 /* H2 two */
-html.im #who .grid { position: relative; align-items: center; }
-html.im #who .duo { --face: 132px; grid-column: 1 / 5; grid-row: 1; position: relative; z-index: 1; }
+html.im #who .grid { position: relative; align-items: center; --face: 132px; }
+html.im #who .duo { grid-column: 1 / 5; grid-row: 1; position: relative; z-index: 1; }
 /* the pair is anchored to the portraits, so its stage is simply the portraits' own cell */
-html.im[data-page="hire"] #who .stage { position: relative; top: auto; grid-column: 1 / 5; grid-row: 1; align-self: stretch; height: auto; min-height: 200px; }
+html.im[data-page="hire"] #who .stage { position: relative; top: auto; grid-column: 1 / 5; grid-row: 1; align-self: center; justify-self: start; width: calc(2 * var(--face)); height: calc(var(--face) + 64px); }
 html.im #who .copy { grid-column: 6 / 13; grid-row: 1; }
 html.im #who .t-say { max-width: 16em; font-size: clamp(26px, 2.9vw, 42px); }
 html.im #who .t-body { margin-top: 24px; }
@@ -631,8 +631,7 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
     html.im[data-page="hire"] .stage { position: relative; top: auto; height: 48vh; height: 48svh; width: 100%; margin: 40px 0; }
     html.im[data-page="hire"] #top { padding-top: calc(var(--bar) + 40px); min-height: 0; }
     html.im .tally { max-width: none; }
-    html.im[data-page="hire"] #who .stage { position: absolute; left: 0; top: 0; width: 100%; height: calc(var(--face, 132px) + 32px); min-height: 0; margin: 0; }
-    html.im #who .duo { --face: 132px; }
+    html.im[data-page="hire"] #who .stage { position: absolute; left: 0; top: -32px; width: calc(2 * var(--face)); height: calc(var(--face) + 64px); margin: 0; }
     html.im #who .t-say { margin-top: 40px; }
     html.im #heroWeek .week-grid { --cell: min(calc((48svh - 40px) / 8), 12vw); }
     html.im .lr { margin-bottom: 40px; }
@@ -689,7 +688,7 @@ html.im .foot a { color: var(--ink-2); padding: 8px 0; text-underline-offset: 4p
     html.im .endline { bottom: 10px; justify-content: center; text-align: center; gap: 0 16px; }
     html.im .endline a { padding: 4px 0; }
 
-    html.im #who .duo { --face: 96px; }
+    html.im #who .grid { --face: 96px; }
     html.im[data-page="hire"] #top { padding-top: calc(var(--bar) + 20px); }
     html.im #top h1 { margin-top: 14px; }
     html.im #top .t-body { margin-top: 14px; font-size: 16px; line-height: 1.5; }

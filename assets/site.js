@@ -174,8 +174,8 @@ const draw = {
         const hz = Math.round(h * 0.58) + 0.5, r = Math.min(h * 0.2, w * 0.3), cx = w / 2;
         const cy = hz - (stop >= 1 ? -0.06 : 0.22) * h, id = 'clip' + Math.random().toString(36).slice(2, 7);
         let glit = '';
-        for (let k = 1; k <= 3; k++) {
-            const y = hz + 4 + k * 11, half = r * (0.3 + k * 0.2), n = 2 + k * 2;
+        for (let k = 1; k <= (w < 600 ? 2 : 3); k++) {
+            const y = hz + 2 + k * 9, half = r * (0.3 + k * 0.2), n = 2 + k * 2;
             for (let j = 0; j < n; j++) {
                 const t = (j / (n - 1)) * 2 - 1, jit = Math.sin(k * 12.9 + j * 78.2) * 5;
                 glit += dia(cx + t * half + jit, y, 1.4 + k * 0.5);
@@ -289,7 +289,7 @@ function calcFill() {
 function showChapter(ch, p, extra) {
     const params = Object.assign({}, ch.params, extra);
     if (ch.id === 'calc') params.fill = calcFill();
-    if (ch.anchors) params.anchors = ch.anchors;   // pair: the two bodies sit on the two portraits (elements are re-read by the field every frame)
+    if (ch.anchors && !REDUCED) params.anchors = ch.anchors;   // pair: each body sits on its portrait (elements are re-measured by the field every frame; a reduced-motion still is not, so it stays free)
     if (field) field.show(ch.scene, { stage: ch.stage || null, progress: p, params, quiet: ch.quiet });
     standin(ch, standinState(ch, p));
     if (ch.scene === 'week' && field && REDUCED) setCount(ch.params.back || 16);   // the still frame shows them all returned
