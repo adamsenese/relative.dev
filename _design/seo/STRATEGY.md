@@ -451,3 +451,12 @@ If hubs for waves 2 and 3 ship in wave 1 before their children exist, they must 
 ### Validation performed
 
 Checked by script: exactly 100 pages; unique slugs, titles, meta descriptions, H1s and primary keywords across all 135 entries; titles 60 characters or fewer; meta descriptions 155 or fewer; every `related` and `hub` slug exists; 3 to 5 related per entry; 20 pages per writer group; 6 to 10 H2s, 4 to 6 FAQs and 3 to 5 workflows per page; every page is the target of at least one other page's `related`.
+
+## Positioning update from the founders: Claude-first, model-agnostic
+Relative is **Claude-first, not Claude-only**. Claude (Anthropic) is the default and the core of most builds. The team also uses OpenAI models, Grok (xAI) and other AI agents and systems where they're the better fit for a client's task, existing stack or policy.
+
+How to write it:
+- **Lead with Claude.** Claude-specific pages (Claude consultant, Claude for Teams/Enterprise rollout, Claude Projects) stay Claude-centred, with one natural line noting you'll recommend another model when it's genuinely the better fit.
+- **General pages are model-agnostic:** "AI automation", "AI workflow audit", "AI agency" and industry pages. Recommending the right model for each job is a selling point: you choose models by task, cost, data policy and the client's existing tools (e.g. a company already on Microsoft 365 / Copilot or ChatGPT Enterprise). Don't make it a vendor comparison.
+- **Accuracy:** never invent features, benchmarks, pricing or certifications for any provider (Anthropic, OpenAI, xAI or others). Keep descriptions general and true.
+- **No disparaging** other providers.
