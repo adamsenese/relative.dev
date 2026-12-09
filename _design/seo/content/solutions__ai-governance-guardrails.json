@@ -8,15 +8,15 @@
   "sections": [
     {
       "h2": "What AI governance looks like in most organisations today",
-      "body": "There is a policy. It sits on the intranet. It says staff must use AI \"responsibly\" and \"in line with data protection obligations\". An analyst with a supplier contract open and a deadline has no idea whether that means yes or no, so she either pastes it into whatever tool is handy or does not use the approved one at all.\n\nBoth outcomes are governance failures. The document exists; the control does not. This page is part of our work with large organisations, indexed on the [solutions page](/solutions/)."
+      "body": "There is a policy. It sits on the intranet. It says staff must use AI \"responsibly\" and \"in line with data protection obligations\". An analyst with a supplier contract open and a deadline has no idea whether that means yes or no, so she either pastes it into whatever tool is handy or does not use the approved one at all.\n\nThe document exists; the control does not. This page is part of our work with large organisations, indexed on the [solutions page](/solutions/)."
     },
     {
       "h2": "The three controls at the desk",
-      "body": "**1. A three-tier data rule.** Staff sort by tier, not by clause.\n\n- *Green: may go in.* Public material, internal procedures, your own templates, drafts without personal data.\n- *Amber: may go in for an approved workflow only.* Client or customer correspondence, commercial terms, named-individual business data.\n- *Red: must never go in.* Whatever your organisation classifies highest: typically credentials, payment data, health records, privileged advice, anything under legal hold.\n\nYour own classification scheme decides what sits where. We map the tiers to it; we do not replace it.\n\n**2. A review point per workflow.** Every approved workflow names who checks the output, what they check, and when. \"Team leader checks figures and party names before sending\" is a control. \"Outputs should be reviewed\" is not.\n\n**3. A one-page register.** One row per approved workflow: name, team, data tier, reviewer, owner, date approved, next review date. If a use is not on the register, it is not approved yet, and there is a named person to ask.\n\nFor a fuller written policy, start from our [AI policy template](/guides/ai-policy-template/)."
+      "body": "**1. A three-tier data rule.** Staff sort by tier, not by clause.\n\n- *Green: may go in.* Public material, internal procedures, your own templates, drafts without personal data.\n- *Amber: may go in for an approved workflow only.* Client or customer correspondence, commercial terms, named-individual business data.\n- *Red: must never go in.* Whatever your organisation classifies highest: typically credentials, payment data, health records, privileged advice, anything under legal hold.\n\nWe map the tiers to your own classification scheme; we do not replace it.\n\n**2. A review point per workflow.** Every approved workflow names who checks the output, what they check, and when. \"Team leader checks figures and party names before sending\" is a control. \"Outputs should be reviewed\" is not.\n\n**3. A one-page register.** One row per approved workflow: name, team, data tier, reviewer, owner, date approved, next review date. If a use is not on the register, it is not approved yet, and there is a named person to ask.\n\nFor a fuller written policy, start from our [AI policy template](/guides/ai-policy-template/)."
     },
     {
       "h2": "What the assistant drafts and what your people decide",
-      "body": "We are Claude-first and build most workflows on Anthropic's Claude, partly because Projects keep a workflow's documents and rules in one place. Where another assistant is already licensed, or policy calls for a model on your own infrastructure, the same controls apply.\n\nThe assistant drafts; the reviewer named in the register decides, and accountability stays with whoever signs.\n\nLimits, stated plainly. Relative does not hold security or compliance certifications and does not give legal or regulatory advice. Your counsel, privacy officer and regulator determine what your obligations are; we turn their decisions into working controls. Guardrails reduce the chance of a mistake and make it visible. They do not remove it. Retention, access and sign-in are set by your IT team; [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/) lists what to confirm with Anthropic."
+      "body": "We are Claude-first and build most workflows on Anthropic's Claude, partly because Projects keep a workflow's documents and rules in one place. Where another assistant is already licensed, or policy calls for a model on your own infrastructure, the same controls apply.\n\nThe assistant drafts; the reviewer named in the register decides, and accountability stays with whoever signs.\n\nLimits, stated plainly. Relative does not hold security or compliance certifications and does not give legal or regulatory advice. Your counsel, privacy officer and regulator determine what your obligations are; we turn their decisions into working controls. Retention, access and sign-in are set by your IT team; [Claude Team vs Enterprise](/guides/claude-team-vs-enterprise/) lists what to confirm with Anthropic."
     },
     {
       "h2": "How a scoped engagement is priced, and why it starts with a pilot",
@@ -46,7 +46,7 @@
       "name": "Incidents and exceptions",
       "before": "Someone realises they pasted the wrong thing and says nothing.",
       "after": "A two-line rule: stop, tell the named contact the same day, no blame for reporting. Unsure cases get an answer within a working day.",
-      "how": "We draft the route with your existing incident process, not beside it."
+      "how": "Built into your existing incident process."
     }
   ],
   "worked_example": {
@@ -55,7 +55,7 @@
     "note": "Illustrative example, not a client result. The numbers are scenario props."
   },
   "fit": {
-    "smb": "You need one page, not a framework: what may be pasted, what may not, who checks. That comes with our fixed packages. Not for you if you have fewer than 50 people and no regulator.",
+    "smb": "You need one page, not a framework: what may be pasted, what may not, who checks. Not for you if you have fewer than 50 people and no regulator.",
     "mid": "The three controls suit you well in a lighter form, usually one tier list and one register for the company. Not for you if you have no one who can own the register.",
     "large": "The intended reader. It fits when risk, legal and IT will each send one person to two working sessions. Not for you if you are looking for an external auditor or a legal opinion; we provide neither."
   },
@@ -74,7 +74,7 @@
     },
     {
       "name": "Week 4: test and train",
-      "detail": "The team tries twenty awkward cases against the rules. Wording is fixed where people hesitate."
+      "detail": "The team tries twenty awkward cases against the rules."
     }
   ],
   "faq": [
@@ -84,7 +84,7 @@
     },
     {
       "q": "Who should own AI governance: legal, IT, risk or operations?",
-      "a": "Shared, with one name on the register. Legal and privacy set what is permitted. IT configures access and settings. Operations owns the register and the review points, because operations knows what the work is."
+      "a": "Shared, with one name on the register. Legal and privacy set what is permitted. IT configures access and settings. Operations owns the register and the review points, because operations knows what the work is. A function with no view of daily work writes rules nobody can apply."
     },
     {
       "q": "How do we enforce guardrails without blocking useful work?",
@@ -92,7 +92,7 @@
     },
     {
       "q": "Do you hold security or compliance certifications?",
-      "a": "No. Relative Industries does not hold SOC 2, ISO or similar certifications and we will not imply otherwise. Assurance about the AI product comes from the vendor's own documentation and your security team's assessment of it, not from us."
+      "a": "No. Relative Industries does not hold SOC 2, ISO or similar certifications and we will not imply otherwise. We work inside your environment and your requirements. Assurance about the AI product comes from the vendor's own documentation and your security team's assessment of it, not from us."
     },
     {
       "q": "How do guardrails differ between a pilot and a full rollout?",

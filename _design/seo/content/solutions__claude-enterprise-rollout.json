@@ -96,11 +96,11 @@
     },
     {
       "q": "How is a scoped engagement priced when there is no published rate?",
-      "a": "After a call, we send a written scope: team, workflows, approvals support, duration and deliverables, with a fixed fee for that scope. Each later phase is quoted separately, so you are never committed beyond the phase you have approved."
+      "a": "After a call, we send a written scope: team, workflows, approvals support, duration and deliverables, with a fixed fee for that scope. It is not hourly. Each later phase is quoted separately, so you are never committed beyond the phase you have approved."
     },
     {
       "q": "Can you work alongside our internal AI or digital team?",
-      "a": "Yes. Often they set the standards and tenant configuration while we do the close work with the pilot team. We document everything so your team can run phase three and four with less of us."
+      "a": "Yes. Often they set the standards and tenant configuration while we do the close work with the pilot team. We document everything so your team can run phase three and four with less of us. That handover is a goal of the engagement."
     }
   ],
   "cta": {

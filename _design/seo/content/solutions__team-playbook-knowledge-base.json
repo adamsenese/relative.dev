@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "What a searchable team playbook looks like in most teams today",
-      "body": "The answer to \"how do we set up a new vendor?\" exists in four places: a PDF from 2021, a newer checklist in someone's personal folder, a chat thread, and Karen's head. New starters ask Karen. So does everyone else. When Karen is on holiday, people guess.\n\nCompanies of 50 to 500 feel this most. It is one of the workflows indexed on our [solutions page](/solutions/)."
+      "body": "The answer to \"how do we set up a new vendor?\" exists in four places: a PDF from 2021, a newer checklist in someone's personal folder, a chat thread, and Karen's head. New starters ask Karen. So does everyone else. When Karen is on holiday, people guess.\n\nCompanies of 50 to 500 feel this most. A playbook is one of the workflows indexed on our [solutions page](/solutions/)."
     },
     {
       "h2": "How the workflow runs with Claude",
@@ -20,7 +20,7 @@
     },
     {
       "h2": "What it costs: packages for one team, a scoped quote for several",
-      "body": "A playbook for one team is typically one of the workflows in a package. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nSeveral departments, each with its own content and owners, is a scoped quote after a call. The [mid-sized companies page](/solutions/mid-sized-companies/) explains both routes. A firm of under 50 usually needs one playbook Project and an afternoon of sorting; see [Claude Projects setup](/solutions/claude-projects-setup/)."
+      "body": "A playbook for one team is typically one of the workflows in a package. **Foundations** is $9,000, one-time, over 6 weeks. **Full Studio** is $12,000 over 10 weeks and adds a website redesign. The optional Care Plan is $99 a month, billed annually. Claude seats are billed separately by Anthropic.\n\nSeveral departments, each with its own content and owners, is a scoped quote after a call. The [mid-sized companies page](/solutions/mid-sized-companies/) explains both routes. A firm of under 50 usually needs one playbook Project and an afternoon of sorting; see the [small business page](/solutions/small-business/) and [Claude Projects setup](/solutions/claude-projects-setup/)."
     }
   ],
   "workflows": [

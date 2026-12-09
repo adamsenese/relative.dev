@@ -1,0 +1,118 @@
+{
+  "slug": "/platforms/claude-implementation/",
+  "title": "Claude Implementation: Team, Enterprise, Code and API",
+  "meta_description": "Claude implementation for organisations: which of Claude Team, Claude Enterprise, Claude Code and the Claude API fits which group, and how to roll out.",
+  "h1": "Claude implementation across an organisation: which Claude for which team",
+  "eyebrow": "Claude · Large organisations",
+  "lede": "Claude implementation in a large organisation is really three or four rollouts under one set of rules. Office teams, engineers and product teams each need a different part of Anthropic's product range, and each needs its own pilot. This page maps Claude (Anthropic's AI assistant) to the groups inside one organisation and gives the order we would do it in.",
+  "sections": [
+    {
+      "h2": "Why Claude is our default, and where it is not",
+      "body": "Relative is an independent studio, and Claude is the platform we know best and reach for first. In our own daily use it is strongest at the work most organisations have most of: careful drafting, long documents, and following a detailed instruction without drifting. That is our experience, not a benchmark.\n\nIt is not always the answer. If your people live in Outlook and Excel, the assistant inside those apps is usually the base layer and Claude is added for specific teams. If a workload may not leave your network, no hosted model will do, whoever makes it. The reasoning is in our [multi-model strategy](/platforms/multi-model-ai-strategy/), and every platform we implement is on the [platforms index](/platforms/)."
+    },
+    {
+      "h2": "The Claude product surface in plain terms",
+      "body": "- **Claude Team.** The assistant for a department or a smaller organisation, with shared Projects that hold a team's documents and instructions, and central management of seats.\n- **Claude Enterprise.** The same assistant for larger organisations, with the identity, administration and security controls an IT function expects. Which controls, exactly, is a question for Anthropic's current plan terms.\n- **Claude Code.** Anthropic's coding tool for engineers. It works inside a codebase, not a chat window: reading code, proposing changes and running the commands a developer permits.\n- **Claude API.** Programmatic access, for product teams building Claude into their own software.\n\nThe common mistake is buying one of these for everybody."
+    },
+    {
+      "h2": "Which group gets which, and in what order",
+      "body": "1. **Office and operations teams: Claude Enterprise**, or Claude Team if a single department goes first. Start here. It is the largest group and the lowest technical risk.\n2. **Engineering: Claude Code.** Second. Engineers adopt quickly, but rules for repositories, secrets and code review must be settled before they start.\n3. **Product teams: the Claude API.** Third. A feature customers touch needs a test set, a cost budget and its own review. See [AI agents](/platforms/ai-agents-implementation/) if the feature takes actions.\n\nLegal, finance and HR join the office rollout with their own Projects and tighter data rules.\n\nEach group gets its own pilot lead and its own measure. Hours returned per week suits operations. For engineering, review time and rework say more. For a product feature, use the pass rate on a test set and the cost per use."
+    },
+    {
+      "h2": "Shared guardrails across all of them",
+      "body": "One page, the same for every group:\n\n- **Data classes.** What may go in, what may not, stated per product.\n- **Review.** A named person checks anything that leaves the organisation. Code merges through your normal review.\n- **Accounts.** Business accounts only. No personal accounts or personal API keys on work data.\n- **Ownership.** IT holds seats, keys and offboarding. Each Project and each feature has a named owner.\n- **Exceptions.** Logged, with a date to revisit.\n\nOur [Claude admin setup](/teams/it-knowledge/claude-admin-setup/) page covers the IT side in detail."
+    },
+    {
+      "h2": "What to confirm with Anthropic before you buy",
+      "body": "- How content is used and retained under each product. The assistant, the coding tool and the API are covered by separate terms: read each.\n- Sign-in and provisioning options on the plan you are considering.\n- Where data is processed, if location matters to you.\n- Seat minimums, billing, and how Claude Code and API usage are charged.\n- What administrators can see and export.\n\nWe will tell you what we have seen in practice. The binding answer comes from Anthropic, in writing."
+    },
+    {
+      "h2": "How a scoped engagement is priced, and why it starts with a pilot",
+      "body": "There is no published price for this work. We quote once we know how many groups are involved, how many workflows each needs, how much training, and what security and legal must review. The first quote usually covers one pilot team, most often the office group, with a written question and a stop rule. The phases are described in our [Claude Enterprise rollout plan](/solutions/claude-enterprise-rollout/).\n\nWhy a two-person studio? The two people who scope the pilot are the two who do the work. Adam and Dom have worked with brands including CME, Marvin Windows, Hyatt and P&G, in agency and in-house roles. [Tell us about the team you have in mind](/hire/#start)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Mapping groups to products",
+      "before": "One licence type is bought for everyone. Engineers paste code into a chat window and a product team prototypes on a personal key.",
+      "after": "A one-page map: each group, its product, its owner and its place in the order.",
+      "how": "Interviews with group leads and IT, plus a short inventory of what is already in use."
+    },
+    {
+      "name": "A pilot per group",
+      "before": "One company-wide pilot reports a satisfaction score that nobody can act on.",
+      "after": "Separate pilots, each with a question, a measure suited to the work and a rule for stopping.",
+      "how": "A two-page charter per group, with baselines taken before anything is switched on."
+    },
+    {
+      "name": "One set of data rules",
+      "before": "Operations has a policy, engineering has a wiki page and the product team has nothing.",
+      "after": "A single page of data classes and review points that applies to Claude Enterprise, Claude Code and the Claude API alike.",
+      "how": "Drafted with security and legal, then tested against each group's real tasks."
+    },
+    {
+      "name": "Admin handed to IT",
+      "before": "Seats go to whoever asked. Keys sit in personal notes. Leavers keep access.",
+      "after": "IT runs seats, keys and offboarding from a runbook, with a quarterly access review.",
+      "how": "The runbook is written with IT during the first pilot and used for every later group."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: three groups in a 900-person organisation",
+    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "body": "Picture a 900-person organisation with a sponsor in operations.\n\n**Operations, weeks 1 to 10.** Thirty-five people on Claude Enterprise. Four Projects built from their own procedures: routine replies, case summaries, the weekly service report and answers from the manual. Measure: time per task in a sampled week, before and after.\n\n**Engineering, weeks 6 to 14.** A 30-person group starts on Claude Code once the repository and secrets rules are agreed. Eight volunteers go first on two internal services. Measure: review time and rework on changes where Claude Code was used.\n\n**Product, weeks 10 to 18.** One team builds a summary feature on the Claude API. Before any build they collect 80 real records as a test set and agree a pass bar and a cost ceiling per summary. Measure: pass rate and cost per use.\n\n**What the sponsor receives.** Three short reports in the same layout, including what did not work, and one page of guardrails that held across all three."
+  },
+  "fit": {
+    "smb": "Not the right page. Under 50 people you need one product and one setup, and the [fixed packages](/solutions/small-business/) cover it. Not for you if nobody on your team writes software.",
+    "mid": "Useful if you have both office staff and an engineering team. Borrow the map and the shared guardrails, and skip the phasing. Not for you if only one department is involved.",
+    "large": "Written for you. It fits when a sponsor can name the first pilot team and IT will own administration. Not for you if the decision between platforms is still open: read the strategy page first."
+  },
+  "steps": [
+    {
+      "name": "Weeks 1 to 2: map",
+      "detail": "Group interviews, an inventory of current use, the product map. You supply a sponsor, an IT contact and a lead per group."
+    },
+    {
+      "name": "Weeks 2 to 4: rules and approvals",
+      "detail": "The shared guardrails page goes through security and legal. Timing is set by your process."
+    },
+    {
+      "name": "Weeks 4 to 10: first pilot",
+      "detail": "Office team set up, trained by role and measured weekly."
+    },
+    {
+      "name": "Weeks 6 to 18: second and third groups",
+      "detail": "Engineering, then product, each starting once its own rules are agreed."
+    },
+    {
+      "name": "Final fortnight: decide",
+      "detail": "Reports and a recommendation per group. You choose what expands."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How is this different from a Claude Team rollout for one department?",
+      "a": "A department rollout is one product, one team and one set of workflows. This is the organisation-level view: several groups with different products, sequenced so each pilot informs the next, and held to one set of data rules. If you only have one department in mind, the department version is simpler and is the better place to start."
+    },
+    {
+      "q": "Do engineers and office staff need different Claude products?",
+      "a": "Usually, yes. Office staff work in the assistant, with shared Projects. Engineers get more from Claude Code, which works inside the codebase. Giving engineers only a chat window leaves most of the value unused, and giving office staff a developer tool helps nobody."
+    },
+    {
+      "q": "Who administers all of it?",
+      "a": "Your IT function. We write the runbook with them and step back. Team leads own the content of their Projects, and a product owner owns each API feature. Nothing should depend on us holding an admin login after the engagement ends."
+    },
+    {
+      "q": "When would you recommend something other than Claude?",
+      "a": "When your existing software suite's assistant already covers everyday work, when a workload may not leave your environment, when a high-volume feature passes its test set on a cheaper model, or when your own side-by-side test favours another tool. We say so in the scoping call, not after the invoice."
+    },
+    {
+      "q": "Do you have a formal relationship with Anthropic?",
+      "a": "No. Relative is an independent studio. You buy Claude from Anthropic directly, on Anthropic's terms, and we hold no reseller or referral arrangement. Our preference for Claude comes from using it every day."
+    }
+  ],
+  "cta": {
+    "heading": "Talk to us about a pilot team",
+    "body": "Use the same short form. Tell us which group would go first and the question its pilot should answer."
+  }
+}

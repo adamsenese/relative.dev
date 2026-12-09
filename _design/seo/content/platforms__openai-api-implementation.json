@@ -1,0 +1,118 @@
+{
+  "slug": "/platforms/openai-api-implementation/",
+  "title": "OpenAI API Implementation for Web Apps and Tools",
+  "meta_description": "OpenAI API implementation by an independent studio: AI features in your web app or internal tool, with evaluation, cost control and a person in the loop.",
+  "h1": "Building on the OpenAI API, by people who also build on Anthropic's",
+  "eyebrow": "OpenAI API · Product and operations teams",
+  "lede": "OpenAI API implementation makes sense when your team wants an AI feature inside its own web app or internal tool, and your stack or procurement already points at OpenAI. We build on the OpenAI API and on Anthropic's. The careful parts are the same on both: a test set, a budget, a fallback and a person checking what reaches a customer.",
+  "sections": [
+    {
+      "h2": "When building on an API beats buying an assistant",
+      "body": "An assistant is right when a person is driving: asking, drafting, summarising one thing at a time. An API integration is right when the work happens inside software you already own, at a volume nobody would paste by hand, or when the output must land in a field and not in a chat window.\n\nMany teams who ask us for an integration need a well set-up assistant instead, and we say so. If the software itself does not exist yet, start with [custom web app development](/development/custom-web-app-development/) or [internal tools](/development/internal-tools/)."
+    },
+    {
+      "h2": "What we build: features inside your app or tool",
+      "body": "Narrow features with a clear input and output:\n\n- A draft-reply button in a support or account tool.\n- Classification and routing of incoming requests.\n- Extraction from documents into structured fields.\n- Answers from your own content, with the source shown.\n- Summaries attached to records, so a handover takes minutes.\n\nOne feature at a time. If a feature needs to choose its own steps and take actions, read [AI agents](/platforms/ai-agents-implementation/) first."
+    },
+    {
+      "h2": "Keeping the model swappable: why we insist on it",
+      "body": "Models change. So do prices, terms and your own procurement position. We build so that a change of provider is a test run, not a rewrite:\n\n- Every model call goes through one thin layer in your code.\n- Prompts and the test set live in your repository, not in a vendor's console.\n- Nothing depends on one provider's special features unless the reason is written down.\n\nLeft to choose, we would build most features on Claude (Anthropic's AI assistant) through its API. When your contract, your existing code or your test results point to OpenAI's models, we build there and keep the door open. For workloads that must stay private, the same layer can call [open-weight models](/platforms/open-weight-model-deployment/)."
+    },
+    {
+      "h2": "Evaluation, cost and latency budgets",
+      "body": "Four numbers are agreed before the build:\n\n1. **Pass bar.** The share of the test set a competent person would accept without heavy editing.\n2. **Cost ceiling per use.** Worked out from the provider's published rates on the day, with room to spare.\n3. **Latency budget.** How long a user will wait before the feature feels broken.\n4. **Failure rate you can live with**, and what happens then.\n\nFailure handling is not optional. On a timeout, a refusal or a malformed answer, the feature falls back to the manual path and says so."
+    },
+    {
+      "h2": "Data handling: what to confirm in OpenAI's current terms",
+      "body": "- Whether content sent through the API is used to train models.\n- How long it is retained, and whether that can be shortened.\n- Where it is processed.\n- What your own application logs, and who can read those logs.\n\nRead the API terms themselves. They may differ from the terms for ChatGPT, and they change. Then apply the plain rule: send only what the feature needs."
+    },
+    {
+      "h2": "How a project is scoped and quoted",
+      "body": "There is no package price for integration work. We quote after a short call and a look at the tool: the feature, the systems it touches, the test set, and who reviews outputs. The quote names what is built, the four budgets and what you supply.\n\nA single team that needs an assistant set up, not a feature built, can start on a published package: see [mid-sized companies](/solutions/mid-sized-companies/). Not sure which you need? The [free Time-Back Plan](/hire/#start) will tell you. The rest of our platform work is on the [platforms index](/platforms/)."
+    }
+  ],
+  "workflows": [
+    {
+      "name": "A test set before any build",
+      "before": "The feature is judged by a demo on three hand-picked examples.",
+      "after": "Fifty to a hundred real examples with acceptable outputs, agreed by the people who do the job.",
+      "how": "Pulled from your own records, with sensitive detail removed, and kept in the repository."
+    },
+    {
+      "name": "A switchable model layer",
+      "before": "Provider calls are scattered through the codebase, each with its own prompt.",
+      "after": "One layer holds the calls, prompts and settings, so another model can be tried in an afternoon.",
+      "how": "Built first, before the feature, and run against the test set on at least two models."
+    },
+    {
+      "name": "Cost, latency and failure handling",
+      "before": "The first invoice is a surprise, and a slow response freezes the screen.",
+      "after": "A ceiling per use, a usage alert, a timeout and a manual fallback.",
+      "how": "Limits set in code and in the provider account, and checked in staging at realistic volume."
+    },
+    {
+      "name": "Human review where it counts",
+      "before": "Generated text goes straight to customers.",
+      "after": "Drafts appear for a person to edit and send. Internal-only outputs are sampled weekly.",
+      "how": "The review step is part of the interface, with edits logged to improve the prompt."
+    }
+  ],
+  "worked_example": {
+    "title": "For example: a draft-reply feature in a support tool",
+    "note": "Illustrative example, not a client result. The numbers are scenario props.",
+    "body": "Take a 90-person company whose support team answers tickets in its own internal tool.\n\n**The test set.** The support lead picks 60 closed tickets across the common types and marks what a good reply contained. Pass bar: 48 of 60 usable with light edits.\n\n**The budgets.** A cost ceiling per reply is set from the provider's published rates, and a latency budget of a few seconds. If either is missed the button shows \"draft unavailable\" and the agent writes as before.\n\n**The model layer.** The first build runs the 60 tickets on one of OpenAI's models and on Claude. Both clear the bar. The company's contract is with OpenAI, so the feature ships there, and the comparison is kept on file.\n\n**Review.** Every draft opens in the reply box for the agent to edit. Nothing sends itself. Edits are logged, and each month the ten most-edited drafts are used to tighten the prompt.\n\n**Six months on.** A new model is released. Re-running the 60 tickets takes an hour."
+  },
+  "fit": {
+    "smb": "Rarely needed. A small office gets more from an assistant set up with its own documents. Not for you unless you already have software of your own and someone to maintain it.",
+    "mid": "Written for you: a product or operations team with one tool and one clear feature. Not for you if nobody can supply real examples for a test set.",
+    "large": "The same method applies, with security review and a handover to central engineering. It is scoped and usually begins as a pilot on one feature. See [enterprise teams](/solutions/enterprise/)."
+  },
+  "steps": [
+    {
+      "name": "Week 1: define",
+      "detail": "The feature, its input and output, and who reviews. You supply access to the tool and a product owner."
+    },
+    {
+      "name": "Weeks 1 to 2: test set",
+      "detail": "Real examples collected and marked. Budgets agreed."
+    },
+    {
+      "name": "Weeks 2 to 4: build",
+      "detail": "Model layer, feature, fallback and review step, in staging."
+    },
+    {
+      "name": "Week 5: trial",
+      "detail": "A few users on live work, with edits logged."
+    },
+    {
+      "name": "Week 6: hand over",
+      "detail": "Code, test set and a short runbook to your team."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why would a Claude-first studio build on the OpenAI API?",
+      "a": "Because your contract, your existing code or your test results may point there, and those are good reasons. Our preference is a default, not a rule. The work that makes a feature reliable is the same on either API, and we build so you can change later."
+    },
+    {
+      "q": "Which model should we use?",
+      "a": "The smallest and cheapest one that clears your pass bar within the latency budget. We do not recommend by name on a web page, because the line-up changes every few months. The test set decides, on the day."
+    },
+    {
+      "q": "How do we keep costs predictable?",
+      "a": "Set a ceiling per use before building, send only the text the feature needs, cap output length, and put a usage alert on the provider account. Then check the real figures after the first month against the estimate. Most cost surprises come from features with no ceiling."
+    },
+    {
+      "q": "How do we test that outputs are good enough?",
+      "a": "With real examples marked by the people who do the job, a pass bar agreed in advance, and a re-run every time the prompt or model changes. After launch, sample live outputs each week. A demo is not a test."
+    },
+    {
+      "q": "Can we switch providers later?",
+      "a": "Yes, if the feature is built for it from the start. With one model layer and a test set in your repository, switching means re-running the tests and adjusting prompts. Without them it means a rewrite."
+    }
+  ],
+  "cta": {
+    "heading": "Get a free Time-Back Plan, or talk to us about a build",
+    "body": "Use the same short form. Tell us the tool and the feature you have in mind, and we will reply with questions."
+  }
+}

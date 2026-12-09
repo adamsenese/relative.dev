@@ -50,10 +50,10 @@
   "proof_angle": "Offer both doors: fixed prices and speed for small teams, a scoped pilot and enterprise-brand experience for large ones. Let the \"is this a fit\" section route the reader.",
   "schema_type": "Service",
   "related": [
-   "/solutions/claude-implementation-partner/",
+   "/solutions/claude-implementation-services/",
    "/solutions/ai-workflow-audit/",
    "/guides/ai-consultant-cost/",
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/solutions/ai-automation-agency-small-business/"
   ],
   "hub": "/solutions/",
@@ -61,23 +61,22 @@
   "wave": 1
  },
  {
-  "slug": "/solutions/claude-implementation-partner/",
+  "slug": "/solutions/claude-implementation-services/",
   "type": "page",
   "size": "mid",
   "industry": null,
   "function": null,
-  "primary_keyword": "Claude implementation partner",
+  "primary_keyword": "Claude implementation services",
   "secondary_keywords": [
-   "Claude implementation services",
-   "Claude deployment partner",
    "Claude rollout consultant",
    "implement Claude in a company",
-   "Claude AI integration for business"
+   "Claude AI integration for business",
+   "Claude implementation consultant"
   ],
   "search_intent": "transactional",
-  "title": "Claude Implementation Partner for Mid-Sized Teams",
-  "meta_description": "A Claude implementation partner for 50 to 500 person teams: audit, setup, workflows by department, training and weekly reviews.",
-  "h1": "A Claude implementation partner for mid-sized teams",
+  "title": "Claude Implementation Services for Mid-Sized Teams",
+  "meta_description": "Claude implementation services for 50 to 500 person teams: audit, setup, workflows by department, training and weekly reviews.",
+  "h1": "Claude implementation services for mid-sized teams",
   "angle": "Written for the operations or IT lead who has budget approval but no spare headcount. Lays out who does what on both sides, department by department, and the decisions the client must make before kickoff.",
   "outline": [
    "What a Claude implementation partner does, and what it does not",
@@ -106,12 +105,12 @@
    "Training by role, then weekly review sessions per department"
   ],
   "cta": "team_rollout",
-  "cta_href": "/hire/?ref=seo-solutions-claude-implementation-partner#start",
+  "cta_href": "/hire/?ref=seo-solutions-claude-implementation-services#start",
   "pricing": "packages",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/solutions/claude-consultant/",
    "/solutions/claude-training-for-teams/",
    "/guides/roll-out-claude-200-person-team/",
@@ -182,12 +181,12 @@
   "wave": 1
  },
  {
-  "slug": "/solutions/claude-for-teams-rollout/",
+  "slug": "/solutions/claude-team-rollout/",
   "type": "page",
   "size": "mid",
   "industry": null,
   "function": null,
-  "primary_keyword": "Claude for Teams rollout",
+  "primary_keyword": "Claude Team rollout",
   "secondary_keywords": [
    "Claude Team plan setup",
    "roll out Claude to a team",
@@ -196,9 +195,9 @@
    "Claude team onboarding"
   ],
   "search_intent": "commercial",
-  "title": "Claude for Teams Rollout: Setup, Training, Reviews",
-  "meta_description": "Plan a Claude for Teams rollout: seats, shared Projects, guardrails, role-based training and weekly reviews. A practical sequence for teams of 10 to 150.",
-  "h1": "A Claude for Teams rollout that people still use in month three",
+  "title": "Claude Team Rollout: Setup, Training, Reviews",
+  "meta_description": "Plan a Claude Team rollout: seats, shared Projects, guardrails, role-based training and weekly reviews. A practical sequence for teams of 10 to 150.",
+  "h1": "A Claude Team rollout that people still use in month three",
   "angle": "Focuses on the failure mode buyers fear: seats bought, nobody using them. Gives a seat-by-seat rollout order, a Project naming scheme and the review cadence that keeps usage real.",
   "outline": [
    "What a Claude for Teams rollout looks like in most teams today",
@@ -227,12 +226,12 @@
    "Role-based training and a weekly review session"
   ],
   "cta": "team_rollout",
-  "cta_href": "/hire/?ref=seo-solutions-claude-for-teams-rollout#start",
+  "cta_href": "/hire/?ref=seo-solutions-claude-team-rollout#start",
   "pricing": "packages",
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
-   "/solutions/claude-implementation-partner/",
+   "/solutions/claude-implementation-services/",
    "/solutions/claude-projects-setup/",
    "/solutions/claude-training-for-teams/",
    "/guides/claude-team-vs-enterprise/",
@@ -354,11 +353,11 @@
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/solutions/ai-change-management/",
    "/solutions/claude-projects-setup/",
    "/teams/hr/onboarding/",
-   "/solutions/claude-implementation-partner/"
+   "/solutions/claude-implementation-services/"
   ],
   "hub": "/solutions/",
   "writer_group": 1,
@@ -415,7 +414,7 @@
   "proof_angle": "Lead with speed and fixed prices: a free plan in 2 business days, Foundations at $9,000 in 6 weeks, Full Studio at $12,000 in 10 weeks. The brands row is supporting proof only.",
   "schema_type": "Service",
   "related": [
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/solutions/team-playbook-knowledge-base/",
    "/solutions/claude-care-plan/",
    "/industries/law-firms/claude-projects-vs-custom-gpts/",
@@ -906,7 +905,7 @@
    "/teams/operations/sop-documentation/",
    "/teams/it-knowledge/internal-knowledge-search/",
    "/teams/hr/employee-handbook-answers/",
-   "/solutions/claude-for-teams-rollout/"
+   "/solutions/claude-team-rollout/"
   ],
   "hub": "/solutions/",
   "writer_group": 1,
@@ -1508,10 +1507,10 @@
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Service",
   "related": [
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/guides/ai-policy-template/",
    "/industries/accounting/month-end-close-reporting/",
-   "/solutions/claude-implementation-partner/",
+   "/solutions/claude-implementation-services/",
    "/industries/accounting/tax-season-intake/"
   ],
   "hub": "/industries/accounting/",
@@ -2595,7 +2594,7 @@
   "related": [
    "/solutions/team-playbook-knowledge-base/",
    "/industries/dental-practices/front-desk/",
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/teams/operations/sop-documentation/"
   ],
   "hub": "/industries/dental-practices/",
@@ -3136,7 +3135,7 @@
   "schema_type": "Service",
   "related": [
    "/industries/real-estate/listing-and-lead-follow-up/",
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/solutions/scheduling-and-follow-ups/",
    "/industries/insurance-agencies/certificates-and-service-requests/"
   ],
@@ -3258,7 +3257,7 @@
    "/industries/financial-advisors/client-meeting-prep-and-follow-up/",
    "/guides/ai-policy-template/",
    "/solutions/ai-governance-guardrails/",
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/platforms/ai-model-selection-regulated-industries/"
   ],
   "hub": "/industries/financial-advisors/",
@@ -4518,8 +4517,8 @@
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Article",
   "related": [
-   "/solutions/claude-for-teams-rollout/",
-   "/solutions/claude-implementation-partner/",
+   "/solutions/claude-team-rollout/",
+   "/solutions/claude-implementation-services/",
    "/guides/ai-policy-template/",
    "/guides/claude-team-vs-enterprise/",
    "/solutions/ai-change-management/"
@@ -4583,7 +4582,7 @@
    "/solutions/ai-governance-guardrails/",
    "/guides/roll-out-claude-200-person-team/",
    "/industries/financial-advisors/compliance-friendly-rollout/",
-   "/solutions/claude-for-teams-rollout/"
+   "/solutions/claude-team-rollout/"
   ],
   "hub": "/guides/",
   "writer_group": 4,
@@ -4640,7 +4639,7 @@
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "Article",
   "related": [
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/solutions/claude-enterprise-rollout/",
    "/teams/it-knowledge/claude-admin-setup/",
    "/guides/claude-vs-chatgpt-for-business/",
@@ -7620,8 +7619,8 @@
   "proof_angle": "Balance both: published packages as the starting point for one team, a call for a multi-team rollout, and the brands row (caption only, nothing more specific) as reassurance that the work scales.",
   "schema_type": "CollectionPage",
   "related": [
-   "/solutions/claude-for-teams-rollout/",
-   "/solutions/claude-implementation-partner/",
+   "/solutions/claude-team-rollout/",
+   "/solutions/claude-implementation-services/",
    "/guides/roll-out-claude-200-person-team/",
    "/guides/ai-policy-template/",
    "/solutions/claude-training-for-teams/"
@@ -8088,7 +8087,7 @@
   "proof_angle": "Lead with enterprise-brand experience (the brands row and its caption, nothing more specific) and a scoped engagement that starts with a pilot team. No price on the page.",
   "schema_type": "Service",
   "related": [
-   "/solutions/claude-implementation-partner/",
+   "/solutions/claude-implementation-services/",
    "/solutions/claude-enterprise-rollout/",
    "/teams/it-knowledge/claude-admin-setup/",
    "/platforms/multi-model-ai-strategy/",
@@ -8333,7 +8332,7 @@
   "related": [
    "/platforms/microsoft-365-copilot-rollout/",
    "/platforms/multi-model-ai-strategy/",
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/guides/ai-policy-template/",
    "/solutions/claude-training-for-teams/"
   ],
@@ -8638,7 +8637,7 @@
   "related": [
    "/platforms/multi-model-ai-strategy/",
    "/guides/ai-policy-template/",
-   "/solutions/claude-for-teams-rollout/",
+   "/solutions/claude-team-rollout/",
    "/guides/roll-out-claude-200-person-team/",
    "/platforms/chatgpt-enterprise-rollout/"
   ],

@@ -51,7 +51,7 @@
   ],
   "worked_example": {
     "title": "For example: one fact sheet, one template",
-    "body": "Imagine a six-person accounting practice taking on a new bookkeeping client.\n\n**The fact sheet**, filled in by the practice manager after the onboarding call: client name and trading name; address; service: monthly bookkeeping and quarterly sales tax filing; fee: fixed monthly amount from the fee schedule; start date: 1 July; contact: the client's office manager; special term: catch-up work for April to June billed separately at the hourly rate.\n\n**The template.** The firm's standard engagement letter, with the liability, termination and data paragraphs marked as fixed.\n\n**The draft.** About four minutes later there is a complete letter. The services section lists the two services. The fee section states the monthly figure and the separate catch-up arrangement. Fixed paragraphs are word for word.\n\n**The review.** This is tier 2, so the partner checks it against the fact sheet. It takes her six minutes. She finds one thing: the draft says catch-up work covers \"the prior quarter\" where the sheet says April to June. She changes it to the dates. Everything else stands.\n\nShe applies the letterhead, exports to PDF and sends it for signature.",
+    "body": "Imagine a six-person accounting practice taking on a new bookkeeping client.\n\n**The fact sheet**, filled in by the practice manager after the onboarding call: client name and trading name; address; service: monthly bookkeeping and quarterly sales tax filing; fee: fixed monthly amount from the fee schedule; start date: 1 July; contact: the client's office manager; special term: catch-up work for April to June billed separately at the hourly rate.\n\n**The template.** The firm's standard engagement letter, with the liability, termination and data paragraphs marked as fixed.\n\n**The draft.** About four minutes later there is a complete letter. The services section lists the two services. The fee section states the monthly figure and the separate catch-up arrangement. Fixed paragraphs are word for word.\n\n**The review.** This is tier 2, so the partner checks it against the fact sheet. It takes her six minutes. She finds one thing: the draft says catch-up work covers \"the prior quarter\" where the sheet says April to June. She changes it to the dates. Everything else stands.",
     "note": "Illustrative example, not a client result. The numbers are scenario props."
   },
   "fit": {
@@ -92,7 +92,7 @@
     },
     {
       "q": "Can it fill in client details from a spreadsheet?",
-      "a": "Yes. A row of client details can serve as the fact sheet, which is handy for a batch of similar letters such as annual reminders. Check a sample of each batch against the spreadsheet before sending, and remember that a wrong cell produces a confidently wrong letter."
+      "a": "Yes. A row of client details can serve as the fact sheet. This suits batches of similar letters. Check a sample of each batch against the spreadsheet before sending, and remember that a wrong cell produces a confidently wrong letter."
     },
     {
       "q": "Who is responsible if a draft contains an error?",
@@ -100,7 +100,7 @@
     },
     {
       "q": "Does it work with Word and Google Docs?",
-      "a": "Yes, in the plain sense that drafts move easily into either for formatting, and existing documents can be given to Claude as source material. We confirm what works in your setup during week 1."
+      "a": "Yes, in the plain sense that drafts move easily into either for formatting, and existing documents can be given to Claude as source material. File handling details are set by Anthropic and your own software, so we confirm what works in your setup during week 1."
     }
   ],
   "cta": {
