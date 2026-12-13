@@ -3,3 +3,4 @@ Disallow: /_design/
 Disallow: /for/
 
 Sitemap: https://relative.dev/sitemap.xml
+Sitemap: https://relative.dev/sitemap-hubs.xml

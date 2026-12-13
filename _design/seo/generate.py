@@ -665,7 +665,16 @@ def main():
             sm.append(f'  <url><loc>{ORIGIN}{u}</loc>' + (f'<lastmod>{d}</lastmod>' if d else '') + '</url>')
         sm.append('</urlset>')
         write(out / 'sitemap.xml', '\n'.join(sm) + '\n', changed)
-        write(out / 'robots.txt', f'User-agent: *\nDisallow: /_design/\nDisallow: /for/\n\nSitemap: {ORIGIN}/sitemap.xml\n', changed)
+        # Hubs only, so Search Console can report on (and you can submit) the hub layer on its own.
+        # Section indexes first, then the other hubs in plan order. Hubs also stay in sitemap.xml.
+        hubs = [s for s in docs if by_slug[s].get('type') == 'hub']
+        hubs = sorted(hubs, key=lambda s: s.count('/') > 2)  # stable: keeps plan order within each group
+        hm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+        for u in hubs:
+            hm.append(f'  <url><loc>{ORIGIN}{u}</loc>' + (f'<lastmod>{dates[u]}</lastmod>' if dates[u] else '') + '</url>')
+        hm.append('</urlset>')
+        write(out / 'sitemap-hubs.xml', '\n'.join(hm) + '\n', changed)
+        write(out / 'robots.txt', f'User-agent: *\nDisallow: /_design/\nDisallow: /for/\n\nSitemap: {ORIGIN}/sitemap.xml\nSitemap: {ORIGIN}/sitemap-hubs.xml\n', changed)
 
     if not opts.quiet:
         for n in rep.notes:
